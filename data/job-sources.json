@@ -290,6 +290,98 @@
       "token": "sicredi",
       "name": "Sicredi",
       "sector": "tech"
+    },
+    {
+      "token": "asaas",
+      "name": "Asaas",
+      "sector": "tech"
+    },
+    {
+      "token": "clicksign",
+      "name": "Clicksign",
+      "sector": "tech"
+    },
+    {
+      "token": "dasa",
+      "name": "Dasa",
+      "sector": "saude"
+    },
+    {
+      "token": "raizen",
+      "name": "Raízen",
+      "sector": "tech"
+    },
+    {
+      "token": "picpay",
+      "name": "PicPay",
+      "sector": "tech"
+    },
+    {
+      "token": "libbs",
+      "name": "Libbs",
+      "sector": "saude"
+    },
+    {
+      "token": "contaazul",
+      "name": "Conta Azul",
+      "sector": "tech"
+    },
+    {
+      "token": "solides",
+      "name": "Sólides",
+      "sector": "tech",
+      "city": "Belo Horizonte"
+    },
+    {
+      "token": "fcamara",
+      "name": "FCamara",
+      "sector": "tech"
+    },
+    {
+      "token": "contabilizei",
+      "name": "Contabilizei",
+      "sector": "tech"
+    },
+    {
+      "token": "v4company",
+      "name": "V4 Company",
+      "sector": "tech"
+    },
+    {
+      "token": "grancursosonline",
+      "name": "Gran Cursos Online",
+      "sector": "edtech"
+    },
+    {
+      "token": "bernoulli",
+      "name": "Bernoulli Educação",
+      "sector": "edtech",
+      "city": "Belo Horizonte"
+    },
+    {
+      "token": "lwsa",
+      "name": "LWSA",
+      "sector": "tech"
+    },
+    {
+      "token": "vtal",
+      "name": "V.tal",
+      "sector": "tech"
+    },
+    {
+      "token": "ailos",
+      "name": "Central Ailos",
+      "sector": "tech"
+    },
+    {
+      "token": "caju",
+      "name": "Caju",
+      "sector": "tech"
+    },
+    {
+      "token": "seazone",
+      "name": "Seazone",
+      "sector": "tech"
     }
   ],
   "workable": [

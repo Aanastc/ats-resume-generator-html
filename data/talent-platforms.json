@@ -287,6 +287,42 @@
       "tip": "Propostas curtas e específicas para o problema do cliente."
     },
     {
+      "id": "hired",
+      "name": "Hired",
+      "category": "internacional",
+      "url": "https://hired.com/",
+      "signup_url": "https://hired.com/",
+      "why": "Empresas de tech se candidatam a você, com faixa salarial visível desde o primeiro contato.",
+      "tip": "Configure salário-alvo realista em USD, stack principal (Full Stack / AI / Cloud) e disponibilidade remota."
+    },
+    {
+      "id": "andela",
+      "name": "Andela",
+      "category": "internacional",
+      "url": "https://www.andela.com/",
+      "signup_url": "https://www.andela.com/join-andela/",
+      "why": "Conecta profissionais da América Latina com empresas americanas que estão contratando ativamente.",
+      "tip": "Complete a avaliação técnica e de inglês com calma — destaque experiência em produção e comunicação assíncrona."
+    },
+    {
+      "id": "cord",
+      "name": "Cord",
+      "category": "internacional",
+      "url": "https://cord.co/",
+      "signup_url": "https://cord.co/",
+      "why": "Você fala direto com o CTO, Engineering Manager ou responsável pela vaga, sem triagem automática de RH.",
+      "tip": "Envie mensagens diretas curtas citando um desafio técnico da empresa e 1 projeto relevante do seu portfólio."
+    },
+    {
+      "id": "lista-50-sites",
+      "name": "Lista +50 Sites de Vagas (Curadoria LinkedIn)",
+      "category": "internacional",
+      "url": "https://lnkd.in/dEJyR4bE",
+      "signup_url": "https://lnkd.in/dEJyR4bE",
+      "why": "Repositório com mais de 50 sites de vagas tech e remotas para acelerar a prospecção diária.",
+      "tip": "Use em conjunto com os filtros de vagas internacionais e FDE/IA para abrir novas fontes toda semana."
+    },
+    {
       "id": "upwork",
       "name": "Upwork",
       "category": "freelance",

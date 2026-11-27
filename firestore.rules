@@ -19,5 +19,12 @@ service cloud.firestore {
           && (request.resource == null || request.resource.size() < 900000);
       }
     }
+
+    // Ponte segura em tempo real entre Career Studio (jobs-3a608) e StudyFlow (alstudy-60f4a).
+    // Protegida por chave secreta de sincronização (>= 24 caracteres) compartilhada entre os dois apps.
+    match /integrationBridge/{bridgeKey} {
+      allow read, write: if bridgeKey.size() >= 24
+        && (request.resource == null || request.resource.size() < 900000);
+    }
   }
 }

@@ -29,7 +29,7 @@ app.use((req, res, next) => {
   res.setHeader("X-Content-Type-Options", "nosniff");
   res.setHeader("X-Frame-Options", "SAMEORIGIN");
   res.setHeader("Referrer-Policy", "strict-origin-when-cross-origin");
-  res.setHeader("Permissions-Policy", "camera=(), microphone=(), geolocation=()");
+  res.setHeader("Permissions-Policy", "camera=(), microphone=(self), geolocation=()");
   next();
 });
 
@@ -156,7 +156,7 @@ app.all("/api/project-ideas", (req, res) => projectIdeasHandler(req, res, { root
 app.all("/api/learning", (req, res) => learningHandler(req, res, { root, persist: true }));
 
 // Contrato de API para o StudyFlow consumir certificações + competências prioritárias + projetos
-app.all("/api/study-plan", (req, res) => studyPlanHandler(req, res, { root }));
+app.all("/api/study-plan", (req, res) => studyPlanHandler(req, res, { root, persist: true }));
 
 // Contrato de API para o Finance App criar caixinhas de reserva de certificações/cursos pagos
 app.all("/api/learning-budget", (req, res) => learningBudgetHandler(req, res, { root }));

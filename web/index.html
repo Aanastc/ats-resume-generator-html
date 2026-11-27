@@ -68,24 +68,39 @@
         <div class="brand-mark" aria-hidden="true"><svg><use href="#i-file"/></svg></div>
         <div>
           <div class="brand-name">Career Studio</div>
-          <div class="brand-sub">Currículo ATS &amp; vagas</div>
+          <div class="brand-sub" data-i18n="brand_sub">dev://ats · vagas · entrevistas</div>
         </div>
       </div>
 
-      <nav class="nav" aria-label="Navegação principal">
-        <div class="nav-group-label" aria-hidden="true">Currículo</div>
-        <button type="button" class="nav-item tab-btn active" data-tab="tab-optimize" aria-current="page"><svg aria-hidden="true"><use href="#i-sparkles"/></svg><span>Adaptar com IA</span></button>
-        <button type="button" class="nav-item tab-btn" data-tab="tab-form"><svg aria-hidden="true"><use href="#i-edit"/></svg><span>Editar currículo</span></button>
-        <button type="button" class="nav-item tab-btn" data-tab="tab-json"><svg aria-hidden="true"><use href="#i-code"/></svg><span>JSON</span></button>
+      <div class="sidebar-controls" aria-label="Idioma e tema">
+        <div class="lang-switch" role="group" aria-label="Idioma da interface">
+          <button type="button" class="lang-btn active" data-lang-btn="pt" aria-pressed="true">PT</button>
+          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-lang-btn="es" aria-pressed="false">ES</button>
+        </div>
+        <button type="button" id="btnThemeToggle" class="theme-btn" title="Alternar tema">
+          <span>Auto</span>
+        </button>
+      </div>
 
-        <div class="nav-group-label" aria-hidden="true">Carreira</div>
-        <button type="button" class="nav-item tab-btn" data-tab="tab-jobs"><svg aria-hidden="true"><use href="#i-briefcase"/></svg><span>Vagas</span><span id="jobsNavCount" class="nav-count" aria-hidden="true"></span></button>
-        <button type="button" class="nav-item tab-btn" data-tab="tab-events"><svg aria-hidden="true"><use href="#i-calendar"/></svg><span>Eventos</span><span id="eventsNavCount" class="nav-count" aria-hidden="true"></span></button>
-        <button type="button" class="nav-item tab-btn" data-tab="tab-articles"><svg aria-hidden="true"><use href="#i-book"/></svg><span>Artigos</span><span id="articlesNavCount" class="nav-count" aria-hidden="true"></span></button>
-        <button type="button" class="nav-item tab-btn" data-tab="tab-applications"><svg aria-hidden="true"><use href="#i-table"/></svg><span>Candidaturas</span><span id="appsNavCount" class="nav-count" aria-hidden="true"></span></button>
-        <button type="button" class="nav-item tab-btn" data-tab="tab-ideas"><svg aria-hidden="true"><use href="#i-bulb"/></svg><span>Ideias de projetos</span><span id="ideasNavCount" class="nav-count" aria-hidden="true"></span></button>
-        <button type="button" class="nav-item tab-btn" data-tab="tab-learning"><svg aria-hidden="true"><use href="#i-graduation"/></svg><span>Learning Hub</span><span id="learningNavCount" class="nav-count" aria-hidden="true"></span></button>
-        <button type="button" class="nav-item tab-btn" data-tab="tab-talent"><svg aria-hidden="true"><use href="#i-check-square"/></svg><span>Cadastros</span><span id="talentOutdatedCount" class="nav-count warn hidden" title="Cadastros desatualizados" aria-hidden="true"></span></button>
+      <nav class="nav" aria-label="Navegação principal">
+        <div class="nav-group-label" aria-hidden="true" data-i18n="nav_group_resume">Currículo</div>
+        <button type="button" class="nav-item tab-btn active" data-tab="tab-optimize" aria-current="page"><svg aria-hidden="true"><use href="#i-sparkles"/></svg><span data-i18n="nav_optimize">Adaptar com IA</span></button>
+        <button type="button" class="nav-item tab-btn" data-tab="tab-form"><svg aria-hidden="true"><use href="#i-edit"/></svg><span data-i18n="nav_form">Editar currículo</span></button>
+        <button type="button" class="nav-item tab-btn" data-tab="tab-json"><svg aria-hidden="true"><use href="#i-code"/></svg><span data-i18n="nav_json">JSON</span></button>
+
+        <div class="nav-group-label" aria-hidden="true" data-i18n="nav_group_career">Carreira</div>
+        <button type="button" class="nav-item tab-btn" data-tab="tab-jobs"><svg aria-hidden="true"><use href="#i-briefcase"/></svg><span data-i18n="nav_jobs">Vagas</span><span id="jobsNavCount" class="nav-count" aria-hidden="true"></span></button>
+        <button type="button" class="nav-item tab-btn" data-tab="tab-applications"><svg aria-hidden="true"><use href="#i-table"/></svg><span data-i18n="nav_applications">Candidaturas</span><span id="appsNavCount" class="nav-count" aria-hidden="true"></span></button>
+        <button type="button" class="nav-item tab-btn" data-tab="tab-interviews"><svg aria-hidden="true"><use href="#i-target"/></svg><span data-i18n="nav_interviews">Entrevistas &amp; Áudio</span><span id="interviewsNavCount" class="nav-count" aria-hidden="true"></span></button>
+        <button type="button" class="nav-item tab-btn" data-tab="tab-network"><svg aria-hidden="true"><use href="#i-users"/></svg><span data-i18n="nav_network">Recrutadores &amp; Remotas</span></button>
+        <button type="button" class="nav-item tab-btn" data-tab="tab-talent"><svg aria-hidden="true"><use href="#i-check-square"/></svg><span data-i18n="nav_talent">Cadastros &amp; Guias</span><span id="talentOutdatedCount" class="nav-count warn hidden" title="Cadastros desatualizados" aria-hidden="true"></span></button>
+
+        <div class="nav-group-label" aria-hidden="true" data-i18n="nav_group_growth">Preparo &amp; Rede</div>
+        <button type="button" class="nav-item tab-btn" data-tab="tab-learning"><svg aria-hidden="true"><use href="#i-graduation"/></svg><span data-i18n="nav_learning">Learning Hub</span><span id="learningNavCount" class="nav-count" aria-hidden="true"></span></button>
+        <button type="button" class="nav-item tab-btn" data-tab="tab-ideas"><svg aria-hidden="true"><use href="#i-bulb"/></svg><span data-i18n="nav_ideas">Ideias de projetos</span><span id="ideasNavCount" class="nav-count" aria-hidden="true"></span></button>
+        <button type="button" class="nav-item tab-btn" data-tab="tab-events"><svg aria-hidden="true"><use href="#i-calendar"/></svg><span data-i18n="nav_events">Eventos</span><span id="eventsNavCount" class="nav-count" aria-hidden="true"></span></button>
+        <button type="button" class="nav-item tab-btn" data-tab="tab-articles"><svg aria-hidden="true"><use href="#i-book"/></svg><span data-i18n="nav_articles">Artigos</span><span id="articlesNavCount" class="nav-count" aria-hidden="true"></span></button>
       </nav>
 
       <div class="sidebar-footer">
@@ -533,12 +548,43 @@
         <section id="tab-talent" class="tab-pane">
           <header class="page-header">
             <div>
-              <h1>Cadastros</h1>
-              <p>Sites onde empresas e recrutadores procuram profissionais. Quando seu portfólio muda, os perfis atualizados antes disso ficam marcados como <span class="text-warn">desatualizados</span>.</p>
+              <h1 data-i18n="h_talent">Cadastros &amp; Guia Campo-a-Campo</h1>
+              <p>Sites onde empresas e recrutadores procuram profissionais + guia pronto de como preencher cada campo (LinkedIn, Gupy, GeekHunter, Revelo, Hired, Andela, Cord, Turing e extensão de currículo).</p>
             </div>
           </header>
           <div id="talentSummary" class="stats-row"></div>
+          <div id="platformGuidesMount"></div>
           <div id="talentList" class="talent-list"><div class="empty-state small"><div class="spinner"></div></div></div>
+        </section>
+
+        <!-- Entrevistas, Áudio & Agenda -->
+        <section id="tab-interviews" class="tab-pane">
+          <header class="page-header">
+            <div>
+              <h1 data-i18n="h_interviews">Simulador de Entrevistas, Áudio &amp; Agenda</h1>
+              <p data-i18n="p_interviews">Treine respostas em inglês e português com gravação de áudio, conecte sua agenda de entrevistas ao StudyFlow e acompanhe sua prontidão real combinada.</p>
+            </div>
+            <div class="page-actions">
+              <button type="button" id="btnSyncBridgeNow" class="btn btn-secondary" title="Sincronizar agora com o StudyFlow via ponte Firebase">
+                <svg aria-hidden="true"><use href="#i-cloud"/></svg><span>Sincronizar StudyFlow</span>
+              </button>
+              <button type="button" id="btnExportInterviewsIcs" class="btn btn-primary" title="Exportar entrevistas agendadas para Google Calendar / Apple Calendar (.ics)">
+                <svg aria-hidden="true"><use href="#i-calendar"/></svg><span>Exportar .ics</span>
+              </button>
+            </div>
+          </header>
+          <div id="interviewStudioMount"></div>
+        </section>
+
+        <!-- Recrutadores, Auto-Connect, 42 Remotas & Tendências 2027/28 -->
+        <section id="tab-network" class="tab-pane">
+          <header class="page-header">
+            <div>
+              <h1 data-i18n="h_network">Recrutadores, Auto-Connect, 42 Remotas &amp; Tendências 2027/28</h1>
+              <p data-i18n="p_network">Importe sua planilha de recrutadores para o LinkedIn Auto-Connect, explore 42 empresas 100% remotas, preencha a extensão de currículo e acompanhe vagas FDE/IA.</p>
+            </div>
+          </header>
+          <div id="careerHubMount"></div>
         </section>
       </main>
 
@@ -754,8 +800,11 @@
   <!-- Notificações -->
   <div id="toasts" class="toasts" aria-live="polite"></div>
 
+  <script src="i18n.js"></script>
   <script src="app.js"></script>
   <script src="learning-hub.js"></script>
+  <script src="career-hub.js"></script>
+  <script src="interview-studio.js"></script>
   <!-- Firebase (módulo): carrega depois do app; se falhar, o app segue só com armazenamento local -->
   <script type="module" src="cloud.js"></script>
 </body>

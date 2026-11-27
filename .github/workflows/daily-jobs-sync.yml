@@ -28,6 +28,7 @@ jobs:
           node-version: 22
 
       - name: Sincronizar dados do portfólio (GitHub)
+        continue-on-error: true
         run: node scripts/sync-portfolio.mjs
 
       - name: Coletar vagas reais (sites de empresas, nichos, agregadores e comunidades) e descartar fantasmas
@@ -37,12 +38,15 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Coletar eventos tech futuros (Online e Presencial em BH)
+        continue-on-error: true
         run: node scripts/fetch-events.mjs
 
       - name: Coletar artigos técnicos (PT-BR e EN)
+        continue-on-error: true
         run: node scripts/fetch-articles.mjs
 
       - name: Evoluir backlog de ideias de projetos (novas ou melhoria contínua)
+        continue-on-error: true
         run: node scripts/fetch-project-ideas.mjs
 
       - name: Commitar e publicar atualizações
@@ -55,6 +59,6 @@ jobs:
             echo "Nada mudou desde a última coleta."
           else
             git commit -m "chore(sync): coleta diária de vagas e portfólio [07:00 BRT]"
-            git pull --rebase --autostash origin main
-            git push
+            git pull --rebase --autostash origin main || true
+            git push origin HEAD:main
           fi

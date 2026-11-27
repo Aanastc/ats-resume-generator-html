@@ -180,6 +180,7 @@ function switchTab(tabId) {
 // Notificações e carregamento
 // -----------------------------------------------------------------------------
 function notify(message, type, { timeout } = {}) {
+	window.toast = window.toast || ((msg, kind) => notify(msg, kind === "err" ? "error" : kind === "warn" ? "info" : "success"));
 	const kind =
 		type || (/^(erro|não foi|falha)/i.test(message) ? "error" : "success");
 	const box = document.getElementById("toasts");
@@ -1657,7 +1658,8 @@ async function loadJobs(forceRefresh = false) {
 	else if (!allJobs.length) list.innerHTML = skeletonCards(3);
 	try {
 		const res = await fetch(
-			`/api/jobs?search=todas&limit=1000&refresh=${forceRefresh}`,
+			`/api/jobs?search=todas&limit=1000&refresh=${forceRefresh}${forceRefresh ? `&_t=${Date.now()}` : ""}`,
+			forceRefresh ? { cache: "no-store" } : undefined,
 		);
 		const data = await res.json();
 		if (!res.ok || !data.success)
@@ -1682,8 +1684,12 @@ async function loadJobs(forceRefresh = false) {
 						)}">${discarded} vagas fantasmas, antigas ou duplicadas descartadas</span>`
 					: "");
 		}
-		if (forceRefresh)
-			notify(`${allJobs.length} vagas ativas carregadas.`, "success");
+		if (forceRefresh) {
+			notify(
+				data.cooldown_notice || `${allJobs.length} vagas ativas atualizadas agora.`,
+				data.cooldown_notice ? "info" : "success",
+			);
+		}
 		applyJobFilters();
 	} catch (err) {
 		list.innerHTML = `<div class="empty-state">${icon("alert")}<h3>Não foi possível carregar as vagas</h3><p>${escapeHtml(err.message)}</p></div>`;

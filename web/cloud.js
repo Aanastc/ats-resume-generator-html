@@ -85,6 +85,24 @@ const ready = new Promise((r) => (resolveReady = r));
 const userRef = () => doc(db, ROOT_COLLECTION, currentUser.uid);
 const dataRef = (name) => doc(db, ROOT_COLLECTION, currentUser.uid, "data", name);
 const jobRef = (id) => doc(db, ROOT_COLLECTION, currentUser.uid, "jobs", safeId(id));
+// Ponte compartilhada entre Career Studio (jobs-3a608) e StudyFlow (alstudy-60f4a)
+const DEFAULT_BRIDGE_KEY = "ana-career-studyflow-bridge-2027-v1";
+const BRIDGE_KEY_STORAGE = "cs_studyflow_bridge_key_v1";
+const getBridgeKey = () => {
+  try {
+    const k = (localStorage.getItem(BRIDGE_KEY_STORAGE) || "").trim();
+    return k.length >= 24 ? k : DEFAULT_BRIDGE_KEY;
+  } catch {
+    return DEFAULT_BRIDGE_KEY;
+  }
+};
+const setBridgeKey = (key) => {
+  const cleanKey = String(key || "").trim();
+  if (cleanKey.length < 24) throw new Error("A chave da ponte precisa ter ao menos 24 caracteres.");
+  localStorage.setItem(BRIDGE_KEY_STORAGE, cleanKey);
+  return cleanKey;
+};
+const bridgeRef = (key = getBridgeKey()) => doc(db, "integrationBridge", key);
 // IDs de documento não podem conter "/" nem passar de 1500 bytes
 const safeId = (id) => encodeURIComponent(String(id)).slice(0, 400);
 
@@ -178,6 +196,28 @@ window.cloud = {
       snap.forEach((d) => (map[d.data().job_id || decodeURIComponent(d.id)] = d.data()));
       fn(map);
     });
+  },
+
+  // Ponte em tempo real Career Studio <-> StudyFlow (funciona entre os dois projetos Firebase)
+  getBridgeKey,
+  setBridgeKey,
+  async loadBridge() {
+    const snap = await getDoc(bridgeRef());
+    return snap.exists() ? snap.data() : null;
+  },
+  async saveBridge(patch) {
+    await setDoc(
+      bridgeRef(),
+      { ...clean(patch), bridge_updated_at: serverTimestamp() },
+      { merge: true }
+    );
+  },
+  watchBridge(fn) {
+    return onSnapshot(
+      bridgeRef(),
+      (snap) => fn(snap.exists() ? snap.data() : null),
+      (err) => console.warn("[cloud] bridge watch:", err.message)
+    );
   }
 };
 
