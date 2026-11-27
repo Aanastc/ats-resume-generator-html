@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="g" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a65462"/>
+      <stop offset="55%" stop-color="#7c5c5c"/>
+      <stop offset="100%" stop-color="#4a6b55"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#g)"/>
+  <!-- Pasta / Maleta de Emprego & Carreira -->
+  <rect x="13" y="22" width="38" height="27" rx="6" stroke="#fff" stroke-width="3.6" fill="rgba(255,255,255,0.12)"/>
+  <path d="M24 22V17.5C24 15.6 25.6 14 27.5 14H36.5C38.4 14 40 15.6 40 17.5V22" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M13 33H51" stroke="rgba(255,255,255,0.65)" stroke-width="2.6"/>
+  <!-- Estrela de destaque / evolução de carreira -->
+  <circle cx="32" cy="33" r="4" fill="#f7e8d8"/>
+</svg>
