@@ -63,6 +63,10 @@
       "destination": "/api/render?format=docx"
     },
     {
+      "source": "/api/career-advisor",
+      "destination": "/api/optimize?mode=advisor"
+    },
+    {
       "source": "/api/(.*)",
       "destination": "/api/$1"
     }

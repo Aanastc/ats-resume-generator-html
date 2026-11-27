@@ -86,6 +86,10 @@
       </div>
 
       <nav class="nav" aria-label="Navegação principal">
+        <div class="nav-group-label" aria-hidden="true">Inteligência</div>
+        <button type="button" class="nav-item tab-btn" data-tab="tab-dashboard"><svg aria-hidden="true"><use href="#i-home"/></svg><span>Command Center</span><span id="dashboardNavCount" class="nav-count" aria-hidden="true"></span></button>
+        <button type="button" class="nav-item tab-btn" data-tab="tab-evidence"><svg aria-hidden="true"><use href="#i-shield"/></svg><span>Evidências &amp; Estratégia</span></button>
+
         <div class="nav-group-label" aria-hidden="true" data-i18n="nav_group_resume">Currículo</div>
         <button type="button" class="nav-item tab-btn active" data-tab="tab-optimize" aria-current="page"><svg aria-hidden="true"><use href="#i-sparkles"/></svg><span data-i18n="nav_optimize">Adaptar com IA</span></button>
         <button type="button" class="nav-item tab-btn" data-tab="tab-form"><svg aria-hidden="true"><use href="#i-edit"/></svg><span data-i18n="nav_form">Editar currículo</span></button>
@@ -136,6 +140,28 @@
     <!-- ===================== Workspace ===================== -->
     <div class="workspace" id="workspace">
       <main class="content" id="mainContent" tabindex="-1">
+
+        <!-- Command Center (Career Intelligence Dashboard) -->
+        <section id="tab-dashboard" class="tab-pane">
+          <header class="page-header">
+            <div>
+              <h1>Career Intelligence — Command Center</h1>
+              <p>Decisões diárias baseadas em dados reais: ações prioritárias, match explicável, radar de gaps, conversão de CVs, saúde da busca e ponte StudyFlow.</p>
+            </div>
+          </header>
+          <div id="commandCenterRoot"></div>
+        </section>
+
+        <!-- Evidências, Portfólio, Salário, Career Advisor & Privacidade -->
+        <section id="tab-evidence" class="tab-pane">
+          <header class="page-header">
+            <div>
+              <h1>Evidências, Portfólio, Salário &amp; Career Advisor</h1>
+              <p>Career Evidence Bank (STAR + métricas), Portfolio Gap Engine, comparador CLT/PJ/USD, Career Advisor anti-alucinação e controles de privacidade.</p>
+            </div>
+          </header>
+          <div id="evidenceHubRoot"></div>
+        </section>
 
         <!-- Adaptar com IA -->
         <section id="tab-optimize" class="tab-pane active">
@@ -809,5 +835,7 @@
   <script src="interview-studio.js"></script>
   <!-- Firebase (módulo): carrega depois do app; se falhar, o app segue só com armazenamento local -->
   <script type="module" src="cloud.js"></script>
+  <script type="module" src="command-center.js"></script>
+  <script type="module" src="evidence-bank.js"></script>
 </body>
 </html>

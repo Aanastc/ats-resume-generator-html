@@ -438,6 +438,26 @@
           }
         </div>
       </div>
+
+      <!-- Post-Interview Feedback & Remediation Loop -> StudyFlow -->
+      <div class="card" style="margin-top:16px">
+        <div class="cv-versions-head">
+          <div>
+            <h2 class="card-title">Reflexão Pós-Entrevista &amp; Remediação Automática no StudyFlow</h2>
+            <p class="card-sub">Registre perguntas reais e pontos fracos de uma entrevista concluída para gerar um objetivo de estudo de remediação no StudyFlow.</p>
+          </div>
+        </div>
+        <form id="postInterviewForm" style="margin-top:12px">
+          <div class="grid-2">
+            <div class="form-group"><label for="piCompany">Empresa &amp; Cargo</label><input id="piCompany" required placeholder="Ex.: Vercel — Software Engineer"></div>
+            <div class="form-group"><label for="piWeakTopics">Tópicos que travaram ou faltou profundidade (vírgula)</label><input id="piWeakTopics" required placeholder="Ex.: Kubernetes, AWS SQS, System Design caching"></div>
+          </div>
+          <div class="form-group"><label for="piNotes">Perguntas feitas &amp; feedback recebido</label><textarea id="piNotes" rows="2" placeholder="O que perguntaram? O que você responderia diferente?"></textarea></div>
+          <div style="display:flex;justify-content:flex-end;margin-top:8px">
+            <button type="submit" class="btn btn-primary btn-sm">Salvar reflexão &amp; enviar remediação ao StudyFlow</button>
+          </div>
+        </form>
+      </div>
     `;
 
     bindEvents(mount, q);
@@ -488,6 +508,38 @@
       await syncToBridge();
       if (typeof window.toast === "function") window.toast("Entrevista agendada e enviada ao StudyFlow!", "ok");
       render();
+    });
+
+    mount.querySelector("#postInterviewForm")?.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const companyRole = mount.querySelector("#piCompany")?.value.trim();
+      const weakRaw = mount.querySelector("#piWeakTopics")?.value.trim();
+      const notes = mount.querySelector("#piNotes")?.value.trim() || "";
+      if (!companyRole || !weakRaw) return;
+      const topics = weakRaw.split(",").map((s) => s.trim()).filter(Boolean);
+      const history = loadJson("cs_post_interview_feedback_v1", []);
+      history.unshift({
+        id: `pi-${Date.now()}`,
+        companyRole,
+        topics,
+        notes,
+        at: new Date().toISOString()
+      });
+      saveJson("cs_post_interview_feedback_v1", history.slice(0, 30));
+      if (window.cloud?.upsertLearningObjective) {
+        await window.cloud.upsertLearningObjective({
+          id: `obj-remediation-${Date.now()}`,
+          title: `Remediação pós-entrevista (${companyRole}): ${topics.join(", ")}`,
+          skillIds: topics.map((t) => t.toLowerCase().replace(/[^a-z0-9]+/g, "_")),
+          sourceType: "post_interview_remediation",
+          priority: "critical",
+          notes
+        });
+      }
+      if (typeof window.toast === "function") {
+        window.toast("Reflexão salva e objetivo de remediação enviado ao StudyFlow!", "ok");
+      }
+      e.target.reset();
     });
 
     mount.querySelectorAll("[data-del-iv]").forEach((btn) => {

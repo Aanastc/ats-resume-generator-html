@@ -11,7 +11,7 @@ import { renderToHtml } from "../lib/render-files.mjs";
 import { buildJobsResponse } from "../lib/jobs-filter.mjs";
 import { buildEventsResponse } from "../lib/events.mjs";
 import { buildArticlesResponse } from "../lib/articles.mjs";
-import { optimizeResume } from "../lib/gemini.mjs";
+import { adviseCareer, optimizeResume } from "../lib/gemini.mjs";
 import { talentHandler } from "../lib/talent.mjs";
 import { projectIdeasHandler } from "../lib/project-ideas.mjs";
 import { atsScoreHandler } from "../lib/ats-handler.mjs";
@@ -166,7 +166,8 @@ app.post("/api/ats-score", (req, res) => atsScoreHandler(req, res, { root }));
 
 // Otimização com Gemini
 app.post("/api/optimize", async (req, res) => {
-  const { resume, jobDescription, customApiKey, language } = req.body || {};
+  const mode = req.query?.mode || req.body?.mode || "optimize";
+  const { resume, jobDescription, customApiKey, language, question, context } = req.body || {};
   const apiKey = customApiKey || process.env.GEMINI_API_KEY;
 
   if (!apiKey) {
@@ -176,9 +177,23 @@ app.post("/api/optimize", async (req, res) => {
   }
 
   try {
+    if (mode === "advisor") {
+      return res.json(await adviseCareer({ question, context, apiKey }));
+    }
     res.json(await optimizeResume({ resume, jobDescription, apiKey, language }));
   } catch (err) {
-    res.status(err.status || 500).json({ error: `Erro na otimização da IA: ${err.message}` });
+    res.status(err.status || 500).json({ error: `Erro na IA: ${err.message}` });
+  }
+});
+
+app.post("/api/career-advisor", async (req, res) => {
+  const { question, context, customApiKey } = req.body || {};
+  const apiKey = customApiKey || process.env.GEMINI_API_KEY;
+  if (!apiKey) return res.status(400).json({ error: "Chave de API do Gemini não configurada." });
+  try {
+    res.json(await adviseCareer({ question, context, apiKey }));
+  } catch (err) {
+    res.status(err.status || 500).json({ error: `Erro no Career Advisor: ${err.message}` });
   }
 });
 

@@ -208,9 +208,74 @@ window.cloud = {
   async saveBridge(patch) {
     await setDoc(
       bridgeRef(),
-      { ...clean(patch), bridge_updated_at: serverTimestamp() },
+      { ...clean(patch), schemaVersion: 2, bridge_updated_at: serverTimestamp() },
       { merge: true }
     );
+  },
+  async emitBridgeEvent(event) {
+    const current = (await this.loadBridge()) || {};
+    const existing = Array.isArray(current.events) ? current.events : [];
+    const eventId = event.eventId || `evt-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
+    if (existing.some((e) => e.eventId === eventId)) return eventId;
+    const entry = {
+      eventId,
+      type: event.type || "career_signal",
+      sourceApp: "career_studio",
+      status: event.status || "emitted",
+      timestamp: event.timestamp || new Date().toISOString(),
+      correlationId: event.correlationId || null,
+      summary: String(event.summary || "").slice(0, 240)
+    };
+    const nextEvents = [entry, ...existing].slice(0, 50);
+    await this.saveBridge({ events: nextEvents });
+    return eventId;
+  },
+  async upsertLearningObjective(objective) {
+    const current = (await this.loadBridge()) || {};
+    const list = Array.isArray(current.learningObjectives) ? [...current.learningObjectives] : [];
+    const now = new Date().toISOString();
+    const id = objective.id || `obj-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`;
+    const idx = list.findIndex((o) => o.id === id);
+    const nextObj = {
+      id,
+      title: objective.title,
+      skillIds: Array.isArray(objective.skillIds) ? objective.skillIds : [],
+      category: objective.category || "skill_gap",
+      sourceType: objective.sourceType || "skill_gap",
+      priority: objective.priority || "high",
+      targetDate: objective.targetDate || null,
+      relatedCompany: objective.relatedCompany || null,
+      relatedRole: objective.relatedRole || null,
+      relatedJobId: objective.relatedJobId || null,
+      status: objective.status || "sent",
+      notes: objective.notes || "",
+      createdAt: idx >= 0 ? list[idx].createdAt : now,
+      updatedAt: now
+    };
+    if (idx >= 0) list[idx] = nextObj;
+    else list.unshift(nextObj);
+    const trimmed = list.slice(0, 40);
+    const existingEvents = Array.isArray(current.events) ? current.events : [];
+    const eventEntry = {
+      eventId: `evt-obj-${id}-${Date.now()}`,
+      type: objective.sourceType === "post_interview_remediation"
+        ? "post_interview_remediation_requested"
+        : objective.sourceType === "interview_prep"
+          ? "interview_prep_requested"
+          : objective.sourceType === "portfolio_prereq"
+            ? "portfolio_project_prerequisites_requested"
+            : "skill_gap_identified",
+      sourceApp: "career_studio",
+      status: "emitted",
+      timestamp: now,
+      correlationId: id,
+      summary: `Objetivo enviado ao StudyFlow: ${nextObj.title} (${nextObj.priority})`
+    };
+    await this.saveBridge({
+      learningObjectives: trimmed,
+      events: [eventEntry, ...existingEvents].slice(0, 50)
+    });
+    return nextObj;
   },
   watchBridge(fn) {
     return onSnapshot(

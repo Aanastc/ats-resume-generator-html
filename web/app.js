@@ -174,6 +174,7 @@ function switchTab(tabId) {
 	if (tabId === "tab-form") populateForm();
 	if (tabId === "tab-ideas" && !ideasLoaded && currentResume) loadProjectIdeas();
 	if (isResume) requestAnimationFrame(fitPreviewSheet);
+	window.dispatchEvent(new CustomEvent("career-tab-changed", { detail: { tabId } }));
 }
 
 // -----------------------------------------------------------------------------
@@ -4160,3 +4161,16 @@ function renderArticles() {
 		listEl.appendChild(card);
 	});
 }
+
+// Exposição limpa de estado e utilitários para os módulos de Career Intelligence
+window.careerStudio = {
+	getResume: () => currentResume,
+	getJobs: () => (typeof allJobs !== "undefined" ? allJobs : []),
+	getApplications: () => applicationsList(),
+	getJobTracking: () => jobTracking,
+	getProjectIdeas: () => (typeof cachedIdeas !== "undefined" && Array.isArray(cachedIdeas?.ideas) ? cachedIdeas.ideas : []),
+	getApiKey: () => customApiKeyInput?.value?.trim() || "",
+	switchTab,
+	notify,
+	openAppModal: (id) => typeof openAppModal === "function" && openAppModal(id),
+};

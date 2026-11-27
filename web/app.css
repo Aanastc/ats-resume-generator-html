@@ -4415,3 +4415,314 @@ body {
   transform: translateY(-1px);
   box-shadow: var(--shadow-md);
 }
+
+/* =============================================================================
+   Career Intelligence — Command Center, Evidence Bank, Salary & Advisor
+   ============================================================================= */
+.ci-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.ci-kpi {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 16px;
+}
+
+.ci-kpi-label {
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.ci-kpi-val {
+  font-size: 26px;
+  line-height: 1.1;
+  font-family: "JetBrains Mono", monospace;
+  color: var(--accent);
+}
+
+.ci-kpi-sub {
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+.ci-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.ci-section {
+  margin-bottom: 16px;
+}
+
+.ci-grid-2 .ci-section {
+  margin-bottom: 0;
+}
+
+.ci-section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.ci-controls-inline {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ci-controls-inline select {
+  font-size: 12.5px;
+  padding: 6px 10px;
+}
+
+.ci-action-list,
+.ci-evidence-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ci-action-item,
+.ci-evidence-card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px 14px;
+  background: var(--surface-2);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ci-action-item.priority-critical {
+  border-left: 3px solid var(--accent);
+}
+
+.ci-action-item.priority-high {
+  border-left: 3px solid var(--sage);
+}
+
+.ci-action-top,
+.ci-evidence-head,
+.ci-job-detail-head,
+.ci-gap-row,
+.ci-exp-row,
+.ci-followup-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.ci-action-btns,
+.ci-subtabs,
+.ci-privacy-actions,
+.ci-flags,
+.ci-gap-meta,
+.ci-weekly-pills {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.ci-subtabs {
+  margin-bottom: 16px;
+}
+
+.ci-score-pill,
+.ci-score-badge {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.ci-score-badge.score-high {
+  background: var(--sage-soft);
+  color: var(--sage);
+}
+
+.ci-score-badge.score-low {
+  background: var(--surface);
+  color: var(--muted);
+}
+
+.ci-score-big {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.ci-score-big span {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.ci-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin: 10px 0;
+}
+
+.ci-bar-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12.5px;
+  margin-bottom: 3px;
+}
+
+.ci-bar-track {
+  height: 7px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.ci-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent) 0%, var(--sage) 100%);
+}
+
+.ci-callout {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: var(--radius);
+  background: var(--sage-soft);
+  border: 1px solid color-mix(in srgb, var(--sage) 35%, transparent);
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+
+.ci-match-layout {
+  display: grid;
+  grid-template-columns: minmax(240px, 320px) 1fr;
+  gap: 16px;
+}
+
+@media (max-width: 860px) {
+  .ci-match-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ci-job-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ci-job-pick {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  padding: 10px 12px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  cursor: pointer;
+  color: var(--text);
+}
+
+.ci-job-pick.active {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.ci-job-pick small {
+  display: block;
+  color: var(--muted);
+  font-size: 11.5px;
+}
+
+.ci-job-detail {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px;
+  background: var(--surface-2);
+}
+
+.ci-gap-buckets {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.ci-gap-buckets h4,
+.ci-exp-table h4,
+.ci-followup-box h4,
+.ci-weekly-box h3 {
+  font-size: 12.5px;
+  margin: 10px 0 6px;
+  color: var(--text);
+}
+
+.ci-gap-row,
+.ci-exp-row,
+.ci-followup-item {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+}
+
+.ci-mini-list {
+  margin: 8px 0 0 18px;
+  font-size: 12.5px;
+  line-height: 1.55;
+}
+
+.ci-details {
+  margin-top: 10px;
+  font-size: 12.5px;
+}
+
+.ci-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 12.5px;
+  margin: 10px 0;
+  cursor: pointer;
+}
+
+.ci-advisor-out {
+  margin-top: 14px;
+  padding: 12px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+}
+
+.ci-advisor-row {
+  display: flex;
+  gap: 8px;
+  align-items: flex-start;
+  margin-top: 8px;
+  font-size: 13px;
+}
+
+.ci-lbl-fact { background: var(--sage-soft); color: var(--sage); }
+.ci-lbl-recommendation { background: var(--accent-soft); color: var(--accent); }
+.ci-lbl-unknown,
+.ci-lbl-hypothesis { background: var(--surface); color: var(--muted); }
