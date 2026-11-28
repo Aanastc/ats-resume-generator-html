@@ -1,152 +1,14 @@
 {
-  "updated_at": "2026-11-18T12:08:47.867Z",
-  "formatted_date": "18/11/2026, 09:08:47",
+  "updated_at": "2026-11-28T17:49:58.488Z",
+  "formatted_date": "28/11/2026, 14:49:58",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
-  "total_events": 44,
+  "total_events": 41,
   "counts": {
-    "bh": 6,
+    "bh": 2,
     "online_br": 2,
-    "online_global": 36
+    "online_global": 37
   },
   "events": [
-    {
-      "id": "sympla-3644354",
-      "title": "Workshop - WebTech: Spec-Driven Development (SDD) e Programação agêntica",
-      "organizer": "WebTech - PUC Minas",
-      "url": "https://www.sympla.com.br/evento/workshop-webtech-spec-driven-development-sdd-e-programacao-agentica/3644354",
-      "start_date": "2026-11-18T18:30:00-03:00",
-      "end_date": "2026-11-18T21:00:00-03:00",
-      "mode": "bh",
-      "location": "📍 Presencial • Belo Horizonte, MG",
-      "venue": "R. Cláudio Manoel, 1185",
-      "description": "",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [],
-      "price": "",
-      "source": "Sympla BH"
-    },
-    {
-      "id": "gdg-bh-135819",
-      "title": "O último GDGolo do ano!",
-      "organizer": "GDG Belo Horizonte",
-      "url": "https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-o-ultimo-gdgolo-do-ano/",
-      "start_date": "2026-11-19T18:30:00-03:00",
-      "end_date": "2026-11-19T23:30:00-03:00",
-      "mode": "bh",
-      "location": "📍 Presencial • Belo Horizonte, MG",
-      "venue": "Belo Horizonte, MG",
-      "description": "",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "GDG",
-        "Comunidade"
-      ],
-      "price": "Gratuito",
-      "source": "GDG Belo Horizonte"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "title": "Forward Deployed Engineer: az AI bevezetés hiányzó láncszeme",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/forward-deployed-engineer-az-ai-bevezetes-hianyzo-lancszeme-mpsa7lgk",
-      "start_date": "2026-11-20T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
-      "venue": "",
-      "description": "Forward Deployed Engineer: az AI bevezetés hiányzó láncszeme is happening on November 20, 2026, Online. More information: https://dev.events/conferences/forward-deployed-engineer-az-ai-bevezetes-hianyzo-lancszeme-mpsa7lgk",
-      "topics": [
-        "ia",
-        "comunidade"
-      ],
-      "tags": [
-        "Artificial Intelligence (AI)",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "title": "Gensyn Agent Arena Competition: Evidence Mining",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/gensyn-agent-arena-competition-evidence-mining-hl9q2uru",
-      "start_date": "2026-11-24T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
-      "venue": "",
-      "description": "Gensyn Agent Arena Competition: Evidence Mining is happening on November 24, 2026, Online. More information: https://dev.events/conferences/gensyn-agent-arena-competition-evidence-mining-hl9q2uru",
-      "topics": [
-        "ia",
-        "comunidade"
-      ],
-      "tags": [
-        "Artificial Intelligence (AI)",
-        "hackathon"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "sympla-3626702",
-      "title": "Festival SESI de Robótica - Regional Minas Gerais 2026",
-      "organizer": "SESI MG",
-      "url": "https://www.sympla.com.br/evento/festival-sesi-de-robotica-regional-minas-gerais-2026/3626702",
-      "start_date": "2026-11-27T08:30:00-03:00",
-      "end_date": "2026-11-28T18:00:00-03:00",
-      "mode": "bh",
-      "location": "📍 Presencial • Belo Horizonte, MG",
-      "venue": "SESI SENAI Horto",
-      "description": "",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [],
-      "price": "",
-      "source": "Sympla BH"
-    },
-    {
-      "id": "sympla-3656849",
-      "title": "Workshop - WebTech: IA em Produção com o JEV: decisões por 1/10 do custo",
-      "organizer": "WebTech - PUC Minas",
-      "url": "https://www.sympla.com.br/evento/workshop-webtech-ia-em-producao-com-o-jev-decisoes-por-1-10-do-custo/3656849",
-      "start_date": "2026-11-28T09:00:00-03:00",
-      "end_date": "2026-11-28T12:00:00-03:00",
-      "mode": "bh",
-      "location": "📍 Presencial • Belo Horizonte, MG",
-      "venue": "Prédio 4",
-      "description": "",
-      "topics": [
-        "ia",
-        "fullstack"
-      ],
-      "tags": [],
-      "price": "",
-      "source": "Sympla BH"
-    },
-    {
-      "id": "sympla-3616023",
-      "title": "Imersão Fluência em IA",
-      "organizer": "Ailton Alcântara",
-      "url": "https://www.sympla.com.br/evento/imersao-fluencia-em-ia/3616023",
-      "start_date": "2026-11-28T09:00:00-03:00",
-      "end_date": "2026-11-28T13:00:00-03:00",
-      "mode": "bh",
-      "location": "📍 Presencial • Belo Horizonte, MG",
-      "venue": "Edifício Acaiaca",
-      "description": "",
-      "topics": [
-        "ia"
-      ],
-      "tags": [],
-      "price": "",
-      "source": "Sympla BH"
-    },
     {
       "id": "agendabr-2026-11-28-GambiConf2026",
       "title": "GambiConf 2026",
@@ -213,6 +75,28 @@
       "source": "Confs.tech"
     },
     {
+      "id": "gdg-bh-136824",
+      "title": "Cloud Lab BH #2",
+      "organizer": "GDG Belo Horizonte",
+      "url": "https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-cloud-lab-bh-2/",
+      "start_date": "2026-12-01T19:00:00-03:00",
+      "end_date": "2026-12-01T21:00:00-03:00",
+      "mode": "bh",
+      "location": "📍 Presencial • Belo Horizonte, MG",
+      "venue": "Belo Horizonte, MG",
+      "description": "",
+      "topics": [
+        "cloud",
+        "comunidade"
+      ],
+      "tags": [
+        "GDG",
+        "Comunidade"
+      ],
+      "price": "Gratuito",
+      "source": "GDG Belo Horizonte"
+    },
+    {
       "id": "confstech-2026-12-03-betterCodePHP",
       "title": "betterCode() PHP",
       "organizer": "Confs.tech",
@@ -256,27 +140,6 @@
       "source": "Dev.events"
     },
     {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "title": "Chaos Engineering 2026",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/chaos-engineering-2026-x8luasru",
-      "start_date": "2026-12-03T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
-      "venue": "",
-      "description": "Chaos Engineering 2026 is happening on December 3, 2026, Online. More information: https://dev.events/conferences/chaos-engineering-2026-x8luasru",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "SRE",
-        "conference"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
       "id": "confstech-2026-12-04-ReactDayBerlin",
       "title": "React Day Berlin",
       "organizer": "Confs.tech",
@@ -297,27 +160,6 @@
       ],
       "price": "",
       "source": "Confs.tech"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "title": ".NET Conf GT Online 2026",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/net-conf-gt-online-2026-wriv02k2",
-      "start_date": "2026-12-05T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
-      "venue": "",
-      "description": ".NET Conf GT Online 2026 is happening on December 5, 2026, Online. More information: https://dev.events/conferences/net-conf-gt-online-2026-wriv02k2",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        ".NET",
-        "conference"
-      ],
-      "price": "",
-      "source": "Dev.events"
     },
     {
       "id": "agendabr-2026-12-09-TDCXPORTOALEGRE",
@@ -364,21 +206,42 @@
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "title": "GrainZap Global Innovation Challenge 2026",
+      "title": "TechSup Meetup ✕ YADRO",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/grain-zap-global-innovation-challenge-2026-4xlavo1f",
-      "start_date": "2026-12-12T12:00:00Z",
+      "url": "https://dev.events/conferences/tech-sup-meetup-yadro-iexio-lg",
+      "start_date": "2026-12-10T12:00:00Z",
       "end_date": null,
       "mode": "online_global",
       "location": "🌎 Online • Internacional (EN)",
       "venue": "",
-      "description": "GrainZap Global Innovation Challenge 2026 is happening on December 12, 2026, Online. More information: https://dev.events/conferences/grain-zap-global-innovation-challenge-2026-4xlavo1f",
+      "description": "TechSup Meetup ✕ YADRO is happening on December 10, 2026 in Moscow, Russia, Europe and Online. More information: https://dev.events/conferences/tech-sup-meetup-yadro-iexio-lg",
       "topics": [
         "comunidade"
       ],
       "tags": [
-        "Tech",
-        "hackathon"
+        "IT",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "title": "VENTURE PITCH ONLINE Vol.125 (Japan Tech & Startup Pitch)",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/venture-pitch-online-vol-125-japan-tech-and-startup-pitch-qxpeyagd",
+      "start_date": "2026-12-10T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Internacional (EN)",
+      "venue": "",
+      "description": "VENTURE PITCH ONLINE Vol.125 (Japan Tech & Startup Pitch) is happening on December 10, 2026, Online. More information: https://dev.events/conferences/venture-pitch-online-vol-125-japan-tech-and-startup-pitch-qxpeyagd",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "Startup",
+        "meetup"
       ],
       "price": "",
       "source": "Dev.events"
@@ -400,28 +263,6 @@
       "tags": [],
       "price": "",
       "source": "Sympla BH"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "title": "APEX Online Hackathon 2026",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/apex-online-hackathon-2026-durj-yzz",
-      "start_date": "2026-12-14T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
-      "venue": "",
-      "description": "APEX Online Hackathon 2026 is happening on December 14, 2026, Online. More information: https://dev.events/conferences/apex-online-hackathon-2026-durj-yzz",
-      "topics": [
-        "ia",
-        "comunidade"
-      ],
-      "tags": [
-        "Artificial Intelligence (AI)",
-        "hackathon"
-      ],
-      "price": "",
-      "source": "Dev.events"
     },
     {
       "id": "confstech-2026-12-17-AIforDevelopers",
@@ -448,15 +289,15 @@
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "title": "Teens in AI Global AI Techathon 2027 - Shape What’s Next",
+      "title": "Sycora AI Hackathon",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/teens-in-ai-global-ai-techathon-2027-shape-what-s-next-vaczvswe",
-      "start_date": "2027-01-18T12:00:00Z",
+      "url": "https://dev.events/conferences/sycora-ai-hackathon-i-spnx2y",
+      "start_date": "2027-01-16T12:00:00Z",
       "end_date": null,
       "mode": "online_global",
       "location": "🌎 Online • Internacional (EN)",
       "venue": "",
-      "description": "Teens in AI Global AI Techathon 2027 - Shape What’s Next is happening on January 18, 2027, Online. More information: https://dev.events/conferences/teens-in-ai-global-ai-techathon-2027-shape-what-s-next-vaczvswe",
+      "description": "Sycora AI Hackathon is happening on January 16, 2027, Online. More information: https://dev.events/conferences/sycora-ai-hackathon-i-spnx2y",
       "topics": [
         "ia",
         "comunidade"
@@ -470,42 +311,21 @@
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "title": "Quarkus:Dev",
+      "title": "AI course online: build your own app with AI (English)",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/quarkus-dev-ts48qmfx",
-      "start_date": "2027-02-02T12:00:00Z",
+      "url": "https://dev.events/conferences/ai-course-online-build-your-own-app-with-ai-english-kglknzip",
+      "start_date": "2027-02-27T12:00:00Z",
       "end_date": null,
       "mode": "online_global",
       "location": "🌎 Online • Internacional (EN)",
       "venue": "",
-      "description": "Quarkus:Dev is happening on February 2, 2027, Online. More information: https://dev.events/conferences/quarkus-dev-ts48qmfx",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "Java",
-        "conference"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "title": "AI-SEC Global Virtual Summit 2027",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/ai-sec-global-virtual-summit-2027-e5pfjji1",
-      "start_date": "2027-02-12T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
-      "venue": "",
-      "description": "AI-SEC Global Virtual Summit 2027 is happening on February 12, 2027, Online. More information: https://dev.events/conferences/ai-sec-global-virtual-summit-2027-e5pfjji1",
+      "description": "AI course online: build your own app with AI (English) is happening on February 27, 2027, Online. More information: https://dev.events/conferences/ai-course-online-build-your-own-app-with-ai-english-kglknzip",
       "topics": [
         "ia"
       ],
       "tags": [
         "Artificial Intelligence (AI)",
-        "conference"
+        "masterclass"
       ],
       "price": "",
       "source": "Dev.events"
@@ -531,6 +351,28 @@
       ],
       "price": "",
       "source": "Confs.tech"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "title": "Azure AI Connect 2027",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/azure-ai-connect-2027-ifjkgl4m",
+      "start_date": "2027-03-02T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Internacional (EN)",
+      "venue": "",
+      "description": "Azure AI Connect 2027 is happening on March 2, 2027, Online. More information: https://dev.events/conferences/azure-ai-connect-2027-ifjkgl4m",
+      "topics": [
+        "ia",
+        "cloud"
+      ],
+      "tags": [
+        "Azure",
+        "conference"
+      ],
+      "price": "",
+      "source": "Dev.events"
     },
     {
       "id": "confstech-2027-03-12-JSWorldConference",
@@ -578,20 +420,41 @@
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "title": "POSETTE: An Event for Postgres 2027",
+      "title": "AI Engineering Summit 2027 Amsterdam",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/posette-an-event-for-postgres-2027-yfxsyryg",
-      "start_date": "2027-03-30T12:00:00Z",
+      "url": "https://dev.events/conferences/ai-engineering-summit-2027-amsterdam-6seb0oys",
+      "start_date": "2027-04-19T12:00:00Z",
       "end_date": null,
       "mode": "online_global",
       "location": "🌎 Online • Internacional (EN)",
       "venue": "",
-      "description": "POSETTE: An Event for Postgres 2027 is happening on March 30, 2027, Online. More information: https://dev.events/conferences/posette-an-event-for-postgres-2027-yfxsyryg",
+      "description": "AI Engineering Summit 2027 Amsterdam is happening on April 19, 2027 in Amsterdam, Netherlands, Europe and Online. More information: https://dev.events/conferences/ai-engineering-summit-2027-amsterdam-6seb0oys",
       "topics": [
-        "arquitetura"
+        "ia"
       ],
       "tags": [
-        "Postgres",
+        "Artificial Intelligence (AI)",
+        "conference"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "title": "AI Coding Summit - Amsterdam Edition 2027",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/ai-coding-summit-amsterdam-edition-2027-mzj2ccvo",
+      "start_date": "2027-05-20T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Internacional (EN)",
+      "venue": "",
+      "description": "AI Coding Summit - Amsterdam Edition 2027 is happening on May 20, 2027 in Amsterdam, Netherlands, Europe and Online. More information: https://dev.events/conferences/ai-coding-summit-amsterdam-edition-2027-mzj2ccvo",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Artificial Intelligence (AI)",
         "conference"
       ],
       "price": "",
@@ -640,27 +503,6 @@
       ],
       "price": "",
       "source": "Confs.tech"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "title": "New Stars of Data #11",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/new-stars-of-data-11-xwtns5sj",
-      "start_date": "2027-06-04T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
-      "venue": "",
-      "description": "New Stars of Data #11 is happening on June 4, 2027, Online. More information: https://dev.events/conferences/new-stars-of-data-11-xwtns5sj",
-      "topics": [
-        "arquitetura"
-      ],
-      "tags": [
-        "Data / Database",
-        "conference"
-      ],
-      "price": "",
-      "source": "Dev.events"
     },
     {
       "id": "confstech-2027-06-06-AIConUSA",
@@ -753,6 +595,27 @@
       "source": "Confs.tech"
     },
     {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "title": "AI Engineering Summit 2027 London",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/ai-engineering-summit-2027-london-nu7ipkae",
+      "start_date": "2027-06-07T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Internacional (EN)",
+      "venue": "",
+      "description": "AI Engineering Summit 2027 London is happening on June 7, 2027 in London, United Kingdom, Europe and Online. More information: https://dev.events/conferences/ai-engineering-summit-2027-london-nu7ipkae",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Artificial Intelligence (AI)",
+        "conference"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
       "id": "confstech-2027-06-14-webinaleBerlin",
       "title": "webinale Berlin",
       "organizer": "Confs.tech",
@@ -820,20 +683,41 @@
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "title": "API Conference Munich 2027",
+      "title": "AI Engineering Summit 2027",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/api-conference-munich-2027-ay2uvmk4",
+      "url": "https://dev.events/conferences/ai-engineering-summit-2027-0w-mtyt7",
       "start_date": "2027-06-21T12:00:00Z",
       "end_date": null,
       "mode": "online_global",
       "location": "🌎 Online • Internacional (EN)",
       "venue": "",
-      "description": "API Conference Munich 2027 is happening on June 21, 2027 in Munchen, Germany, Europe and Online. More information: https://dev.events/conferences/api-conference-munich-2027-ay2uvmk4",
+      "description": "AI Engineering Summit 2027 is happening on June 21, 2027 in Munich, Germany, Europe and Online. More information: https://dev.events/conferences/ai-engineering-summit-2027-0w-mtyt7",
       "topics": [
-        "fullstack"
+        "ia"
       ],
       "tags": [
-        "API",
+        "Artificial Intelligence (AI)",
+        "conference"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "title": "RustConf 2027",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/rust-conf-2027-z-9gfob8",
+      "start_date": "2027-09-07T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Internacional (EN)",
+      "venue": "",
+      "description": "RustConf 2027 is happening on September 7, 2027 in Vancouver, Canada, North America and Online. More information: https://dev.events/conferences/rust-conf-2027-z-9gfob8",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "Rust",
         "conference"
       ],
       "price": "",
@@ -860,6 +744,27 @@
       ],
       "price": "",
       "source": "Confs.tech"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "title": "Nerdearla España 2027",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/nerdearla-espana-2027-0yrnpb9m",
+      "start_date": "2027-11-03T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Internacional (EN)",
+      "venue": "",
+      "description": "Nerdearla España 2027 is happening on November 3, 2027 in Madrid, Spain, Europe and Online. More information: https://dev.events/conferences/nerdearla-espana-2027-0yrnpb9m",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "Tech",
+        "conference"
+      ],
+      "price": "",
+      "source": "Dev.events"
     },
     {
       "id": "confstech-2027-11-15-InternationalJavaSc",
@@ -929,20 +834,62 @@
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "title": "Chaos Engineering 2027",
+      "title": "API Conference Berlin 2027",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/chaos-engineering-2027-z-8wryzh",
-      "start_date": "2027-12-16T12:00:00Z",
+      "url": "https://dev.events/conferences/api-conference-berlin-2027-cwog98wr",
+      "start_date": "2027-11-15T12:00:00Z",
       "end_date": null,
       "mode": "online_global",
       "location": "🌎 Online • Internacional (EN)",
       "venue": "",
-      "description": "Chaos Engineering 2027 is happening on December 16, 2027, Online. More information: https://dev.events/conferences/chaos-engineering-2027-z-8wryzh",
+      "description": "API Conference Berlin 2027 is happening on November 15, 2027 in Berlin, Germany, Europe and Online. More information: https://dev.events/conferences/api-conference-berlin-2027-cwog98wr",
       "topics": [
-        "cloud"
+        "fullstack"
       ],
       "tags": [
-        "SRE",
+        "API",
+        "conference"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "title": "MLCon Berlin 2027",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/ml-con-berlin-2027-yu8l3t4j",
+      "start_date": "2027-11-15T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Internacional (EN)",
+      "venue": "",
+      "description": "MLCon Berlin 2027 is happening on November 15, 2027 in Berlin, Germany, Europe and Online. More information: https://dev.events/conferences/ml-con-berlin-2027-yu8l3t4j",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Machine Learning (ML)",
+        "conference"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "title": "VibeKode Berlin 2027",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/vibe-kode-berlin-2027-myei83xk",
+      "start_date": "2027-11-15T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Internacional (EN)",
+      "venue": "",
+      "description": "VibeKode Berlin 2027 is happening on November 15, 2027 in Berlin, Germany, Europe and Online. More information: https://dev.events/conferences/vibe-kode-berlin-2027-myei83xk",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Artificial Intelligence (AI)",
         "conference"
       ],
       "price": "",
