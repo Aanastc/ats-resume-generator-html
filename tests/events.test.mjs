@@ -5,8 +5,12 @@ import {
   classifyEventLocation,
   detectEventTopics,
   filterEvents,
+  getEffectiveEventDate,
+  isHackathonEvent,
   isTechEvent,
   parseDevEventsRss,
+  parseDevpostDateRange,
+  parseDevpostHackathons,
   parseSymplaDate,
   parseSymplaEvents
 } from "../lib/events.mjs";
@@ -105,4 +109,87 @@ test("detectEventTopics e buildGoogleCalendarUrl funcionam corretamente", () => 
   });
   assert.match(url, /^https:\/\/calendar\.google\.com\/calendar\/render\?/);
   assert.match(url, /text=GDG\+BH/);
+});
+
+test("hackathons aceitam presencial em qualquer cidade de MG e online PT/EN, usando data de inscrição", () => {
+  assert.equal(isHackathonEvent("Hackathon UFMG IA 2026"), true);
+
+  // Presencial em Uberlândia/MG é aceito para hackathon (allowAllMG: true)
+  const udi = classifyEventLocation({ city: "Uberlândia", state: "MG", country: "BR", allowAllMG: true });
+  assert.equal(udi.eligible, true);
+  assert.equal(udi.mode, "bh");
+  assert.match(udi.label, /Uberlândia, MG/);
+
+  // Presencial em SP continua bloqueado mesmo para hackathon
+  const sp = classifyEventLocation({ city: "São Paulo", state: "SP", country: "BR", allowAllMG: true });
+  assert.equal(sp.eligible, false);
+
+  // Parser Devpost extrai registration_deadline corretamente
+  const range = parseDevpostDateRange("Nov 15 - Dec 20, 2026");
+  assert.equal(range.deadlineIso, "2026-12-20T23:59:00Z");
+
+  const parsed = parseDevpostHackathons({
+    hackathons: [
+      {
+        id: 99,
+        title: "Global AI Agents Hackathon",
+        organization_name: "Devpost AI",
+        url: "https://devpost.com/global-ai-agents",
+        displayed_location: { location: "Online", icon: "globe" },
+        submission_period_dates: "Nov 20 - Dec 22, 2026",
+        prize_amount: "$20,000",
+        open_state: "open",
+        themes: [{ name: "AI" }]
+      }
+    ]
+  });
+  assert.equal(parsed.length, 1);
+  assert.equal(parsed[0].event_type, "hackathon");
+  assert.equal(parsed[0].registration_deadline, "2026-12-22T23:59:00Z");
+
+  // filterEvents usa registration_deadline para hackathons e filtra por kind="hackathon"
+  const now = new Date("2026-11-29T12:00:00-03:00");
+  const list = [
+    {
+      id: "h-open",
+      event_type: "hackathon",
+      title: "Hackathon MG Aberto",
+      mode: "bh",
+      topics: ["hackathon", "ia"],
+      start_date: "2026-12-15T09:00:00-03:00",
+      registration_deadline: "2026-12-05T23:59:00-03:00",
+      location: "Presencial • Uberlândia, MG",
+      organizer: "UFU"
+    },
+    {
+      id: "h-closed",
+      event_type: "hackathon",
+      title: "Hackathon Inscrição Encerrada",
+      mode: "online_global",
+      topics: ["hackathon"],
+      start_date: "2026-12-15T09:00:00-03:00",
+      registration_deadline: "2026-11-20T23:59:00-03:00",
+      location: "Online",
+      organizer: "X"
+    },
+    {
+      id: "ev-1",
+      event_type: "event",
+      title: "Meetup React",
+      mode: "online_br",
+      topics: ["fullstack"],
+      start_date: "2026-12-10T19:00:00-03:00",
+      location: "Online",
+      organizer: "React BR"
+    }
+  ];
+
+  const onlyHacks = filterEvents(list, { kind: "hackathon", now });
+  assert.equal(onlyHacks.length, 1);
+  assert.equal(onlyHacks[0].id, "h-open");
+  assert.equal(getEffectiveEventDate(onlyHacks[0]), "2026-12-05T23:59:00-03:00");
+
+  // Google Calendar agenda o prazo de inscrição do hackathon
+  const calUrl = buildGoogleCalendarUrl(onlyHacks[0]);
+  assert.match(calUrl, /Inscri%C3%A7%C3%A3o\+Hackathon|Inscri.*Hackathon/);
 });

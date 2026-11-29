@@ -4,9 +4,12 @@ import {
   cleanText,
   classifyEventLocation,
   detectEventTopics,
+  getEffectiveEventDate,
+  isHackathonEvent,
   isTechEvent,
   isUpcomingEvent,
   parseDevEventsRss,
+  parseDevpostHackathons,
   parseSymplaEvents
 } from "../lib/events.mjs";
 
@@ -33,13 +36,16 @@ async function fetchWithTimeout(url, options = {}, timeoutMs = 10000) {
 
 function normalizeEvent(raw) {
   if (!raw?.url || !/^https?:\/\//i.test(raw.url) || !raw.title) return null;
-  if (!isUpcomingEvent(raw.start_date)) return null;
 
   const title = cleanText(raw.title);
   const desc = cleanText(raw.description || "");
   const tags = [...new Set((raw.tags || []).map((t) => cleanText(t)).filter(Boolean))].slice(0, 8);
+  const isHack = raw.event_type === "hackathon" || isHackathonEvent(title, desc, tags, raw.source);
+  const registrationDeadline = isHack ? (raw.registration_deadline || raw.start_date || raw.end_date) : (raw.registration_deadline || null);
+  const effectiveDate = isHack ? registrationDeadline : raw.start_date;
 
-  if (!isTechEvent(title, desc, tags)) return null;
+  if (!isUpcomingEvent(effectiveDate)) return null;
+  if (!isHack && !isTechEvent(title, desc, tags)) return null;
 
   const loc = classifyEventLocation({
     city: raw.city,
@@ -47,19 +53,24 @@ function normalizeEvent(raw) {
     country: raw.country,
     isOnline: raw.isOnline,
     isHybrid: raw.isHybrid,
-    rawText: `${title} ${raw.venue || ""} ${raw.location_raw || ""}`
+    rawText: `${title} ${raw.venue || ""} ${raw.location_raw || ""}`,
+    allowAllMG: isHack
   });
 
   if (!loc.eligible) return null;
 
   const topics = detectEventTopics(title, desc, tags);
+  if (isHack && !topics.includes("hackathon")) topics.unshift("hackathon");
+
   return {
     id: raw.id,
+    event_type: isHack ? "hackathon" : "event",
     title,
     organizer: cleanText(raw.organizer || raw.source || "Comunidade Tech"),
     url: raw.url,
-    start_date: raw.start_date,
+    start_date: raw.start_date || registrationDeadline,
     end_date: raw.end_date || null,
+    registration_deadline: registrationDeadline,
     mode: loc.mode,
     location: loc.label,
     venue: cleanText(raw.venue || ""),
@@ -71,13 +82,15 @@ function normalizeEvent(raw) {
   };
 }
 
-// 1. Sympla Belo Horizonte (Presencial/Híbrido BH) & Online Brasil
+// 1. Sympla Belo Horizonte / MG (Presencial/Híbrido) & Online Brasil (incluindo Hackathons)
 async function fetchSymplaSource() {
   const targets = [
     { url: "https://www.sympla.com.br/eventos/belo-horizonte-mg/tecnologia", defaultCity: "Belo Horizonte", defaultState: "MG", defaultOnline: false },
     { url: "https://www.sympla.com.br/eventos/belo-horizonte-mg?s=inteligencia+artificial", defaultCity: "Belo Horizonte", defaultState: "MG", defaultOnline: false },
     { url: "https://www.sympla.com.br/eventos/belo-horizonte-mg?s=programacao", defaultCity: "Belo Horizonte", defaultState: "MG", defaultOnline: false },
-    { url: "https://www.sympla.com.br/eventos/online/tecnologia", defaultCity: "", defaultState: "", defaultOnline: true }
+    { url: "https://www.sympla.com.br/eventos/belo-horizonte-mg?s=hackathon", defaultCity: "Belo Horizonte", defaultState: "MG", defaultOnline: false },
+    { url: "https://www.sympla.com.br/eventos/online/tecnologia", defaultCity: "", defaultState: "", defaultOnline: true },
+    { url: "https://www.sympla.com.br/eventos/online?s=hackathon", defaultCity: "", defaultState: "", defaultOnline: true }
   ];
 
   const all = [];
@@ -311,8 +324,23 @@ async function fetchDevEventsSource() {
   }
 }
 
+// 7. Devpost Hackathons (Online em Inglês / Português com prazo de inscrição aberto)
+async function fetchDevpostHackathonsSource() {
+  try {
+    const res = await fetchWithTimeout(
+      "https://devpost.com/api/hackathons?status[]=open&status[]=upcoming&challenge_type[]=online&order_by=deadline&per_page=24"
+    );
+    if (!res.ok) return [];
+    const json = await res.json();
+    return parseDevpostHackathons(json).map(normalizeEvent).filter(Boolean);
+  } catch (e) {
+    console.warn("[Eventos/Devpost] Aviso:", e.message);
+    return [];
+  }
+}
+
 export async function runEventsSync({ writeDisk = true } = {}) {
-  console.log("Iniciando coleta diária de eventos de tecnologia (Online e Presencial em BH)...");
+  console.log("Iniciando coleta diária de eventos de tecnologia e hackathons (Online PT/EN e Presencial em MG)...");
   const cachePath = path.join(dataDir, "events-cache.json");
 
   let prevEvents = [];
@@ -330,7 +358,8 @@ export async function runEventsSync({ writeDisk = true } = {}) {
     ["CNCF", fetchCncfSource],
     ["Agenda Tech Brasil", fetchAgendaTechBrSource],
     ["Confs.tech", fetchConfsTechSource],
-    ["Dev.events", fetchDevEventsSource]
+    ["Dev.events", fetchDevEventsSource],
+    ["Devpost", fetchDevpostHackathonsSource]
   ];
 
   const settled = await Promise.all(
@@ -339,11 +368,11 @@ export async function runEventsSync({ writeDisk = true } = {}) {
         const items = await fn();
         if (items.length > 0) return items;
         // Se uma fonte retornou vazio por instabilidade temporária, reaproveita eventos futuros dela
-        const fallback = prevEvents.filter((e) => (e.source || "").toLowerCase().includes(name.toLowerCase()) && isUpcomingEvent(e.start_date));
+        const fallback = prevEvents.filter((e) => (e.source || "").toLowerCase().includes(name.toLowerCase()) && isUpcomingEvent(getEffectiveEventDate(e)));
         return fallback;
       } catch (err) {
         console.warn(`[Eventos/${name}] Falha — reaproveitando cache anterior:`, err.message);
-        return prevEvents.filter((e) => (e.source || "").toLowerCase().includes(name.toLowerCase()) && isUpcomingEvent(e.start_date));
+        return prevEvents.filter((e) => (e.source || "").toLowerCase().includes(name.toLowerCase()) && isUpcomingEvent(getEffectiveEventDate(e)));
       }
     })
   );
@@ -355,15 +384,15 @@ export async function runEventsSync({ writeDisk = true } = {}) {
 
   for (const ev of settled.flat()) {
     const normUrl = ev.url.replace(/\/+$/, "").toLowerCase();
-    const dayKey = `${ev.title.toLowerCase().replace(/\W+/g, "")}::${String(ev.start_date).slice(0, 10)}`;
+    const dayKey = `${ev.title.toLowerCase().replace(/\W+/g, "")}::${String(getEffectiveEventDate(ev)).slice(0, 10)}`;
     if (seenUrls.has(normUrl) || seenKeys.has(dayKey)) continue;
     seenUrls.add(normUrl);
     seenKeys.add(dayKey);
     unique.push(ev);
   }
 
-  // Ordena cronologicamente
-  unique.sort((a, b) => new Date(a.start_date).getTime() - new Date(b.start_date).getTime());
+  // Ordena cronologicamente (data de inscrição para hackathons, data de início para demais eventos)
+  unique.sort((a, b) => new Date(getEffectiveEventDate(a)).getTime() - new Date(getEffectiveEventDate(b)).getTime());
 
   const now = new Date();
   const payload = {
@@ -374,7 +403,8 @@ export async function runEventsSync({ writeDisk = true } = {}) {
     counts: {
       bh: unique.filter((e) => e.mode === "bh").length,
       online_br: unique.filter((e) => e.mode === "online_br").length,
-      online_global: unique.filter((e) => e.mode === "online_global").length
+      online_global: unique.filter((e) => e.mode === "online_global").length,
+      hackathons: unique.filter((e) => e.event_type === "hackathon").length
     },
     events: unique
   };

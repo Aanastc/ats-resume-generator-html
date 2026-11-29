@@ -413,14 +413,49 @@
         <section id="tab-events" class="tab-pane">
           <header class="page-header">
             <div>
-              <h1>Eventos tech</h1>
-              <p>Meetups, workshops e conferências futuras — presenciais/híbridos em Belo Horizonte e 100% online (Brasil e internacional). Atualizados diariamente às 08h.</p>
+              <h1>Eventos tech &amp; Hackathons</h1>
+              <p>Meetups, workshops, conferências e hackathons (com prazo de inscrição) — presenciais/híbridos em Minas Gerais e 100% online em português ou inglês. Atualizados diariamente às 08h.</p>
             </div>
             <div class="page-actions">
               <span id="eventsLastUpdated" class="muted" style="font-size:12.5px"></span>
-              <button type="button" id="btnRefreshEvents" class="btn btn-secondary" title="Buscar eventos atualizados agora"><svg aria-hidden="true"><use href="#i-refresh"/></svg><span>Atualizar</span></button>
+              <button type="button" id="btnToggleAddHackathon" class="btn btn-primary" title="Cadastrar um hackathon com data limite de inscrição"><svg aria-hidden="true"><use href="#i-plus"/></svg><span>+ Hackathon</span></button>
+              <button type="button" id="btnRefreshEvents" class="btn btn-secondary" title="Buscar eventos e hackathons atualizados agora"><svg aria-hidden="true"><use href="#i-refresh"/></svg><span>Atualizar</span></button>
             </div>
           </header>
+
+          <div id="customHackathonCard" class="card hidden" style="margin-bottom:14px">
+            <div class="cv-versions-head" style="margin-bottom:10px">
+              <div>
+                <h2 class="card-title">Adicionar Hackathon (Online PT/EN ou Presencial em MG)</h2>
+                <p class="card-sub">O prazo de inscrição vira a data principal no calendário e nos alertas.</p>
+              </div>
+              <button type="button" id="btnCloseAddHackathon" class="btn btn-ghost btn-sm">Fechar</button>
+            </div>
+            <form id="customHackathonForm">
+              <div class="grid-3">
+                <div class="form-group"><label for="hkTitle">Nome do Hackathon</label><input id="hkTitle" required placeholder="Ex.: Hackathon IA Minas Gerais 2026"></div>
+                <div class="form-group"><label for="hkOrg">Organizador</label><input id="hkOrg" placeholder="Ex.: UFMG, FIEMG, Devpost"></div>
+                <div class="form-group"><label for="hkDeadline">Data limite de inscrição *</label><input id="hkDeadline" type="date" required></div>
+                <div class="form-group"><label for="hkStartDate">Data do evento (opcional)</label><input id="hkStartDate" type="date"></div>
+                <div class="form-group">
+                  <label for="hkMode">Modalidade</label>
+                  <select id="hkMode">
+                    <option value="online_br">🌐 Online • Português (BR)</option>
+                    <option value="online_global">🌎 Online • Inglês (Global)</option>
+                    <option value="bh">📍 Presencial / Híbrido • Minas Gerais</option>
+                  </select>
+                </div>
+                <div class="form-group"><label for="hkCity">Cidade em MG (se presencial)</label><input id="hkCity" placeholder="Ex.: Belo Horizonte, Uberlândia, Juiz de Fora"></div>
+              </div>
+              <div class="grid-2" style="margin-top:8px">
+                <div class="form-group"><label for="hkUrl">Link de inscrição *</label><input id="hkUrl" type="url" required placeholder="https://"></div>
+                <div class="form-group"><label for="hkPrize">Premiação / observações</label><input id="hkPrize" placeholder="Ex.: Gratuito · Prêmio R$ 10k / Foco em IA e Cloud"></div>
+              </div>
+              <div style="display:flex;justify-content:flex-end;margin-top:10px">
+                <button type="submit" class="btn btn-primary btn-sm">Salvar Hackathon</button>
+              </div>
+            </form>
+          </div>
 
           <div class="jobs-toolbar">
             <div class="search-field">

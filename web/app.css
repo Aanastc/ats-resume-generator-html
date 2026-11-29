@@ -4726,3 +4726,28 @@ body {
 .ci-lbl-recommendation { background: var(--accent-soft); color: var(--accent); }
 .ci-lbl-unknown,
 .ci-lbl-hypothesis { background: var(--surface); color: var(--muted); }
+
+/* Hackathons na aba Eventos */
+.event-card.event-hackathon {
+  border-left: 3px solid var(--accent);
+}
+
+.event-date-box.hackathon-date {
+  background: var(--accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+}
+
+.event-date-kicker {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  text-transform: uppercase;
+}
+
+.event-pill.hackathon-tag {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent) 35%, transparent);
+  font-weight: 600;
+}

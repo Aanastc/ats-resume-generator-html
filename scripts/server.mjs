@@ -102,9 +102,9 @@ app.get("/api/jobs", async (req, res) => {
   }
 });
 
-// Eventos tech (Online e Presencial em BH)
+// Eventos tech e Hackathons (Online PT/EN e Presencial em MG)
 app.get("/api/events", async (req, res) => {
-  const { search = "", mode = "", topic = "", window = "", limit = 100, refresh = "false" } = req.query || {};
+  const { search = "", mode = "", topic = "", kind = "", window = "", limit = 120, refresh = "false" } = req.query || {};
   const cachePath = path.join(dataDir, "events-cache.json");
 
   try {
@@ -112,7 +112,7 @@ app.get("/api/events", async (req, res) => {
       refresh !== "true" && fs.existsSync(cachePath)
         ? JSON.parse(fs.readFileSync(cachePath, "utf8"))
         : await runEventsSync({ writeDisk: true });
-    res.json(buildEventsResponse(cacheData, { search, mode, topic, window, limit }));
+    res.json(buildEventsResponse(cacheData, { search, mode, topic, kind, window, limit }));
   } catch (err) {
     console.error("Erro ao carregar eventos:", err.message);
     res.status(500).json({ error: "Erro ao buscar eventos." });

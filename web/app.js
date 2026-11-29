@@ -3643,13 +3643,84 @@ const EVENT_TOPIC_LABELS = {
 	saude: "Saúde & HealthTech",
 	edtech: "EdTech & Educação",
 	comunidade: "Comunidade & Carreira",
+	hackathon: "Hackathons",
 };
+
+const CUSTOM_HACKATHONS_KEY = "cs_custom_hackathons_v1";
+const getCustomHackathons = () => store.get(CUSTOM_HACKATHONS_KEY, []);
+const getEffectiveEventIso = (ev) =>
+	ev?.event_type === "hackathon" && ev?.registration_deadline
+		? ev.registration_deadline
+		: ev?.start_date || ev?.registration_deadline || null;
+
+function mergedEventsList() {
+	const custom = getCustomHackathons();
+	const combined = [...custom, ...allEvents];
+	combined.sort((a, b) => new Date(getEffectiveEventIso(a) || 0).getTime() - new Date(getEffectiveEventIso(b) || 0).getTime());
+	return combined;
+}
 
 function setupEvents() {
 	const searchInput = document.getElementById("eventSearchQuery");
 	const winSelect = document.getElementById("eventWindow");
 	const btnRefresh = document.getElementById("btnRefreshEvents");
 	const btnClear = document.getElementById("btnClearEventFilters");
+	const btnToggleHk = document.getElementById("btnToggleAddHackathon");
+	const btnCloseHk = document.getElementById("btnCloseAddHackathon");
+	const hkCard = document.getElementById("customHackathonCard");
+	const hkForm = document.getElementById("customHackathonForm");
+
+	if (!eventFilters.kind) eventFilters.kind = "all";
+
+	btnToggleHk?.addEventListener("click", () => hkCard?.classList.toggle("hidden"));
+	btnCloseHk?.addEventListener("click", () => hkCard?.classList.add("hidden"));
+
+	hkForm?.addEventListener("submit", (e) => {
+		e.preventDefault();
+		const title = document.getElementById("hkTitle")?.value.trim();
+		const organizer = document.getElementById("hkOrg")?.value.trim() || "Comunidade / Organização";
+		const deadline = document.getElementById("hkDeadline")?.value;
+		const startDate = document.getElementById("hkStartDate")?.value;
+		const mode = document.getElementById("hkMode")?.value || "online_br";
+		const city = document.getElementById("hkCity")?.value.trim() || "Belo Horizonte";
+		const url = document.getElementById("hkUrl")?.value.trim();
+		const prize = document.getElementById("hkPrize")?.value.trim();
+		if (!title || !deadline || !url) return;
+
+		const locationLabel =
+			mode === "bh"
+				? `📍 Presencial • ${city}, MG`
+				: mode === "online_br"
+					? "🌐 Online • Português (BR)"
+					: "🌎 Online • Inglês (Global)";
+
+		const entry = {
+			id: `custom-hk-${Date.now()}`,
+			event_type: "hackathon",
+			isCustom: true,
+			title,
+			organizer,
+			url,
+			registration_deadline: `${deadline}T23:59:00-03:00`,
+			start_date: startDate ? `${startDate}T09:00:00-03:00` : `${deadline}T23:59:00-03:00`,
+			mode,
+			location: locationLabel,
+			venue: mode === "bh" ? `${city}, MG` : "Online",
+			description: prize || "Hackathon cadastrado manualmente com prazo de inscrição monitorado.",
+			topics: ["hackathon"],
+			tags: ["Hackathon"],
+			price: prize || "Inscrição obrigatória",
+			source: "Cadastrado por você",
+		};
+
+		const list = getCustomHackathons();
+		list.unshift(entry);
+		store.set(CUSTOM_HACKATHONS_KEY, list);
+		hkForm.reset();
+		hkCard?.classList.add("hidden");
+		notify(`Hackathon "${title}" adicionado com prazo de inscrição!`, "success");
+		renderEvents();
+	});
 
 	if (searchInput) {
 		searchInput.addEventListener("input", () => {
@@ -3668,7 +3739,7 @@ function setupEvents() {
 	}
 	if (btnClear) {
 		btnClear.addEventListener("click", () => {
-			eventFilters = { search: "", mode: "all", topic: "all", window: "all" };
+			eventFilters = { search: "", mode: "all", topic: "all", kind: "all", window: "all" };
 			if (searchInput) searchInput.value = "";
 			if (winSelect) winSelect.value = "all";
 			renderEvents();
@@ -3714,18 +3785,20 @@ async function loadEvents(forceRefresh = false) {
 }
 
 function buildEventCalendarUrl(ev) {
-	const start = ev.start_date ? new Date(ev.start_date) : null;
+	const isHack = ev.event_type === "hackathon";
+	const effIso = getEffectiveEventIso(ev);
+	const start = effIso ? new Date(effIso) : null;
 	if (!start || Number.isNaN(start.getTime())) return "";
 	const end =
-		ev.end_date && !Number.isNaN(new Date(ev.end_date).getTime())
+		!isHack && ev.end_date && !Number.isNaN(new Date(ev.end_date).getTime())
 			? new Date(ev.end_date)
 			: new Date(start.getTime() + 2 * 3600000);
 	const fmt = (d) => d.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}Z$/, "Z");
 	const params = new URLSearchParams({
 		action: "TEMPLATE",
-		text: ev.title || "Evento Tech",
+		text: isHack ? `[Inscrição Hackathon] ${ev.title || "Hackathon"}` : (ev.title || "Evento Tech"),
 		dates: `${fmt(start)}/${fmt(end)}`,
-		details: [ev.description, ev.url ? `Link do evento: ${ev.url}` : ""].filter(Boolean).join("\n\n"),
+		details: [ev.description, ev.url ? `Link: ${ev.url}` : ""].filter(Boolean).join("\n\n"),
 		location: ev.venue || ev.location || "Online",
 	});
 	return `https://calendar.google.com/calendar/render?${params.toString()}`;
@@ -3758,23 +3831,32 @@ function formatEventDateParts(iso) {
 function renderEventFacets() {
 	const box = document.getElementById("eventFacets");
 	if (!box) return;
+	const combined = mergedEventsList();
 	const saved = getSavedEvents();
-	const bhCount = allEvents.filter((e) => e.mode === "bh").length;
-	const onBrCount = allEvents.filter((e) => e.mode === "online_br").length;
-	const onGlCount = allEvents.filter((e) => e.mode === "online_global").length;
-	const savedCount = allEvents.filter((e) => saved.has(e.id)).length;
+	const bhCount = combined.filter((e) => e.mode === "bh").length;
+	const onBrCount = combined.filter((e) => e.mode === "online_br").length;
+	const onGlCount = combined.filter((e) => e.mode === "online_global").length;
+	const hackCount = combined.filter((e) => e.event_type === "hackathon" || (e.topics || []).includes("hackathon")).length;
+	const normalCount = combined.length - hackCount;
+	const savedCount = combined.filter((e) => saved.has(e.id)).length;
+
+	const kinds = [
+		{ id: "all", label: `Todos (${combined.length})` },
+		{ id: "hackathon", label: `🏆 Hackathons (${hackCount})` },
+		{ id: "event", label: `Eventos & Meetups (${normalCount})` },
+	];
 
 	const modes = [
-		{ id: "all", label: `Todos (${allEvents.length})` },
-		{ id: "bh", label: `Presencial / Híbrido BH (${bhCount})` },
+		{ id: "all", label: `Todas (${combined.length})` },
+		{ id: "bh", label: `Presencial / Híbrido MG (${bhCount})` },
 		{ id: "online", label: `Todos Online (${onBrCount + onGlCount})` },
-		{ id: "online_br", label: `Online Brasil (${onBrCount})` },
-		{ id: "online_global", label: `Online Global (${onGlCount})` },
+		{ id: "online_br", label: `Online PT-BR (${onBrCount})` },
+		{ id: "online_global", label: `Online EN Global (${onGlCount})` },
 		...(savedCount ? [{ id: "saved", label: `Salvos (${savedCount})` }] : []),
 	];
 
 	const topicCounts = {};
-	allEvents.forEach((e) => (e.topics || []).forEach((t) => (topicCounts[t] = (topicCounts[t] || 0) + 1)));
+	combined.forEach((e) => (e.topics || []).forEach((t) => (topicCounts[t] = (topicCounts[t] || 0) + 1)));
 	const topics = [
 		{ id: "all", label: "Todos" },
 		...Object.entries(EVENT_TOPIC_LABELS)
@@ -3782,7 +3864,15 @@ function renderEventFacets() {
 			.map(([k, label]) => ({ id: k, label: `${label} (${topicCounts[k]})` })),
 	];
 
+	const curKind = eventFilters.kind || "all";
+
 	box.innerHTML = `
+		<div class="facet-row">
+			<span class="facet-label">Tipo</span>
+			<div class="facet-chips" role="group" aria-label="Filtrar por tipo de evento">
+				${kinds.map((k) => `<button type="button" class="chip ${curKind === k.id ? "active" : ""}" aria-pressed="${curKind === k.id}" data-ev-kind="${k.id}">${escapeHtml(k.label)}</button>`).join("")}
+			</div>
+		</div>
 		<div class="facet-row">
 			<span class="facet-label">Modalidade</span>
 			<div class="facet-chips" role="group" aria-label="Filtrar eventos por modalidade">
@@ -3797,6 +3887,12 @@ function renderEventFacets() {
 		</div>
 	`;
 
+	box.querySelectorAll("[data-ev-kind]").forEach((btn) => {
+		btn.addEventListener("click", () => {
+			eventFilters.kind = btn.dataset.evKind;
+			renderEvents();
+		});
+	});
 	box.querySelectorAll("[data-ev-mode]").forEach((btn) => {
 		btn.addEventListener("click", () => {
 			eventFilters.mode = btn.dataset.evMode;
@@ -3818,76 +3914,96 @@ function renderEvents() {
 	if (!listEl) return;
 
 	renderEventFacets();
+	const combined = mergedEventsList();
 	const saved = getSavedEvents();
 	const now = Date.now();
 	const q = eventFilters.search.toLowerCase();
+	const curKind = eventFilters.kind || "all";
 
-	const filtered = allEvents.filter((ev) => {
+	const filtered = combined.filter((ev) => {
+		const isHack = ev.event_type === "hackathon" || (ev.topics || []).includes("hackathon");
+		if (curKind === "hackathon" && !isHack) return false;
+		if (curKind === "event" && isHack) return false;
+
 		if (eventFilters.mode === "saved" && !saved.has(ev.id)) return false;
 		if (eventFilters.mode === "online" && ev.mode !== "online_br" && ev.mode !== "online_global") return false;
 		if (["bh", "online_br", "online_global"].includes(eventFilters.mode) && ev.mode !== eventFilters.mode) return false;
 		if (eventFilters.topic !== "all" && !(ev.topics || []).includes(eventFilters.topic)) return false;
 
-		if (eventFilters.window === "week" && new Date(ev.start_date).getTime() > now + 8 * 86400000) return false;
-		if (eventFilters.window === "month" && new Date(ev.start_date).getTime() > now + 32 * 86400000) return false;
+		const effIso = getEffectiveEventIso(ev);
+		if (eventFilters.window === "week" && new Date(effIso).getTime() > now + 8 * 86400000) return false;
+		if (eventFilters.window === "month" && new Date(effIso).getTime() > now + 32 * 86400000) return false;
 
 		if (q) {
-			const hay = `${ev.title} ${ev.organizer} ${ev.location} ${ev.venue || ""} ${ev.description || ""} ${(ev.tags || []).join(" ")} ${(ev.topics || []).map((t) => EVENT_TOPIC_LABELS[t] || t).join(" ")}`.toLowerCase();
+			const hay = `${ev.title} ${ev.organizer} ${ev.location} ${ev.venue || ""} ${ev.description || ""} ${(ev.tags || []).join(" ")} ${(ev.topics || []).map((t) => EVENT_TOPIC_LABELS[t] || t).join(" ")} ${ev.event_type || ""}`.toLowerCase();
 			if (!hay.includes(q)) return false;
 		}
 		return true;
 	});
 
 	const hasActiveFilter =
-		eventFilters.search || eventFilters.mode !== "all" || eventFilters.topic !== "all" || eventFilters.window !== "all";
+		eventFilters.search || eventFilters.mode !== "all" || eventFilters.topic !== "all" || curKind !== "all" || eventFilters.window !== "all";
 	if (btnClear) btnClear.classList.toggle("hidden", !hasActiveFilter);
 	if (countEl) {
-		countEl.textContent = `${filtered.length} ${filtered.length === 1 ? "evento encontrado" : "eventos encontrados"}`;
+		countEl.textContent = `${filtered.length} ${filtered.length === 1 ? "item encontrado" : "itens encontrados"}`;
 	}
 
 	if (!filtered.length) {
-		listEl.innerHTML = `<div class="empty-state">${icon("calendar")}<h3>Nenhum evento com esses filtros</h3><p>Tente limpar os filtros ou clique em “Atualizar” para buscar novas datas.</p></div>`;
+		listEl.innerHTML = `<div class="empty-state">${icon("calendar")}<h3>Nenhum evento ou hackathon com esses filtros</h3><p>Limpe os filtros, clique em “Atualizar” ou cadastre um hackathon manualmente em “+ Hackathon”.</p></div>`;
 		return;
 	}
 
 	listEl.innerHTML = "";
 	filtered.forEach((ev) => {
-		const dt = formatEventDateParts(ev.start_date);
+		const isHack = ev.event_type === "hackathon" || (ev.topics || []).includes("hackathon");
+		const effIso = getEffectiveEventIso(ev);
+		const dt = formatEventDateParts(effIso);
 		const isSaved = saved.has(ev.id);
 		const modeClass = ev.mode === "bh" ? "mode-bh" : ev.mode === "online_br" ? "mode-online-br" : "mode-online-global";
 		const calUrl = buildEventCalendarUrl(ev);
 
+		const deadlineShort = effIso
+			? new Date(effIso).toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit", timeZone: "America/Sao_Paulo" })
+			: "";
+		const eventStartShort =
+			isHack && ev.start_date && String(ev.start_date).slice(0, 10) !== String(effIso).slice(0, 10)
+				? new Date(ev.start_date).toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit", timeZone: "America/Sao_Paulo" })
+				: "";
+
 		const card = document.createElement("article");
-		card.className = `event-card ${ev.mode === "bh" ? "event-bh" : ""}`;
+		card.className = `event-card ${ev.mode === "bh" ? "event-bh" : ""} ${isHack ? "event-hackathon" : ""}`;
 		card.innerHTML = `
-			<div class="event-date-box ${dt.isSoon ? "soon" : ""}">
+			<div class="event-date-box ${dt.isSoon ? "soon" : ""} ${isHack ? "hackathon-date" : ""}">
+				${isHack ? `<span class="event-date-kicker">INSCRIÇÃO</span>` : ""}
 				<span class="event-date-mon">${escapeHtml(dt.mon)}</span>
 				<span class="event-date-day">${escapeHtml(dt.day)}</span>
-				<span class="event-date-sub">${escapeHtml(dt.sub)}</span>
+				<span class="event-date-sub">${escapeHtml(isHack ? `até ${deadlineShort}` : dt.sub)}</span>
 			</div>
 			<div class="event-body">
 				<div class="event-head">
 					<div>
 						<h3 class="event-title">${escapeHtml(ev.title)}</h3>
-						<div class="event-org">${escapeHtml(ev.organizer)}${ev.venue && ev.mode === "bh" ? ` · ${escapeHtml(ev.venue)}` : ""}</div>
+						<div class="event-org">${escapeHtml(ev.organizer)}${ev.venue && ev.mode === "bh" ? ` · ${escapeHtml(ev.venue)}` : ""}${eventStartShort ? ` · Evento em ${escapeHtml(eventStartShort)}` : ""}</div>
 					</div>
 				</div>
 				<div class="event-badges">
-					${dt.soonLabel ? `<span class="event-pill soon-tag">${escapeHtml(dt.soonLabel)}</span>` : ""}
+					${isHack ? `<span class="event-pill hackathon-tag">🏆 Hackathon · Inscrição até ${escapeHtml(deadlineShort)}</span>` : ""}
+					${dt.soonLabel ? `<span class="event-pill soon-tag">${escapeHtml(isHack ? `Inscrição: ${dt.soonLabel}` : dt.soonLabel)}</span>` : ""}
 					<span class="event-pill ${modeClass}">${escapeHtml(ev.location)}</span>
 					${ev.price ? `<span class="event-pill free">${escapeHtml(ev.price)}</span>` : ""}
-					${(ev.topics || []).slice(0, 3).map((t) => `<span class="event-pill">${escapeHtml(EVENT_TOPIC_LABELS[t] || t)}</span>`).join("")}
+					${(ev.topics || []).filter((t) => !(isHack && t === "hackathon")).slice(0, 3).map((t) => `<span class="event-pill">${escapeHtml(EVENT_TOPIC_LABELS[t] || t)}</span>`).join("")}
 				</div>
 				${ev.description ? `<p class="event-desc">${escapeHtml(ev.description)}</p>` : ""}
 				<div class="event-foot">
 					<span class="event-source">Fonte: ${escapeHtml(ev.source)}</span>
 					<div class="event-actions">
-						<button type="button" class="btn btn-secondary btn-sm toggle ${isSaved ? "on" : ""}" aria-pressed="${isSaved}" data-save-ev="${escapeHtml(ev.id)}" title="${isSaved ? "Remover dos salvos" : "Salvar evento"}">
+						${ev.isCustom ? `<button type="button" class="btn btn-danger-ghost btn-sm" data-del-custom-hk="${escapeHtml(ev.id)}" title="Remover hackathon cadastrado">Excluir</button>` : ""}
+						<button type="button" class="btn btn-secondary btn-sm toggle ${isSaved ? "on" : ""}" aria-pressed="${isSaved}" data-save-ev="${escapeHtml(ev.id)}" title="${isSaved ? "Remover dos salvos" : "Salvar"}">
 							${icon("bookmark")}<span>${isSaved ? "Salvo" : "Salvar"}</span>
 						</button>
-						${calUrl ? `<a href="${escapeHtml(safeHttpUrl(calUrl))}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" title="Adicionar ao Google Agenda">${icon("calendar")}<span>Agenda</span></a>` : ""}
+						${calUrl ? `<a href="${escapeHtml(safeHttpUrl(calUrl))}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" title="${isHack ? "Lembrar prazo de inscrição no Google Agenda" : "Adicionar ao Google Agenda"}">${icon("calendar")}<span>${isHack ? "Lembrar inscrição" : "Agenda"}</span></a>` : ""}
 						<a href="${escapeHtml(safeHttpUrl(ev.url))}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
-							<span>Abrir evento</span>${icon("external")}
+							<span>${isHack ? "Inscrever-se" : "Abrir evento"}</span>${icon("external")}
 						</a>
 					</div>
 				</div>
@@ -3895,6 +4011,11 @@ function renderEvents() {
 		`;
 
 		card.querySelector("[data-save-ev]")?.addEventListener("click", () => toggleSavedEvent(ev.id));
+		card.querySelector("[data-del-custom-hk]")?.addEventListener("click", () => {
+			const next = getCustomHackathons().filter((h) => h.id !== ev.id);
+			store.set(CUSTOM_HACKATHONS_KEY, next);
+			renderEvents();
+		});
 		listEl.appendChild(card);
 	});
 }
