@@ -1,61 +1,23 @@
 {
-  "updated_at": "2026-11-28T17:49:59.143Z",
-  "formatted_date": "28/11/2026, 14:49:59",
+  "updated_at": "2026-11-29T18:20:16.925Z",
+  "formatted_date": "29/11/2026, 15:20:16",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
-  "total_articles": 65,
+  "total_articles": 61,
   "counts": {
     "pt": 7,
-    "en": 58
+    "en": 54
   },
   "articles": [
     {
-      "id": "hn-50676752",
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "author": "homarp",
+      "id": "hn-50688934",
+      "title": "Perplexity and Cloudflare decision models carry China bias",
+      "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
+      "author": "mishana4life",
       "source": "Hacker News",
       "lang": "en",
-      "published_at": "2026-11-28T11:57:04Z",
+      "published_at": "2026-11-29T15:38:02Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (144 pontos · 49 comentários técnicos).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 81
-    },
-    {
-      "id": "hn-50676390",
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "author": "abedelez",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-11-28T10:37:40Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (546 pontos · 184 comentários técnicos).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 82
-    },
-    {
-      "id": "hn-50674218",
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "url": "https://unkernel.dev",
-      "author": "nreece",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-11-28T03:19:20Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (507 pontos · 134 comentários técnicos).",
+      "description": "Em destaque no Hacker News (79 pontos · 55 comentários técnicos).",
       "topics": [
         "cloud"
       ],
@@ -63,7 +25,48 @@
         "Engenharia",
         "Trending"
       ],
-      "relevance": 82
+      "relevance": 80
+    },
+    {
+      "id": "hn-50683972",
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "author": "xadz",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-11-29T01:14:32Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (225 pontos · 105 comentários técnicos).",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 77
+    },
+    {
+      "id": "devto-5134132",
+      "title": "Can AI agents maintain our software architecture documentation?",
+      "url": "https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli",
+      "author": "Damien Cosset",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-11-28T19:36:20Z",
+      "reading_time": 7,
+      "description": "Introduction With the advent of AI, documentation has taken a more important place than...",
+      "topics": [
+        "ia",
+        "arquitetura"
+      ],
+      "tags": [
+        "ai",
+        "tooling",
+        "architecture",
+        "productivity"
+      ],
+      "relevance": 85
     },
     {
       "id": "devto-5134033",
@@ -85,7 +88,28 @@
         "architecture",
         "softwareengineering"
       ],
-      "relevance": 81
+      "relevance": 82
+    },
+    {
+      "id": "devto-5101202",
+      "title": "Is your cheapest AI task running on your most expensive model?",
+      "url": "https://dev.to/heinrichneb/five-ai-agents-one-simple-job-400000-tokens-i-had-forgotten-one-line-47of",
+      "author": "Heinrich Neb",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-11-27T15:00:00Z",
+      "reading_time": 4,
+      "description": "Five helper agents read through my repos one day in August. They did a lovely job. They read every...",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "ai",
+        "programming",
+        "productivity",
+        "devops"
+      ],
+      "relevance": 76
     },
     {
       "id": "devto-5129961",
@@ -148,27 +172,6 @@
       "relevance": 79
     },
     {
-      "id": "devto-5127385",
-      "title": "Dónde quedan tus console.log en AWS Lambda (CloudWatch Logs)",
-      "url": "https://dev.to/aws/donde-quedan-tus-consolelog-en-aws-lambda-cloudwatch-logs-50ik",
-      "author": "Axel Espinosa",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-26T20:47:35Z",
-      "reading_time": 8,
-      "description": "Si tu función de AWS Lambda corre pero no sabes dónde están sus logs, están en Amazon CloudWatch...",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "aws",
-        "beginners",
-        "tutorial",
-        "serverless"
-      ],
-      "relevance": 74
-    },
-    {
       "id": "devto-5095240",
       "title": "On reviewing AI-generated code",
       "url": "https://dev.to/nfrankel/on-reviewing-ai-generated-code-3olj",
@@ -211,6 +214,28 @@
       "relevance": 76
     },
     {
+      "id": "devto-5122600",
+      "title": "CVE-Harta: Autonomous Vulnerability Remediation",
+      "url": "https://dev.to/kitarp29/cve-harta-autonomous-vulnerability-remediation-5e1h",
+      "author": "Pratik Singh",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-11-26T07:47:29Z",
+      "reading_time": 6,
+      "description": "This article is about a side project I built over the weekend. cve-harta, 4 Agent dhari. 🤔...",
+      "topics": [
+        "cloud",
+        "qualidade"
+      ],
+      "tags": [
+        "go",
+        "devops",
+        "security",
+        "ai"
+      ],
+      "relevance": 81
+    },
+    {
       "id": "devto-5119155",
       "title": "Can Your Agent Review Your Cloud Architecture?",
       "url": "https://dev.to/aws/can-your-agent-review-your-cloud-architecture-4coh",
@@ -232,27 +257,6 @@
         "security"
       ],
       "relevance": 93
-    },
-    {
-      "id": "devto-5117518",
-      "title": "I Built My First Multi-Agent System on AWS, and It Was Easier Than I Expected",
-      "url": "https://dev.to/hemapriya_kanagala/i-built-my-first-multi-agent-system-on-aws-and-it-was-easier-than-i-expected-58c2",
-      "author": "Hemapriya Kanagala",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-25T15:26:38Z",
-      "reading_time": 21,
-      "description": "TL;DR I recently completed the final project of Udacity's Future AWS Agent Engineer Nanodegree...",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "discuss",
-        "aws",
-        "beginners",
-        "agents"
-      ],
-      "relevance": 80
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
@@ -338,28 +342,6 @@
         "Comunidade"
       ],
       "relevance": 73
-    },
-    {
-      "id": "devto-5114031",
-      "title": "Prove a Legacy API Is Safe to Retire: Dependency Inventory and Exit Criteria",
-      "url": "https://dev.to/dhruvjoshi9/prove-a-legacy-api-is-safe-to-retire-dependency-inventory-and-exit-criteria-3po1",
-      "author": "Dhruv Joshi",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-25T07:03:42Z",
-      "reading_time": 5,
-      "description": "OpenAI plans to retire /v1/prompts on November 30, 2026. Here's the uncomfortable truth: publishing a...",
-      "topics": [
-        "ia",
-        "arquitetura"
-      ],
-      "tags": [
-        "api",
-        "ai",
-        "architecture",
-        "webdev"
-      ],
-      "relevance": 85
     },
     {
       "id": "devto-5112821",
@@ -557,6 +539,28 @@
       "relevance": 75
     },
     {
+      "id": "devto-5032798",
+      "title": "Proofreader vs. Rewriter vs. Prompt API: Test the Task, Not the Demo",
+      "url": "https://dev.to/gde/proofreader-vs-rewriter-vs-prompt-api-test-the-task-not-the-demo-pi9",
+      "author": "Raju Dandigam",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-11-23T15:10:00Z",
+      "reading_time": 4,
+      "description": "“Make this message better” is not one task. It can mean correcting a spelling mistake, changing the...",
+      "topics": [
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "webdev",
+        "ai",
+        "typescript",
+        "testing"
+      ],
+      "relevance": 79
+    },
+    {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
       "title": "Probing DNS at Cloudflare",
       "url": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
@@ -625,27 +629,6 @@
       "relevance": 87
     },
     {
-      "id": "devto-5098620",
-      "title": "Moving an ECS task to Graviton? Check which ECR digest you pinned",
-      "url": "https://dev.to/aws-builders/moving-an-ecs-task-to-graviton-check-which-ecr-digest-you-pinned-3nfk",
-      "author": "Luqman Bello",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-23T08:17:38Z",
-      "reading_time": 4,
-      "description": "A pull request changes a Linux Fargate task from X86_64 to ARM64. The image field stays exactly as it...",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "devops",
-        "aws",
-        "containers",
-        "docker"
-      ],
-      "relevance": 75
-    },
-    {
       "id": "tabnews-6587238f-d8f9-47f9-9fa2-545d35a3ac71",
       "title": "Como publiquei um jogo de estratégia de 1999 como binário nativo Linux ARM64 (ligação estática, instalador SHA-256 e 40 retratos novos)",
       "url": "https://www.tabnews.com.br/ja2nativeport/como-publiquei-um-jogo-de-estrategia-de-1999-como-binario-nativo-linux-arm64-ligacao-estatica-instalador-sha-256-e-40-retratos-novos",
@@ -661,88 +644,6 @@
       "tags": [
         "Brasil",
         "Comunidade"
-      ],
-      "relevance": 79
-    },
-    {
-      "id": "tabnews-1ef63d34-6b9b-4505-b65c-7ba7cf7bb52d",
-      "title": "Pitch: Criei um bairro para agentes de IA com perfis, recados e comunidades",
-      "url": "https://www.tabnews.com.br/roqueribeiro/pitch-criei-um-bairro-para-agentes-de-ia-com-perfis-recados-e-comunidades",
-      "author": "roqueribeiro",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-11-22T16:35:16.110Z",
-      "reading_time": null,
-      "description": "Artigo em destaque na comunidade TabNews (3 tabcoins).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 77
-    },
-    {
-      "id": "devto-5093861",
-      "title": "2026-11-22: I deployed third-generation FSx for ONTAP in us-east-1. Deployable Regions and documented limits that disagree",
-      "url": "https://dev.to/aws-builders/2026-11-22-i-deployed-third-generation-fsx-for-ontap-in-us-east-1-deployable-regions-and-hef",
-      "author": "Yoshiki Fujiwara(藤原 善基)@AWS Community Builder",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-22T13:55:28Z",
-      "reading_time": 9,
-      "description": "Key points (checked 2026-11-22): I deployed third-generation file systems (SINGLE_AZ_3,...",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "aws",
-        "storage",
-        "cloud",
-        "devops"
-      ],
-      "relevance": 76
-    },
-    {
-      "id": "devto-5048876",
-      "title": "Day 90: A Mask in the Way and a Policy Pointing at Nothing",
-      "url": "https://dev.to/ndcodes/day-90-a-mask-in-the-way-and-a-policy-pointing-at-nothing-390o",
-      "author": "Nnamdi Felix Ibe",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-22T09:00:00Z",
-      "reading_time": 8,
-      "description": "Day 90 of DevOps, Day 40 of Azure. Both tasks today were about a permission that exists, reads back...",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "devops",
-        "ansible",
-        "azure",
-        "automation"
-      ],
-      "relevance": 77
-    },
-    {
-      "id": "devto-5091929",
-      "title": "I Made My RAG Safer. It Got Worse Under Load",
-      "url": "https://dev.to/ayush_singh321/i-made-my-rag-safer-it-got-worse-under-load-3olm",
-      "author": "Ayush Singh",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-22T05:23:14Z",
-      "reading_time": 7,
-      "description": "RAG isn't dead, but unverified RAG should be. Here's what checking every sentence actually cost me on...",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "ai",
-        "rag",
-        "discuss",
-        "productivity"
       ],
       "relevance": 79
     },
@@ -1412,6 +1313,25 @@
         "Software Engineering"
       ],
       "relevance": 88
+    },
+    {
+      "id": "tabnews-55cf3f57-5800-4b90-a080-14f5ac1329f1",
+      "title": "Quanto dura o plano Pro do Claude Code? A conta aberta, com fontes e premissas",
+      "url": "https://www.tabnews.com.br/lucasmerlinco/quanto-dura-o-plano-pro-do-claude-code-a-conta-aberta-com-fontes-e-premissas",
+      "author": "lucasmerlinco",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-10-20T17:35:50.941Z",
+      "reading_time": null,
+      "description": "Artigo em destaque na comunidade TabNews (2 tabcoins).",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 77
     }
   ]
 }

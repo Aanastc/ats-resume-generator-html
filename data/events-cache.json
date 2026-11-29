@@ -1,44 +1,53 @@
 {
-  "updated_at": "2026-11-28T17:49:58.488Z",
-  "formatted_date": "28/11/2026, 14:49:58",
+  "updated_at": "2026-11-29T18:20:16.152Z",
+  "formatted_date": "29/11/2026, 15:20:16",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
-  "total_events": 41,
+  "total_events": 64,
   "counts": {
     "bh": 2,
-    "online_br": 2,
-    "online_global": 37
+    "online_br": 1,
+    "online_global": 61,
+    "hackathons": 25
   },
   "events": [
     {
-      "id": "agendabr-2026-11-28-GambiConf2026",
-      "title": "GambiConf 2026",
-      "organizer": "Agenda Tech Brasil",
-      "url": "https://gambiconf.dev/",
-      "start_date": "2026-11-28T09:00:00-03:00",
-      "end_date": "2026-11-29T18:00:00-03:00",
-      "mode": "online_br",
-      "location": "🌐 Online • Brasil",
+      "id": "devpost-31789",
+      "event_type": "hackathon",
+      "title": "STEM2Connect AI Hackathon",
+      "organizer": "STEM2Connect",
+      "url": "https://stem2connect-online-hackathon.devpost.com/",
+      "start_date": "2026-10-17T12:00:00Z",
+      "end_date": "2026-11-29T23:59:00Z",
+      "registration_deadline": "2026-11-29T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "Evento híbrido listado na Agenda Tech Brasil (São Paulo/SP).",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Oct 17 - Nov 29, 2026 · Temas: Beginner Friendly, Education, Web",
       "topics": [
-        "comunidade"
+        "ia",
+        "fullstack",
+        "hackathon"
       ],
       "tags": [
-        "Brasil",
-        "híbrido"
+        "Hackathon",
+        "Beginner Friendly",
+        "Education",
+        "Web"
       ],
-      "price": "",
-      "source": "Agenda Tech Brasil"
+      "price": "Gratuito · 🏆 $ 0",
+      "source": "Devpost"
     },
     {
       "id": "confstech-2026-11-30-DevOpsConMunich",
+      "event_type": "event",
       "title": "DevOpsCon Munich",
       "organizer": "Confs.tech",
       "url": "https://devopscon.io/muenchen",
       "start_date": "2026-11-30T12:00:00Z",
       "end_date": "2026-12-04T18:00:00Z",
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "Conferência internacional de devops.",
       "topics": [
@@ -54,13 +63,15 @@
     },
     {
       "id": "confstech-2026-11-30-ITSecuritySummitM",
+      "event_type": "event",
       "title": "IT Security Summit Munich",
       "organizer": "Confs.tech",
       "url": "https://it-security-summit.com/munich",
       "start_date": "2026-11-30T12:00:00Z",
       "end_date": "2026-12-04T18:00:00Z",
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "Conferência internacional de devops.",
       "topics": [
@@ -75,12 +86,270 @@
       "source": "Confs.tech"
     },
     {
+      "id": "devpost-31682",
+      "event_type": "hackathon",
+      "title": "CSC Winter Sparkathon",
+      "organizer": "The Webb Schools CSC",
+      "url": "https://csc-winter-sparkathon.devpost.com/",
+      "start_date": "2026-10-29T12:00:00Z",
+      "end_date": "2026-11-30T23:59:00Z",
+      "registration_deadline": "2026-11-30T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 300 · Período: Oct 29 - Nov 30, 2026 · Temas: Beginner Friendly, Open Ended, Social Good",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Open Ended",
+        "Social Good"
+      ],
+      "price": "Gratuito · 🏆 $ 300",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-31775",
+      "event_type": "hackathon",
+      "title": "OBSCURA: Satellite AI Research Challenge",
+      "organizer": "BTAJI CREW",
+      "url": "https://obscura.devpost.com/",
+      "start_date": "2026-11-18T12:00:00Z",
+      "end_date": "2026-11-30T23:59:00Z",
+      "registration_deadline": "2026-11-30T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 50 · Período: Nov 18 - 30, 2026 · Temas: Education, Machine Learning/AI, Social Good",
+      "topics": [
+        "ia",
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Education",
+        "Machine Learning/AI",
+        "Social Good"
+      ],
+      "price": "Gratuito · 🏆 $ 50",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-32207",
+      "event_type": "hackathon",
+      "title": "Bath Game Jam 2026",
+      "organizer": "Bath Computer Science Society",
+      "url": "https://jam26.devpost.com/",
+      "start_date": "2026-11-23T12:00:00Z",
+      "end_date": "2026-11-30T23:59:00Z",
+      "registration_deadline": "2026-11-30T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: £ 0 · Período: Nov 23 - 30, 2026 · Temas: Beginner Friendly, Design, Gaming",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Design",
+        "Gaming"
+      ],
+      "price": "Gratuito · 🏆 £ 0",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-32222",
+      "event_type": "hackathon",
+      "title": "National Hackathon 2026: AWS Student Builder Group COMSATS Sahiwal × ILC×Devsinc",
+      "organizer": "AWS SBG COMSATS Sahiwal",
+      "url": "https://aws-sbg-cui-sahiwal-hack-2026.devpost.com/",
+      "start_date": "2026-11-26T12:00:00Z",
+      "end_date": "2026-11-30T23:59:00Z",
+      "registration_deadline": "2026-11-30T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Nov 26 - 30, 2026 · Temas: Machine Learning/AI, Open Ended, Productivity",
+      "topics": [
+        "ia",
+        "cloud",
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Machine Learning/AI",
+        "Open Ended",
+        "Productivity"
+      ],
+      "price": "Gratuito · 🏆 $ 0",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-32133",
+      "event_type": "hackathon",
+      "title": "Creators AI Winter Challenge",
+      "organizer": "Creators AI",
+      "url": "https://creators-ai-winter-challenge.devpost.com/",
+      "start_date": "2026-11-19T12:00:00Z",
+      "end_date": "2026-11-30T23:59:00Z",
+      "registration_deadline": "2026-11-30T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Nov 19 - 30, 2026 · Temas: Enterprise, Fintech, Productivity",
+      "topics": [
+        "ia",
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Enterprise",
+        "Fintech",
+        "Productivity"
+      ],
+      "price": "Gratuito · 🏆 $ 0",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-31808",
+      "event_type": "hackathon",
+      "title": "#BuildHybridAI 2026",
+      "organizer": "Google",
+      "url": "https://firebasehybridaihackathon.devpost.com/",
+      "start_date": "2026-11-11T12:00:00Z",
+      "end_date": "2026-11-30T23:59:00Z",
+      "registration_deadline": "2026-11-30T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 30,000 · Período: Nov 11 - 30, 2026 · Temas: Machine Learning/AI, Mobile, Web",
+      "topics": [
+        "ia",
+        "fullstack",
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Machine Learning/AI",
+        "Mobile",
+        "Web"
+      ],
+      "price": "Gratuito · 🏆 $ 30,000",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-31504",
+      "event_type": "hackathon",
+      "title": "Code For DFW",
+      "organizer": "n/a",
+      "url": "https://code-for-dfw.devpost.com/",
+      "start_date": "2026-10-20T12:00:00Z",
+      "end_date": "2026-11-30T23:59:00Z",
+      "registration_deadline": "2026-11-30T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Oct 20 - Nov 30, 2026 · Temas: Open Ended, Social Good, Beginner Friendly",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Open Ended",
+        "Social Good",
+        "Beginner Friendly"
+      ],
+      "price": "Gratuito · 🏆 $ 0",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-31733",
+      "event_type": "hackathon",
+      "title": "305 Veterans Hackathon Edition November 2026 — 305Hackathons.vercel.app",
+      "organizer": "GOOGLE DEVELOPER GROUP AT FIU",
+      "url": "https://305veteransnov2026.devpost.com/",
+      "start_date": "2026-11-01T12:00:00Z",
+      "end_date": "2026-11-30T23:59:00Z",
+      "registration_deadline": "2026-11-30T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Nov 01 - 30, 2026 · Temas: Beginner Friendly, Cybersecurity, Education",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Cybersecurity",
+        "Education"
+      ],
+      "price": "Gratuito · 🏆 $ 0",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-31993",
+      "event_type": "hackathon",
+      "title": "IdeaLab Hacks",
+      "organizer": "IdeaLab",
+      "url": "https://idealab-hacks.devpost.com/",
+      "start_date": "2026-11-04T12:00:00Z",
+      "end_date": "2026-11-30T23:59:00Z",
+      "registration_deadline": "2026-11-30T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Nov 04 - 30, 2026 · Temas: Beginner Friendly, Design, Open Ended",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Design",
+        "Open Ended"
+      ],
+      "price": "Gratuito · 🏆 $ 0",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-32215",
+      "event_type": "hackathon",
+      "title": "Acodemic X KeebsforWater Global SDG Hackathon",
+      "organizer": "Hack Club",
+      "url": "https://hackathon-draft-32215.devpost.com/",
+      "start_date": "2026-11-23T12:00:00Z",
+      "end_date": "2026-11-30T23:59:00Z",
+      "registration_deadline": "2026-11-30T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 35 · Período: Nov 23 - 30, 2026 · Temas: Beginner Friendly, Education, Social Good",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Education",
+        "Social Good"
+      ],
+      "price": "Gratuito · 🏆 $ 35",
+      "source": "Devpost"
+    },
+    {
       "id": "gdg-bh-136824",
+      "event_type": "event",
       "title": "Cloud Lab BH #2",
       "organizer": "GDG Belo Horizonte",
       "url": "https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-cloud-lab-bh-2/",
       "start_date": "2026-12-01T19:00:00-03:00",
       "end_date": "2026-12-01T21:00:00-03:00",
+      "registration_deadline": null,
       "mode": "bh",
       "location": "📍 Presencial • Belo Horizonte, MG",
       "venue": "Belo Horizonte, MG",
@@ -97,14 +366,145 @@
       "source": "GDG Belo Horizonte"
     },
     {
+      "id": "devpost-32208",
+      "event_type": "hackathon",
+      "title": "Agents that act. Systems that answer.",
+      "organizer": "studentchakra",
+      "url": "https://accountable-agents.devpost.com/",
+      "start_date": "2026-11-28T12:00:00Z",
+      "end_date": "2026-12-01T23:59:00Z",
+      "registration_deadline": "2026-12-01T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Nov 28 - Dec 01, 2026 · Temas: Education, Machine Learning/AI, Open Ended",
+      "topics": [
+        "ia",
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Education",
+        "Machine Learning/AI",
+        "Open Ended"
+      ],
+      "price": "Gratuito · 🏆 $ 0",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-32193",
+      "event_type": "hackathon",
+      "title": "DIU Dev Meetup 2026",
+      "organizer": "Data Science Club @ DIU",
+      "url": "https://diu-devthon.devpost.com/",
+      "start_date": "2026-11-22T12:00:00Z",
+      "end_date": "2026-12-01T23:59:00Z",
+      "registration_deadline": "2026-12-01T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Nov 22 - Dec 01, 2026 · Temas: Beginner Friendly, Design, Open Ended",
+      "topics": [
+        "comunidade",
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Design",
+        "Open Ended"
+      ],
+      "price": "Gratuito · 🏆 $ 0",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-32236",
+      "event_type": "hackathon",
+      "title": "thanksgiving thank you hackathon",
+      "organizer": "shrimat koti",
+      "url": "https://thanksgiving-hackathon.devpost.com/",
+      "start_date": "2026-11-27T12:00:00Z",
+      "end_date": "2026-12-01T23:59:00Z",
+      "registration_deadline": "2026-12-01T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Nov 27 - Dec 01, 2026 · Temas: Low/No Code, Social Good, Web",
+      "topics": [
+        "fullstack",
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Low/No Code",
+        "Social Good",
+        "Web"
+      ],
+      "price": "Gratuito · 🏆 $ 0",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-31794",
+      "event_type": "hackathon",
+      "title": "Code for Change",
+      "organizer": "HackathonForEveryone",
+      "url": "https://code-for-change-global.devpost.com/",
+      "start_date": "2026-11-05T12:00:00Z",
+      "end_date": "2026-12-01T23:59:00Z",
+      "registration_deadline": "2026-12-01T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 200 · Período: Nov 05 - Dec 01, 2026 · Temas: Beginner Friendly, Open Ended, Social Good",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Open Ended",
+        "Social Good"
+      ],
+      "price": "Gratuito · 🏆 $ 200",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-31960",
+      "event_type": "hackathon",
+      "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
+      "organizer": "ML Empowerment Foundation",
+      "url": "https://ml-build-challenge-4.devpost.com/",
+      "start_date": "2026-11-01T12:00:00Z",
+      "end_date": "2026-12-02T23:59:00Z",
+      "registration_deadline": "2026-12-02T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Nov 01 - Dec 02, 2026 · Temas: Beginner Friendly, Machine Learning/AI, Social Good",
+      "topics": [
+        "ia",
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Social Good"
+      ],
+      "price": "Gratuito · 🏆 $ 0",
+      "source": "Devpost"
+    },
+    {
       "id": "confstech-2026-12-03-betterCodePHP",
+      "event_type": "event",
       "title": "betterCode() PHP",
       "organizer": "Confs.tech",
       "url": "https://php.bettercode.eu",
       "start_date": "2026-12-03T12:00:00Z",
       "end_date": "2026-12-03T18:00:00Z",
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "Conferência internacional de php.",
       "topics": [
@@ -120,13 +520,15 @@
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
       "title": "The Principal Dev – Masterclass for Tech Leads",
       "organizer": "Dev.events",
       "url": "https://dev.events/conferences/principal-developer-online-5-2022",
       "start_date": "2026-12-03T12:00:00Z",
       "end_date": null,
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "The Principal Dev – Masterclass for Tech Leads is happening on December 3, 2026, Online. More information: https://dev.events/conferences/principal-developer-online-5-2022",
       "topics": [
@@ -140,14 +542,40 @@
       "source": "Dev.events"
     },
     {
+      "id": "devpost-32246",
+      "event_type": "hackathon",
+      "title": "Fanshawe Hacks",
+      "organizer": "club",
+      "url": "https://fanshawe-hacks.devpost.com/",
+      "start_date": "2026-11-25T12:00:00Z",
+      "end_date": "2026-12-03T23:59:00Z",
+      "registration_deadline": "2026-12-03T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Nov 25 - Dec 03, 2026 · Temas: Machine Learning/AI",
+      "topics": [
+        "ia",
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Machine Learning/AI"
+      ],
+      "price": "Gratuito · 🏆 $ 0",
+      "source": "Devpost"
+    },
+    {
       "id": "confstech-2026-12-04-ReactDayBerlin",
+      "event_type": "event",
       "title": "React Day Berlin",
       "organizer": "Confs.tech",
       "url": "https://reactday.berlin",
       "start_date": "2026-12-04T12:00:00Z",
       "end_date": "2026-12-07T18:00:00Z",
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "Conferência internacional de javascript (Call for Papers aberto).",
       "topics": [
@@ -162,14 +590,194 @@
       "source": "Confs.tech"
     },
     {
+      "id": "devpost-31773",
+      "event_type": "hackathon",
+      "title": "LaunchPad Hacks (580k In Prizes!)",
+      "organizer": "Hack4TodayOrg",
+      "url": "https://launchpad-hacks.devpost.com/",
+      "start_date": "2026-10-16T12:00:00Z",
+      "end_date": "2026-12-04T23:59:00Z",
+      "registration_deadline": "2026-12-04T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 300 · Período: Oct 16 - Dec 04, 2026 · Temas: Beginner Friendly, Open Ended",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Open Ended"
+      ],
+      "price": "Gratuito · 🏆 $ 300",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-31667",
+      "event_type": "hackathon",
+      "title": "Kiroween 2026",
+      "organizer": "Kiro",
+      "url": "https://kiroween.devpost.com/",
+      "start_date": "2026-10-30T12:00:00Z",
+      "end_date": "2026-12-04T23:59:00Z",
+      "registration_deadline": "2026-12-04T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 100,000 · Período: Oct 30 - Dec 04, 2026 · Temas: Beginner Friendly, Machine Learning/AI, Open Ended",
+      "topics": [
+        "ia",
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Open Ended"
+      ],
+      "price": "Gratuito · 🏆 $ 100,000",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-32009",
+      "event_type": "hackathon",
+      "title": "AI for Medicine: A Global Student Hackathon on the Future of Care",
+      "organizer": "Open Health AI Collective",
+      "url": "https://ai-for-medicine.devpost.com/",
+      "start_date": "2026-11-04T12:00:00Z",
+      "end_date": "2026-12-04T23:59:00Z",
+      "registration_deadline": "2026-12-04T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Nov 04 - Dec 04, 2026 · Temas: Beginner Friendly, Health, Machine Learning/AI",
+      "topics": [
+        "ia",
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Health",
+        "Machine Learning/AI"
+      ],
+      "price": "Gratuito · 🏆 $ 0",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-32248",
+      "event_type": "hackathon",
+      "title": "Artificiathon 2026",
+      "organizer": "Monta Vista",
+      "url": "https://artificiathon-2026.devpost.com/",
+      "start_date": "2026-11-29T12:00:00Z",
+      "end_date": "2026-12-05T23:59:00Z",
+      "registration_deadline": "2026-12-05T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Nov 29 - Dec 05, 2026 · Temas: Machine Learning/AI",
+      "topics": [
+        "ia",
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Machine Learning/AI"
+      ],
+      "price": "Gratuito · 🏆 $ 0",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-31973",
+      "event_type": "hackathon",
+      "title": "Deck the Pixels",
+      "organizer": "Google",
+      "url": "https://deckthepixels.devpost.com/",
+      "start_date": "2026-11-10T12:00:00Z",
+      "end_date": "2026-12-07T23:59:00Z",
+      "registration_deadline": "2026-12-07T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 25,000 · Período: Nov 10 - Dec 07, 2026 · Temas: Design, Machine Learning/AI, Low/No Code",
+      "topics": [
+        "ia",
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Design",
+        "Machine Learning/AI",
+        "Low/No Code"
+      ],
+      "price": "Gratuito · 🏆 $ 25,000",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-32079",
+      "event_type": "hackathon",
+      "title": "Learn AR with SPECS",
+      "organizer": "Devpost",
+      "url": "https://learn-specs.devpost.com/",
+      "start_date": "2026-11-10T12:00:00Z",
+      "end_date": "2026-12-07T23:59:00Z",
+      "registration_deadline": "2026-12-07T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 2,500 · Período: Nov 10 - Dec 07, 2026 · Temas: AR/VR, Design, Machine Learning/AI",
+      "topics": [
+        "ia",
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "AR/VR",
+        "Design",
+        "Machine Learning/AI"
+      ],
+      "price": "Gratuito · 🏆 $ 2,500",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-31972",
+      "event_type": "hackathon",
+      "title": "SLAY HACKS",
+      "organizer": "cite & slayy",
+      "url": "https://slayy-hacks.devpost.com/",
+      "start_date": "2026-11-07T12:00:00Z",
+      "end_date": "2026-12-07T23:59:00Z",
+      "registration_deadline": "2026-12-07T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 4,500 · Período: Nov 07 - Dec 07, 2026 · Temas: Beginner Friendly, Open Ended, Machine Learning/AI",
+      "topics": [
+        "ia",
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Open Ended",
+        "Machine Learning/AI"
+      ],
+      "price": "Gratuito · 🏆 $ 4,500",
+      "source": "Devpost"
+    },
+    {
       "id": "agendabr-2026-12-09-TDCXPORTOALEGRE",
+      "event_type": "event",
       "title": "TDCX PORTO ALEGRE",
       "organizer": "Agenda Tech Brasil",
       "url": "https://thedevconf.com/tdc/2026/index.html",
       "start_date": "2026-12-09T09:00:00-03:00",
       "end_date": "2026-12-10T18:00:00-03:00",
+      "registration_deadline": null,
       "mode": "online_br",
-      "location": "🌐 Online • Brasil",
+      "location": "🌐 Online • Português (BR)",
       "venue": "",
       "description": "Evento híbrido listado na Agenda Tech Brasil (Porto Alegre/RS).",
       "topics": [
@@ -184,13 +792,15 @@
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
       "title": "Clean Architecture Masterclass",
       "organizer": "Dev.events",
       "url": "https://dev.events/conferences/clean-architecture-online-4-2023",
       "start_date": "2026-12-10T12:00:00Z",
       "end_date": null,
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "Clean Architecture Masterclass is happening on December 10, 2026, Online. More information: https://dev.events/conferences/clean-architecture-online-4-2023",
       "topics": [
@@ -206,13 +816,15 @@
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
       "title": "TechSup Meetup ✕ YADRO",
       "organizer": "Dev.events",
       "url": "https://dev.events/conferences/tech-sup-meetup-yadro-iexio-lg",
       "start_date": "2026-12-10T12:00:00Z",
       "end_date": null,
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "TechSup Meetup ✕ YADRO is happening on December 10, 2026 in Moscow, Russia, Europe and Online. More information: https://dev.events/conferences/tech-sup-meetup-yadro-iexio-lg",
       "topics": [
@@ -227,13 +839,15 @@
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
       "title": "VENTURE PITCH ONLINE Vol.125 (Japan Tech & Startup Pitch)",
       "organizer": "Dev.events",
       "url": "https://dev.events/conferences/venture-pitch-online-vol-125-japan-tech-and-startup-pitch-qxpeyagd",
       "start_date": "2026-12-10T12:00:00Z",
       "end_date": null,
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "VENTURE PITCH ONLINE Vol.125 (Japan Tech & Startup Pitch) is happening on December 10, 2026, Online. More information: https://dev.events/conferences/venture-pitch-online-vol-125-japan-tech-and-startup-pitch-qxpeyagd",
       "topics": [
@@ -248,11 +862,13 @@
     },
     {
       "id": "sympla-3657550",
+      "event_type": "event",
       "title": "Encontro Anual de Filiados e Voluntários PMI MG",
       "organizer": "PMI-MG",
       "url": "https://www.sympla.com.br/evento/encontro-anual-de-filiados-e-voluntarios-pmi-mg/3657550",
       "start_date": "2026-12-12T14:00:00-03:00",
       "end_date": "2026-12-12T20:00:00-03:00",
+      "registration_deadline": null,
       "mode": "bh",
       "location": "📍 Presencial • Belo Horizonte, MG",
       "venue": "Evü Café \\u0026 Co.",
@@ -266,13 +882,15 @@
     },
     {
       "id": "confstech-2026-12-17-AIforDevelopers",
+      "event_type": "event",
       "title": "AI for Developers",
       "organizer": "Confs.tech",
       "url": "https://aiconference.dev",
       "start_date": "2026-12-17T12:00:00Z",
       "end_date": "2026-12-18T18:00:00Z",
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "Conferência internacional de data (Call for Papers aberto).",
       "topics": [
@@ -289,18 +907,20 @@
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "hackathon",
       "title": "Sycora AI Hackathon",
       "organizer": "Dev.events",
       "url": "https://dev.events/conferences/sycora-ai-hackathon-i-spnx2y",
       "start_date": "2027-01-16T12:00:00Z",
       "end_date": null,
+      "registration_deadline": "2027-01-16T12:00:00Z",
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "Sycora AI Hackathon is happening on January 16, 2027, Online. More information: https://dev.events/conferences/sycora-ai-hackathon-i-spnx2y",
       "topics": [
         "ia",
-        "comunidade"
+        "hackathon"
       ],
       "tags": [
         "Artificial Intelligence (AI)",
@@ -311,13 +931,15 @@
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
       "title": "AI course online: build your own app with AI (English)",
       "organizer": "Dev.events",
       "url": "https://dev.events/conferences/ai-course-online-build-your-own-app-with-ai-english-kglknzip",
       "start_date": "2027-02-27T12:00:00Z",
       "end_date": null,
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "AI course online: build your own app with AI (English) is happening on February 27, 2027, Online. More information: https://dev.events/conferences/ai-course-online-build-your-own-app-with-ai-english-kglknzip",
       "topics": [
@@ -332,13 +954,15 @@
     },
     {
       "id": "confstech-2027-03-01-BASTASpring",
+      "event_type": "event",
       "title": "BASTA! Spring",
       "organizer": "Confs.tech",
       "url": "https://basta.net/frankfurt",
       "start_date": "2027-03-01T12:00:00Z",
       "end_date": "2027-03-05T18:00:00Z",
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "Conferência internacional de devops.",
       "topics": [
@@ -354,13 +978,15 @@
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
       "title": "Azure AI Connect 2027",
       "organizer": "Dev.events",
       "url": "https://dev.events/conferences/azure-ai-connect-2027-ifjkgl4m",
       "start_date": "2027-03-02T12:00:00Z",
       "end_date": null,
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "Azure AI Connect 2027 is happening on March 2, 2027, Online. More information: https://dev.events/conferences/azure-ai-connect-2027-ifjkgl4m",
       "topics": [
@@ -376,13 +1002,15 @@
     },
     {
       "id": "confstech-2027-03-12-JSWorldConference",
+      "event_type": "event",
       "title": "JSWorld Conference",
       "organizer": "Confs.tech",
       "url": "https://www.jsworldconference.com",
       "start_date": "2027-03-12T12:00:00Z",
       "end_date": "2027-03-12T18:00:00Z",
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "Conferência internacional de javascript.",
       "topics": [
@@ -398,13 +1026,15 @@
     },
     {
       "id": "confstech-2027-03-20-PyCascades",
+      "event_type": "event",
       "title": "PyCascades",
       "organizer": "Confs.tech",
       "url": "https://2027.pycascades.com",
       "start_date": "2027-03-20T12:00:00Z",
       "end_date": "2027-03-21T18:00:00Z",
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "Conferência internacional de python (Call for Papers aberto).",
       "topics": [
@@ -420,13 +1050,15 @@
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
       "title": "AI Engineering Summit 2027 Amsterdam",
       "organizer": "Dev.events",
       "url": "https://dev.events/conferences/ai-engineering-summit-2027-amsterdam-6seb0oys",
       "start_date": "2027-04-19T12:00:00Z",
       "end_date": null,
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "AI Engineering Summit 2027 Amsterdam is happening on April 19, 2027 in Amsterdam, Netherlands, Europe and Online. More information: https://dev.events/conferences/ai-engineering-summit-2027-amsterdam-6seb0oys",
       "topics": [
@@ -441,13 +1073,15 @@
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
       "title": "AI Coding Summit - Amsterdam Edition 2027",
       "organizer": "Dev.events",
       "url": "https://dev.events/conferences/ai-coding-summit-amsterdam-edition-2027-mzj2ccvo",
       "start_date": "2027-05-20T12:00:00Z",
       "end_date": null,
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "AI Coding Summit - Amsterdam Edition 2027 is happening on May 20, 2027 in Amsterdam, Netherlands, Europe and Online. More information: https://dev.events/conferences/ai-coding-summit-amsterdam-edition-2027-mzj2ccvo",
       "topics": [
@@ -462,13 +1096,15 @@
     },
     {
       "id": "confstech-2027-05-24-InternationalJavaSc",
+      "event_type": "event",
       "title": "International JavaScript Conference San Diego",
       "organizer": "Confs.tech",
       "url": "https://javascript-conference.com/san-diego",
       "start_date": "2027-05-24T12:00:00Z",
       "end_date": "2027-05-28T18:00:00Z",
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "Conferência internacional de javascript.",
       "topics": [
@@ -484,13 +1120,15 @@
     },
     {
       "id": "confstech-2027-05-24-DevOpsConSanDiego",
+      "event_type": "event",
       "title": "DevOpsCon San Diego",
       "organizer": "Confs.tech",
       "url": "https://devopscon.io/san-diego",
       "start_date": "2027-05-24T12:00:00Z",
       "end_date": "2027-05-28T18:00:00Z",
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "Conferência internacional de devops.",
       "topics": [
@@ -506,13 +1144,15 @@
     },
     {
       "id": "confstech-2027-06-06-AIConUSA",
+      "event_type": "event",
       "title": "AI Con USA",
       "organizer": "Confs.tech",
       "url": "https://aiconusa.techwell.com",
       "start_date": "2027-06-06T12:00:00Z",
       "end_date": "2027-06-11T18:00:00Z",
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "Conferência internacional de data (Call for Papers aberto).",
       "topics": [
@@ -529,13 +1169,15 @@
     },
     {
       "id": "confstech-2027-06-07-InternationalJavaSc",
+      "event_type": "event",
       "title": "International JavaScript Conference London",
       "organizer": "Confs.tech",
       "url": "https://javascript-conference.com/london",
       "start_date": "2027-06-07T12:00:00Z",
       "end_date": "2027-06-11T18:00:00Z",
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "Conferência internacional de javascript.",
       "topics": [
@@ -551,13 +1193,15 @@
     },
     {
       "id": "confstech-2027-06-07-APIConferenceLondo",
+      "event_type": "event",
       "title": "API Conference London",
       "organizer": "Confs.tech",
       "url": "https://apiconference.net/london",
       "start_date": "2027-06-07T12:00:00Z",
       "end_date": "2027-06-11T18:00:00Z",
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "Conferência internacional de devops.",
       "topics": [
@@ -574,13 +1218,15 @@
     },
     {
       "id": "confstech-2027-06-07-DevOpsConLondon",
+      "event_type": "event",
       "title": "DevOpsCon London",
       "organizer": "Confs.tech",
       "url": "https://devopscon.io/london",
       "start_date": "2027-06-07T12:00:00Z",
       "end_date": "2027-06-11T18:00:00Z",
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "Conferência internacional de devops.",
       "topics": [
@@ -596,13 +1242,15 @@
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
       "title": "AI Engineering Summit 2027 London",
       "organizer": "Dev.events",
       "url": "https://dev.events/conferences/ai-engineering-summit-2027-london-nu7ipkae",
       "start_date": "2027-06-07T12:00:00Z",
       "end_date": null,
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "AI Engineering Summit 2027 London is happening on June 7, 2027 in London, United Kingdom, Europe and Online. More information: https://dev.events/conferences/ai-engineering-summit-2027-london-nu7ipkae",
       "topics": [
@@ -617,13 +1265,15 @@
     },
     {
       "id": "confstech-2027-06-14-webinaleBerlin",
+      "event_type": "event",
       "title": "webinale Berlin",
       "organizer": "Confs.tech",
       "url": "https://webinale.com/berlin",
       "start_date": "2027-06-14T12:00:00Z",
       "end_date": "2027-06-18T18:00:00Z",
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "Conferência internacional de javascript.",
       "topics": [
@@ -639,13 +1289,15 @@
     },
     {
       "id": "confstech-2027-06-14-DevOpsConBerlin",
+      "event_type": "event",
       "title": "DevOpsCon Berlin",
       "organizer": "Confs.tech",
       "url": "https://devopscon.io/berlin",
       "start_date": "2027-06-14T12:00:00Z",
       "end_date": "2027-06-18T18:00:00Z",
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "Conferência internacional de devops.",
       "topics": [
@@ -661,13 +1313,15 @@
     },
     {
       "id": "confstech-2027-06-14-InternationalPHPCo",
+      "event_type": "event",
       "title": "International PHP Conference Berlin",
       "organizer": "Confs.tech",
       "url": "https://phpconference.com/berlin-en",
       "start_date": "2027-06-14T12:00:00Z",
       "end_date": "2027-06-18T18:00:00Z",
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "Conferência internacional de php.",
       "topics": [
@@ -683,13 +1337,15 @@
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
       "title": "AI Engineering Summit 2027",
       "organizer": "Dev.events",
       "url": "https://dev.events/conferences/ai-engineering-summit-2027-0w-mtyt7",
       "start_date": "2027-06-21T12:00:00Z",
       "end_date": null,
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "AI Engineering Summit 2027 is happening on June 21, 2027 in Munich, Germany, Europe and Online. More information: https://dev.events/conferences/ai-engineering-summit-2027-0w-mtyt7",
       "topics": [
@@ -704,13 +1360,15 @@
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
       "title": "RustConf 2027",
       "organizer": "Dev.events",
       "url": "https://dev.events/conferences/rust-conf-2027-z-9gfob8",
       "start_date": "2027-09-07T12:00:00Z",
       "end_date": null,
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "RustConf 2027 is happening on September 7, 2027 in Vancouver, Canada, North America and Online. More information: https://dev.events/conferences/rust-conf-2027-z-9gfob8",
       "topics": [
@@ -725,13 +1383,15 @@
     },
     {
       "id": "confstech-2027-09-27-BASTAFall",
+      "event_type": "event",
       "title": "BASTA! Fall",
       "organizer": "Confs.tech",
       "url": "https://basta.net/mainz",
       "start_date": "2027-09-27T12:00:00Z",
       "end_date": "2027-10-01T18:00:00Z",
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "Conferência internacional de devops.",
       "topics": [
@@ -747,13 +1407,15 @@
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
       "title": "Nerdearla España 2027",
       "organizer": "Dev.events",
       "url": "https://dev.events/conferences/nerdearla-espana-2027-0yrnpb9m",
       "start_date": "2027-11-03T12:00:00Z",
       "end_date": null,
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "Nerdearla España 2027 is happening on November 3, 2027 in Madrid, Spain, Europe and Online. More information: https://dev.events/conferences/nerdearla-espana-2027-0yrnpb9m",
       "topics": [
@@ -768,13 +1430,15 @@
     },
     {
       "id": "confstech-2027-11-15-InternationalJavaSc",
+      "event_type": "event",
       "title": "International JavaScript Conference Munich",
       "organizer": "Confs.tech",
       "url": "https://javascript-conference.com/muenchen",
       "start_date": "2027-11-15T12:00:00Z",
       "end_date": "2027-11-19T18:00:00Z",
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "Conferência internacional de javascript.",
       "topics": [
@@ -790,13 +1454,15 @@
     },
     {
       "id": "confstech-2027-11-15-webinaleMunich",
+      "event_type": "event",
       "title": "webinale Munich",
       "organizer": "Confs.tech",
       "url": "https://webinale.com/munich",
       "start_date": "2027-11-15T12:00:00Z",
       "end_date": "2027-11-19T18:00:00Z",
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "Conferência internacional de javascript.",
       "topics": [
@@ -812,13 +1478,15 @@
     },
     {
       "id": "confstech-2027-11-15-InternationalPHPCo",
+      "event_type": "event",
       "title": "International PHP Conference Munich",
       "organizer": "Confs.tech",
       "url": "https://phpconference.com/munich",
       "start_date": "2027-11-15T12:00:00Z",
       "end_date": "2027-11-19T18:00:00Z",
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "Conferência internacional de php.",
       "topics": [
@@ -834,13 +1502,15 @@
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
       "title": "API Conference Berlin 2027",
       "organizer": "Dev.events",
       "url": "https://dev.events/conferences/api-conference-berlin-2027-cwog98wr",
       "start_date": "2027-11-15T12:00:00Z",
       "end_date": null,
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "API Conference Berlin 2027 is happening on November 15, 2027 in Berlin, Germany, Europe and Online. More information: https://dev.events/conferences/api-conference-berlin-2027-cwog98wr",
       "topics": [
@@ -855,13 +1525,15 @@
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
       "title": "MLCon Berlin 2027",
       "organizer": "Dev.events",
       "url": "https://dev.events/conferences/ml-con-berlin-2027-yu8l3t4j",
       "start_date": "2027-11-15T12:00:00Z",
       "end_date": null,
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "MLCon Berlin 2027 is happening on November 15, 2027 in Berlin, Germany, Europe and Online. More information: https://dev.events/conferences/ml-con-berlin-2027-yu8l3t4j",
       "topics": [
@@ -876,13 +1548,15 @@
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
       "title": "VibeKode Berlin 2027",
       "organizer": "Dev.events",
       "url": "https://dev.events/conferences/vibe-kode-berlin-2027-myei83xk",
       "start_date": "2027-11-15T12:00:00Z",
       "end_date": null,
+      "registration_deadline": null,
       "mode": "online_global",
-      "location": "🌎 Online • Internacional (EN)",
+      "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "VibeKode Berlin 2027 is happening on November 15, 2027 in Berlin, Germany, Europe and Online. More information: https://dev.events/conferences/vibe-kode-berlin-2027-myei83xk",
       "topics": [

@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-28T17:49:48.340Z",
-  "formatted_date": "28/11/2026, 14:49:48",
+  "updated_at": "2026-11-29T18:20:03.127Z",
+  "formatted_date": "29/11/2026, 15:20:03",
   "next_update": "Diariamente às 07:00 (horário de Brasília)",
   "max_age_days": 30,
   "total_jobs": 156,
   "by_source_type": {
-    "empresa": 97,
-    "agregador": 49,
-    "comunidade": 10
+    "comunidade": 11,
+    "agregador": 50,
+    "empresa": 95
   },
   "quality_report": {
     "sources": [
@@ -15,55 +15,19 @@
         "source": "Greenhouse/Blip",
         "ok": true,
         "found": 0,
-        "ms": 130
-      },
-      {
-        "source": "Greenhouse/VTEX",
-        "ok": true,
-        "found": 0,
-        "ms": 157
-      },
-      {
-        "source": "Greenhouse/RD Station",
-        "ok": true,
-        "found": 0,
-        "ms": 27
-      },
-      {
-        "source": "Greenhouse/EBANX",
-        "ok": true,
-        "found": 0,
-        "ms": 69
-      },
-      {
-        "source": "Greenhouse/QuintoAndar",
-        "ok": true,
-        "found": 0,
-        "ms": 244
-      },
-      {
-        "source": "Greenhouse/Banco Inter",
-        "ok": true,
-        "found": 23,
-        "ms": 297
-      },
-      {
-        "source": "Greenhouse/Jusbrasil",
-        "ok": true,
-        "found": 7,
-        "ms": 81
-      },
-      {
-        "source": "Greenhouse/Wildlife Studios",
-        "ok": true,
-        "found": 0,
-        "ms": 73
+        "ms": 219
       },
       {
         "source": "Greenhouse/Stone",
         "ok": true,
         "found": 9,
-        "ms": 293
+        "ms": 288
+      },
+      {
+        "source": "Greenhouse/VTEX",
+        "ok": true,
+        "found": 0,
+        "ms": 294
       },
       {
         "source": "Greenhouse/C6 Bank",
@@ -72,445 +36,805 @@
         "ms": 321
       },
       {
-        "source": "Greenhouse/Arco Educação",
+        "source": "Greenhouse/EBANX",
         "ok": true,
         "found": 0,
-        "ms": 53
+        "ms": 108
       },
       {
-        "source": "Greenhouse/Coursera",
+        "source": "Greenhouse/RD Station",
         "ok": true,
         "found": 0,
-        "ms": 50
+        "ms": 49
       },
       {
-        "source": "Greenhouse/Vercel",
+        "source": "Greenhouse/Banco Inter",
+        "ok": true,
+        "found": 23,
+        "ms": 383
+      },
+      {
+        "source": "Greenhouse/QuintoAndar",
         "ok": true,
         "found": 0,
-        "ms": 99
+        "ms": 376
+      },
+      {
+        "source": "Greenhouse/Wildlife Studios",
+        "ok": true,
+        "found": 0,
+        "ms": 65
       },
       {
         "source": "Greenhouse/Wellhub",
         "ok": true,
         "found": 10,
-        "ms": 137
+        "ms": 109
       },
       {
-        "source": "Greenhouse/DataCamp",
+        "source": "Greenhouse/Arco Educação",
         "ok": true,
         "found": 0,
-        "ms": 67
+        "ms": 61
       },
       {
-        "source": "Greenhouse/Duolingo",
+        "source": "Greenhouse/Coursera",
         "ok": true,
         "found": 0,
-        "ms": 80
+        "ms": 68
       },
       {
-        "source": "Greenhouse/D2L (Brightspace)",
+        "source": "Greenhouse/Jusbrasil",
         "ok": true,
-        "found": 0,
-        "ms": 74
+        "found": 7,
+        "ms": 177
       },
       {
         "source": "Greenhouse/GitLab",
         "ok": true,
         "found": 1,
-        "ms": 230
+        "ms": 166
       },
       {
-        "source": "Ashby/Docplanner / Feegow",
+        "source": "Greenhouse/DataCamp",
         "ok": true,
-        "found": 1,
-        "ms": 50
+        "found": 0,
+        "ms": 99
+      },
+      {
+        "source": "Greenhouse/D2L (Brightspace)",
+        "ok": true,
+        "found": 0,
+        "ms": 88
+      },
+      {
+        "source": "Greenhouse/Duolingo",
+        "ok": true,
+        "found": 0,
+        "ms": 111
+      },
+      {
+        "source": "Greenhouse/Vercel",
+        "ok": true,
+        "found": 0,
+        "ms": 214
       },
       {
         "source": "Ashby/Nubank",
         "ok": true,
         "found": 10,
-        "ms": 146
+        "ms": 155
       },
       {
-        "source": "Ashby/Supabase",
+        "source": "Ashby/Docplanner / Feegow",
         "ok": true,
-        "found": 21,
-        "ms": 53
-      },
-      {
-        "source": "Ashby/Preply",
-        "ok": true,
-        "found": 0,
-        "ms": 64
-      },
-      {
-        "source": "Ashby/Instructure (Canvas LMS)",
-        "ok": true,
-        "found": 0,
-        "ms": 35
-      },
-      {
-        "source": "Ashby/Docebo (LMS)",
-        "ok": true,
-        "found": 0,
-        "ms": 23
-      },
-      {
-        "source": "Ashby/Babbel",
-        "ok": true,
-        "found": 0,
-        "ms": 17
-      },
-      {
-        "source": "Ashby/Cambly",
-        "ok": true,
-        "found": 0,
-        "ms": 11
-      },
-      {
-        "source": "Ashby/Absorb LMS",
-        "ok": true,
-        "found": 0,
-        "ms": 17
+        "found": 1,
+        "ms": 200
       },
       {
         "source": "Lever/Neon",
         "ok": true,
         "found": 2,
-        "ms": 375
+        "ms": 235
       },
       {
-        "source": "Gupy/Rede Mater Dei de Saúde",
+        "source": "Ashby/Supabase",
         "ok": true,
-        "found": 1,
-        "ms": 245
+        "found": 21,
+        "ms": 81
       },
       {
-        "source": "Lever/360Learning (LMS)",
+        "source": "Ashby/Instructure (Canvas LMS)",
         "ok": true,
         "found": 0,
-        "ms": 519
+        "ms": 69
+      },
+      {
+        "source": "Ashby/Docebo (LMS)",
+        "ok": true,
+        "found": 0,
+        "ms": 61
+      },
+      {
+        "source": "Ashby/Preply",
+        "ok": true,
+        "found": 0,
+        "ms": 111
+      },
+      {
+        "source": "Ashby/Babbel",
+        "ok": true,
+        "found": 0,
+        "ms": 67
+      },
+      {
+        "source": "Ashby/Cambly",
+        "ok": true,
+        "found": 0,
+        "ms": 60
       },
       {
         "source": "Lever/Toptal",
         "ok": true,
         "found": 0,
-        "ms": 539
+        "ms": 373
       },
       {
-        "source": "Gupy/Méliuz",
-        "ok": true,
-        "found": 1,
-        "ms": 259
-      },
-      {
-        "source": "Gupy/Algar",
-        "ok": true,
-        "found": 1,
-        "ms": 176
-      },
-      {
-        "source": "Gupy/Hapvida NotreDame Intermédica",
+        "source": "Ashby/Absorb LMS",
         "ok": true,
         "found": 0,
-        "ms": 110
-      },
-      {
-        "source": "Gupy/Usiminas",
-        "ok": true,
-        "found": 0,
-        "ms": 214
-      },
-      {
-        "source": "Gupy/Localiza&Co",
-        "ok": true,
-        "found": 3,
-        "ms": 537
-      },
-      {
-        "source": "Gupy/Memed",
-        "ok": true,
-        "found": 2,
-        "ms": 74
-      },
-      {
-        "source": "Gupy/Afya",
-        "ok": true,
-        "found": 0,
-        "ms": 34
-      },
-      {
-        "source": "Gupy/Vidalink",
-        "ok": true,
-        "found": 0,
-        "ms": 131
-      },
-      {
-        "source": "Gupy/Hospital Moinhos de Vento",
-        "ok": true,
-        "found": 0,
-        "ms": 202
-      },
-      {
-        "source": "Gupy/Cogna Educação",
-        "ok": true,
-        "found": 0,
-        "ms": 214
-      },
-      {
-        "source": "Gupy/Somos Educação",
-        "ok": true,
-        "found": 0,
-        "ms": 204
-      },
-      {
-        "source": "Gupy/Cruzeiro do Sul Educacional",
-        "ok": true,
-        "found": 0,
-        "ms": 177
-      },
-      {
-        "source": "Gupy/YDUQS (Estácio)",
-        "ok": true,
-        "found": 0,
-        "ms": 258
-      },
-      {
-        "source": "Gupy/Rede D'Or",
-        "ok": true,
-        "found": 0,
-        "ms": 668
-      },
-      {
-        "source": "Gupy/Inatel",
-        "ok": true,
-        "found": 5,
-        "ms": 196
-      },
-      {
-        "source": "Gupy/Bemobi",
-        "ok": true,
-        "found": 2,
-        "ms": 186
-      },
-      {
-        "source": "Gupy/PagBank",
-        "ok": true,
-        "found": 8,
-        "ms": 282
-      },
-      {
-        "source": "Gupy/Zenvia",
-        "ok": true,
-        "found": 0,
-        "ms": 159
-      },
-      {
-        "source": "Gupy/Creditas",
-        "ok": true,
-        "found": 1,
-        "ms": 162
-      },
-      {
-        "source": "Gupy/Stefanini",
-        "ok": true,
-        "found": 28,
-        "ms": 333
+        "ms": 62
       },
       {
         "source": "Lever/CI&T",
         "ok": true,
         "found": 69,
-        "ms": 1463
+        "ms": 555
+      },
+      {
+        "source": "Gupy/Usiminas",
+        "ok": true,
+        "found": 0,
+        "ms": 384
+      },
+      {
+        "source": "Gupy/Algar",
+        "ok": true,
+        "found": 1,
+        "ms": 513
+      },
+      {
+        "source": "Gupy/Rede Mater Dei de Saúde",
+        "ok": true,
+        "found": 1,
+        "ms": 711
+      },
+      {
+        "source": "Gupy/Méliuz",
+        "ok": true,
+        "found": 1,
+        "ms": 736
+      },
+      {
+        "source": "Gupy/Localiza&Co",
+        "ok": true,
+        "found": 3,
+        "ms": 952
+      },
+      {
+        "source": "Gupy/Vidalink",
+        "ok": true,
+        "found": 0,
+        "ms": 217
+      },
+      {
+        "source": "Gupy/Hospital Moinhos de Vento",
+        "ok": true,
+        "found": 0,
+        "ms": 296
+      },
+      {
+        "source": "Gupy/Rede D'Or",
+        "ok": true,
+        "found": 0,
+        "ms": 702
+      },
+      {
+        "source": "Gupy/Afya",
+        "ok": true,
+        "found": 0,
+        "ms": 349
+      },
+      {
+        "source": "Gupy/YDUQS (Estácio)",
+        "ok": true,
+        "found": 0,
+        "ms": 186
+      },
+      {
+        "source": "Gupy/Memed",
+        "ok": true,
+        "found": 2,
+        "ms": 477
+      },
+      {
+        "source": "Gupy/Somos Educação",
+        "ok": true,
+        "found": 0,
+        "ms": 192
+      },
+      {
+        "source": "Gupy/Hapvida NotreDame Intermédica",
+        "ok": true,
+        "found": 0,
+        "ms": 1010
+      },
+      {
+        "source": "Gupy/Cogna Educação",
+        "ok": true,
+        "found": 0,
+        "ms": 585
+      },
+      {
+        "source": "Gupy/Cruzeiro do Sul Educacional",
+        "ok": true,
+        "found": 0,
+        "ms": 302
+      },
+      {
+        "source": "Gupy/Zenvia",
+        "ok": true,
+        "found": 0,
+        "ms": 189
+      },
+      {
+        "source": "Gupy/Inatel",
+        "ok": true,
+        "found": 5,
+        "ms": 604
+      },
+      {
+        "source": "Gupy/Bemobi",
+        "ok": true,
+        "found": 2,
+        "ms": 504
+      },
+      {
+        "source": "Gupy/Creditas",
+        "ok": true,
+        "found": 1,
+        "ms": 407
+      },
+      {
+        "source": "Gupy/PagBank",
+        "ok": true,
+        "found": 8,
+        "ms": 847
       },
       {
         "source": "Gupy/Dasa",
         "ok": false,
         "error": "HTTP 404 em https://dasa.gupy.io",
         "reused_from_previous": 0,
-        "ms": 56
+        "ms": 150
       },
       {
-        "source": "Gupy/Clicksign",
+        "source": "Gupy/Asaas",
         "ok": true,
-        "found": 2,
-        "ms": 100
-      },
-      {
-        "source": "Gupy/Raízen",
-        "ok": false,
-        "error": "HTTP 404 em https://raizen.gupy.io",
-        "reused_from_previous": 0,
-        "ms": 65
+        "found": 4,
+        "ms": 474
       },
       {
         "source": "Gupy/PicPay",
         "ok": false,
         "error": "HTTP 404 em https://picpay.gupy.io",
         "reused_from_previous": 0,
-        "ms": 47
+        "ms": 136
+      },
+      {
+        "source": "Gupy/Sicredi",
+        "ok": true,
+        "found": 4,
+        "ms": 713
+      },
+      {
+        "source": "Gupy/Raízen",
+        "ok": false,
+        "error": "HTTP 404 em https://raizen.gupy.io",
+        "reused_from_previous": 0,
+        "ms": 237
+      },
+      {
+        "source": "Gupy/Clicksign",
+        "ok": true,
+        "found": 2,
+        "ms": 519
       },
       {
         "source": "Gupy/Libbs",
         "ok": false,
         "error": "HTTP 404 em https://libbs.gupy.io",
         "reused_from_previous": 0,
-        "ms": 45
+        "ms": 126
       },
       {
         "source": "Gupy/Conta Azul",
         "ok": false,
         "error": "HTTP 404 em https://contaazul.gupy.io",
         "reused_from_previous": 0,
-        "ms": 36
+        "ms": 120
       },
       {
-        "source": "Gupy/Asaas",
+        "source": "Gupy/Stefanini",
         "ok": true,
-        "found": 4,
-        "ms": 144
+        "found": 28,
+        "ms": 1414
       },
       {
         "source": "Gupy/Sólides",
         "ok": false,
         "error": "HTTP 404 em https://solides.gupy.io",
         "reused_from_previous": 0,
-        "ms": 41
+        "ms": 137
       },
       {
         "source": "Gupy/Contabilizei",
         "ok": false,
         "error": "HTTP 404 em https://contabilizei.gupy.io",
         "reused_from_previous": 0,
-        "ms": 51
-      },
-      {
-        "source": "Gupy/Bernoulli Educação",
-        "ok": false,
-        "error": "HTTP 404 em https://bernoulli.gupy.io",
-        "reused_from_previous": 0,
-        "ms": 39
+        "ms": 114
       },
       {
         "source": "Gupy/V4 Company",
         "ok": false,
         "error": "HTTP 404 em https://v4company.gupy.io",
         "reused_from_previous": 0,
-        "ms": 58
+        "ms": 128
+      },
+      {
+        "source": "Gupy/Bernoulli Educação",
+        "ok": false,
+        "error": "HTTP 404 em https://bernoulli.gupy.io",
+        "reused_from_previous": 0,
+        "ms": 124
       },
       {
         "source": "Gupy/Gran Cursos Online",
         "ok": false,
         "error": "HTTP 404 em https://grancursosonline.gupy.io",
         "reused_from_previous": 0,
-        "ms": 60
+        "ms": 145
       },
       {
         "source": "Gupy/LWSA",
         "ok": false,
         "error": "HTTP 404 em https://lwsa.gupy.io",
         "reused_from_previous": 0,
-        "ms": 152
-      },
-      {
-        "source": "Gupy/Central Ailos",
-        "ok": true,
-        "found": 0,
-        "ms": 140
-      },
-      {
-        "source": "Gupy/Sicredi",
-        "ok": true,
-        "found": 4,
-        "ms": 431
-      },
-      {
-        "source": "Gupy/Caju",
-        "ok": true,
-        "found": 0,
-        "ms": 173
+        "ms": 118
       },
       {
         "source": "Gupy/Seazone",
         "ok": false,
         "error": "HTTP 404 em https://seazone.gupy.io",
         "reused_from_previous": 0,
-        "ms": 57
+        "ms": 179
+      },
+      {
+        "source": "Gupy/Caju",
+        "ok": true,
+        "found": 0,
+        "ms": 209
+      },
+      {
+        "source": "Gupy/Central Ailos",
+        "ok": true,
+        "found": 0,
+        "ms": 238
+      },
+      {
+        "source": "Gupy/V.tal",
+        "ok": true,
+        "found": 4,
+        "ms": 380
       },
       {
         "source": "Workable/Epignosis (TalentLMS)",
         "ok": true,
         "found": 0,
-        "ms": 65
+        "ms": 138
+      },
+      {
+        "source": "Gupy/FCamara",
+        "ok": true,
+        "found": 10,
+        "ms": 595
       },
       {
         "source": "Moodle.org Jobs",
         "ok": false,
         "error": "HTTP 403 em moodle.org",
         "reused_from_previous": 0,
-        "ms": 194
-      },
-      {
-        "source": "Gupy/FCamara",
-        "ok": true,
-        "found": 10,
-        "ms": 480
-      },
-      {
-        "source": "Gupy/V.tal",
-        "ok": true,
-        "found": 5,
-        "ms": 416
+        "ms": 186
       },
       {
         "source": "Remotive",
         "ok": true,
         "found": 4,
-        "ms": 219
+        "ms": 176
       },
       {
         "source": "Remote OK",
         "ok": true,
-        "found": 1,
-        "ms": 462
+        "found": 4,
+        "ms": 647
+      },
+      {
+        "source": "Jobicy",
+        "ok": true,
+        "found": 17,
+        "ms": 934
+      },
+      {
+        "source": "Lever/360Learning (LMS)",
+        "ok": true,
+        "found": 0,
+        "ms": 5031
       },
       {
         "source": "ProgramaThor (PHP/Laravel)",
         "ok": false,
         "error": "nenhuma vaga encontrada nas listagens",
-        "reused_from_previous": 1,
-        "ms": 712
+        "reused_from_previous": 0,
+        "ms": 1463
       },
       {
         "source": "Himalayas",
         "ok": true,
         "found": 53,
-        "ms": 870
-      },
-      {
-        "source": "Jobicy",
-        "ok": true,
-        "found": 20,
-        "ms": 715
+        "ms": 1454
       },
       {
         "source": "Comunidades GitHub",
         "ok": true,
-        "found": 45,
-        "ms": 1826
+        "found": 47,
+        "ms": 2145
       }
     ],
     "discarded": {
-      "publicada há mais de 30 dias": 155,
+      "publicada há mais de 30 dias": 159,
       "banco de talentos / candidatura genérica": 1,
       "prazo de inscrição encerrado": 1,
-      "duplicada em outra fonte": 41
+      "duplicada em outra fonte": 37
     },
-    "checked_links": 59,
+    "checked_links": 61,
     "raw": 354,
     "kept": 156
   },
   "jobs": [
+    {
+      "tags": [
+        "Sênior",
+        "Python",
+        "Remoto",
+        "TypeScript",
+        "PostgreSQL",
+        "Git"
+      ],
+      "salary": "PJ ou CLT",
+      "expires_at": null,
+      "id": "gh-issue-6680087163",
+      "title": "Founding Backend Engineer (AI-agent identity & audit trails) Senior - Alygn",
+      "company": "Alygn",
+      "location": "Remoto · Brasil",
+      "location_type": "remote",
+      "is_compatible_location": true,
+      "modalities": [
+        "PJ ou CLT"
+      ],
+      "url": "https://github.com/backend-br/vagas/issues/12498",
+      "publication_date": "2026-11-29T14:46:19Z",
+      "description": "### About the company Alygn (Intention Alliance Inc., Austin, Texas) builds Agent Trust, which helps organizations that run AI agents show which agents they run, who owns each one, what each may do on whose behalf, and whether they can prove they can pause it. Agent Trust is available today through pilot engagements (prototype; MVP targeted for 15 Dec 2026). It builds on EAGF, an open candidate specification for AI-agent governance published as an IETF Internet-Draft (defensive open publication, no patents). ### Company website https://alygn.us ### Job description You will build the backend of Agent Trust: agent registry, delegation records (who authorized what, for how long, within which limits), tamper-evident audit trails for every agent action, and the pause and revocation checks. You will work directly with the founders, review security-sensitive code, and help keep the open specification and the implementation consistent. ### Requirements Required: * Solid backend experience in Python and/or TypeScript * OAuth 2.x / OpenID Connect style authorization in production systems * Comfortable with security reviews, signing and hashing basics, and audit logging * Written English for ",
+      "source": "Comunidade backend-br/vagas",
+      "source_type": "comunidade",
+      "sector": "tech",
+      "category": "Empresas Tech / Full Stack",
+      "source_key": "Comunidades GitHub",
+      "verified": true,
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 0
+    },
+    {
+      "tags": [
+        "Pleno",
+        "PJ",
+        "Remoto"
+      ],
+      "salary": "PJ / Contractor",
+      "expires_at": null,
+      "id": "gh-issue-6671826242",
+      "title": "Angular Front-End Developer Pleno na DataBite",
+      "company": "DataBite",
+      "location": "Remoto · Brasil",
+      "location_type": "remote",
+      "is_compatible_location": true,
+      "modalities": [
+        "PJ / Contractor"
+      ],
+      "url": "https://github.com/frontendbr/vagas/issues/8577",
+      "publication_date": "2026-11-28T22:20:02Z",
+      "description": "## Nossa empresa A DataBite desenvolve software para restaurantes, integrando PDV, ERP, CRM e cardápio digital. ## Descrição da vaga Você vai evoluir o front-end do CRM V2 e do cardápio digital V3 em Angular. As entregas incluem segmentação de clientes, fidelização e acompanhamento de conversões no checkout. Também vai integrar APIs em Node.js, revisar código e acompanhar testes e homologação do PDV e do CRM. ## Local 100% remoto, Brasil. ## Requisitos - Angular, TypeScript, RxJS, componentes reutilizáveis, gerenciamento de estado e interfaces responsivas. - Node.js, APIs REST e autenticação. Conhecimento de Firebase, BigQuery, AWS e bancos SQL e NoSQL. - Git, testes automatizados e ferramentas de IA para desenvolver, revisar e testar código. - Experiência com CRM e tracking de marketing. Exemplos relevantes incluem fluxos de fidelização e eventos de conversão com Meta Pixel ou Google Tag Manager. ## Contratação PJ, **R$ 40 por hora de desenvolvimento**, com dedicação parcial ou integral. ## Como se candidatar Envie currículo e GitHub ou portfólio para **mathias@databite.com.br**, com o assunto **Vaga Angular + IA — DataBite**. Conte brevemente sobre uma entrega sua, confirme o int",
+      "source": "Comunidade frontendbr/vagas",
+      "source_type": "comunidade",
+      "sector": "tech",
+      "category": "Empresas Tech / Full Stack",
+      "source_key": "Comunidades GitHub",
+      "verified": true,
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 0
+    },
+    {
+      "tags": [
+        "Backend Engineer",
+        "Rust Developer",
+        "Software Architect"
+      ],
+      "salary": "USD 50–70 / hourly",
+      "expires_at": "2027-01-28T18:10:00.000Z",
+      "id": "himalayas-https://himalayas.app/companies/xperteez-technology/jobs/rust-architect-backend-developer-remote-contract-5198857045",
+      "title": "Rust Architect / Backend Developer, Remote - Contract",
+      "company": "Xperteez Technology",
+      "location": "Remoto internacional · aceita Brasil (Global)",
+      "location_type": "remote",
+      "is_compatible_location": true,
+      "modalities": [
+        "PJ / Contractor"
+      ],
+      "url": "https://himalayas.app/companies/xperteez-technology/jobs/rust-architect-backend-developer-remote-contract-5198857045?utm_source=api",
+      "publication_date": "2026-11-29T18:10:00.000Z",
+      "description": "Role Title : Rust Architect / Backend Developer Location: Global, fully remote Job Type: Contract (~15 hours per week) Schedule: Flexible—you can choose the hours and days you work, including weekends if desired (As long as you're active) We are looking for a highly skilled Rust Architect / Backend Developer to contribute to an AI-training project involving production Rust, backend architecture, asynchronous and concurrent systems, service design, infrastructure, and technical debugging. The role requires strong programming ability and the judgment to evaluate whether backend systems are correct, reliable, maintainable, and suitable for production use. Scope of Work Solve and validate Rust backend problems involving service behavior, APIs, persistence, concurrency, performance, and reliability. Translate functional requirements, performance targets, and failure-handling expectations into reproducible implementation and testing workflows. Prepare Rust crate workspaces, configuration files, test fixtures, dependency services, databases, and containerized environments. Preferred Qualifications Strong knowledge of Rust, backend service design, APIs, data systems, concurrency, and produ",
+      "source": "Himalayas",
+      "source_type": "agregador",
+      "sector": "tech",
+      "category": "Empresas Tech / Full Stack",
+      "source_key": "Himalayas",
+      "verified": true,
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 0
+    },
+    {
+      "tags": [
+        "Full Stack Engineer",
+        "Frontend Engineer",
+        "Web Developer",
+        "Software Engineer"
+      ],
+      "salary": "PJ / Contractor",
+      "expires_at": "2027-01-28T02:24:10.000Z",
+      "id": "himalayas-https://himalayas.app/companies/hatch-innovations/jobs/senior-full-stack-engineer-frontend-focused-egbf261112",
+      "title": "Senior Full Stack Engineer – Frontend Focused - [EGBF261112]",
+      "company": "Hatch Innovations",
+      "location": "Remoto · Brasil",
+      "location_type": "remote",
+      "is_compatible_location": true,
+      "modalities": [
+        "PJ / Contractor"
+      ],
+      "url": "https://himalayas.app/companies/hatch-innovations/jobs/senior-full-stack-engineer-frontend-focused-egbf261112?utm_source=api",
+      "publication_date": "2026-11-29T02:24:11.000Z",
+      "description": "About Us Hatch Studio has been building and running software since 2011. Our engineers have worked on products used by millions of people, alongside teams at companies like EA, Epic Games and Krafton. We’ve lasted 15 years by delivering great work and treating people well. We believe AI is changing how great software gets built, and we want our people at the front of that change. At Hatch, you’ll be encouraged to explore AI tools in your daily work, share what you learn, and help shape how we build. We want engineers who are curious, care about quality, and take ownership of what they ship. We’re based in Vancouver, with team members across Canada. About the Role! We are seeking a Senior Full Stack Engineer with a strong frontend focus to build and support web applications, including purchase and checkout experiences. You will primarily work with React and TypeScript, with opportunities to contribute to backend services and occasional database-related tasks. This role requires strong web fundamentals, practical problem-solving, technical ownership, and independent delivery of secure, accessible, reliable features in a remote and collaborative environment. You Will: Feature Developm",
+      "source": "Himalayas",
+      "source_type": "agregador",
+      "sector": "tech",
+      "category": "Empresas Tech / Full Stack",
+      "source_key": "Himalayas",
+      "verified": true,
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 0
+    },
+    {
+      "tags": [
+        "Backend Engineer",
+        "Java Developer",
+        "Software Developer",
+        "Software Engineer"
+      ],
+      "salary": "PJ Internacional / Contractor",
+      "expires_at": "2027-01-27T23:37:52.000Z",
+      "id": "himalayas-https://himalayas.app/companies/compass-uol/jobs/java-back-end-developer-mid-6082429569",
+      "title": "Java Back-End Developer | Mid",
+      "company": "Compass UOL",
+      "location": "Remoto · Brasil",
+      "location_type": "remote",
+      "is_compatible_location": true,
+      "modalities": [
+        "PJ Internacional / Contractor"
+      ],
+      "url": "https://himalayas.app/companies/compass-uol/jobs/java-back-end-developer-mid-6082429569?utm_source=api",
+      "publication_date": "2026-11-28T23:37:52.000Z",
+      "description": ". Desenvolver as atividades planejadas para cada sprint, acompanhando o próprio trabalho e comunicando impedimentos ou possíveis atrasos à equipe; Participar da análise, do design, da programação e dos testes das soluções; Implementar regras de negócio conforme os requisitos e a solução especificada; Integrar aplicações a outros sistemas e fontes de dados, processando e disponibilizando informações para consumo pelo front-end; Desenvolver e manter código-fonte seguindo os padrões técnicos e de qualidade estabelecidos; Contribuir para a segurança, a qualidade e a evolução das aplicações. Experiência com desenvolvimento Java para Web; Conhecimento em Java e Java Quarkus; Conhecimento em arquitetura de aplicações, incluindo arquitetura em três camadas, MVC e microsserviços; Experiência com integração entre sistemas, APIs e serviços REST; Conhecimento em modelagem de dados relacionais e SQL; Conhecimento em padrões de projeto e boas práticas de desenvolvimento de software; Experiência com controle de versão de código-fonte utilizando Git; Conhecimento em testes de software, incluindo testes unitários e de integração; Conhecimento em metodologias ágeis, como Scrum e Kanban. Diferenciais",
+      "source": "Himalayas",
+      "source_type": "agregador",
+      "sector": "tech",
+      "category": "Empresas Tech / Full Stack",
+      "source_key": "Himalayas",
+      "verified": true,
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 0
+    },
+    {
+      "tags": [
+        "Backend Engineer",
+        "PHP Developer",
+        "Laravel Developer",
+        "Software Engineer"
+      ],
+      "salary": "PJ Internacional / Contractor",
+      "expires_at": "2027-01-27T21:42:19.000Z",
+      "id": "himalayas-https://himalayas.app/companies/vexpenses/jobs/desenvolvedor-a-back-end-laravel-junior-remoto",
+      "title": "Desenvolvedor(a) Back-End Laravel - Júnior (Remoto)",
+      "company": "VExpenses",
+      "location": "Remoto · Brasil",
+      "location_type": "remote",
+      "is_compatible_location": true,
+      "modalities": [
+        "PJ Internacional / Contractor"
+      ],
+      "url": "https://himalayas.app/companies/vexpenses/jobs/desenvolvedor-a-back-end-laravel-junior-remoto?utm_source=api",
+      "publication_date": "2026-11-28T21:42:20.000Z",
+      "description": "O QUE ESTAMOS BUSCANDO? 🎯 Somos a primeira e maior plataforma all-in-one no mercado de viagens corporativas e gestão de despesas,temos buscado fortalecer ainda mais a nossa equipe de Engenharia, tendo em vista principalmente o crescimento das nossas soluções e da nossa base de clientes. Queremos pessoas desenvolvedoras que estejam dispostas a crescer junto com a gente, que tenham uma boa bagagem técnica em relação a Laravel (PHP) e que busquem sempre evoluir em relação a práticas e conhecimentos! 🚀 NO QUE VOCÊ VAI TRABALHAR? 🤩 Como estamos diante de novos e grandiosos desafios, precisamos tornar ainda mais robustas as nossas soluções, além de garantir que o nosso desenvolvimento técnico seja o melhor possível. Esperamos entregar, assim, experiências ainda melhores aos nossos usuários finais! 💻⌨️💙 Dessa forma, na vaga de DESENVOLVEDOR(A) BACK-END LARAVEL (PHP) - NÍVEL JÚNIOR , você será responsável por: Manter e evoluir nossos projetos, incluindo correção de bugs, novas funcionalidades, atualização de versões e observabilidade; Desenvolver e manter os microsserviços; Construir e sustentar integrações orientadas a eventos; Participar do desenho técnico de projetos novos (TDRs), ",
+      "source": "Himalayas",
+      "source_type": "agregador",
+      "sector": "tech",
+      "category": "Empresas Tech / Full Stack",
+      "source_key": "Himalayas",
+      "verified": true,
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 0
+    },
+    {
+      "tags": [
+        "Delphi Developer",
+        "Software Developer",
+        "Systems Analyst",
+        "ERP Developer"
+      ],
+      "salary": "PJ Internacional / Contractor",
+      "expires_at": "2027-01-27T19:52:56.000Z",
+      "id": "himalayas-https://himalayas.app/companies/aliare/jobs/desenvolvedor-delphi",
+      "title": "Desenvolvedor Delphi",
+      "company": "Aliare",
+      "location": "Remoto · Brasil",
+      "location_type": "remote",
+      "is_compatible_location": true,
+      "modalities": [
+        "PJ Internacional / Contractor"
+      ],
+      "url": "https://himalayas.app/companies/aliare/jobs/desenvolvedor-delphi?utm_source=api",
+      "publication_date": "2026-11-28T19:52:56.000Z",
+      "description": "Nós da Aliare , unimos o agronegócio em um ambiente de produtividade. Vamos juntos? Somos a plataforma de cooperação do agronegócio, conectando pessoas, ferramentas e empresas para transformar tempo em produtividade. Existimos para que todos os agentes da cadeia produtiva tenham informações certas, no tempo certo. Já pensou em trabalhar em um lugar incrível, com pessoas inovadoras e desafios para sua carreira, atuando com produtos digitais e inovadores em uma companhia que cresce a cada dia?! Analisar e desenvolver rotinas de software em sistemas ERP; Investigar incidentes; Analisar problemas no software; Elaborar documentos de solução técnica; Depurar e refatorar códigos-fonte; Elaborar consultas e transações em T-SQL/P-SQL. Graduação em TI (Sistemas de Informação, Análise de Sistemas, Ciência da Computação, Engenharia de Software); Conhecimento em Lógica de Programação, Delphi 2006, 7 e XE, SQL, T-SQL e PL-SQL, MS SQL, Oracle, FireBird, Padrões de projetos e processo de ciclo de vida de software; Desejável conhecimento em elaboração de testes unitários, padrões de projetos, experiência com integração contínua, metodologias ágeis, técnicas de engenharia reversa; Informações adicio",
+      "source": "Himalayas",
+      "source_type": "agregador",
+      "sector": "tech",
+      "category": "Empresas Tech / Full Stack",
+      "source_key": "Himalayas",
+      "verified": true,
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 0
+    },
+    {
+      "tags": [
+        "Forward Deployed Engineer",
+        "Forward Deployment Engineer",
+        "Forward Deploy Engineer",
+        "Forward Deployed Engineering"
+      ],
+      "salary": "USD 150000–250000 / annual",
+      "expires_at": "2027-01-28T02:20:20.000Z",
+      "id": "himalayas-https://himalayas.app/companies/micro1/jobs/forward-deployed-engineer",
+      "title": "Forward Deployed Engineer",
+      "company": "micro1",
+      "location": "Remoto internacional · aceita Brasil (Global)",
+      "location_type": "remote",
+      "is_compatible_location": true,
+      "modalities": [
+        "PJ Internacional / Contractor"
+      ],
+      "url": "https://himalayas.app/companies/micro1/jobs/forward-deployed-engineer?utm_source=api",
+      "publication_date": "2026-11-29T02:20:20.000Z",
+      "description": "Forward Deployed Engineer Job Type: Full-time Location: Remote Job Summary: Join our customer's team as a Forward Deployed Engineer, where you'll work on mission-critical projects leveraging your AI expertise and software engineering skills. This hybrid opportunity in the Greater Washington, D.C. area lets you collaborate closely with government stakeholders while delivering robust, production-ready AI solutions. If you thrive in fast-paced, high-impact settings and excel at bridging technical and operational needs, we want to hear from you. Key Responsibilities: Design, build, and deploy AI/LLM applications, agentic workflows, and robust production systems in secure and restricted environments. Integrate APIs, manage data pipelines, and ensure seamless interoperability between complex systems. Collaborate directly with government customers to understand mission requirements and translate them into technical solutions. Develop, maintain, and scale cloud infrastructure using Docker, Kubernetes, and CI/CD best practices. Champion secure software engineering practices, ensuring compliance with government and organizational standards. Drive end-to-end project ownership, from rapid prot",
+      "source": "Himalayas",
+      "source_type": "agregador",
+      "sector": "tech",
+      "category": "Empresas Tech / Full Stack",
+      "source_key": "Himalayas",
+      "verified": true,
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 0
+    },
+    {
+      "tags": [
+        "DevOps Engineer",
+        "Cloud Engineer",
+        "Site Reliability Engineer",
+        "Platform Engineer"
+      ],
+      "salary": "PJ Internacional / Contractor",
+      "expires_at": "2027-01-27T22:37:46.000Z",
+      "id": "himalayas-https://himalayas.app/companies/compass-uol/jobs/devops-cloud-engineer-mid-level-senior",
+      "title": "DevOps Cloud Engineer | Mid-Level/Senior",
+      "company": "Compass UOL",
+      "location": "Remoto · Brasil",
+      "location_type": "remote",
+      "is_compatible_location": true,
+      "modalities": [
+        "PJ Internacional / Contractor"
+      ],
+      "url": "https://himalayas.app/companies/compass-uol/jobs/devops-cloud-engineer-mid-level-senior?utm_source=api",
+      "publication_date": "2026-11-28T22:37:47.000Z",
+      "description": "Buscamos uma pessoa profissional de DevOps, em nível pleno ou sênior, para atuar remotamente na integração e sustentação de soluções em um ambiente corporativo. A atuação é hands-on, com foco em automação, pipelines de CI/CD, integração de sistemas e sustentação de ambientes predominantemente on-premise. Construir, manter e evoluir pipelines de CI/CD e esteiras de deploy; Automatizar processos e atividades de sustentação dos ambientes; Apoiar a integração entre sistemas e compreender as dependências entre aplicações; Gerenciar permissões, grupos e acessos; Contribuir para a orquestração de ambientes e aplicações; Atuar próximo ao código e colaborar com o time técnico na confiabilidade dos ambientes. Experiência prática em DevOps, com autonomia técnica; Experiência na construção e manutenção de pipelines de CI/CD; Experiência com automação utilizando Bash, Python ou ferramentas similares; Conhecimento de Jenkins, GitHub Actions ou ferramentas similares; Experiência em ambientes corporativos on-premise; Conhecimentos em integração de sistemas e gestão de permissões e acessos; Visão de arquitetura para compreender a comunicação e as dependências entre sistemas. Informações adicionais ",
+      "source": "Himalayas",
+      "source_type": "agregador",
+      "sector": "tech",
+      "category": "Empresas Tech / Full Stack",
+      "source_key": "Himalayas",
+      "verified": true,
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 0
+    },
+    {
+      "tags": [
+        "Software Engineering"
+      ],
+      "salary": "PJ Internacional / Contractor",
+      "expires_at": null,
+      "id": "jobicy-164832",
+      "title": "Engineering Manager (BR based only)",
+      "company": "Double",
+      "location": "Remoto · Brasil",
+      "location_type": "remote",
+      "is_compatible_location": true,
+      "modalities": [
+        "PJ Internacional / Contractor"
+      ],
+      "url": "https://jobicy.com/jobs/164832-engineering-manager-br-based-only",
+      "publication_date": "2026-11-29T09:28:47+00:00",
+      "description": "About Double Bookkeepers today are stuck working in excel spreadsheets and homegrown project management solutions to support their clients. Double is on a mission to change that. With our all-in-one tool, bookkeepers can manage their work, communicate with clients, catch hard-to-find errors, and deliver reports to help their small business customers make smarter strategic decisions. Founded in 2021, Double has raised $12.5M in seed funding, backed by leading tech investors like Y Combinator and founders at top startups like Lattice, Front, Superhuman, Plaid, and more. Double currently helps thousands of bookkeepers and accountants manage the books for startups and small businesses across the US. We're growing fast, and we're looking for another Engineering Manager to accelerate our product and help our customers better serve their small business clients. Our team https://getjensen.notion.site/About-our-team-4bbfdf46f6834d42879a96495ccf7242 What You'll Do Work with our talented engineering team to ensure successful execution, and solve technical problems Guide the team through nuanced decisions that balance speed of delivery, quality and complexity Unblock engineers so they can do t",
+      "source": "Jobicy",
+      "source_type": "agregador",
+      "sector": "tech",
+      "category": "Empresas Tech / Full Stack",
+      "source_key": "Jobicy",
+      "verified": true,
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 0
+    },
+    {
+      "tags": [
+        "Software Engineering"
+      ],
+      "salary": "PJ Internacional / Contractor",
+      "expires_at": null,
+      "id": "jobicy-154108",
+      "title": "Engineering Manager - Feegow (100% Remote within Brazil)",
+      "company": "Docplanner",
+      "location": "Remoto · Brasil",
+      "location_type": "remote",
+      "is_compatible_location": true,
+      "modalities": [
+        "PJ Internacional / Contractor"
+      ],
+      "url": "https://jobicy.com/jobs/154108-engineering-manager-feegow-100-remote-within-brazil",
+      "publication_date": "2026-11-29T03:01:07+00:00",
+      "description": "Welcome to the good side of tech 👋 You might have heard about us but with a different name: Feegow, Doctoralia or Docplanner. The names are different depending on the country we are located in, but we are all part of Docplanner Group . It all started over 12 years ago when we asked ourselves: is anyone in healthcare thinking about patients? We jumped in and we empowered patients by giving them access to leave and read reviews about their visit. We then provided doctors with the technology to manage bookings easily and save time, so they could devote themselves to what they always wanted: treating patients. And today is the day in which we ask you: wanna join us in the next step of making the healthcare experience more human? Where does Feegow fit here? In 2022 Feegow joined the Docplanner Group, a health-tech company. We are dedicated to developing innovative solutions and promoting access to top-tier management for physicians seeking to take their practices to the next level, as well as managers in search of a robust solution that covers end-to-end operations. Our ultimate goal is to create a world where everyone can access high-quality healthcare. Docplanner Group at scale We ar",
+      "source": "Jobicy",
+      "source_type": "agregador",
+      "sector": "tech",
+      "category": "Empresas Tech / Full Stack",
+      "source_key": "Jobicy",
+      "verified": true,
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 0
+    },
     {
       "tags": [
         "Prod_Lovelace"
@@ -535,35 +859,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
-    },
-    {
-      "tags": [
-        "Tecnologia"
-      ],
-      "salary": "CLT",
-      "expires_at": "2026-12-31",
-      "id": "gupy-materdei-12955423",
-      "title": "ANALISTA DE SISTEMAS PLENO",
-      "company": "Rede Mater Dei de Saúde",
-      "location": "Belo Horizonte, MG · presencial/híbrido",
-      "location_type": "bh",
-      "is_compatible_location": true,
-      "modalities": [
-        "CLT"
-      ],
-      "url": "https://materdei.gupy.io/jobs/12955423",
-      "publication_date": "2026-11-27T17:50:12.054Z",
-      "description": "Venha fazer parte da equipa de Sistemas e Operação de TI da Rede Mater Dei de Saúde (unidade Contorno) Procuramos um profissional analítico, proativo e orientado para resultados para atuar no desenvolvimento, evolução e manutenção de sistemas informatizados, propondo soluções que otimizem a operação e o negócio no ambiente da saúde. Análise, desenvolvimento e implantação : avaliar demandas de projetos e ordens de serviço, pesquisar e propor soluções ou novas tecnologias e desenvolver ou manter sistemas que apoiem a operação e o negócio. Planeamento, documentação e testes: definir métodos, recursos, prazos e planos de testes antes da substituição de sistemas ativos, elaborando a documentação técnica e projetos para apresentação e aprovação dos utilizadores. Capacitação e suporte aos utilizadores: orientar os utilizadores sobre as funcionalidades dos sistemas e formar facilitadores nas áreas para promover o bom aproveitamento dos recursos e o funcionamento adequado das soluções. Interface com fornecedores: alinhar necessidades com fornecedores de sistemas utilizados, bem como receber, implantar e testar soluções sempre que necessário. Atendimento e normas institucionais: assegurar um",
-      "source": "Site da empresa (Rede Mater Dei de Saúde via Gupy)",
-      "source_type": "empresa",
-      "sector": "saude",
-      "category": "Hospitais & Clínicas (Saúde)",
-      "source_key": "Gupy/Rede Mater Dei de Saúde",
-      "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -589,8 +886,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Gupy/Stefanini",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -616,8 +913,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Gupy/Stefanini",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -643,35 +940,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Gupy/Clicksign",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
-    },
-    {
-      "tags": [
-        "Tecnologia"
-      ],
-      "salary": "CLT",
-      "expires_at": "2026-12-17",
-      "id": "gupy-fcamara-12953718",
-      "title": "Desenvolvedor Python, Automação e Agentes de IA",
-      "company": "FCamara",
-      "location": "Belo Horizonte, MG · presencial/híbrido",
-      "location_type": "bh",
-      "is_compatible_location": true,
-      "modalities": [
-        "CLT"
-      ],
-      "url": "https://fcamara.gupy.io/jobs/12953718",
-      "publication_date": "2026-11-27T17:58:01.467Z",
-      "description": "A FCamara está em busca de uma pessoa desenvolvedora de sistemas , automacoes e IA Agents para atuar em parceria com a empresa na área Bancária. Atividades que o profissional irá exercer. · Discutir e buscar entender o levantamento dos requisitos, mapeamento de Processos com foco para automação de atividades para uso em Python ou IA; · Realizar reuniões e ou questionários, além de utilizar insumos existentes visando entender o contexto do negócio e respectivamente do processo · Alinhamento com o PO do time do cliente; · Implementação de automações de RPA usando ferramentas Lowcode, Python e também outras linguagens como .NET, Java ou Scripts, alem da construcao de IA Agents · Cenário de Testes para implementação das automações; · Adotar processo de Deployment para QA e PROD; · Criar e Manter as documentações, bem como as evidências de homologação e de aceitação atualizadas; · Monitoramento e Suporte dos Processos desenvolvidos; · Retroalimentar o time de projetos quanto a necessidade de adequação nas entregas visando atenuar ou evitar falhas em produção; · Seguir fluxo de Monitoramento e Crise Hard Skill: · Desejavel atuação com plataformas de automação robótica Lowcode, tipo Autom",
-      "source": "Site da empresa (FCamara via Gupy)",
-      "source_type": "empresa",
-      "sector": "tech",
-      "category": "Empresas Tech / Full Stack",
-      "source_key": "Gupy/FCamara",
-      "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -700,8 +970,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Himalayas",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -730,8 +1000,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Himalayas",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -760,8 +1030,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Himalayas",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -790,8 +1060,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Himalayas",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -820,8 +1090,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Himalayas",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -850,8 +1120,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Himalayas",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -880,8 +1150,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Himalayas",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -910,8 +1180,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Himalayas",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -939,8 +1209,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Himalayas",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -968,187 +1238,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Himalayas",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
-    },
-    {
-      "tags": [
-        "Full Stack Engineer",
-        "Full Stack Developer",
-        "Software Engineer",
-        "Backend Engineer"
-      ],
-      "salary": "PJ Internacional / Contractor",
-      "expires_at": "2027-01-27T08:42:31.000Z",
-      "id": "himalayas-https://himalayas.app/companies/combine-global-recruitment/jobs/fullstack-developer",
-      "title": "Fullstack Developer",
-      "company": "Combine Global Recruitment",
-      "location": "Remoto internacional · aceita Brasil (Argentina, Brazil)",
-      "location_type": "remote",
-      "is_compatible_location": true,
-      "modalities": [
-        "PJ Internacional / Contractor"
-      ],
-      "url": "https://himalayas.app/companies/combine-global-recruitment/jobs/fullstack-developer?utm_source=api",
-      "publication_date": "2026-11-28T08:42:31.000Z",
-      "description": "As a Senior Full-Stack Engineer, you’ll own end-to-end delivery of product features across our web platform. You’ll work across TypeScript/Next.js and Laravel/PHP , building customer-facing experiences, scalable APIs, and the underlying systems that power them. We’re looking for someone who can operate across the stack, with depth in at least one area and comfort everywhere else. You should also be excited to use AI-assisted development to ship faster without lowering quality. Strong English communication (written and verbal) is required. Responsibilities Own feature delivery from planning and estimation through implementation, release, and production support. Build and maintain high-quality frontend and backend code using TypeScript (React/Next.js) and PHP (Laravel) . Design, implement, and maintain robust APIs and integrations. Work with SQL and NoSQL data stores; write efficient queries and design data models that scale. Implement and evolve clean, scalable architecture aligned with our Clean Architecture principles. Use AI coding assistants (ex: Cursor, MCP ) as part of daily workflows to accelerate delivery. Collaborate closely with product managers, designers, and engineers t",
-      "source": "Himalayas",
-      "source_type": "agregador",
-      "sector": "tech",
-      "category": "Empresas Tech / Full Stack",
-      "source_key": "Himalayas",
-      "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
-    },
-    {
-      "tags": [
-        "Software Engineer",
-        "Full Stack Developer",
-        "Software Developer",
-        "Backend Engineer"
-      ],
-      "salary": "PJ Internacional / Contractor",
-      "expires_at": "2027-01-27T07:16:47.000Z",
-      "id": "himalayas-https://himalayas.app/companies/ben-fatto/jobs/software-engineer",
-      "title": "Software Engineer",
-      "company": "Ben Fatto",
-      "location": "Remoto · Brasil",
-      "location_type": "remote",
-      "is_compatible_location": true,
-      "modalities": [
-        "PJ Internacional / Contractor"
-      ],
-      "url": "https://himalayas.app/companies/ben-fatto/jobs/software-engineer?utm_source=api",
-      "publication_date": "2026-11-28T07:16:48.000Z",
-      "description": "We are seeking an experienced, true full stack Developer/Tester who can own an application end to end: Angular front-end, .NET API and backend services, SQL Server data layer, and automated testing. The ideal candidate is equally comfortable building a UI component, designing an API contract, writing a performant stored procedure, and authoring the test suite that validates all three. This role also integrates agentic AI workflows into the application stack, orchestrating existing AI/LLM services rather than training or fine-tuning models. Candidates should expect to move fluidly across the full stack on any given day, not specialize in a single layer. Frontend Development (Angular) Design and build responsive, maintainable Angular applications and components, including state management, routing, and reusable component libraries. Consume and integrate REST APIs into the UI, handling loading states, error handling, and data validation. Build UI components that surface agentic AI features (chat interfaces, recommendation panels, agent status/monitoring dashboards, etc.) within existing or new applications. Collaborate with design/UX to translate requirements into polished, accessible",
-      "source": "Himalayas",
-      "source_type": "agregador",
-      "sector": "tech",
-      "category": "Empresas Tech / Full Stack",
-      "source_key": "Himalayas",
-      "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
-    },
-    {
-      "tags": [
-        "Front End Developer",
-        "Frontend Engineer",
-        "Web Developer",
-        "UI Developer"
-      ],
-      "salary": "PJ Internacional / Contractor",
-      "expires_at": "2027-01-27T06:41:21.000Z",
-      "id": "himalayas-https://himalayas.app/companies/keyrus/jobs/front-end-developer-pl-sr",
-      "title": "Front End Developer PL/SR",
-      "company": "Keyrus",
-      "location": "Remoto · Brasil",
-      "location_type": "remote",
-      "is_compatible_location": true,
-      "modalities": [
-        "PJ Internacional / Contractor"
-      ],
-      "url": "https://himalayas.app/companies/keyrus/jobs/front-end-developer-pl-sr?utm_source=api",
-      "publication_date": "2026-11-28T06:41:21.000Z",
-      "description": "Why Keyrus , Why Now! A Keyrus é um grupo internacional com 2.800 consultores e especialistas em 28 países , construído sobre uma convicção: a IA não transforma empresas. A inteligência arquitetada transforma. Há mais de 30 anos, construímos as bases de dados que tornam os sistemas inteligentes possíveis, projetando o Sistema Operacional da Empresa Inteligente, onde a inteligência está incorporada ao núcleo dos processos de negócio para criar valor sustentável: operacionalizamos a inteligência. A IA não substitui os seres humanos. Ela nos reposiciona em um lugar que nenhum sistema pode alcançar: compreender, decidir, criar e inovar. Na Keyrus , você não desenvolverá apenas habilidades; desenvolverá discernimento. Sua expertise se fortalece a cada sistema que você projeta, a cada desafio de negócio que ajuda a resolver e a cada implementação que evolui a partir dos aprendizados anteriores. Com o tempo, você se tornará um dos profissionais mais raros da era da inteligência: alguém capaz de conectar dados, IA e tomada de decisão humana em escala, entre diferentes setores, mercados e geografias. Esta não é apenas uma posição. É uma disciplina que você domina e uma história que ajuda a ",
-      "source": "Himalayas",
-      "source_type": "agregador",
-      "sector": "tech",
-      "category": "Empresas Tech / Full Stack",
-      "source_key": "Himalayas",
-      "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
-    },
-    {
-      "tags": [
-        "Full Stack Engineer",
-        "Full Stack AI Engineer",
-        "Software Engineer",
-        "Web Developer"
-      ],
-      "salary": "USD 30–50 / hourly",
-      "expires_at": "2027-01-27T05:54:17.000Z",
-      "id": "himalayas-https://himalayas.app/companies/elevate-teams/jobs/full-stack-ai-engineer-latam-full-time-par1",
-      "title": "Full-stack AI engineer (LATAM) | Full-Time #PAR1",
-      "company": "Elevate Teams",
-      "location": "Remoto internacional · aceita Brasil (45 países, inclui Brasil)",
-      "location_type": "remote",
-      "is_compatible_location": true,
-      "modalities": [
-        "PJ / Contractor"
-      ],
-      "url": "https://himalayas.app/companies/elevate-teams/jobs/full-stack-ai-engineer-latam-full-time-par1?utm_source=api",
-      "publication_date": "2026-11-28T05:54:17.000Z",
-      "description": "Who We Are Elevate Teams is a fast-growing U.S. company that connects independent insurance agencies with highly skilled bilingual virtual assistants from Latin America. We help agencies scale their operations while creating meaningful remote career opportunities for talented professionals around the world. Elevate Teams is building a new web product for independent insurance agencies. It has work queues, intake, a process library, dashboards, and AI agents that draft work for people to approve. You would be the first engineer on it and you would own a lane: a whole area of the product, from database to screen. What you will do Build screens and server code in Next.js and React. Design tenant-safe tables so one agency can never see another agency’s data. Write the tests that prove it. Review the code Claude Code writes for you and for others. Must-haves Strong TypeScript, Next.js App Router and React Postgres and SQL you can write by hand Supabase Auth and row-level security (RLS) Multi-tenant data isolation, and how to test it Testing with Vitest and Playwright Daily use of an AI coding tool, with proof you review its output Clear written English and daily async updates Nice-to-ha",
-      "source": "Himalayas",
-      "source_type": "agregador",
-      "sector": "tech",
-      "category": "Empresas Tech / Full Stack",
-      "source_key": "Himalayas",
-      "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
-    },
-    {
-      "tags": [
-        "Front End Developer",
-        "Frontend Engineer",
-        "Web Developer",
-        "Angular Developer"
-      ],
-      "salary": "PJ Internacional / Contractor",
-      "expires_at": "2027-01-27T05:48:28.000Z",
-      "id": "himalayas-https://himalayas.app/companies/hitss-brasil/jobs/hitss-desenvolvedor-front-end-angular",
-      "title": "Hitss | Desenvolvedor Front-end (Angular)",
-      "company": "Hitss Brasil",
-      "location": "Remoto · Brasil",
-      "location_type": "remote",
-      "is_compatible_location": true,
-      "modalities": [
-        "PJ Internacional / Contractor"
-      ],
-      "url": "https://himalayas.app/companies/hitss-brasil/jobs/hitss-desenvolvedor-front-end-angular?utm_source=api",
-      "publication_date": "2026-11-28T05:48:28.000Z",
-      "description": "Na Hitss, a inovação é o nosso combustível, a curiosidade é o nosso motor e o respeito pelo cliente é o nosso guia. Se você é movido pela paixão em criar soluções tecnológicas disruptivas, se busca constantemente desafios que ampliem os limites do possível e se acredita que colocar o cliente em primeiro lugar é a chave para o sucesso, então você está no lugar certo. Queremos pessoas que se destaquem, que pensem fora da caixa e estejam dispostas a desbravar novos horizontes. Aqui, cada ideia é valorizada, cada pergunta é incentivada e cada desafio é encarado como uma oportunidade de aprendizado e crescimento. Junte-se a nós e faça parte de uma cultura vibrante, onde a inovação é alimentada pela curiosidade incessante e onde o respeito pelo cliente permeia todas as nossas ações. Aqui, você terá a liberdade de explorar suas habilidades, colaborar com mentes brilhantes e transformar o futuro da tecnologia. Se você está pronto para fazer parte de uma empresa que acredita que o talento é a chave para o sucesso, envie seu currículo e junte-se à nossa equipe. Estamos ansiosos para conhecer você e impulsionar juntos a próxima geração de soluções tecnológicas. Venha ser um Hit! Desenvolvere ",
-      "source": "Himalayas",
-      "source_type": "agregador",
-      "sector": "tech",
-      "category": "Empresas Tech / Full Stack",
-      "source_key": "Himalayas",
-      "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
-    },
-    {
-      "tags": [
-        "Software Engineer",
-        "Software Developer",
-        "AI Automation Engineer"
-      ],
-      "salary": "PJ Internacional / Contractor",
-      "expires_at": "2027-01-27T05:04:05.000Z",
-      "id": "himalayas-https://himalayas.app/companies/softexpert/jobs/engenheiro-a-de-software-junior-ia-e-automacao",
-      "title": "Engenheiro(a) de Software Júnior (IA e Automação)",
-      "company": "SoftExpert",
-      "location": "Remoto · Brasil",
-      "location_type": "remote",
-      "is_compatible_location": true,
-      "modalities": [
-        "PJ Internacional / Contractor"
-      ],
-      "url": "https://himalayas.app/companies/softexpert/jobs/engenheiro-a-de-software-junior-ia-e-automacao?utm_source=api",
-      "publication_date": "2026-11-28T05:04:05.000Z",
-      "description": "A SoftExpert desenvolve uma plataforma de software integrada e personalizável que ajuda empresas a aprimorar a gestão, fortalecer a conformidade e a governança e evoluir seus processos por meio da tecnologia. Nossa missão é elevar as empresas e o mundo por meio da tecnologia e do conhecimento, com excelência em governança e processos . Com mais de 900 Experts, 3.000 clientes e 3 milhões de usuários em mais de 50 países, conectamos expertise e inovação para gerar impacto global. A Oportunidade Estamos em busca de um(a) Engenheiro(a) de Software Júnior que queira crescer junto com a gente, participando da construção de produtos como: Plataformas de Processamento Inteligente de Documentos (IDP); Chatbots e assistentes virtuais com IA generativa; Integrações entre sistemas via API; Soluções com RPA (Automação Robótica de Processos); Protótipos e testes de novos produtos (MVPs e PoCs); Soluções baseadas em RAG (Retrieval-Augmented Generation) para busca e geração de respostas inteligentes; Desenvolvimento e experimentação com Agents de IA para automação de fluxos e tomada de decisão assistida . Apoiar o desenvolvimento de soluções usando Python ou ; Aprender e aplicar conceitos de cloud",
-      "source": "Himalayas",
-      "source_type": "agregador",
-      "sector": "tech",
-      "category": "Empresas Tech / Full Stack",
-      "source_key": "Himalayas",
-      "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -1177,8 +1268,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Himalayas",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -1206,8 +1297,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Himalayas",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -1235,8 +1326,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Himalayas",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -1265,8 +1356,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Himalayas",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -1295,8 +1386,38 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Himalayas",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
+    },
+    {
+      "tags": [
+        "Front End Developer",
+        "Frontend Engineer",
+        "Web Developer",
+        "UI Developer"
+      ],
+      "salary": "PJ Internacional / Contractor",
+      "expires_at": "2027-01-27T06:41:21.000Z",
+      "id": "himalayas-https://himalayas.app/companies/keyrus/jobs/front-end-developer-pl-sr",
+      "title": "Front End Developer PL/SR",
+      "company": "Keyrus",
+      "location": "Remoto · Brasil",
+      "location_type": "remote",
+      "is_compatible_location": true,
+      "modalities": [
+        "PJ Internacional / Contractor"
+      ],
+      "url": "https://himalayas.app/companies/keyrus/jobs/front-end-developer-pl-sr?utm_source=api",
+      "publication_date": "2026-11-28T06:41:21.000Z",
+      "description": "Why Keyrus , Why Now! A Keyrus é um grupo internacional com 2.800 consultores e especialistas em 28 países , construído sobre uma convicção: a IA não transforma empresas. A inteligência arquitetada transforma. Há mais de 30 anos, construímos as bases de dados que tornam os sistemas inteligentes possíveis, projetando o Sistema Operacional da Empresa Inteligente, onde a inteligência está incorporada ao núcleo dos processos de negócio para criar valor sustentável: operacionalizamos a inteligência. A IA não substitui os seres humanos. Ela nos reposiciona em um lugar que nenhum sistema pode alcançar: compreender, decidir, criar e inovar. Na Keyrus , você não desenvolverá apenas habilidades; desenvolverá discernimento. Sua expertise se fortalece a cada sistema que você projeta, a cada desafio de negócio que ajuda a resolver e a cada implementação que evolui a partir dos aprendizados anteriores. Com o tempo, você se tornará um dos profissionais mais raros da era da inteligência: alguém capaz de conectar dados, IA e tomada de decisão humana em escala, entre diferentes setores, mercados e geografias. Esta não é apenas uma posição. É uma disciplina que você domina e uma história que ajuda a ",
+      "source": "Himalayas",
+      "source_type": "agregador",
+      "sector": "tech",
+      "category": "Empresas Tech / Full Stack",
+      "source_key": "Himalayas",
+      "verified": true,
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -1325,8 +1446,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Himalayas",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -1355,8 +1476,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Himalayas",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -1385,8 +1506,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Himalayas",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -1415,8 +1536,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Himalayas",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -1445,8 +1566,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Himalayas",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -1474,8 +1595,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Himalayas",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -1501,8 +1622,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Jobicy",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -1528,8 +1649,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Jobicy",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -1555,8 +1676,8 @@
       "category": "Hospitais & Clínicas (Saúde)",
       "source_key": "Jobicy",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -1582,8 +1703,8 @@
       "category": "Hospitais & Clínicas (Saúde)",
       "source_key": "Jobicy",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -1609,8 +1730,89 @@
       "category": "Hospitais & Clínicas (Saúde)",
       "source_key": "Jobicy",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 0
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
+    },
+    {
+      "tags": [
+        "exec"
+      ],
+      "salary": "PJ Internacional / Contractor",
+      "expires_at": null,
+      "id": "remoteok-1138238",
+      "title": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate - Brazil/Remote",
+      "company": "Truelogic Software",
+      "location": "Remoto internacional · Latin America (sem visto)",
+      "location_type": "remote",
+      "is_compatible_location": true,
+      "modalities": [
+        "PJ Internacional / Contractor"
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238",
+      "publication_date": "2026-11-28T01:40:41+00:00",
+      "description": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals. Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference. By applying for this position, you’re taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future. Our Client This company is far more than a traditional real estate brokerage — it is a tech-powered media company reinventing how real estate is bought, sold, and experienced, combining elite sales talent, cutting-edge technology, and world-class content creation to build a completely new industr",
+      "source": "Remote OK",
+      "source_type": "agregador",
+      "sector": "tech",
+      "category": "Empresas Tech / Full Stack",
+      "source_key": "Remote OK",
+      "verified": true,
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
+    },
+    {
+      "tags": [
+        "exec"
+      ],
+      "salary": "PJ Internacional / Contractor",
+      "expires_at": null,
+      "id": "remoteok-1138237",
+      "title": "Senior Data Engineer - Real Estate",
+      "company": "Truelogic Software",
+      "location": "Remoto internacional · Latin America (sem visto)",
+      "location_type": "remote",
+      "is_compatible_location": true,
+      "modalities": [
+        "PJ Internacional / Contractor"
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-truelogic-software-1138237",
+      "publication_date": "2026-11-28T01:20:38+00:00",
+      "description": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals. Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference. By applying for this position, youâre taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future. Â Our Client A tech-forward real estate brokerage headquartered in New York that grew from a top-ranked sales team into a full-service firm. The company combines traditional brokerage services with in-house media production, branding and a proprietary marketing technology platform, redefining",
+      "source": "Remote OK",
+      "source_type": "agregador",
+      "sector": "tech",
+      "category": "Empresas Tech / Full Stack",
+      "source_key": "Remote OK",
+      "verified": true,
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
+    },
+    {
+      "tags": [
+        "exec"
+      ],
+      "salary": "PJ Internacional / Contractor",
+      "expires_at": null,
+      "id": "remoteok-1138236",
+      "title": "Senior Data Engineer - Real Estate - Brazil",
+      "company": "Truelogic Software",
+      "location": "Remoto internacional · Latin America (sem visto)",
+      "location_type": "remote",
+      "is_compatible_location": true,
+      "modalities": [
+        "PJ Internacional / Contractor"
+      ],
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-real-estate-brazil-truelogic-software-1138236",
+      "publication_date": "2026-11-28T01:00:48+00:00",
+      "description": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, weâve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals. Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference. By applying for this position, youâre taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future. Â Our Client A tech-forward real estate brokerage headquartered in New York that grew from a top-ranked sales team into a full-service firm. The company combines traditional brokerage services with in-house media production, branding and a proprietary marketing technology platform, redefining",
+      "source": "Remote OK",
+      "source_type": "agregador",
+      "sector": "tech",
+      "category": "Empresas Tech / Full Stack",
+      "source_key": "Remote OK",
+      "verified": true,
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 1
     },
     {
       "tags": [
@@ -1636,8 +1838,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Greenhouse/Stone",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 1
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 2
     },
     {
       "tags": [
@@ -1664,8 +1866,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 1
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 2
     },
     {
       "tags": [
@@ -1692,8 +1894,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 1
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 2
     },
     {
       "tags": [
@@ -1720,8 +1922,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 1
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 2
     },
     {
       "tags": [
@@ -1748,8 +1950,62 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 1
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 2
+    },
+    {
+      "tags": [
+        "Tecnologia"
+      ],
+      "salary": "CLT",
+      "expires_at": "2026-12-31",
+      "id": "gupy-materdei-12955423",
+      "title": "ANALISTA DE SISTEMAS PLENO",
+      "company": "Rede Mater Dei de Saúde",
+      "location": "Belo Horizonte, MG · presencial/híbrido",
+      "location_type": "bh",
+      "is_compatible_location": true,
+      "modalities": [
+        "CLT"
+      ],
+      "url": "https://materdei.gupy.io/jobs/12955423",
+      "publication_date": "2026-11-27T17:50:12.054Z",
+      "description": "Venha fazer parte da equipa de Sistemas e Operação de TI da Rede Mater Dei de Saúde (unidade Contorno) Procuramos um profissional analítico, proativo e orientado para resultados para atuar no desenvolvimento, evolução e manutenção de sistemas informatizados, propondo soluções que otimizem a operação e o negócio no ambiente da saúde. Análise, desenvolvimento e implantação : avaliar demandas de projetos e ordens de serviço, pesquisar e propor soluções ou novas tecnologias e desenvolver ou manter sistemas que apoiem a operação e o negócio. Planeamento, documentação e testes: definir métodos, recursos, prazos e planos de testes antes da substituição de sistemas ativos, elaborando a documentação técnica e projetos para apresentação e aprovação dos utilizadores. Capacitação e suporte aos utilizadores: orientar os utilizadores sobre as funcionalidades dos sistemas e formar facilitadores nas áreas para promover o bom aproveitamento dos recursos e o funcionamento adequado das soluções. Interface com fornecedores: alinhar necessidades com fornecedores de sistemas utilizados, bem como receber, implantar e testar soluções sempre que necessário. Atendimento e normas institucionais: assegurar um",
+      "source": "Site da empresa (Rede Mater Dei de Saúde via Gupy)",
+      "source_type": "empresa",
+      "sector": "saude",
+      "category": "Hospitais & Clínicas (Saúde)",
+      "source_key": "Gupy/Rede Mater Dei de Saúde",
+      "verified": true,
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 2
+    },
+    {
+      "tags": [
+        "Tecnologia"
+      ],
+      "salary": "CLT",
+      "expires_at": "2026-12-17",
+      "id": "gupy-fcamara-12953718",
+      "title": "Desenvolvedor Python, Automação e Agentes de IA",
+      "company": "FCamara",
+      "location": "Belo Horizonte, MG · presencial/híbrido",
+      "location_type": "bh",
+      "is_compatible_location": true,
+      "modalities": [
+        "CLT"
+      ],
+      "url": "https://fcamara.gupy.io/jobs/12953718",
+      "publication_date": "2026-11-27T17:58:01.467Z",
+      "description": "A FCamara está em busca de uma pessoa desenvolvedora de sistemas , automacoes e IA Agents para atuar em parceria com a empresa na área Bancária. Atividades que o profissional irá exercer. · Discutir e buscar entender o levantamento dos requisitos, mapeamento de Processos com foco para automação de atividades para uso em Python ou IA; · Realizar reuniões e ou questionários, além de utilizar insumos existentes visando entender o contexto do negócio e respectivamente do processo · Alinhamento com o PO do time do cliente; · Implementação de automações de RPA usando ferramentas Lowcode, Python e também outras linguagens como .NET, Java ou Scripts, alem da construcao de IA Agents · Cenário de Testes para implementação das automações; · Adotar processo de Deployment para QA e PROD; · Criar e Manter as documentações, bem como as evidências de homologação e de aceitação atualizadas; · Monitoramento e Suporte dos Processos desenvolvidos; · Retroalimentar o time de projetos quanto a necessidade de adequação nas entregas visando atenuar ou evitar falhas em produção; · Seguir fluxo de Monitoramento e Crise Hard Skill: · Desejavel atuação com plataformas de automação robótica Lowcode, tipo Autom",
+      "source": "Site da empresa (FCamara via Gupy)",
+      "source_type": "empresa",
+      "sector": "tech",
+      "category": "Empresas Tech / Full Stack",
+      "source_key": "Gupy/FCamara",
+      "verified": true,
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 2
     },
     {
       "tags": [
@@ -1778,8 +2034,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Himalayas",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 1
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 2
     },
     {
       "tags": [
@@ -1808,8 +2064,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Himalayas",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 1
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 2
     },
     {
       "tags": [
@@ -1838,8 +2094,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Himalayas",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 1
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 2
     },
     {
       "tags": [
@@ -1865,8 +2121,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Jobicy",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 1
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 2
     },
     {
       "tags": [
@@ -1892,8 +2148,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Jobicy",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 1
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 2
     },
     {
       "tags": [
@@ -1919,8 +2175,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Jobicy",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 1
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 2
     },
     {
       "tags": [
@@ -1946,8 +2202,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Jobicy",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 1
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 2
     },
     {
       "tags": [
@@ -1974,8 +2230,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 2
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 3
     },
     {
       "tags": [
@@ -2002,8 +2258,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 2
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 3
     },
     {
       "tags": [
@@ -2030,8 +2286,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 2
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 3
     },
     {
       "tags": [
@@ -2058,8 +2314,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 2
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 3
     },
     {
       "tags": [
@@ -2086,8 +2342,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 2
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 3
     },
     {
       "tags": [
@@ -2113,8 +2369,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 2
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 3
     },
     {
       "tags": [
@@ -2141,8 +2397,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 2
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 3
     },
     {
       "tags": [
@@ -2170,8 +2426,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Ashby/Nubank",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 2
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 3
     },
     {
       "tags": [],
@@ -2195,68 +2451,8 @@
       "category": "Hospitais & Clínicas (Saúde)",
       "source_key": "Comunidades GitHub",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 2
-    },
-    {
-      "tags": [
-        "Full Stack Engineer",
-        "Full Stack Developer",
-        "Technical Lead",
-        "Software Engineer"
-      ],
-      "salary": "PJ Internacional / Contractor",
-      "expires_at": "2027-01-25T16:00:40.000Z",
-      "id": "himalayas-https://himalayas.app/companies/vaimo/jobs/tech-lead-fullstack-engineer",
-      "title": "Tech Lead Fullstack Engineer",
-      "company": "Vaimo",
-      "location": "Remoto internacional · aceita Brasil (45 países, inclui Brasil)",
-      "location_type": "remote",
-      "is_compatible_location": true,
-      "modalities": [
-        "PJ Internacional / Contractor"
-      ],
-      "url": "https://himalayas.app/companies/vaimo/jobs/tech-lead-fullstack-engineer?utm_source=api",
-      "publication_date": "2026-11-26T16:00:40.000Z",
-      "description": "About the role We are looking for a Fullstack Tech Lead to lead the technical side of our commerce and content projects. You will lead a team of engineers, keep writing code yourself, and work with clients and product managers to turn their needs into something we can build and ship. The role is fully remote within Latin America. You will also be the person we count on for our US projects. When the European team is offline, you pick up the harder tasks and problems, and you hand work over between shifts so nothing gets lost. Your working hours will follow US business hours. Key responsibilities: Lead the technical design, delivery and long-term evolution of storefronts, APIs, microservices and integrations on Adobe Commerce, Shopify, Next.js, Contentful and PIM systems. Write production code, mostly on the hardest parts, and review the code of others. Set and keep standards for testing, code review and CI/CD in GitHub Actions, Jenkins and Azure DevOps. Own API design (REST, GraphQL or gRPC), data flow and state management between frontends, backend services and third-party systems such as ERP, payments and order management. Cover our US projects while the European team is offline: ",
-      "source": "Himalayas",
-      "source_type": "agregador",
-      "sector": "tech",
-      "category": "Empresas Tech / Full Stack",
-      "source_key": "Himalayas",
-      "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 2
-    },
-    {
-      "tags": [
-        "Full Stack Developer",
-        "Java Developer",
-        "Angular Developer",
-        "Backend Engineer"
-      ],
-      "salary": "PJ Internacional / Contractor",
-      "expires_at": "2027-01-25T15:00:38.000Z",
-      "id": "himalayas-https://himalayas.app/companies/hitss-brasil/jobs/hitss-desenvolvedor-fullstack-java-angular",
-      "title": "Hitss | Desenvolvedor Fullstack (JAVA + Angular)",
-      "company": "Hitss Brasil",
-      "location": "Remoto · Brasil",
-      "location_type": "remote",
-      "is_compatible_location": true,
-      "modalities": [
-        "PJ Internacional / Contractor"
-      ],
-      "url": "https://himalayas.app/companies/hitss-brasil/jobs/hitss-desenvolvedor-fullstack-java-angular?utm_source=api",
-      "publication_date": "2026-11-26T15:00:38.000Z",
-      "description": "Na Hitss, a inovação é o nosso combustível, a curiosidade é o nosso motor e o respeito pelo cliente é o nosso guia. Se você é movido pela paixão em criar soluções tecnológicas disruptivas, se busca constantemente desafios que ampliem os limites do possível e se acredita que colocar o cliente em primeiro lugar é a chave para o sucesso, então você está no lugar certo. Queremos pessoas que se destaquem, que pensem fora da caixa e estejam dispostas a desbravar novos horizontes. Aqui, cada ideia é valorizada, cada pergunta é incentivada e cada desafio é encarado como uma oportunidade de aprendizado e crescimento. Junte-se a nós e faça parte de uma cultura vibrante, onde a inovação é alimentada pela curiosidade incessante e onde o respeito pelo cliente permeia todas as nossas ações. Aqui, você terá a liberdade de explorar suas habilidades, colaborar com mentes brilhantes e transformar o futuro da tecnologia. Se você está pronto para fazer parte de uma empresa que acredita que o talento é a chave para o sucesso, envie seu currículo e junte-se à nossa equipe. Estamos ansiosos para conhecer você e impulsionar juntos a próxima geração de soluções tecnológicas. Venha ser um Hit! Utilizar IA c",
-      "source": "Himalayas",
-      "source_type": "agregador",
-      "sector": "tech",
-      "category": "Empresas Tech / Full Stack",
-      "source_key": "Himalayas",
-      "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 2
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 3
     },
     {
       "tags": [
@@ -2282,89 +2478,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Jobicy",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 2
-    },
-    {
-      "tags": [
-        "Software Engineering"
-      ],
-      "salary": "PJ Internacional / Contractor",
-      "expires_at": null,
-      "id": "jobicy-164386",
-      "title": "Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate - Brazil/Remote",
-      "company": "Truelogic",
-      "location": "Remoto · Brasil",
-      "location_type": "remote",
-      "is_compatible_location": true,
-      "modalities": [
-        "PJ Internacional / Contractor"
-      ],
-      "url": "https://jobicy.com/jobs/164386-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote",
-      "publication_date": "2026-11-26T12:56:54+00:00",
-      "description": "About Truelogic At Truelogic we are a leading provider of nearshore staff augmentation services headquartered in New York. For over two decades, we’ve been delivering top-tier technology solutions to companies of all sizes, from innovative startups to industry leaders, helping them achieve their digital transformation goals. Our team of 600+ highly skilled tech professionals, based in Latin America, drives digital disruption by partnering with U.S. companies on their most impactful projects. Whether collaborating with Fortune 500 giants or scaling startups, we deliver results that make a difference. By applying for this position, you’re taking the first step in joining a dynamic team that values your expertise and aspirations. We aim to align your skills with opportunities that foster exceptional career growth and success while contributing to transformative projects that shape the future. Our Client This company is far more than a traditional real estate brokerage — it is a tech-powered media company reinventing how real estate is bought, sold, and experienced, combining elite sales talent, cutting-edge technology, and world-class content creation to build a completely new industr",
-      "source": "Jobicy",
-      "source_type": "agregador",
-      "sector": "tech",
-      "category": "Empresas Tech / Full Stack",
-      "source_key": "Jobicy",
-      "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 2
-    },
-    {
-      "tags": [
-        "Data Science & Analytics"
-      ],
-      "salary": "PJ Internacional / Contractor",
-      "expires_at": null,
-      "id": "jobicy-164328",
-      "title": "Senior Forward Deployed Engineer — Data Engineering & AI",
-      "company": "Oowlish Technology",
-      "location": "Remoto · Brasil",
-      "location_type": "remote",
-      "is_compatible_location": true,
-      "modalities": [
-        "PJ Internacional / Contractor"
-      ],
-      "url": "https://jobicy.com/jobs/164328-senior-forward-deployed-engineer-data-engineering-ai",
-      "publication_date": "2026-11-26T07:45:21+00:00",
-      "description": "Join Our Team Oowlish, one of Latin America's rapidly expanding software development companies, is seeking experienced technology professionals to enhance our diverse and vibrant team. As a valued member of Oowlish, you will collaborate with premier clients from the United States and Europe, contributing to pioneering digital solutions. Our commitment to creating a nurturing work environment is recognized by our certification as a Great Place to Work, where you will have opportunities for professional development, growth, and a chance to make a significant international impact. We offer the convenience of remote work, allowing you to craft a work-life balance that suits your personal and professional needs. We're looking for candidates who are passionate about technology, proficient in English, and excited to engage in remote collaboration for a worldwide presence. About the Role: We are looking for a highly skilled and proactive Senior Forward Deployed Engineer (Data Engineering & AI) to help businesses transform their operations through data engineering, artificial intelligence, and intelligent automation. This role combines strong data engineering expertise, practical AI knowled",
-      "source": "Jobicy",
-      "source_type": "agregador",
-      "sector": "tech",
-      "category": "Empresas Tech / Full Stack",
-      "source_key": "Jobicy",
-      "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 2
-    },
-    {
-      "tags": [
-        "Software Engineering"
-      ],
-      "salary": "PJ Internacional / Contractor",
-      "expires_at": null,
-      "id": "jobicy-164320",
-      "title": "Full Stack Web Engineer (Python & React)",
-      "company": "Oowlish Technology",
-      "location": "Remoto · Brasil",
-      "location_type": "remote",
-      "is_compatible_location": true,
-      "modalities": [
-        "PJ Internacional / Contractor"
-      ],
-      "url": "https://jobicy.com/jobs/164320-full-stack-web-engineer-python-react-2",
-      "publication_date": "2026-11-26T07:45:10+00:00",
-      "description": "Join Our Team Oowlish, one of Latin America's rapidly expanding software development companies, is seeking experienced technology professionals to enhance our diverse and vibrant team. As a valued member of Oowlish, you will collaborate with premier clients from the United States and Europe, contributing to pioneering digital solutions. Our commitment to creating a nurturing work environment is recognized by our certification as a Great Place to Work, where you will have opportunities for professional development, growth, and a chance to make a significant international impact. We offer the convenience of remote work, allowing you to craft a work-life balance that suits your personal and professional needs. We're looking for candidates who are passionate about technology, proficient in English, and excited to engage in remote collaboration for a worldwide presence. About the Role We are looking for an experienced Senior Web Application Engineer to build a modern web-based chat application that connects users with an AI-powered backend built on AWS Bedrock. This role focuses on designing and developing an intuitive, responsive, and scalable chat interface while integrating seamlessl",
-      "source": "Jobicy",
-      "source_type": "agregador",
-      "sector": "tech",
-      "category": "Empresas Tech / Full Stack",
-      "source_key": "Jobicy",
-      "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 2
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 3
     },
     {
       "tags": [
@@ -2390,8 +2505,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Greenhouse/Stone",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 3
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 4
     },
     {
       "tags": [
@@ -2417,8 +2532,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Greenhouse/Stone",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 3
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 4
     },
     {
       "tags": [
@@ -2445,8 +2560,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 3
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 4
     },
     {
       "tags": [
@@ -2472,8 +2587,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 3
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 4
     },
     {
       "tags": [
@@ -2499,8 +2614,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 3
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 4
     },
     {
       "tags": [
@@ -2526,8 +2641,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Gupy/Creditas",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 3
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 4
     },
     {
       "tags": [
@@ -2553,8 +2668,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Gupy/FCamara",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 3
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 4
     },
     {
       "tags": [
@@ -2580,8 +2695,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Gupy/FCamara",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 3
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 4
     },
     {
       "tags": [
@@ -2610,8 +2725,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Comunidades GitHub",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 3
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 4
     },
     {
       "tags": [
@@ -2638,8 +2753,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 4
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 5
     },
     {
       "tags": [
@@ -2665,8 +2780,8 @@
       "category": "Hospitais & Clínicas (Saúde)",
       "source_key": "Gupy/Memed",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 4
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 5
     },
     {
       "tags": [
@@ -2692,8 +2807,8 @@
       "category": "Hospitais & Clínicas (Saúde)",
       "source_key": "Gupy/Memed",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 4
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 5
     },
     {
       "tags": [
@@ -2719,35 +2834,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Gupy/Stefanini",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 4
-    },
-    {
-      "tags": [
-        "Tecnologia"
-      ],
-      "salary": "CLT",
-      "expires_at": "2026-12-24",
-      "id": "gupy-fcamara-12930288",
-      "title": "Tech Lead Java",
-      "company": "FCamara",
-      "location": "Remoto · Brasil",
-      "location_type": "remote",
-      "is_compatible_location": true,
-      "modalities": [
-        "CLT"
-      ],
-      "url": "https://fcamara.gupy.io/jobs/12930288",
-      "publication_date": "2026-11-23T18:19:12.457Z",
-      "description": "A FCamara está em busca de um(a) Tech Lead para atuar em parceria com uma fintech focada em inclusão e saúde financeira, que oferece uma plataforma digital completa unindo crédito, benefícios corporativos e gestão de remunerações em um único cartão. - Realizar o design, a estrutura interna, os componentes, módulos e conexões do software. - Traduzir requisitos de negócio em design e implementação, garantindo modularidade, escalabilidade, desempenho e segurança. - Participar das etapas de discovery com PO/PM, contribuindo com a análise macro de esforço técnico. - Liderar a revisão de código (code review) com o time de desenvolvimento, garantindo as aprovações na esteira. - Manter a documentação de software atualizada. - Garantir a construção das melhores soluções técnicas. - Java sólido, em versões recentes (preferencialmente 11 ou superior). - Spring Boot e módulos principais: Spring Data, Spring Security e Spring Cloud para microsserviços. - Arquitetura de microsserviços em nível avançado: desacoplamento e comunicação (REST, gRPC). - Mensageria: Kafka ou RabbitMQ. - Clean Code e Design Patterns (Factory, Singleton, Strategy). - Testes unitários (JUnit, Mockito) e de integração (Tes",
-      "source": "Site da empresa (FCamara via Gupy)",
-      "source_type": "empresa",
-      "sector": "tech",
-      "category": "Empresas Tech / Full Stack",
-      "source_key": "Gupy/FCamara",
-      "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 4
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 5
     },
     {
       "tags": [
@@ -2776,8 +2864,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Remotive",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 4
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 5
     },
     {
       "tags": [
@@ -2803,8 +2891,8 @@
       "category": "Hospitais & Clínicas (Saúde)",
       "source_key": "Greenhouse/Wellhub",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 5
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 6
     },
     {
       "tags": [
@@ -2831,8 +2919,35 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 5
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 6
+    },
+    {
+      "tags": [
+        "Tecnologia"
+      ],
+      "salary": "CLT",
+      "expires_at": "2026-12-24",
+      "id": "gupy-fcamara-12930288",
+      "title": "Tech Lead Java",
+      "company": "FCamara",
+      "location": "Remoto · Brasil",
+      "location_type": "remote",
+      "is_compatible_location": true,
+      "modalities": [
+        "CLT"
+      ],
+      "url": "https://fcamara.gupy.io/jobs/12930288",
+      "publication_date": "2026-11-23T18:19:12.457Z",
+      "description": "A FCamara está em busca de um(a) Tech Lead para atuar em parceria com uma fintech focada em inclusão e saúde financeira, que oferece uma plataforma digital completa unindo crédito, benefícios corporativos e gestão de remunerações em um único cartão. - Realizar o design, a estrutura interna, os componentes, módulos e conexões do software. - Traduzir requisitos de negócio em design e implementação, garantindo modularidade, escalabilidade, desempenho e segurança. - Participar das etapas de discovery com PO/PM, contribuindo com a análise macro de esforço técnico. - Liderar a revisão de código (code review) com o time de desenvolvimento, garantindo as aprovações na esteira. - Manter a documentação de software atualizada. - Garantir a construção das melhores soluções técnicas. - Java sólido, em versões recentes (preferencialmente 11 ou superior). - Spring Boot e módulos principais: Spring Data, Spring Security e Spring Cloud para microsserviços. - Arquitetura de microsserviços em nível avançado: desacoplamento e comunicação (REST, gRPC). - Mensageria: Kafka ou RabbitMQ. - Clean Code e Design Patterns (Factory, Singleton, Strategy). - Testes unitários (JUnit, Mockito) e de integração (Tes",
+      "source": "Site da empresa (FCamara via Gupy)",
+      "source_type": "empresa",
+      "sector": "tech",
+      "category": "Empresas Tech / Full Stack",
+      "source_key": "Gupy/FCamara",
+      "verified": true,
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 6
     },
     {
       "tags": [
@@ -2860,8 +2975,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Comunidades GitHub",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 6
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 7
     },
     {
       "tags": [
@@ -2888,8 +3003,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 8
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 9
     },
     {
       "tags": [
@@ -2916,8 +3031,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 9
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 10
     },
     {
       "tags": [
@@ -2944,8 +3059,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/Neon",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 9
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 10
     },
     {
       "tags": [
@@ -2973,8 +3088,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Ashby/Supabase",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 9
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 10
     },
     {
       "tags": [
@@ -3000,8 +3115,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Gupy/PagBank",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 9
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 10
     },
     {
       "tags": [
@@ -3027,8 +3142,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Gupy/FCamara",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 9
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 10
     },
     {
       "tags": [
@@ -3054,8 +3169,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Gupy/FCamara",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 9
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 10
     },
     {
       "tags": [
@@ -3081,8 +3196,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Gupy/V.tal",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 9
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 10
     },
     {
       "tags": [
@@ -3112,8 +3227,8 @@
       "category": "Hospitais & Clínicas (Saúde)",
       "source_key": "Comunidades GitHub",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 9
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 10
     },
     {
       "tags": [
@@ -3139,8 +3254,8 @@
       "category": "Hospitais & Clínicas (Saúde)",
       "source_key": "Comunidades GitHub",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 9
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 10
     },
     {
       "tags": [
@@ -3166,8 +3281,8 @@
       "category": "Hospitais & Clínicas (Saúde)",
       "source_key": "Greenhouse/Wellhub",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 10
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 11
     },
     {
       "tags": [
@@ -3194,8 +3309,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 10
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 11
     },
     {
       "tags": [
@@ -3222,8 +3337,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 10
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 11
     },
     {
       "tags": [
@@ -3249,8 +3364,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Gupy/FCamara",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 10
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 11
     },
     {
       "tags": [
@@ -3279,8 +3394,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Comunidades GitHub",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 10
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 11
     },
     {
       "tags": [
@@ -3306,8 +3421,8 @@
       "category": "Hospitais & Clínicas (Saúde)",
       "source_key": "Greenhouse/Wellhub",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 11
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 12
     },
     {
       "tags": [
@@ -3334,8 +3449,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 11
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 12
     },
     {
       "tags": [
@@ -3362,8 +3477,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 11
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 12
     },
     {
       "tags": [
@@ -3390,8 +3505,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 11
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 12
     },
     {
       "tags": [
@@ -3418,8 +3533,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 12
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 13
     },
     {
       "tags": [
@@ -3446,8 +3561,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 12
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 13
     },
     {
       "tags": [
@@ -3473,8 +3588,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Greenhouse/Stone",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 14
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 15
     },
     {
       "tags": [
@@ -3501,8 +3616,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 14
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 15
     },
     {
       "tags": [
@@ -3529,8 +3644,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 14
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 15
     },
     {
       "tags": [
@@ -3557,8 +3672,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 14
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 15
     },
     {
       "tags": [
@@ -3584,35 +3699,7 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Gupy/Localiza&Co",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 14
-    },
-    {
-      "tags": [
-        "Prod_GU11",
-        "Homeoffice"
-      ],
-      "salary": "PJ ou CLT",
-      "expires_at": null,
-      "id": "lever-ciandt-0cc26147-4654-4db5-911e-1b972fba0997",
-      "title": "AI Engineer (Software Architect) Java (São Paulo )",
-      "company": "CI&T",
-      "location": "Remoto · Brasil",
-      "location_type": "remote",
-      "is_compatible_location": true,
-      "modalities": [
-        "PJ ou CLT"
-      ],
-      "url": "https://jobs.lever.co/ciandt/0cc26147-4654-4db5-911e-1b972fba0997",
-      "publication_date": "2026-11-12T18:17:08.677Z",
-      "description": "Na CI&T , ajudamos grandes empresas a transformar o potencial da AI em impacto real nos negócios com AI Deployment, execução AI-native e tech-integrated business solutions.\nCom 30 anos de experiência em transformação tecnológica, aceleramos inovação com expertise em agentic SDLC, application modernization, Data & AI, martech e business strategy. \nSomos 8.000 CI&Ters em mais de 25 países, colaborando para construir soluções com impacto real. AI já faz parte da forma como trabalhamos, evoluímos e inovamos todos os dias.\nImportante: se você reside na Região Metropolitana de Campinas, sua presença nos escritórios da cidade será obrigatória, conforme a política de frequencia vigente.\n\n\nNa CI&T, estamos abrindo uma posição inédita de AI Engineer na nossa operação dedicada à Porto.\nÉ um papel sênior, equivalente a um Software Architect, para atuar em uma frente estratégica: a construção de uma plataforma de contexto do cliente. Ela vai consolidar, em tempo quase real, eventos e dados de múltiplos produtos e sistemas (seguros, banco, atendimento, CRM, analytics e data lake) para viabilizar experiências personalizadas, proativas e omnichannel. Também vai alimentar motores de recomendação (N",
-      "source": "Site da empresa (CI&T)",
-      "source_type": "empresa",
-      "sector": "tech",
-      "category": "Empresas Tech / Full Stack",
-      "source_key": "Lever/CI&T",
-      "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
+      "verified_at": "2026-11-29T18:20:03.127Z",
       "days_ago": 15
     },
     {
@@ -3640,8 +3727,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 15
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 16
     },
     {
       "tags": [
@@ -3667,8 +3754,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Gupy/FCamara",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 15
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 16
     },
     {
       "tags": [
@@ -3694,8 +3781,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Greenhouse/Banco Inter",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 16
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 17
     },
     {
       "tags": [
@@ -3722,35 +3809,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 16
-    },
-    {
-      "tags": [
-        "Prod_Theta"
-      ],
-      "salary": "PJ ou CLT",
-      "expires_at": null,
-      "id": "lever-ciandt-855b0695-6dbd-42dd-9e33-dce73f0e9f61",
-      "title": "Senior FullStack SDLC (React/.NET)",
-      "company": "CI&T",
-      "location": "Remoto · Brasil",
-      "location_type": "remote",
-      "is_compatible_location": true,
-      "modalities": [
-        "PJ ou CLT"
-      ],
-      "url": "https://jobs.lever.co/ciandt/855b0695-6dbd-42dd-9e33-dce73f0e9f61",
-      "publication_date": "2026-11-11T18:07:18.068Z",
-      "description": "At CI&T, we help large enterprises transform the potential of AI into real business impact with AI Deployment, AI-native execution, and tech-integrated business solutions.\nWith 30 years of experience in technological transformation, we accelerate innovation with expertise in Agentic SDLC, Application modernization, Data & AI, Martech and Business strategy.\nWe are 8,000 CI&Ters across more than 25 countries, collaborating to build solutions with real impact. AI is already part of how we work, evolve, and innovate every day.\n\n\nAbout Us:\nAt CI&T, our rapid growth is fueled by the innovative solutions we create for our global clients. We are building a proof of concept for a new loan origination system for a large US mortgage lender, delivered through an agentic SDLC harness. This role builds the web front end and shows what agentic delivery looks like in practice.\nResponsibilities:\nBuild the POC web application front end using our agentic SDLC harness\nTurn SME requirements and the UX/UI designs into working software\nWork under the technical leadership of the Software Architect\nUse agentic tools in day-to-day delivery\n\nRequirements:\n8+ years of experience in software engineering, at Hi",
-      "source": "Site da empresa (CI&T)",
-      "source_type": "empresa",
-      "sector": "tech",
-      "category": "Empresas Tech / Full Stack",
-      "source_key": "Lever/CI&T",
-      "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 16
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 17
     },
     {
       "tags": [
@@ -3777,8 +3837,36 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 16
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 17
+    },
+    {
+      "tags": [
+        "Prod_GU11",
+        "Homeoffice"
+      ],
+      "salary": "PJ ou CLT",
+      "expires_at": null,
+      "id": "lever-ciandt-0cc26147-4654-4db5-911e-1b972fba0997",
+      "title": "AI Engineer (Software Architect) Java (São Paulo )",
+      "company": "CI&T",
+      "location": "Remoto · Brasil",
+      "location_type": "remote",
+      "is_compatible_location": true,
+      "modalities": [
+        "PJ ou CLT"
+      ],
+      "url": "https://jobs.lever.co/ciandt/0cc26147-4654-4db5-911e-1b972fba0997",
+      "publication_date": "2026-11-12T18:17:08.677Z",
+      "description": "Na CI&T , ajudamos grandes empresas a transformar o potencial da AI em impacto real nos negócios com AI Deployment, execução AI-native e tech-integrated business solutions.\nCom 30 anos de experiência em transformação tecnológica, aceleramos inovação com expertise em agentic SDLC, application modernization, Data & AI, martech e business strategy. \nSomos 8.000 CI&Ters em mais de 25 países, colaborando para construir soluções com impacto real. AI já faz parte da forma como trabalhamos, evoluímos e inovamos todos os dias.\nImportante: se você reside na Região Metropolitana de Campinas, sua presença nos escritórios da cidade será obrigatória, conforme a política de frequencia vigente.\n\n\nNa CI&T, estamos abrindo uma posição inédita de AI Engineer na nossa operação dedicada à Porto.\nÉ um papel sênior, equivalente a um Software Architect, para atuar em uma frente estratégica: a construção de uma plataforma de contexto do cliente. Ela vai consolidar, em tempo quase real, eventos e dados de múltiplos produtos e sistemas (seguros, banco, atendimento, CRM, analytics e data lake) para viabilizar experiências personalizadas, proativas e omnichannel. Também vai alimentar motores de recomendação (N",
+      "source": "Site da empresa (CI&T)",
+      "source_type": "empresa",
+      "sector": "tech",
+      "category": "Empresas Tech / Full Stack",
+      "source_key": "Lever/CI&T",
+      "verified": true,
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 17
     },
     {
       "tags": [
@@ -3805,8 +3893,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 16
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 17
     },
     {
       "tags": [
@@ -3833,8 +3921,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 16
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 17
     },
     {
       "tags": [
@@ -3862,8 +3950,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Ashby/Nubank",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 16
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 17
     },
     {
       "tags": [
@@ -3891,8 +3979,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Ashby/Supabase",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 16
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 17
     },
     {
       "tags": [
@@ -3920,8 +4008,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Ashby/Supabase",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 16
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 17
     },
     {
       "tags": [
@@ -3949,8 +4037,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Ashby/Supabase",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 16
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 17
     },
     {
       "tags": [
@@ -3980,8 +4068,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Remotive",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 16
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 17
     },
     {
       "tags": [
@@ -4007,8 +4095,35 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Greenhouse/Jusbrasil",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 17
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 18
+    },
+    {
+      "tags": [
+        "Prod_Theta"
+      ],
+      "salary": "PJ ou CLT",
+      "expires_at": null,
+      "id": "lever-ciandt-855b0695-6dbd-42dd-9e33-dce73f0e9f61",
+      "title": "Senior FullStack SDLC (React/.NET)",
+      "company": "CI&T",
+      "location": "Remoto · Brasil",
+      "location_type": "remote",
+      "is_compatible_location": true,
+      "modalities": [
+        "PJ ou CLT"
+      ],
+      "url": "https://jobs.lever.co/ciandt/855b0695-6dbd-42dd-9e33-dce73f0e9f61",
+      "publication_date": "2026-11-11T18:07:18.068Z",
+      "description": "At CI&T, we help large enterprises transform the potential of AI into real business impact with AI Deployment, AI-native execution, and tech-integrated business solutions.\nWith 30 years of experience in technological transformation, we accelerate innovation with expertise in Agentic SDLC, Application modernization, Data & AI, Martech and Business strategy.\nWe are 8,000 CI&Ters across more than 25 countries, collaborating to build solutions with real impact. AI is already part of how we work, evolve, and innovate every day.\n\n\nAbout Us:\nAt CI&T, our rapid growth is fueled by the innovative solutions we create for our global clients. We are building a proof of concept for a new loan origination system for a large US mortgage lender, delivered through an agentic SDLC harness. This role builds the web front end and shows what agentic delivery looks like in practice.\nResponsibilities:\nBuild the POC web application front end using our agentic SDLC harness\nTurn SME requirements and the UX/UI designs into working software\nWork under the technical leadership of the Software Architect\nUse agentic tools in day-to-day delivery\n\nRequirements:\n8+ years of experience in software engineering, at Hi",
+      "source": "Site da empresa (CI&T)",
+      "source_type": "empresa",
+      "sector": "tech",
+      "category": "Empresas Tech / Full Stack",
+      "source_key": "Lever/CI&T",
+      "verified": true,
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 18
     },
     {
       "tags": [
@@ -4036,8 +4151,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Ashby/Nubank",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 17
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 18
     },
     {
       "tags": [
@@ -4063,8 +4178,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Gupy/Stefanini",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 17
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 18
     },
     {
       "tags": [
@@ -4090,8 +4205,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Gupy/Bemobi",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 17
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 18
     },
     {
       "tags": [
@@ -4117,8 +4232,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Greenhouse/Banco Inter",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 18
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 19
     },
     {
       "tags": [
@@ -4145,8 +4260,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 18
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 19
     },
     {
       "tags": [
@@ -4173,8 +4288,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 18
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 19
     },
     {
       "tags": [
@@ -4201,8 +4316,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 18
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 19
     },
     {
       "tags": [
@@ -4230,8 +4345,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Ashby/Supabase",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 18
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 19
     },
     {
       "tags": [
@@ -4260,8 +4375,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Himalayas",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 18
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 19
     },
     {
       "tags": [
@@ -4287,8 +4402,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Gupy/Stefanini",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 19
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 20
     },
     {
       "tags": [
@@ -4317,8 +4432,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Comunidades GitHub",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 19
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 20
     },
     {
       "tags": [
@@ -4349,8 +4464,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Comunidades GitHub",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 20
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 21
     },
     {
       "tags": [
@@ -4378,8 +4493,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Ashby/Nubank",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 21
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 22
     },
     {
       "tags": [
@@ -4405,8 +4520,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Gupy/Asaas",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 21
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 22
     },
     {
       "tags": [
@@ -4432,8 +4547,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Greenhouse/Banco Inter",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 22
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 23
     },
     {
       "tags": [
@@ -4459,8 +4574,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Greenhouse/Jusbrasil",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 22
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 23
     },
     {
       "tags": [
@@ -4486,8 +4601,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 22
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 23
     },
     {
       "tags": [
@@ -4514,35 +4629,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Lever/CI&T",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 23
-    },
-    {
-      "tags": [
-        "Desenvolvimento Full Stack"
-      ],
-      "salary": "CLT",
-      "expires_at": "2027-11-04",
-      "id": "gupy-stefanini-12835743",
-      "title": "Analista Desenvolvedor de Sistemas",
-      "company": "Stefanini",
-      "location": "Remoto · Brasil",
-      "location_type": "remote",
-      "is_compatible_location": true,
-      "modalities": [
-        "CLT"
-      ],
-      "url": "https://stefanini.gupy.io/jobs/12835743",
-      "publication_date": "2026-11-04T18:08:20.909Z",
-      "description": "Na Stefanini, acreditamos no poder da colaboração. Co-criamos soluções inovadoras em parceria com nossos clientes, combinando tecnologia de ponta, inteligência artificial e a criatividade humana. Estamos na vanguarda da resolução de problemas de negócios, proporcionando impacto real em escala global. Ao se juntar à Stefanini, você se torna parte de uma jornada global de transformação. Estamos empenhados em criar impacto positivo não apenas nos negócios, mas também na vida de nossos colaboradores. Se você procura uma oportunidade de crescimento profissional em uma empresa que valoriza inovação, respeito, autonomia e parceria, você encontra aqui! Junte-se a nós e seja parte da mudança! Principais Responsabilidades: Profissional com experiência em análise e desenvolvimento de soluções de sistemas, atuando na identificação de necessidades do negócio, levantamento e detalhamento de requisitos, desenho de soluções e acompanhamento das demandas junto às equipes técnicas e áreas de negócio. Deve possuir perfil analítico, organizado, proativo e desenrolado, com capacidade para conduzir demandas de ponta a ponta, solucionar problemas, negociar prioridades e se comunicar de forma clara com di",
-      "source": "Site da empresa (Stefanini via Gupy)",
-      "source_type": "empresa",
-      "sector": "tech",
-      "category": "Empresas Tech / Full Stack",
-      "source_key": "Gupy/Stefanini",
-      "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 23
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 24
     },
     {
       "tags": [
@@ -4570,8 +4658,35 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Ashby/Supabase",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 24
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 25
+    },
+    {
+      "tags": [
+        "Desenvolvimento Full Stack"
+      ],
+      "salary": "CLT",
+      "expires_at": "2027-11-04",
+      "id": "gupy-stefanini-12835743",
+      "title": "Analista Desenvolvedor de Sistemas",
+      "company": "Stefanini",
+      "location": "Remoto · Brasil",
+      "location_type": "remote",
+      "is_compatible_location": true,
+      "modalities": [
+        "CLT"
+      ],
+      "url": "https://stefanini.gupy.io/jobs/12835743",
+      "publication_date": "2026-11-04T18:08:20.909Z",
+      "description": "Na Stefanini, acreditamos no poder da colaboração. Co-criamos soluções inovadoras em parceria com nossos clientes, combinando tecnologia de ponta, inteligência artificial e a criatividade humana. Estamos na vanguarda da resolução de problemas de negócios, proporcionando impacto real em escala global. Ao se juntar à Stefanini, você se torna parte de uma jornada global de transformação. Estamos empenhados em criar impacto positivo não apenas nos negócios, mas também na vida de nossos colaboradores. Se você procura uma oportunidade de crescimento profissional em uma empresa que valoriza inovação, respeito, autonomia e parceria, você encontra aqui! Junte-se a nós e seja parte da mudança! Principais Responsabilidades: Profissional com experiência em análise e desenvolvimento de soluções de sistemas, atuando na identificação de necessidades do negócio, levantamento e detalhamento de requisitos, desenho de soluções e acompanhamento das demandas junto às equipes técnicas e áreas de negócio. Deve possuir perfil analítico, organizado, proativo e desenrolado, com capacidade para conduzir demandas de ponta a ponta, solucionar problemas, negociar prioridades e se comunicar de forma clara com di",
+      "source": "Site da empresa (Stefanini via Gupy)",
+      "source_type": "empresa",
+      "sector": "tech",
+      "category": "Empresas Tech / Full Stack",
+      "source_key": "Gupy/Stefanini",
+      "verified": true,
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 25
     },
     {
       "tags": [
@@ -4597,8 +4712,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Gupy/Stefanini",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 25
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 26
     },
     {
       "tags": [
@@ -4624,8 +4739,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Gupy/Stefanini",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 25
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 26
     },
     {
       "tags": [
@@ -4651,8 +4766,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Gupy/Stefanini",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 25
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 26
     },
     {
       "tags": [
@@ -4678,8 +4793,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Gupy/PagBank",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 25
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 26
     },
     {
       "tags": [
@@ -4707,8 +4822,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Ashby/Supabase",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 28
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 29
     },
     {
       "tags": [
@@ -4734,8 +4849,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Gupy/Stefanini",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 28
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 29
     },
     {
       "tags": [
@@ -4761,8 +4876,8 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Gupy/Stefanini",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 28
+      "verified_at": "2026-11-29T18:20:03.127Z",
+      "days_ago": 29
     },
     {
       "tags": [
@@ -4794,123 +4909,7 @@
       "category": "Empresas Tech / Full Stack",
       "source_key": "Comunidades GitHub",
       "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 28
-    },
-    {
-      "tags": [
-        "Prod_Centaurus+",
-        "Homeoffice"
-      ],
-      "salary": "PJ ou CLT",
-      "expires_at": null,
-      "id": "lever-ciandt-58dce197-882e-454f-8771-2fcc214542ea",
-      "title": "Data Architect (Databricks), Brazil",
-      "company": "CI&T",
-      "location": "Remoto · Brasil",
-      "location_type": "remote",
-      "is_compatible_location": true,
-      "modalities": [
-        "PJ ou CLT"
-      ],
-      "url": "https://jobs.lever.co/ciandt/58dce197-882e-454f-8771-2fcc214542ea",
-      "publication_date": "2026-10-29T18:36:44.149Z",
-      "description": "At CI&T, we help large enterprises transform the potential of AI into real business impact with AI Deployment, AI-native execution, and tech-integrated business solutions.\nWith 30 years of experience in technological transformation, we accelerate innovation with expertise in Agentic SDLC, Application modernization, Data & AI, Martech and Business strategy.\nWe are 8,000 CI&Ters across more than 25 countries, collaborating to build solutions with real impact. AI is already part of how we work, evolve, and innovate every day.\n\n\nWe are looking for a Data Architect with strong AWS expertise to drive the strategy, development, and execution of our enterprise data platforms and analytics products. In this role, you will bridge the gap between business stakeholders, data engineers, and data science teams to transform raw data assets into scalable, high-value data products. You will leverage cloud-native AWS services to manage the product lifecycle from discovery to rollout, ensuring high data quality, governance, and business impact.\nResponsibilities:\nTarget architecture: Defines the target data architecture on AWS for the migration from Databricks, by documenting design decisions, pattern",
-      "source": "Site da empresa (CI&T)",
-      "source_type": "empresa",
-      "sector": "tech",
-      "category": "Empresas Tech / Full Stack",
-      "source_key": "Lever/CI&T",
-      "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 29
-    },
-    {
-      "tags": [
-        "Prod_Centaurus+",
-        "Homeoffice"
-      ],
-      "salary": "PJ ou CLT",
-      "expires_at": null,
-      "id": "lever-ciandt-35f74c50-113b-4f7b-b1fa-d92e4c4b2159",
-      "title": "Data Architect (Databricks), Colombia",
-      "company": "CI&T",
-      "location": "Remoto · Brasil",
-      "location_type": "remote",
-      "is_compatible_location": true,
-      "modalities": [
-        "PJ ou CLT"
-      ],
-      "url": "https://jobs.lever.co/ciandt/35f74c50-113b-4f7b-b1fa-d92e4c4b2159",
-      "publication_date": "2026-10-29T18:37:53.424Z",
-      "description": "At CI&T, we help large enterprises transform the potential of AI into real business impact with AI Deployment, AI-native execution, and tech-integrated business solutions.\nWith 30 years of experience in technological transformation, we accelerate innovation with expertise in Agentic SDLC, Application modernization, Data & AI, Martech and Business strategy.\nWe are 8,000 CI&Ters across more than 25 countries, collaborating to build solutions with real impact. AI is already part of how we work, evolve, and innovate every day.\n\n\nWe are looking for a Data Architect with strong AWS expertise to drive the strategy, development, and execution of our enterprise data platforms and analytics products. In this role, you will bridge the gap between business stakeholders, data engineers, and data science teams to transform raw data assets into scalable, high-value data products. You will leverage cloud-native AWS services to manage the product lifecycle from discovery to rollout, ensuring high data quality, governance, and business impact.\n \nResponsibilities:\nTarget architecture: Defines the target data architecture on AWS for the migration from Databricks, by documenting design decisions, patte",
-      "source": "Site da empresa (CI&T)",
-      "source_type": "empresa",
-      "sector": "tech",
-      "category": "Empresas Tech / Full Stack",
-      "source_key": "Lever/CI&T",
-      "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 29
-    },
-    {
-      "tags": [
-        "⚖️ CLT",
-        "👦 Junior",
-        "⚖️ Outros"
-      ],
-      "salary": "CLT",
-      "expires_at": null,
-      "id": "gh-issue-6105915237",
-      "title": "Full Cycle Developer (Júnior) na Coodesh",
-      "company": "Coodesh",
-      "location": "Nova Lima, Brasil · presencial/híbrido",
-      "location_type": "bh",
-      "is_compatible_location": true,
-      "modalities": [
-        "CLT"
-      ],
-      "url": "https://github.com/react-brasil/vagas/issues/3038",
-      "publication_date": "2026-10-29T18:20:29Z",
-      "description": "## Descrição da vaga: Esta é uma vaga de um parceiro da plataforma Coodesh, ao candidatar-se você terá acesso as informações completas sobre a empresa e benefícios. Fique atento ao redirecionamento que vai te levar para uma url [https://coodesh.com](https://coodesh.com/jobs/full-cycle-developer-junior-192511247?utm_source=github&utm_medium=react-brasil-vagas&modal=open) para realizar a candidatura. 👋 Estamos contratando: **Pessoa Desenvolvedora Full Cycle** Quer fazer parte de um time que está transformando a logística por meio da tecnologia? Se você é apaixonado(a) por desenvolvimento, gosta de desafios e quer participar da construção de soluções que geram impacto real no negócio, essa oportunidade pode ser para você! **O que você vai fazer no dia a dia:** Atuar em todas as etapas do ciclo de desenvolvimento, desde a modelagem da solução até o acompanhamento em produção; Desenvolver soluções de ponta a ponta, colaborando com equipes multidisciplinares; Contribuir ativamente para a transformação digital da logística, elevando o nível de qualidade e eficiência dos nossos processos; Participar da construção de produtos e soluções inovadoras com impacto direto na operação. **O que of",
-      "source": "Comunidade react-brasil/vagas",
-      "source_type": "comunidade",
-      "sector": "tech",
-      "category": "Empresas Tech / Full Stack",
-      "source_key": "Comunidades GitHub",
-      "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
-      "days_ago": 29
-    },
-    {
-      "tags": [
-        "admin",
-        "api",
-        "AWS",
-        "backend",
-        "cloud"
-      ],
-      "salary": "$3.5k–$5k/month",
-      "expires_at": null,
-      "id": "remotive-2091165",
-      "title": "Full-Stack Developer",
-      "company": "Fluence International, Inc.",
-      "location": "Remoto internacional · Worldwide (sem visto)",
-      "location_type": "remote",
-      "is_compatible_location": true,
-      "modalities": [
-        "PJ Internacional / Contractor"
-      ],
-      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
-      "publication_date": "2026-10-29T18:22:41",
-      "description": "We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You’ll work closely with and report to our Senior AI & Design Lead to turn product requirements into robust, secure, and well-documented applications, as well as maintain existing ones. What you’ll do Build and maintain full-stack web applications using React and Next.js . Architect reliable, performant backends and APIs; familiarity with AWS (Lambda, ECS/Fargate, API Gateway, RDS/DynamoDB, S3, CloudFront, Cognito, etc.) is important. AWS Bedrock and AWS CloudTrail experience is a plus. Implement secure authentication, authorization, and role-based access for clinician, admin, and other user workflows. Design data models and flows with privacy, auditability, and regulatory considerations in mind. Integrate with internal and external APIs and third-party services used in our B2B stack. Experience with LLM/AI features in production (guardrails, logging, security considerations). Implement logging, monitor performance, and ship production-quality code. Datadog and Sentry ",
-      "source": "Remotive",
-      "source_type": "agregador",
-      "sector": "saude",
-      "category": "Hospitais & Clínicas (Saúde)",
-      "source_key": "Remotive",
-      "verified": true,
-      "verified_at": "2026-11-28T17:49:48.340Z",
+      "verified_at": "2026-11-29T18:20:03.127Z",
       "days_ago": 29
     }
   ]
