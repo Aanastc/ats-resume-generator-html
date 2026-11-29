@@ -1862,8 +1862,75 @@ function getCandidateSkillsList() {
 	return [...new Set(skills)];
 }
 
+const JOB_REQUIREMENT_PATTERNS = [
+	["TypeScript", /\btypescript\b/i],
+	["JavaScript", /\bjavascript\b|\bes6\b/i],
+	["Python", /\bpython\b/i],
+	["Java", /\bjava\b(?!script)/i],
+	["Kotlin", /\bkotlin\b/i],
+	["Go", /\bgolang\b|\bgo (developer|engineer)\b|\b(?:with|in|com|em) go\b(?![- ](?:to|live|beyond))/i],
+	["C#/.NET", /\bc#|\.net\b|\bdotnet\b|asp\.net/i],
+	["PHP", /\bphp\b/i],
+	["Ruby/Rails", /\bruby\b|\brails\b/i],
+	["Rust", /\brust\b/i],
+	["SQL", /\bsql\b/i],
+	["React", /\breact(\.js|js)?\b(?! native)/i],
+	["Next.js", /\bnext\.?js\b/i],
+	["Angular", /\bangular\b/i],
+	["Vue.js", /\bvue(\.js|js)?\b/i],
+	["React Native", /\breact native\b|\bexpo\b/i],
+	["Flutter", /\bflutter\b/i],
+	["Tailwind CSS", /\btailwind/i],
+	["Node.js", /\bnode(\.js|js)?\b/i],
+	["NestJS", /\bnest(\.js|js)?\b/i],
+	["Express", /\bexpress(\.js|js)?\b/i],
+	["FastAPI", /\bfastapi\b/i],
+	["Django", /\bdjango\b/i],
+	["Spring Boot", /\bspring( boot)?\b/i],
+	["Laravel", /\blaravel\b/i],
+	["GraphQL", /\bgraphql\b/i],
+	["gRPC", /\bgrpc\b/i],
+	["REST APIs", /\brest(ful)?\b|\bapis? rest/i],
+	["Microsserviços", /micro-?servi[cç]|microservices?/i],
+	["PostgreSQL", /\bpostgres(ql)?\b/i],
+	["MySQL", /\bmysql\b/i],
+	["MongoDB", /\bmongo(db)?\b/i],
+	["Redis", /\bredis\b/i],
+	["DynamoDB", /\bdynamodb\b/i],
+	["Elasticsearch", /\belastic(search)?\b|\bopensearch\b/i],
+	["Kafka", /\bkafka\b/i],
+	["RabbitMQ", /\brabbit ?mq\b/i],
+	["AWS SQS/SNS", /\bsqs\b|\bsns\b/i],
+	["Supabase", /\bsupabase\b/i],
+	["BigQuery", /\bbigquery\b/i],
+	["Spark", /\bspark\b/i],
+	["Airflow", /\bairflow\b/i],
+	["AWS", /\baws\b|amazon web services/i],
+	["GCP", /\bgcp\b|google cloud/i],
+	["Azure", /\bazure\b/i],
+	["Docker", /\bdocker\b|containers?\b/i],
+	["Kubernetes", /\bkubernetes\b|\bk8s\b|\beks\b|\bgke\b|\baks\b/i],
+	["Terraform", /\bterraform\b|infrastructure as code|\biac\b/i],
+	["CI/CD", /\bci\s*\/\s*cd\b|github actions|gitlab ci|jenkins/i],
+	["Observabilidade", /observabil|prometheus|grafana|opentelemetry|datadog|new relic/i],
+	["Serverless", /serverless|\blambda\b|cloud functions/i],
+	["Testes automatizados", /\b(unit|integration|e2e) tests?|testes? (unit|automatizad|de integra)|\bjest\b|\bvitest\b|\bcypress\b|\bplaywright\b|\bpytest\b|\btdd\b/i],
+	["System Design", /system design|arquitetura de software|\bsolid\b|escalabilidade/i],
+	["Event-driven", /event[- ]driven|orientad[oa] a eventos|event sourcing|\bcqrs\b/i],
+	["Segurança/OWASP", /\bowasp\b|devsecops|appsec|oauth|\bjwt\b|\bsso\b|keycloak/i],
+	["LLMs / GenAI", /\bllms?\b|generative ai|ia generativa|genai|openai|gemini|anthropic|langchain/i],
+	["RAG / Vector DB", /\brag\b|retrieval[- ]augmented|pgvector|vector (db|database)|embeddings?/i],
+	["AI Agents / MCP", /\bmcp\b|model context protocol|ai agents?|agentes? de ia|agentic|tool calling/i],
+	["Machine Learning", /machine learning|\bmlops\b|pytorch|tensorflow/i],
+	["HL7/FHIR", /\bfhir\b|\bhl7\b|\bdicom\b/i],
+	["LGPD/HIPAA", /\blgpd\b|\bhipaa\b|\bgdpr\b/i],
+	["Moodle/LMS", /\bmoodle\b|\blms\b|\blti\b|\bscorm\b/i],
+	["Pagamentos/Stripe", /\bpix\b|payments?|pagamentos?|stripe/i],
+];
+
 function evaluateJobMatch(job, candidateSkills) {
-	const text = ` ${norm(`${job.title} ${(job.tags || []).join(" ")} ${job.description || ""}`)} `;
+	const rawJobText = `${job.title || ""} ${(job.tags || []).join(" ")} ${job.description || ""}`;
+	const text = ` ${norm(rawJobText)} `;
 	const matched = candidateSkills.filter((skill) => {
 		const s = norm(skill);
 		if (s.length < 2 || s.split(" ").length > 3) return false;
@@ -1873,6 +1940,16 @@ function evaluateJobMatch(job, candidateSkills) {
 		return re.test(text);
 	});
 	const uniqueMatches = [...new Set(matched)];
+
+	// Detecta requisitos pedidos pela vaga que NÃO aparecem no currículo atual
+	const cvFullText = `${resumeSearchBlob(currentResume || {})} ${candidateSkills.join(" ")}`;
+	const missingSkills = [];
+	const matchedNormSet = new Set(uniqueMatches.map((m) => norm(m)));
+	for (const [label, re] of JOB_REQUIREMENT_PATTERNS) {
+		if (!re.test(rawJobText)) continue;
+		if (re.test(cvFullText) || matchedNormSet.has(norm(label))) continue;
+		missingSkills.push(label);
+	}
 
 	let score = 50 + Math.min(30, uniqueMatches.length * 5);
 	const isHealthcare = job.sector === "saude";
@@ -1885,6 +1962,7 @@ function evaluateJobMatch(job, candidateSkills) {
 	return {
 		score,
 		matchedSkills: uniqueMatches.slice(0, 6),
+		missingSkills: missingSkills.slice(0, 6),
 		isHealthcare,
 		isEdTech,
 		isInternational: jobPlace(job) === "intl",
@@ -1980,7 +2058,11 @@ function jobCardHtml(job, idx) {
       <div class="job-meta">${chips.join("")}</div>
       ${job.description ? `<p class="job-excerpt">${escapeHtml(job.description)}</p>` : ""}
       <div class="job-foot">
-        <div class="job-skills">${job.matchedSkills.length ? `<span class="skills-label">Você tem:</span>${job.matchedSkills.map((s) => `<span class="skill-tag">${escapeHtml(s)}</span>`).join("")}` : ""}${salary}</div>
+        <div class="job-skills-stack">
+          ${job.matchedSkills.length ? `<div class="job-skills"><span class="skills-label">Você tem:</span>${job.matchedSkills.map((s) => `<span class="skill-tag">${escapeHtml(s)}</span>`).join("")}</div>` : ""}
+          ${(job.missingSkills || []).length ? `<div class="job-skills job-skills-missing"><span class="skills-label missing">Falta no CV:</span>${job.missingSkills.map((s) => `<span class="skill-tag missing" title="Pedido na vaga, não encontrado no seu currículo atual">${escapeHtml(s)}</span>`).join("")}</div>` : ""}
+          ${salary ? `<div class="job-skills">${salary}</div>` : ""}
+        </div>
         <div class="job-actions">
           <button type="button" class="btn btn-icon-only toggle${track.saved ? " on" : ""}" data-track="saved" data-job="${idx}" aria-pressed="${!!track.saved}" title="${track.saved ? "Remover das vagas salvas" : "Salvar vaga"}">${icon("bookmark")}</button>
           <button type="button" class="btn btn-secondary btn-sm toggle${track.applied_at ? " on" : ""}" data-track="applied" data-job="${idx}" title="${track.applied_at ? "Abrir o acompanhamento desta candidatura" : "Marque quando enviar sua candidatura: ela entra na planilha de acompanhamento"}">${icon(track.applied_at ? "table" : "send")}${track.applied_at ? "Ver candidatura" : "Apliquei"}</button>

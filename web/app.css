@@ -4751,3 +4751,23 @@ body {
   border-color: color-mix(in srgb, var(--accent) 35%, transparent);
   font-weight: 600;
 }
+
+/* Requisitos faltantes nos cards de Vagas */
+.job-skills-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+  min-width: 200px;
+}
+
+.skills-label.missing {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.skill-tag.missing {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-color: color-mix(in srgb, var(--accent) 35%, transparent);
+}
