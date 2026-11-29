@@ -88,28 +88,54 @@
       badge: "Prioridade Máxima",
       fields: [
         {
-          field: "Headline (EN — para gringa)",
-          value: "Full Stack & AI Application Engineer | TypeScript, React, Node.js, Python, AWS | Building Production SaaS & LLM Workflows"
+          field: "Headline / Título do Perfil",
+          pt: "Engenheira de Software Full Stack & IA Aplicada | TypeScript, React, Node.js, PHP, Python, PostgreSQL, AWS & Cloud",
+          en: "Full Stack & AI Application Engineer | TypeScript, React, Node.js, Python, PostgreSQL, AWS | Building Production SaaS & LLM Workflows"
         },
         {
-          field: "Headline (PT-BR — Brasil)",
-          value: "Engenheira de Software Full Stack & IA Aplicada | TypeScript, React, Node.js, PHP, PostgreSQL, AWS & Cloud"
-        },
-        {
-          field: "Sobre / About (EN)",
-          value: "Software Engineer focused on shipping scalable web products, APIs, and applied AI/automation systems. Hands-on experience with TypeScript, React, Node.js, PHP/Moodle, Python, PostgreSQL, Redis, Docker, and AWS.\n\nWhat I bring:\n• End-to-end ownership from architecture & system design to production observability.\n• Strong product mindset (FDE / Forward Deployed & Customer-facing engineering).\n• Experience collaborating asynchronously with cross-functional teams.\n\nOpen to Remote International (USD Contractor / EOR) & Senior/Mid Full Stack, AI Engineer, or FDE roles."
+          field: "Sobre / About",
+          pt: "Engenheira de Software Full Stack focada em construir e evoluir aplicações web em produção, APIs escaláveis, integrações corporativas e fluxos de IA Aplicada. Experiência prática com TypeScript, React, Node.js, PHP/Moodle, Python, PostgreSQL, Redis, Docker, AWS e CI/CD.\n\nPrincipais frentes:\n• Arquitetura ponta a ponta: do design de APIs e bancos de dados até deploy e observabilidade.\n• Visão de produto e cliente (perfil Forward Deployed / Customer-Facing Engineering).\n• Automação de processos, Design Systems via NPM e aplicações com LLMs/RAG.\n\nAberta a oportunidades Remotas (Brasil e Internacional — PJ/Contractor/EOR) como Full Stack, Backend, AI Application Engineer ou FDE.",
+          en: "Software Engineer focused on shipping scalable web products, APIs, and applied AI/automation systems. Hands-on experience with TypeScript, React, Node.js, PHP/Moodle, Python, PostgreSQL, Redis, Docker, AWS, and CI/CD.\n\nWhat I bring:\n• End-to-end ownership from API & system design to production deployment and observability.\n• Strong product & customer mindset (Forward Deployed / Customer-Facing Engineering).\n• Process automation, NPM Design Systems, and practical LLM/RAG workflows.\n\nOpen to Remote International (USD Contractor / EOR) & Mid/Senior Full Stack, Backend, AI Application Engineer, or FDE roles."
         },
         {
           field: "Open to Work (Só Recrutadores)",
-          value: "Cargos: Software Engineer, Full Stack Engineer, Forward Deployed Engineer, AI Application Engineer, Backend Engineer | Modalidade: Remoto | Locais: Brazil, United States (Remote), Europe (Remote), Latin America"
+          pt: "Cargos: Engenheira de Software, Desenvolvedora Full Stack, Engenheira Backend, Engenheira de IA Aplicada, Forward Deployed Engineer | Modalidade: Remoto / Híbrido BH | Locais: Brasil, Belo Horizonte (MG), América Latina, EUA (Remoto), Europa (Remoto)",
+          en: "Job Titles: Software Engineer, Full Stack Engineer, Backend Engineer, AI Application Engineer, Forward Deployed Engineer | Workplace: Remote | Locations: Brazil, Latin America, United States (Remote), Europe (Remote)"
+        },
+        {
+          field: "Experiências Profissionais (Formato de Bullets)",
+          pt: "Comece cada bullet com verbo de ação no passado + tecnologia + impacto real. Ex.:\n• Desenvolveu e manteve aplicações web e integrações LMS (React, TypeScript, Node.js, PHP/Moodle, PostgreSQL) com pipelines CI/CD em GitHub Actions.\n• Estruturou Design System institucional distribuído via NPM, padronizando interfaces e reduzindo retrabalho entre squads.",
+          en: "Start every bullet with a strong past-tense action verb + tech + real impact. E.g.:\n• Built and maintained production web apps and LMS integrations (React, TypeScript, Node.js, PHP/Moodle, PostgreSQL) with GitHub Actions CI/CD.\n• Engineered an institutional React Design System distributed via NPM, standardizing UI components across teams."
+        },
+        {
+          field: "Formação Acadêmica & Pós-graduação",
+          pt: "Preencha graduação + pós-graduação/especializações em andamento (ex.: Pós-graduação FIAP / Arquitetura / Cloud / IA) e inclua projetos relevantes na descrição.",
+          en: "List your Bachelor's degree + postgraduate/specialization programs (e.g., Postgraduate in Software Architecture / Cloud / AI) and mention key capstone projects."
+        },
+        {
+          field: "Licenças e Certificações",
+          pt: "Adicione certificações oficiais (AWS, Google Cloud, Scrum, etc.) com URL da credencial verificável e ID — nunca misture cursos livres curtos com certificações de exame.",
+          en: "Add official exam certifications (AWS, Google Cloud, etc.) with verifiable credential URL and ID — keep short completion courses separate from official certs."
+        },
+        {
+          field: "Idiomas",
+          pt: "Português (Nativo) · Inglês (Profissional / Técnico Avançado — comunicação oral e escrita para times remotos) · Espanhol (Intermediário/Leitura)",
+          en: "Portuguese (Native or bilingual) · English (Full professional proficiency — daily technical & async communication) · Spanish (Limited working / reading)"
         },
         {
           field: "Seção Destaques (Featured)",
-          value: "1) Portfólio ao vivo + GitHub fixado | 2) Case técnico com métricas (arquitetura + impacto) | 3) Currículo ATS em Inglês (PDF) atualizado"
+          pt: "1) Portfólio ao vivo + GitHub fixado | 2) Case técnico com arquitetura e métricas reais | 3) Currículo ATS em PDF (PT e EN) atualizado",
+          en: "1) Live Portfolio + pinned GitHub | 2) Technical case study with architecture & real metrics | 3) Up-to-date English ATS Resume (PDF)"
         },
         {
           field: "Top Skills (Fixar as 3 primeiras)",
-          value: "TypeScript · React.js · Node.js · System Design · AWS · PostgreSQL · Python · LLM Integration · Docker · CI/CD"
+          pt: "TypeScript · React.js · Node.js · PostgreSQL · AWS · Docker · Python · System Design · CI/CD · Inteligência Artificial (LLMs/RAG)",
+          en: "TypeScript · React.js · Node.js · PostgreSQL · AWS · Docker · Python · System Design · CI/CD · Generative AI / LLMs"
+        },
+        {
+          field: "Informações de Contato & URL Personalizada",
+          pt: "Personalize a URL (linkedin.com/in/seu-nome), adicione e-mail profissional, GitHub, Portfólio e deixe o perfil bilíngue (Adicionar perfil em outro idioma → English).",
+          en: "Customize your handle (linkedin.com/in/your-name), add professional email, GitHub, Portfolio, and enable a secondary English LinkedIn profile."
         }
       ]
     },
@@ -118,9 +144,56 @@
       name: "GeekHunter (Empresas te encontram)",
       badge: "Brasil Tech",
       fields: [
-        { field: "Resumo / Bio", value: "Engenheira Full Stack com experiência em produção em React, TypeScript, Node.js, PHP, PostgreSQL e Cloud (AWS/Docker). Foco em entregas rápidas, arquitetura limpa e automação com IA." },
-        { field: "Stack Principal", value: "TypeScript, React, Node.js, PostgreSQL, Docker, AWS, Python, PHP" },
-        { field: "Regime & Modelo", value: "100% Remoto | PJ ou CLT | Resposta rápida a convites (mantém ranking alto)" }
+        {
+          field: "Cargo / Título Principal",
+          pt: "Engenheira de Software Full Stack (TypeScript, React, Node.js, Python & AWS)",
+          en: "Full Stack Software Engineer (TypeScript, React, Node.js, Python & AWS)"
+        },
+        {
+          field: "Resumo Profissional / Bio",
+          pt: "Engenheira de Software Full Stack com experiência em sistemas web em produção usando TypeScript, React, Node.js, PHP, Python, PostgreSQL e Cloud (AWS/Docker). Atuação ponta a ponta em arquitetura de APIs, Design Systems, pipelines CI/CD e automações com IA.",
+          en: "Full Stack Software Engineer experienced in production web systems using TypeScript, React, Node.js, PHP, Python, PostgreSQL, and Cloud (AWS/Docker). End-to-end ownership across APIs, Design Systems, CI/CD, and AI automation."
+        },
+        {
+          field: "Stack Principal & Tempo de Experiência",
+          pt: "Principais: TypeScript, React, Node.js, JavaScript, SQL/PostgreSQL, REST APIs, Git/CI/CD | Complementares: Python, PHP, Docker, AWS, Redis, LLMs/RAG",
+          en: "Primary: TypeScript, React, Node.js, JavaScript, SQL/PostgreSQL, REST APIs, Git/CI/CD | Secondary: Python, PHP, Docker, AWS, Redis, LLMs/RAG"
+        },
+        {
+          field: "Experiência Profissional & Conquistas",
+          pt: "Detalhe cada empresa com: contexto do produto, stack exata usada e 2–3 entregas concretas (ex.: integrações corporativas, Design System NPM, redução de retrabalho/erros).",
+          en: "Detail each company with: product context, exact tech stack used, and 2–3 concrete deliverables (e.g., enterprise integrations, NPM Design System, reliability gains)."
+        },
+        {
+          field: "Formação Acadêmica",
+          pt: "Graduação em Tecnologia/Computação + Pós-graduação em andamento. Informe instituição, curso e ano de conclusão/previsão.",
+          en: "Computer Science / Tech degree + Postgraduate studies. Include institution, degree title, and graduation/expected year."
+        },
+        {
+          field: "Nível de Inglês",
+          pt: "Avançado / Técnico (leitura de documentação, escrita assíncrona e conversação técnica para times internacionais).",
+          en: "Advanced / Technical English (documentation, async written communication, and technical interviews)."
+        },
+        {
+          field: "Modelo de Trabalho & Regime",
+          pt: "100% Remoto (ou Híbrido em Belo Horizonte, MG) | Aberta a PJ e CLT.",
+          en: "100% Remote (or Hybrid in Belo Horizonte, MG) | Open to PJ (B2B) and CLT."
+        },
+        {
+          field: "Pretensão Salarial",
+          pt: "Informe faixa realista separando CLT e PJ (use o Comparador Salarial na aba Evidências & Estratégia para calibrar líquido equivalente).",
+          en: "Provide a realistic range separating CLT and PJ (use the Salary Comparator in the Evidence & Strategy tab to calibrate net equivalents)."
+        },
+        {
+          field: "Disponibilidade / Aviso Prévio",
+          pt: "Imediata ou 15–30 dias (responda convites em até 24h na GeekHunter para manter o ranking alto no algoritmo).",
+          en: "Immediate or 15–30 days notice (reply to invites within 24h on GeekHunter to keep your algorithm ranking high)."
+        },
+        {
+          field: "Links Obrigatórios",
+          pt: "GitHub atualizado (com READMEs claros), LinkedIn e Portfólio em produção.",
+          en: "Updated GitHub (with clear READMEs), LinkedIn, and live Portfolio URL."
+        }
       ]
     },
     {
@@ -128,9 +201,56 @@
       name: "Revelo (Recrutamento Ativo — EUA/LATAM)",
       badge: "USD Remoto",
       fields: [
-        { field: "Primary Role", value: "Full Stack Software Engineer / AI Application Engineer" },
-        { field: "English Level", value: "Fluent / Advanced Technical English (prepare-se no Simulador de Áudio antes do assessment!)" },
-        { field: "Experience Summary", value: "Highlight production systems, APIs, cloud deployments, measurable impact (latency, conversion, automation hours saved) and async communication." }
+        {
+          field: "Primary Role & Target Titles",
+          pt: "Engenheira de Software Full Stack / Engenheira Backend / Engenheira de IA Aplicada",
+          en: "Full Stack Software Engineer / Backend Engineer / AI Application Engineer"
+        },
+        {
+          field: "Headline / Tagline",
+          pt: "Engenheira Full Stack & IA Aplicada · TypeScript, React, Node.js, Python, PostgreSQL, AWS · Brasil (UTC-3)",
+          en: "Full Stack & Applied AI Engineer · TypeScript, React, Node.js, Python, PostgreSQL, AWS · Brazil (UTC-3)"
+        },
+        {
+          field: "Professional Summary / Bio",
+          pt: "Engenheira Full Stack orientada a produto com vivência em aplicações web em produção, APIs REST, integrações corporativas, Cloud (AWS/Docker) e workflows com LLMs. Acostumada a documentação técnica, code reviews e colaboração assíncrona.",
+          en: "Product-minded Full Stack Engineer with production experience in scalable web apps, REST APIs, enterprise integrations, Cloud (AWS/Docker), and LLM workflows. Strong ownership, clean code reviews, and async collaboration."
+        },
+        {
+          field: "Core Tech Stack & Proficiency",
+          pt: "Especialista/Forte: TypeScript, JavaScript, React, Node.js, PostgreSQL, REST APIs, Git/CI/CD | Proficiente: Python, PHP, Docker, AWS, Redis, LLMs/RAG",
+          en: "Strong: TypeScript, JavaScript, React, Node.js, PostgreSQL, REST APIs, Git/CI/CD | Proficient: Python, PHP, Docker, AWS, Redis, LLMs/RAG"
+        },
+        {
+          field: "Work Experience & Impact",
+          pt: "Destaque sistemas em produção, decisões arquiteturais, métricas reais (tempo economizado, estabilidade, adoção) e trabalho em equipe multifuncional.",
+          en: "Highlight production systems, architectural decisions, measurable impact (latency, automation hours saved, adoption), and cross-functional collaboration."
+        },
+        {
+          field: "English Level & Timezone Overlap",
+          pt: "Inglês Avançado/Técnico (faça 2–3 treinos no Simulador de Áudio antes do assessment da Revelo) · Fuso UTC-3 com 4–6h de overlap diário com EUA (EST/CST).",
+          en: "Advanced / Fluent Technical English · Based in Brazil (UTC-3) with 4–6 hours daily overlap with US EST/CST teams."
+        },
+        {
+          field: "Work Authorization & Contract Type",
+          pt: "Residente no Brasil — pronta para atuar como Contractor Internacional (PJ/Deel/EOR), sem necessidade de visto de trabalho nos EUA.",
+          en: "Based in Brazil — ready to work as an Independent International Contractor (PJ/EOR/Deel) with no US visa sponsorship required."
+        },
+        {
+          field: "Expected Compensation (USD/mês)",
+          pt: "Defina faixa mensal em USD compatível com Pleno/Sênior LATAM (ex.: US$ 3.500 – US$ 5.500/mês conforme escopo e senioridade).",
+          en: "Set a realistic monthly USD range for LATAM Mid/Senior roles (e.g., $3,500 – $5,500/month depending on scope and seniority)."
+        },
+        {
+          field: "Availability / Notice Period",
+          pt: "Disponibilidade em 15–30 dias (ou imediata), dedicação integral (40h/semana).",
+          en: "Available within 15–30 days (or immediate), full-time (40h/week)."
+        },
+        {
+          field: "Links & Resume",
+          pt: "Suba o currículo ATS em Inglês (1–2 páginas), GitHub, LinkedIn e Portfólio.",
+          en: "Upload English ATS Resume (1–2 pages), GitHub, LinkedIn, and Portfolio."
+        }
       ]
     },
     {
@@ -138,9 +258,46 @@
       name: "Hired (Empresas se candidatam a você)",
       badge: "Salário Visível",
       fields: [
-        { field: "Desired Roles", value: "Full Stack Engineer, Backend Engineer, Forward Deployed Engineer (FDE), AI Engineer" },
-        { field: "Work Preference", value: "Remote (LATAM / Americas Timezone Overlap — UTC-3)" },
-        { field: "Pitch curto", value: "Product-minded Full Stack & AI Engineer who ships reliable web apps, data pipelines, and LLM integrations end-to-end." }
+        {
+          field: "Desired Roles & Seniority",
+          pt: "Full Stack Engineer, Software Engineer, Backend Engineer, Forward Deployed Engineer (FDE), AI Application Engineer (Pleno / Sênior)",
+          en: "Full Stack Engineer, Software Engineer, Backend Engineer, Forward Deployed Engineer (FDE), AI Application Engineer (Mid / Senior)"
+        },
+        {
+          field: "Short Pitch / Bio",
+          pt: "Engenheira Full Stack & IA com visão de produto que entrega aplicações web confiáveis, integrações de APIs e pipelines com LLMs de ponta a ponta.",
+          en: "Product-minded Full Stack & AI Engineer who ships reliable web apps, API integrations, and LLM workflows end-to-end."
+        },
+        {
+          field: "Top Skills & Languages",
+          pt: "TypeScript, React, Node.js, Python, PostgreSQL, AWS, Docker, CI/CD, System Design, LLMs/RAG",
+          en: "TypeScript, React, Node.js, Python, PostgreSQL, AWS, Docker, CI/CD, System Design, LLMs/RAG"
+        },
+        {
+          field: "Location & Remote Preference",
+          pt: "100% Remoto — América Latina / Brasil (fuso UTC-3 com sobreposição total ao horário comercial dos EUA).",
+          en: "100% Remote — LATAM / Brazil (UTC-3 with full US East/Central timezone overlap)."
+        },
+        {
+          field: "Work Authorization / Visa",
+          pt: "Contractor Internacional a partir do Brasil (sem necessidade de patrocínio de visto).",
+          en: "Remote International Contractor from Brazil (no visa sponsorship required)."
+        },
+        {
+          field: "Expected Salary / Rate",
+          pt: "Anual em USD (ex.: US$ 48k – US$ 72k/ano para contractor remoto LATAM) — ajuste conforme nível da vaga.",
+          en: "Annual USD expectation (e.g., $48k – $72k/year for LATAM remote contractor) — adjust by seniority."
+        },
+        {
+          field: "Experience & Education Highlights",
+          pt: "Preencha cargos, datas exatas, stack por experiência e formação acadêmica alinhadas 1:1 com o currículo ATS em inglês.",
+          en: "Fill roles, exact dates, tech stack per role, and education aligned 1:1 with your English ATS resume."
+        },
+        {
+          field: "Links (GitHub, LinkedIn, Portfolio)",
+          pt: "Inclua os 3 links ativos; empresas na Hired revisam projetos reais no GitHub antes de enviar proposta de entrevista.",
+          en: "Include all 3 live links; Hired companies review real GitHub projects before sending interview requests."
+        }
       ]
     },
     {
@@ -148,8 +305,51 @@
       name: "Andela (LATAM → Empresas Americanas)",
       badge: "Global",
       fields: [
-        { field: "Core Stack", value: "TypeScript, React, Node.js, Python, PostgreSQL, AWS, Docker" },
-        { field: "Assessment Prep", value: "Pratique algoritmos + System Design no StudyFlow e faça 3 rodadas de áudio em inglês no Simulador antes do screening." }
+        {
+          field: "Primary Specialization",
+          pt: "Engenharia de Software Full Stack (TypeScript / React / Node.js) + IA Aplicada & Cloud",
+          en: "Full Stack Software Engineering (TypeScript / React / Node.js) + Applied AI & Cloud"
+        },
+        {
+          field: "Professional Summary",
+          pt: "Engenheira de Software focada em sistemas web escaláveis, APIs resilientes, bancos relacionais e integrações com IA/Cloud. Forte autonomia em ambientes remotos distribuídos.",
+          en: "Software Engineer specializing in scalable web systems, resilient APIs, relational databases, and Cloud/AI integrations. High autonomy in distributed remote teams."
+        },
+        {
+          field: "Core Technical Stack",
+          pt: "TypeScript, JavaScript, React, Node.js, Python, PostgreSQL, Redis, Docker, AWS, GitHub Actions, REST APIs",
+          en: "TypeScript, JavaScript, React, Node.js, Python, PostgreSQL, Redis, Docker, AWS, GitHub Actions, REST APIs"
+        },
+        {
+          field: "Key Project / Production Impact",
+          pt: "Descreva 1–2 sistemas em produção (arquitetura, volume/usuários, decisões técnicas e resultado concreto).",
+          en: "Describe 1–2 production systems (architecture, scale/users, technical trade-offs, and measurable outcome)."
+        },
+        {
+          field: "English & Communication",
+          pt: "Inglês Técnico Avançado — pronta para daily standups, RFCs, code reviews e demos com stakeholders em inglês.",
+          en: "Advanced Technical English — comfortable with daily standups, RFCs, code reviews, and stakeholder demos."
+        },
+        {
+          field: "Timezone & Availability",
+          pt: "Brasil (UTC-3) · Tempo integral (40h/semana) · Sobreposição de 4–6h com US East/Central.",
+          en: "Brazil (UTC-3) · Full-time (40h/week) · 4–6h daily overlap with US East/Central."
+        },
+        {
+          field: "Expected Monthly Rate (USD)",
+          pt: "Informe expectativa mensal em USD (ex.: US$ 3.500 – US$ 5.500/mês) para contratos de longo prazo.",
+          en: "State monthly USD rate (e.g., $3,500 – $5,500/month) for long-term client engagements."
+        },
+        {
+          field: "Assessment Prep Checklist",
+          pt: "Antes do screening técnico: revise algoritmos, System Design no StudyFlow e faça 3 rodadas de áudio em inglês no Simulador.",
+          en: "Before technical screening: review algorithms, System Design in StudyFlow, and complete 3 English audio mock rounds."
+        },
+        {
+          field: "Links & Resume",
+          pt: "Currículo ATS em Inglês + GitHub + LinkedIn + Portfólio.",
+          en: "English ATS Resume + GitHub + LinkedIn + Portfolio."
+        }
       ]
     },
     {
@@ -157,8 +357,41 @@
       name: "Cord (Fale direto com CTO / Hiring Manager)",
       badge: "Sem Triagem RH",
       fields: [
-        { field: "Direct Message Template (EN)", value: "Hi {{name}}, I saw your team is scaling {{company}}'s platform. I'm a Full Stack & AI Engineer (TypeScript, React, Node.js, Python, AWS) based in Brazil (UTC-3, full US overlap). Recently built production SaaS & LLM workflows — would love to share how I can help ship faster. Open to a quick 15-min chat?" },
-        { field: "Headline", value: "Full Stack & Applied AI Engineer · TypeScript / React / Node / Python / AWS · UTC-3" }
+        {
+          field: "Headline / Positioning",
+          pt: "Engenheira Full Stack & IA Aplicada · TypeScript / React / Node / Python / AWS · Brasil (UTC-3)",
+          en: "Full Stack & Applied AI Engineer · TypeScript / React / Node / Python / AWS · Brazil (UTC-3)"
+        },
+        {
+          field: "Bio / About Me",
+          pt: "Engenheira Full Stack orientada a produto. Construo aplicações web em produção, APIs escaláveis e fluxos de IA com foco em velocidade com qualidade (testes, CI/CD e observabilidade).",
+          en: "Product-minded Full Stack Engineer shipping production web apps, scalable APIs, and applied AI workflows with strong engineering discipline (testing, CI/CD, observability)."
+        },
+        {
+          field: "Core Skills & Ideal Role",
+          pt: "Skills: TypeScript, React, Node.js, Python, PostgreSQL, AWS, Docker, LLMs | Papel ideal: Full Stack, Backend, AI Engineer ou FDE em startups/scale-ups remotas.",
+          en: "Skills: TypeScript, React, Node.js, Python, PostgreSQL, AWS, Docker, LLMs | Ideal role: Full Stack, Backend, AI Engineer, or FDE at remote startups/scale-ups."
+        },
+        {
+          field: "Location, Timezone & Work Auth",
+          pt: "Remoto do Brasil (UTC-3) — sobreposição com EUA e tarde da Europa (UK/CET). Contratação via PJ/Contractor/EOR sem visto.",
+          en: "Remote from Brazil (UTC-3) — overlaps with US and EU/UK afternoons. Contractor/EOR ready, no visa needed."
+        },
+        {
+          field: "Salary / Rate Expectation",
+          pt: "Faixa transparente em USD ou GBP/EUR conforme mercado da empresa (pesquise o budget listado na vaga da Cord).",
+          en: "Transparent USD or GBP/EUR range aligned with the salary band shown on Cord."
+        },
+        {
+          field: "Direct Message Template (CTO / Hiring Manager)",
+          pt: "Olá {{name}}, vi que o time está escalando a plataforma da {{company}}. Sou Engenheira Full Stack & IA (TypeScript, React, Node.js, Python, AWS) no Brasil (UTC-3). Recentemente construí aplicações SaaS em produção e fluxos com LLMs — adoraria conversar 15 min sobre como posso ajudar o time a entregar mais rápido.",
+          en: "Hi {{name}}, I saw your team is scaling {{company}}'s platform. I'm a Full Stack & AI Engineer (TypeScript, React, Node.js, Python, AWS) based in Brazil (UTC-3, full US/UK overlap). Recently built production SaaS & LLM workflows — would love to share how I can help ship faster. Open to a quick 15-min chat?"
+        },
+        {
+          field: "Follow-up Curto (após 4–5 dias)",
+          pt: "Oi {{name}}, passando só para retomar minha mensagem anterior sobre a vaga na {{company}}. Se fizer sentido, posso compartilhar um resumo rápido de um case técnico relevante para a stack de vocês.",
+          en: "Hi {{name}}, quick follow-up on my note about the engineering role at {{company}}. Happy to share a brief walkthrough of a relevant production project if helpful!"
+        }
       ]
     },
     {
@@ -166,8 +399,46 @@
       name: "Turing (Projetos Remotos EUA)",
       badge: "Aprovação Técnica",
       fields: [
-        { field: "Skill Quizzes Prioritários", value: "React, TypeScript, Node.js, Python, SQL/PostgreSQL, System Design" },
-        { field: "Profile Bio (EN)", value: "Full Stack Engineer with strong backend, cloud, and AI integration skills. Experienced in owning features from design docs to CI/CD production." }
+        {
+          field: "Primary Role & Track",
+          pt: "Full Stack Developer (React + Node.js/TypeScript) ou Backend & AI Application Engineer",
+          en: "Full Stack Developer (React + Node.js/TypeScript) or Backend & AI Application Engineer"
+        },
+        {
+          field: "Profile Bio / Summary",
+          pt: "Engenheira Full Stack com base sólida em backend, cloud e integração de IA. Experiência em liderar features ponta a ponta — da arquitetura e APIs até CI/CD em produção.",
+          en: "Full Stack Engineer with strong backend, cloud, and AI integration skills. Experienced in owning features from design docs and APIs to CI/CD production."
+        },
+        {
+          field: "Core Tech Stack & Frameworks",
+          pt: "TypeScript, React, Node.js, Python, PostgreSQL, Docker, AWS, REST APIs, GitHub Actions, LLMs/RAG",
+          en: "TypeScript, React, Node.js, Python, PostgreSQL, Docker, AWS, REST APIs, GitHub Actions, LLMs/RAG"
+        },
+        {
+          field: "Skill Quizzes Prioritários",
+          pt: "Priorize nesta ordem: TypeScript, React, Node.js, JavaScript, SQL/PostgreSQL, Python e System Design.",
+          en: "Prioritize in this order: TypeScript, React, Node.js, JavaScript, SQL/PostgreSQL, Python, and System Design."
+        },
+        {
+          field: "Work Experience Highlights",
+          pt: "Cadastre cada experiência com stack selecionada nas tags oficiais da Turing e bullets quantificados em inglês.",
+          en: "Log each role using Turing's official skill tags and concise, impact-oriented English bullets."
+        },
+        {
+          field: "English Level & US Overlap",
+          pt: "Inglês Avançado · Brasil (UTC-3) com mínimo de 4–6h de sobreposição com US EST/PST.",
+          en: "Advanced English · Brazil (UTC-3) with 4–6h daily overlap with US EST/PST."
+        },
+        {
+          field: "Availability & Monthly Rate (USD)",
+          pt: "Tempo integral (40h/semana), início em 2 semanas, taxa mensal em USD compatível com seu nível.",
+          en: "Full-time (40h/week), 2-week availability, competitive monthly USD contractor rate."
+        },
+        {
+          field: "Resume & Links",
+          pt: "Anexe o currículo ATS em inglês (PDF limpo 1 coluna) + GitHub + LinkedIn.",
+          en: "Upload clean single-column English ATS PDF resume + GitHub + LinkedIn."
+        }
       ]
     },
     {
@@ -175,8 +446,93 @@
       name: "Gupy (Empresas BR & Remotas)",
       badge: "ATS BR",
       fields: [
-        { field: "Apresente-se", value: "Engenheira de Software Full Stack com foco em TypeScript, React, Node.js, PHP, Python e Cloud (AWS/Docker). Experiência em sistemas críticos em produção, integrações com APIs/IA e arquitetura escalável." },
-        { field: "Regra de Ouro Gupy", value: "Use exatamente os mesmos títulos de cargo, datas e palavras-chave do currículo DOCX enviado; revise os campos importados automaticamente." }
+        {
+          field: "Apresente-se / Resumo",
+          pt: "Engenheira de Software Full Stack com experiência em TypeScript, React, Node.js, PHP, Python, PostgreSQL e Cloud (AWS/Docker). Atuo no desenvolvimento de sistemas web em produção, integrações de APIs, Design Systems e automação com IA.",
+          en: "Full Stack Software Engineer experienced in TypeScript, React, Node.js, PHP, Python, PostgreSQL, and Cloud (AWS/Docker), building production web systems, APIs, Design Systems, and AI automation."
+        },
+        {
+          field: "Objetivo Profissional",
+          pt: "Atuar como Engenheira de Software Full Stack / Backend / IA Aplicada em times de produto com foco em qualidade de código, arquitetura escalável e entrega contínua.",
+          en: "Contribute as a Full Stack / Backend / Applied AI Software Engineer in product teams focused on code quality, scalable architecture, and continuous delivery."
+        },
+        {
+          field: "Experiências Profissionais (Regra de Ouro Gupy)",
+          pt: "Revise sempre o preenchimento automático após subir o DOCX/PDF: use exatamente os mesmos cargos, empresas, datas e palavras-chave técnicas da vaga dentro das descrições.",
+          en: "Always review auto-parsed fields after uploading your DOCX/PDF: match exact job titles, companies, dates, and technical keywords from the job description."
+        },
+        {
+          field: "Formação Acadêmica & Cursos",
+          pt: "Preencha graduação e pós-graduação separadamente nos campos estruturados (a Gupy usa esses campos como filtro eliminatório em algumas vagas).",
+          en: "Fill undergraduate and postgraduate degrees in the structured education fields (Gupy uses them for automated screening filters)."
+        },
+        {
+          field: "Habilidades / Palavras-chave ATS",
+          pt: "TypeScript, JavaScript, React, Node.js, Python, PHP, PostgreSQL, SQL, REST APIs, Docker, AWS, Git, GitHub Actions, CI/CD, Testes Automatizados, System Design, IA Generativa",
+          en: "TypeScript, JavaScript, React, Node.js, Python, PHP, PostgreSQL, SQL, REST APIs, Docker, AWS, Git, GitHub Actions, CI/CD, Automated Testing, System Design, Generative AI"
+        },
+        {
+          field: "Idiomas",
+          pt: "Inglês: Avançado (leitura, escrita e conversação técnica) · Espanhol: Básico/Intermediário.",
+          en: "English: Advanced (reading, writing, technical speaking) · Spanish: Basic/Intermediate."
+        },
+        {
+          field: "Pretensão Salarial & Regime",
+          pt: "Informe um valor objetivo compatível com o cargo (CLT ou PJ) e deixe claro na observação se está aberta a negociação conforme benefícios.",
+          en: "Enter an objective salary figure matching the role (CLT or PJ) and note openness to discuss total compensation."
+        },
+        {
+          field: "Modalidade & Disponibilidade",
+          pt: "100% Remoto (ou Híbrido em Belo Horizonte/MG) · Disponibilidade imediata ou aviso prévio de 15–30 dias.",
+          en: "100% Remote (or Hybrid in Belo Horizonte/MG) · Immediate or 15–30 days notice."
+        },
+        {
+          field: "Pergunta: Por que quer trabalhar aqui?",
+          pt: "Acompanho o impacto da {{empresa}} no setor e me identifico com o desafio técnico de escalar produtos digitais confiáveis. Minha experiência com Full Stack, integrações e automação se conecta diretamente com a stack da vaga.",
+          en: "I admire {{company}}'s product impact and the technical challenge of scaling reliable digital platforms. My background in Full Stack engineering, APIs, and automation aligns directly with this role."
+        },
+        {
+          field: "Links (LinkedIn, GitHub, Portfólio)",
+          pt: "Preencha sempre os campos de URL completos com https:// — recrutadores clicam direto no GitHub e Portfólio pela triagem da Gupy.",
+          en: "Always include full https:// URLs for LinkedIn, GitHub, and Portfolio."
+        }
+      ]
+    },
+    {
+      id: "ats_direct",
+      name: "Greenhouse / Lever / Wellfound (Direto)",
+      badge: "Internacional",
+      fields: [
+        {
+          field: "Work Authorization / Visa Sponsorship",
+          pt: "Baseada no Brasil (UTC-3). Pronta para atuar como Contractor Internacional (PJ/Deel/EOR), sem necessidade de patrocínio de visto.",
+          en: "Based in Brazil (UTC-3). Ready to work as an independent international contractor (PJ/EOR/Deel) — no visa sponsorship required."
+        },
+        {
+          field: "Timezone & Remote Overlap",
+          pt: "América/São_Paulo (UTC-3) — 4 a 6 horas de sobreposição diária com horários US East/Central e tarde da Europa.",
+          en: "America/Sao_Paulo (UTC-3) — 4 to 6 hours of daily overlap with US East/Central and EU afternoon hours."
+        },
+        {
+          field: "Cover Note / Why this company?",
+          pt: "Sou Engenheira de Software Full Stack & IA (TypeScript, React, Node.js, Python, PostgreSQL, AWS) focada em entregar produtos em produção com qualidade e autonomia. A stack e o desafio da {{company}} combinam diretamente com minha experiência construindo aplicações web escaláveis e fluxos com IA.",
+          en: "I'm a Full Stack & Applied AI Engineer (TypeScript, React, Node.js, Python, PostgreSQL, AWS) focused on shipping reliable production software with high ownership. {{company}}'s stack and product challenges align closely with my experience building scalable web apps and LLM workflows."
+        },
+        {
+          field: "Expected Compensation",
+          pt: "Aberta a discutir conforme o budget da vaga para LATAM (faixa de referência: US$ 4.000 – US$ 6.000/mês Contractor ou R$ 10k – R$ 15k PJ/CLT).",
+          en: "Open to aligning with the budgeted range for LATAM contractors (reference range: $4,000 – $6,000/month depending on scope and equity/benefits)."
+        },
+        {
+          field: "Notice Period / Earliest Start Date",
+          pt: "Disponível para início em 15 a 30 dias (ou imediato conforme alinhamento).",
+          en: "Available to start within 2–4 weeks (or earlier if needed)."
+        },
+        {
+          field: "Portfolio / GitHub / LinkedIn",
+          pt: "Sempre cole os links completos do GitHub, Portfólio ao vivo e LinkedIn; em Greenhouse/Lever eles são os primeiros itens que o Engineering Manager abre.",
+          en: "Always paste full links to GitHub, live Portfolio, and LinkedIn — Engineering Managers open these first in Greenhouse/Lever."
+        }
       ]
     }
   ];
@@ -314,36 +670,60 @@
   }
 
   // ---------------------------------------------------------------------------
-  // 1. Guia Campo-a-Campo na aba Cadastros
+  // 1. Guia Campo-a-Campo na aba Cadastros (Bilíngue PT-BR / EN + todos os campos)
   // ---------------------------------------------------------------------------
   function renderPlatformGuides() {
     const mount = document.getElementById("platformGuidesMount");
     if (!mount) return;
-    let selectedId = mount.dataset.selectedGuide || "linkedin";
+    const selectedId = mount.dataset.selectedGuide || "linkedin";
+    const selectedLang = mount.dataset.guideLang || "both"; // "pt" | "en" | "both"
     const guide = PLATFORM_GUIDES.find((g) => g.id === selectedId) || PLATFORM_GUIDES[0];
 
     mount.innerHTML = `
       <div class="card" style="margin-bottom:16px">
         <div class="cv-versions-head">
           <div>
-            <h2 class="card-title">Guia campo-a-campo para preencher cada site</h2>
-            <p class="card-sub">Textos prontos para copiar e colar em cada campo (LinkedIn, GeekHunter, Revelo, Hired, Andela, Cord, Turing e Gupy).</p>
+            <h2 class="card-title">Guia campo-a-campo para preencher cada site (PT-BR &amp; English)</h2>
+            <p class="card-sub">Todos os campos reais de cadastro com versão em Português e Inglês prontos para copiar e colar.</p>
           </div>
-          <span class="dev-pill rose">${esc(guide.badge)}</span>
+          <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap">
+            <span class="dev-pill rose">${esc(guide.badge)} · ${guide.fields.length} campos</span>
+            <div class="facet-chips" role="group" aria-label="Idioma do guia">
+              <button type="button" class="chip ${selectedLang === "pt" ? "active" : ""}" data-guide-lang="pt">🇧🇷 PT-BR</button>
+              <button type="button" class="chip ${selectedLang === "en" ? "active" : ""}" data-guide-lang="en">🇺🇸 English</button>
+              <button type="button" class="chip ${selectedLang === "both" ? "active" : ""}" data-guide-lang="both">🌐 Ambos</button>
+            </div>
+          </div>
         </div>
         <div class="facet-chips" style="margin:10px 0 12px">
           ${PLATFORM_GUIDES.map(
-            (g) => `<button type="button" class="chip ${g.id === guide.id ? "active" : ""}" data-guide-id="${esc(g.id)}">${esc(g.name.split(" (")[0])}</button>`
+            (g) => `<button type="button" class="chip ${g.id === guide.id ? "active" : ""}" data-guide-id="${esc(g.id)}">${esc(g.name.split(" (")[0])} (${g.fields.length})</button>`
           ).join("")}
         </div>
         <div>
           ${guide.fields
             .map(
               (f, idx) => `
-            <div class="guide-field-row">
+            <div class="guide-field-row" style="align-items:flex-start">
               <div class="guide-field-name">${esc(f.field)}</div>
-              <div style="white-space:pre-wrap;font-size:13px;color:var(--text-2)">${esc(f.value)}</div>
-              <button type="button" class="btn btn-ghost btn-sm" data-copy-guide="${idx}">Copiar</button>
+              <div style="display:flex;flex-direction:column;gap:8px;flex:1;min-width:0">
+                ${
+                  selectedLang === "pt" || selectedLang === "both"
+                    ? `<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px">
+                        <div style="white-space:pre-wrap;font-size:13px;color:var(--text-2);flex:1"><strong style="font-size:11px;color:var(--sage);text-transform:uppercase;letter-spacing:.04em">PT-BR</strong><br>${esc(f.pt)}</div>
+                        <button type="button" class="btn btn-ghost btn-sm" data-copy-guide="${idx}" data-copy-lang="pt">Copiar PT</button>
+                      </div>`
+                    : ""
+                }
+                ${
+                  selectedLang === "en" || selectedLang === "both"
+                    ? `<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px;${selectedLang === "both" ? "padding-top:6px;border-top:1px dashed var(--border)" : ""}">
+                        <div style="white-space:pre-wrap;font-size:13px;color:var(--text-2);flex:1"><strong style="font-size:11px;color:var(--accent);text-transform:uppercase;letter-spacing:.04em">EN</strong><br>${esc(f.en)}</div>
+                        <button type="button" class="btn btn-ghost btn-sm" data-copy-guide="${idx}" data-copy-lang="en">Copiar EN</button>
+                      </div>`
+                    : ""
+                }
+              </div>
             </div>`
             )
             .join("")}
@@ -358,10 +738,21 @@
       });
     });
 
+    mount.querySelectorAll("[data-guide-lang]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        mount.dataset.guideLang = btn.getAttribute("data-guide-lang");
+        renderPlatformGuides();
+      });
+    });
+
     mount.querySelectorAll("[data-copy-guide]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const idx = Number(btn.getAttribute("data-copy-guide"));
-        if (guide.fields[idx]) copyText(guide.fields[idx].value, `Campo "${guide.fields[idx].field}" copiado!`);
+        const lang = btn.getAttribute("data-copy-lang") || "pt";
+        const item = guide.fields[idx];
+        if (item && item[lang]) {
+          copyText(item[lang], `Campo "${item.field}" (${lang.toUpperCase()}) copiado!`);
+        }
       });
     });
   }
