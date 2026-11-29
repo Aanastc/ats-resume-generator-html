@@ -6,12 +6,16 @@
 // =============================================================================
 (function initLearningHubModule() {
 	const LOCAL_KEY = "learning_hub_state_v1";
+	const STUDYFLOW_META_KEY = "learning_hub_studyflow_meta_v1";
+	const STUDYFLOW_APP_URL = "https://alstudy-60f4a.web.app/system-design";
 	let ctx = null; // ponte mínima fornecida pelo app.js
 	let activeView = "overview"; // overview | items | gaps | roadmap | export
 	let filters = { q: "", type: "all", credential: "all", status: "all" };
 	let editingId = null;
 	let loaded = false;
 	let serverData = null; // { metrics, skill_analysis, recommendations, roadmap, exports, available_skills, ... }
+	let studyflowMeta = null; // { exported_at, synced_at, portfolio_projects, resume_bullet_points }
+	let showImportBox = false;
 	let state = {
 		items: [],
 		deleted_ids: [],
@@ -81,6 +85,15 @@
 
 	function readLocal() {
 		return ctx?.store.get(LOCAL_KEY, null) || null;
+	}
+
+	function readStudyFlowMeta() {
+		return ctx?.store.get(STUDYFLOW_META_KEY, null) || null;
+	}
+
+	function writeStudyFlowMeta(meta) {
+		studyflowMeta = meta || null;
+		ctx?.store.set(STUDYFLOW_META_KEY, studyflowMeta);
 	}
 
 	function writeLocal(next) {
@@ -191,7 +204,7 @@
 				// Salva na nuvem (Firebase) se logado; se local Express, também grava data/learning-records.json
 				const user = ctx?.getCloudUser?.();
 				if (user && window.cloud?.save) {
-					await window.cloud.save("learning", { state });
+					await window.cloud.save("learning", { state, studyflow_metadata: studyflowMeta });
 				}
 				const { res, data } = await callLearningApi("POST", {
 					state,
@@ -519,6 +532,7 @@
 				body: JSON.stringify({
 					resume: ctx?.getResume?.() || null,
 					state,
+					replace_state: true,
 				}),
 			});
 			if (!res.ok) throw new Error("Endpoint /api/study-plan indisponível.");
@@ -531,6 +545,96 @@
 			);
 		} catch (err) {
 			ctx?.notify?.(`Erro ao exportar para StudyFlow: ${err.message}`, "error");
+		}
+	}
+
+	async function pullStudyFlowFromApi() {
+		try {
+			const res = await fetch("/api/study-plan", {
+				method: "GET",
+				headers: { Accept: "application/json" },
+			});
+			if (!res.ok) throw new Error("Endpoint /api/study-plan indisponível.");
+			const payload = await res.json();
+			const incomingItems = Array.isArray(payload.learning_items) ? payload.learning_items : [];
+			const incomingState = {
+				items: incomingItems,
+				deleted_ids: [],
+				target_track: payload.profile?.target_track || state.target_track,
+				weekly_hours_goal: payload.profile?.weekly_hours_goal || state.weekly_hours_goal,
+				updated_at: payload.generated_at || new Date().toISOString(),
+			};
+			if (payload.studyflow_metadata) {
+				writeStudyFlowMeta(payload.studyflow_metadata);
+			}
+			const merged = mergeStates(state, incomingState);
+			writeLocal(merged);
+			await syncAndAnalyze({ saveToServer: true });
+			ctx?.notify?.(
+				`Sincronizado com /api/study-plan (${incomingItems.length} itens carregados).`,
+				"success",
+				{ timeout: 4000 },
+			);
+		} catch (err) {
+			ctx?.notify?.(`Erro ao sincronizar do StudyFlow: ${err.message}`, "error");
+		}
+	}
+
+	async function importStudyFlowJsonText(rawText) {
+		try {
+			const parsed = JSON.parse(String(rawText || "").trim());
+			if (!parsed || typeof parsed !== "object") {
+				throw new Error("JSON inválido.");
+			}
+			const incomingState =
+				parsed.state && Array.isArray(parsed.state.items)
+					? parsed.state
+					: Array.isArray(parsed.learning_items)
+						? {
+								items: parsed.learning_items,
+								target_track: parsed.profile?.target_track || state.target_track,
+								weekly_hours_goal: parsed.profile?.weekly_hours_goal || state.weekly_hours_goal,
+								updated_at: parsed.generated_at || new Date().toISOString(),
+							}
+						: null;
+			if (!incomingState) {
+				throw new Error("O JSON precisa conter `state.items` (exportado pelo StudyFlow).");
+			}
+
+			const meta =
+				parsed.studyflow_metadata ||
+				(parsed.portfolio_projects || parsed.resume_bullet_points
+					? {
+							source: parsed.source || "studyflow",
+							exported_at: parsed.exported_at || new Date().toISOString(),
+							synced_at: new Date().toISOString(),
+							portfolio_projects: parsed.portfolio_projects || [],
+							resume_bullet_points: parsed.resume_bullet_points || [],
+						}
+					: null);
+			if (meta) writeStudyFlowMeta(meta);
+
+			// Também envia para /api/study-plan para manter o backend alinhado
+			await fetch("/api/study-plan", {
+				method: "POST",
+				headers: { "Content-Type": "application/json" },
+				body: JSON.stringify({
+					state: incomingState,
+					studyflow_metadata: meta,
+				}),
+			}).catch(() => {});
+
+			const merged = mergeStates(state, incomingState);
+			showImportBox = false;
+			writeLocal(merged);
+			await syncAndAnalyze({ saveToServer: true });
+			ctx?.notify?.(
+				`StudyFlow importado! ${incomingState.items.length} itens mesclados${meta?.resume_bullet_points?.length ? ` + ${meta.resume_bullet_points.length} bullets prontos para o currículo` : ""}.`,
+				"success",
+				{ timeout: 5000 },
+			);
+		} catch (err) {
+			ctx?.notify?.(`Erro ao importar JSON do StudyFlow: ${err.message}`, "error");
 		}
 	}
 
@@ -557,12 +661,67 @@
 		}
 	}
 
+	function renderStudyFlowSyncSection() {
+		const interviewItem = (state.items || []).find((i) => i.id === "studyflow-aiml-interviews");
+		const bullets = studyflowMeta?.resume_bullet_points || [];
+		const projects = studyflowMeta?.portfolio_projects || [];
+		if (!interviewItem && !bullets.length && !projects.length) return "";
+
+		const bulletsText = bullets.map((b) => `- [${b.projectTitle || b.skill}] ${b.bulletPoint}`).join("\n");
+		return `
+      <section class="card" style="margin-top:16px">
+        <div class="cv-versions-head">
+          <div>
+            <h2 class="card-title">Novos aprendizados vindos do StudyFlow</h2>
+            <p class="card-sub">Prontidão de entrevistas, projetos práticos e bullets prontos para o currículo.${studyflowMeta?.synced_at ? ` Última sincronização: ${esc(formatDateShort(studyflowMeta.synced_at))}.` : ""}</p>
+          </div>
+          <a class="btn btn-ghost btn-sm" href="${esc(STUDYFLOW_APP_URL)}" target="_blank" rel="noopener noreferrer">${ic("external")}StudyFlow Studio</a>
+        </div>
+        ${
+					interviewItem
+						? `<div class="lh-cred-strip" style="margin-bottom:10px">
+          <span class="meta-chip sector">Prontidão Entrevistas AI/ML &amp; System Design: <strong>${interviewItem.progress_pct || 0}%</strong> (${interviewItem.studied_hours || 0}h)</span>
+        </div>`
+						: ""
+				}
+        ${
+					projects.length
+						? `<div class="lh-mini-road" style="margin-bottom:10px">
+          ${projects
+						.map(
+							(p) => `
+            <div class="lh-mini-road-item">
+              <div>
+                <strong>${esc(p.title)}</strong>
+                <span class="muted">${esc(p.status)} · ${p.studyHoursSpent || 0}h${p.implementedFeatures?.length ? ` · ${esc(p.implementedFeatures.slice(0, 3).join(", "))}` : ""}</span>
+              </div>
+              <div class="lh-mini-road-right">
+                ${safeUrl(p.githubUrl) ? `<a class="btn btn-ghost btn-sm" href="${esc(safeUrl(p.githubUrl))}" target="_blank" rel="noopener noreferrer">${ic("external")}GitHub</a>` : ""}
+              </div>
+            </div>`,
+						)
+						.join("")}
+        </div>`
+						: ""
+				}
+        ${
+					bullets.length
+						? `<div>
+          <div class="kit-item-head" style="margin-bottom:6px">
+            <strong>Bullets prontos para currículo (${bullets.length})</strong>
+            <button type="button" class="btn btn-secondary btn-sm" data-lh-copy="lhStudyFlowBullets">${ic("copy")}Copiar bullets</button>
+          </div>
+          <textarea id="lhStudyFlowBullets" rows="${Math.min(6, Math.max(2, bullets.length + 1))}" class="code-font" readonly aria-label="Bullets importados do StudyFlow">${esc(bulletsText)}</textarea>
+        </div>`
+						: ""
+				}
+      </section>`;
+	}
+
 	function renderOverview(data) {
 		const m = data.metrics || {};
 		const recs = (data.recommendations || []).slice(0, 3);
 		const road = (data.roadmap || []).filter((i) => i.status !== "completed").slice(0, 4);
-		const studyApiUrl = `${window.location.origin}/api/study-plan`;
-		const financeApiUrl = `${window.location.origin}/api/learning-budget`;
 
 		return `
       <div class="stats-row">
@@ -615,23 +774,10 @@
         <section class="card">
           <div class="cv-versions-head">
             <div>
-              <h2 class="card-title">Integrações via API (StudyFlow &amp; Finance App)</h2>
-              <p class="card-sub">Cronograma diário no StudyFlow e caixinha de reserva de certificações no Finance App.</p>
+              <h2 class="card-title">Trilha &amp; Metas de Estudo</h2>
+              <p class="card-sub">Defina seu foco principal e ritmo semanal para calibrar as recomendações.</p>
             </div>
-          </div>
-          <div class="lh-api-box">
-            <label class="idea-label" for="lhStudyFlowEndpoint">StudyFlow — Plano de estudos (GET / POST)</label>
-            <div class="lh-api-row">
-              <input type="text" id="lhStudyFlowEndpoint" value="${esc(studyApiUrl)}" readonly>
-              <button type="button" class="btn btn-secondary btn-sm" id="btnCopyStudyFlowUrl">${ic("copy")}URL</button>
-              <button type="button" class="btn btn-primary btn-sm" id="btnCopyStudyFlowJson">${ic("code")}JSON</button>
-            </div>
-            <label class="idea-label" for="lhFinanceEndpoint" style="display:block;margin-top:10px">Finance App — Caixinha de certificações (GET / POST)</label>
-            <div class="lh-api-row">
-              <input type="text" id="lhFinanceEndpoint" value="${esc(financeApiUrl)}" readonly>
-              <button type="button" class="btn btn-secondary btn-sm" id="btnCopyFinanceUrl">${ic("copy")}URL</button>
-              <button type="button" class="btn btn-primary btn-sm" id="btnCopyFinanceJson">${ic("code")}JSON</button>
-            </div>
+            <a class="btn btn-ghost btn-sm" href="${esc(STUDYFLOW_APP_URL)}" target="_blank" rel="noopener noreferrer">${ic("external")}Abrir StudyFlow</a>
           </div>
           <div class="lh-track-prefs">
             <div class="form-group">
@@ -649,6 +795,8 @@
           </div>
         </section>
       </div>
+
+      ${renderStudyFlowSyncSection()}
 
       <section class="card" style="margin-top:16px">
         <div class="cv-versions-head">
@@ -1023,6 +1171,31 @@
 			.getElementById("btnCopyStudyFlowJson")
 			?.addEventListener("click", copyStudyFlowPayload);
 
+		document
+			.getElementById("btnPullStudyFlowApi")
+			?.addEventListener("click", pullStudyFlowFromApi);
+
+		document
+			.getElementById("btnToggleImportStudyFlow")
+			?.addEventListener("click", () => {
+				showImportBox = !showImportBox;
+				render();
+			});
+
+		document
+			.getElementById("btnCancelImportStudyFlow")
+			?.addEventListener("click", () => {
+				showImportBox = false;
+				render();
+			});
+
+		document
+			.getElementById("btnConfirmImportStudyFlow")
+			?.addEventListener("click", () => {
+				const text = document.getElementById("lhImportStudyFlowText")?.value || "";
+				importStudyFlowJsonText(text);
+			});
+
 		document.getElementById("btnCopyFinanceUrl")?.addEventListener("click", async () => {
 			const el = document.getElementById("lhFinanceEndpoint");
 			if (!el) return;
@@ -1119,6 +1292,7 @@
 			ctx = bridge;
 			const local = readLocal();
 			if (local) state = mergeStates(local, state);
+			studyflowMeta = readStudyFlowMeta();
 			updateNavBadge();
 			setupDomListeners();
 			syncAndAnalyze();
@@ -1128,6 +1302,9 @@
 		},
 		onCloudSnapshot(remoteData) {
 			if (!remoteData?.state) return;
+			if (remoteData.studyflow_metadata) {
+				writeStudyFlowMeta(remoteData.studyflow_metadata);
+			}
 			const merged = mergeStates(state, remoteData.state);
 			writeLocal(merged);
 			syncAndAnalyze();

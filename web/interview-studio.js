@@ -266,20 +266,25 @@
     const { studyPct, practicePct, combined, practice } = computeCombinedReadiness();
     const interviews = getInterviews();
     const q = QUESTION_BANK.find((item) => item.id === selectedQuestionId) || QUESTION_BANK[0];
-    const bridgeKey = window.cloud?.getBridgeKey ? window.cloud.getBridgeKey() : "ana-career-studyflow-bridge-2027-v1";
+    const bridgeConfigured = Boolean(window.cloud?.hasBridgeKey?.());
     const prepPlans = bridgeSnapshot?.interviewPrepPlans || {};
 
     mount.innerHTML = `
-      <!-- Ponte Firebase -->
+      <!-- Ponte Firebase (chave oculta por segurança) -->
       <div class="bridge-banner">
         <div>
-          <strong>Ponte Firebase em tempo real (Career Studio ↔ StudyFlow)</strong><br>
-          <span class="muted">Entrevistas agendadas aqui vão direto para o StudyFlow gerar seu plano de revisão; o StudyFlow devolve sua prontidão de estudos para calcular o score combinado.</span>
+          <strong>Ponte Firebase (Career Studio ↔ StudyFlow)</strong>
+          <span class="dev-pill ${bridgeConfigured ? "" : "rose"}" style="margin-left:6px">${bridgeConfigured ? "✓ Chave privada configurada" : "Chave privada não configurada"}</span><br>
+          <span class="muted">Sincronização privada entre seus dois apps usando uma chave secreta salva apenas no seu navegador.</span>
         </div>
-        <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap">
-          <input type="text" id="bridgeKeyInput" class="bridge-key-input" value="${esc(bridgeKey)}" aria-label="Chave compartilhada da ponte Firebase">
-          <button type="button" id="btnSaveBridgeKey" class="btn btn-secondary btn-sm">Salvar chave</button>
-        </div>
+        <details style="min-width:240px">
+          <summary style="cursor:pointer;font-size:12.5px;font-weight:600">Configurar chave privada</summary>
+          <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-top:8px">
+            <input type="password" id="bridgeKeyInput" class="bridge-key-input" autocomplete="off" placeholder="Cole sua chave privada (≥ 24 chars)" aria-label="Chave privada da ponte Firebase">
+            <button type="button" id="btnGenBridgeKey" class="btn btn-ghost btn-sm" title="Gera uma chave aleatória forte e copia para a área de transferência">Gerar chave</button>
+            <button type="button" id="btnSaveBridgeKey" class="btn btn-secondary btn-sm">Salvar</button>
+          </div>
+        </details>
       </div>
 
       <!-- Prontidão Combinada -->
@@ -464,13 +469,29 @@
   }
 
   function bindEvents(mount, q) {
+    mount.querySelector("#btnGenBridgeKey")?.addEventListener("click", async () => {
+      if (!window.cloud?.generateBridgeKey) return;
+      const freshKey = window.cloud.generateBridgeKey();
+      const input = mount.querySelector("#bridgeKeyInput");
+      if (input) input.value = freshKey;
+      try {
+        await navigator.clipboard.writeText(freshKey);
+        if (typeof window.toast === "function") {
+          window.toast("Nova chave privada gerada e copiada! Clique em Salvar e cole a mesma chave no StudyFlow.", "ok");
+        }
+      } catch {
+        if (typeof window.toast === "function") window.toast("Nova chave gerada no campo. Clique em Salvar.", "ok");
+      }
+    });
+
     mount.querySelector("#btnSaveBridgeKey")?.addEventListener("click", () => {
       const val = mount.querySelector("#bridgeKeyInput")?.value || "";
       try {
         window.cloud?.setBridgeKey(val);
         startBridgeWatcher();
         syncToBridge();
-        if (typeof window.toast === "function") window.toast("Chave da ponte atualizada e sincronizada!", "ok");
+        if (typeof window.toast === "function") window.toast("Chave privada salva e sincronizada!", "ok");
+        render();
       } catch (err) {
         if (typeof window.toast === "function") window.toast(err.message, "err");
       }

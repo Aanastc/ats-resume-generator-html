@@ -86,23 +86,33 @@ const userRef = () => doc(db, ROOT_COLLECTION, currentUser.uid);
 const dataRef = (name) => doc(db, ROOT_COLLECTION, currentUser.uid, "data", name);
 const jobRef = (id) => doc(db, ROOT_COLLECTION, currentUser.uid, "jobs", safeId(id));
 // Ponte compartilhada entre Career Studio (jobs-3a608) e StudyFlow (alstudy-60f4a)
-const DEFAULT_BRIDGE_KEY = "ana-career-studyflow-bridge-2027-v1";
+// Por segurança, nunca embutimos chave padrão no código-fonte: a usuária define sua própria chave privada (>= 24 chars) no navegador.
 const BRIDGE_KEY_STORAGE = "cs_studyflow_bridge_key_v1";
+const LEGACY_LEAKED_KEY = "ana-career-studyflow-bridge-2027-v1";
 const getBridgeKey = () => {
   try {
     const k = (localStorage.getItem(BRIDGE_KEY_STORAGE) || "").trim();
-    return k.length >= 24 ? k : DEFAULT_BRIDGE_KEY;
+    if (!k || k === LEGACY_LEAKED_KEY || k.length < 24) return "";
+    return k;
   } catch {
-    return DEFAULT_BRIDGE_KEY;
+    return "";
   }
 };
 const setBridgeKey = (key) => {
   const cleanKey = String(key || "").trim();
-  if (cleanKey.length < 24) throw new Error("A chave da ponte precisa ter ao menos 24 caracteres.");
+  if (cleanKey === LEGACY_LEAKED_KEY) {
+    throw new Error("Essa chave antiga foi revogada por segurança. Gere ou digite uma nova chave privada.");
+  }
+  if (cleanKey.length < 24) throw new Error("A chave privada da ponte precisa ter ao menos 24 caracteres.");
   localStorage.setItem(BRIDGE_KEY_STORAGE, cleanKey);
   return cleanKey;
 };
-const bridgeRef = (key = getBridgeKey()) => doc(db, "integrationBridge", key);
+const generateBridgeKey = () => {
+  const bytes = new Uint8Array(24);
+  crypto.getRandomValues(bytes);
+  return Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join("");
+};
+const bridgeRef = (key = getBridgeKey()) => (key && key.length >= 24 ? doc(db, "integrationBridge", key) : null);
 // IDs de documento não podem conter "/" nem passar de 1500 bytes
 const safeId = (id) => encodeURIComponent(String(id)).slice(0, 400);
 
@@ -201,16 +211,23 @@ window.cloud = {
   // Ponte em tempo real Career Studio <-> StudyFlow (funciona entre os dois projetos Firebase)
   getBridgeKey,
   setBridgeKey,
+  generateBridgeKey,
+  hasBridgeKey: () => Boolean(getBridgeKey()),
   async loadBridge() {
-    const snap = await getDoc(bridgeRef());
+    const ref = bridgeRef();
+    if (!ref) return null;
+    const snap = await getDoc(ref);
     return snap.exists() ? snap.data() : null;
   },
   async saveBridge(patch) {
+    const ref = bridgeRef();
+    if (!ref) return false;
     await setDoc(
-      bridgeRef(),
+      ref,
       { ...clean(patch), schemaVersion: 2, bridge_updated_at: serverTimestamp() },
       { merge: true }
     );
+    return true;
   },
   async emitBridgeEvent(event) {
     const current = (await this.loadBridge()) || {};
@@ -278,8 +295,10 @@ window.cloud = {
     return nextObj;
   },
   watchBridge(fn) {
+    const ref = bridgeRef();
+    if (!ref) return () => {};
     return onSnapshot(
-      bridgeRef(),
+      ref,
       (snap) => fn(snap.exists() ? snap.data() : null),
       (err) => console.warn("[cloud] bridge watch:", err.message)
     );
