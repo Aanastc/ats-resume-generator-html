@@ -3140,15 +3140,43 @@ async function toggleJobTrack(job, kind) {
 				return;
 			}
 			const at = nowIso();
+			const reviewSkills = Array.isArray(job.matchedSkills) ? job.matchedSkills : [];
+			const learnSkills = Array.isArray(job.missingSkills) ? job.missingSkills : [];
 			await trackJob(job, {
 				applied_at: at,
 				stage: "applied",
 				cv_version: activeCvVersionLabel,
+				matched_skills: reviewSkills,
+				missing_skills: learnSkills,
 				history: [...(cur.history || []), { stage: "applied", at }],
 			});
-			notify(`“${job.title}” foi para a planilha de candidaturas.`, "success", {
-				timeout: 3500,
-			});
+
+			let syncedStudy = false;
+			try {
+				if (window.cloud?.syncAppliedJobPriority) {
+					syncedStudy = Boolean(
+						await window.cloud.syncAppliedJobPriority({
+							jobId: job.id,
+							title: job.title,
+							company: job.company,
+							url: job.url,
+							appliedAt: at,
+							reviewSkills,
+							learnSkills,
+						}),
+					);
+				}
+			} catch (e) {
+				console.warn("[bridge] Falha ao enviar prioridade da vaga ao StudyFlow:", e.message);
+			}
+
+			notify(
+				syncedStudy
+					? `“${job.title}” foi para Candidaturas e virou prioridade de revisão/estudo no StudyFlow!`
+					: `“${job.title}” foi para Candidaturas. Configure sua chave privada da ponte em Entrevistas para priorizar no StudyFlow.`,
+				"success",
+				{ timeout: 4500 },
+			);
 			return;
 		}
 		const next = { ...cur, ...jobSnapshot(job), saved: !cur.saved };

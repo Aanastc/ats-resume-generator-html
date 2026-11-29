@@ -294,6 +294,65 @@ window.cloud = {
     });
     return nextObj;
   },
+  async syncAppliedJobPriority({ jobId, title, company, url = "", appliedAt, reviewSkills = [], learnSkills = [] }) {
+    if (!getBridgeKey()) return false;
+    const current = (await this.loadBridge()) || {};
+    const now = appliedAt || new Date().toISOString();
+    const existingJobs = Array.isArray(current.appliedJobsPrep) ? current.appliedJobsPrep : [];
+    const cleanReview = [...new Set((reviewSkills || []).map((s) => String(s).trim()).filter(Boolean))];
+    const cleanLearn = [...new Set((learnSkills || []).map((s) => String(s).trim()).filter(Boolean))];
+    const entry = {
+      jobId: String(jobId),
+      title: String(title || "Vaga"),
+      company: String(company || ""),
+      url: String(url || ""),
+      appliedAt: now,
+      reviewSkills: cleanReview,
+      learnSkills: cleanLearn
+    };
+    const nextApplied = [entry, ...existingJobs.filter((j) => String(j.jobId) !== String(jobId))].slice(0, 25);
+
+    const existingObjectives = Array.isArray(current.learningObjectives) ? [...current.learningObjectives] : [];
+    const objId = `obj-app-${safeId(jobId).slice(0, 48)}`;
+    const nextObj = {
+      id: objId,
+      title: `Vaga aplicada: ${entry.title}${entry.company ? ` @ ${entry.company}` : ""}`,
+      skillIds: [...cleanLearn, ...cleanReview].map((s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "_")),
+      category: "job_application",
+      sourceType: "job_application",
+      priority: "critical",
+      relatedCompany: entry.company || null,
+      relatedRole: entry.title,
+      relatedJobId: entry.jobId,
+      status: "sent",
+      notes: [
+        cleanLearn.length ? `Aprender (faltam na vaga): ${cleanLearn.join(", ")}` : "",
+        cleanReview.length ? `Revisar (já domina): ${cleanReview.join(", ")}` : ""
+      ].filter(Boolean).join(" | "),
+      createdAt: now,
+      updatedAt: now
+    };
+    const idx = existingObjectives.findIndex((o) => o.id === objId);
+    if (idx >= 0) existingObjectives[idx] = nextObj;
+    else existingObjectives.unshift(nextObj);
+
+    const existingEvents = Array.isArray(current.events) ? current.events : [];
+    const ev = {
+      eventId: `evt-apply-${objId}-${Date.now()}`,
+      type: "job_application_study_priority_created",
+      sourceApp: "career_studio",
+      status: "emitted",
+      timestamp: now,
+      correlationId: objId,
+      summary: `Inscrição em ${entry.title} (${entry.company}) → ${cleanReview.length} revisão + ${cleanLearn.length} novos temas no StudyFlow`
+    };
+
+    return this.saveBridge({
+      appliedJobsPrep: nextApplied,
+      learningObjectives: existingObjectives.slice(0, 40),
+      events: [ev, ...existingEvents].slice(0, 50)
+    });
+  },
   watchBridge(fn) {
     const ref = bridgeRef();
     if (!ref) return () => {};
