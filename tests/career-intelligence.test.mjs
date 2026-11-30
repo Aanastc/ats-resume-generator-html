@@ -17,6 +17,8 @@ import {
   scorePortfolioOpportunities
 } from "../web/engine/career-intelligence.mjs";
 import { sanitizeUntrustedText } from "../lib/gemini.mjs";
+import { meetsSalaryFloor, parseJobMonthlySalaryBrl } from "../lib/job-quality.mjs";
+import { filterJobs } from "../lib/jobs-filter.mjs";
 
 const SAMPLE_RESUME = {
   title: "Software Engineer | Full Stack Developer",
@@ -186,4 +188,31 @@ test("sanitizeUntrustedText neutralizes prompt injection patterns", () => {
   assert.ok(!/ignore all previous instructions/i.test(clean));
   assert.ok(!/^system:/im.test(clean));
   assert.ok(clean.includes("[filtered]"));
+});
+
+test("salary floor filters jobs below R$ 7.000/month (CLT/PJ/USD) and keeps jobs without salary", () => {
+  // Sem salário -> mantém na lista
+  assert.equal(meetsSalaryFloor({ title: "Full Stack Dev", description: "TypeScript e React" }), true);
+  // Benefício VR R$ 900 sem salário -> não confunde com salário, mantém na lista
+  assert.equal(meetsSalaryFloor({ title: "Full Stack Dev", description: "Benefícios: VR R$ 900 e auxílio home office R$ 300" }), true);
+  // Abaixo de R$ 7.000 -> descarta (tanto CLT quanto PJ)
+  assert.equal(meetsSalaryFloor({ title: "Dev Pleno", salary: "R$ 5.500 CLT" }), false);
+  assert.equal(meetsSalaryFloor({ title: "Dev Pleno", salary: "R$ 6.500 PJ" }), false);
+  assert.equal(meetsSalaryFloor({ title: "Dev", description: "Faixa salarial: R$ 4.000 a R$ 6.000 PJ" }), false);
+  assert.equal(meetsSalaryFloor({ title: "Remote Dev", salary: "$800/month" }), false);
+  // Igual ou acima de R$ 7.000 -> aceita (CLT, PJ, faixa com teto >= 7k, USD)
+  assert.equal(meetsSalaryFloor({ title: "Dev Pleno", salary: "R$ 7.000 PJ" }), true);
+  assert.equal(meetsSalaryFloor({ title: "Dev Pleno", salary: "R$ 7.000 CLT" }), true);
+  assert.equal(meetsSalaryFloor({ title: "Dev", salary: "R$ 6.000 - R$ 8.500 CLT" }), true);
+  assert.equal(meetsSalaryFloor({ title: "Remote Engineer", salary: "$4,000/month" }), true);
+  assert.equal(meetsSalaryFloor({ title: "US Remote", salary: "$80,000/year" }), true);
+  assert.equal(parseJobMonthlySalaryBrl({ salary: "R$ 7.000 PJ" }), 7000);
+
+  // filterJobs aplica a régua automaticamente
+  const filtered = filterJobs([
+    { id: "1", title: "Dev Barato", salary: "R$ 4.500 PJ" },
+    { id: "2", title: "Dev OK", salary: "R$ 7.500 CLT" },
+    { id: "3", title: "Dev Sem Salário", salary: "" }
+  ]);
+  assert.deepEqual(filtered.map((j) => j.id), ["2", "3"]);
 });
