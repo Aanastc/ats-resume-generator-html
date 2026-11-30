@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-11-29T18:20:16.925Z",
-  "formatted_date": "29/11/2026, 15:20:16",
+  "updated_at": "2026-11-30T22:56:12.865Z",
+  "formatted_date": "30/11/2026, 19:56:12",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
-  "total_articles": 61,
+  "total_articles": 62,
   "counts": {
-    "pt": 7,
-    "en": 54
+    "pt": 6,
+    "en": 56
   },
   "articles": [
     {
-      "id": "hn-50688934",
-      "title": "Perplexity and Cloudflare decision models carry China bias",
-      "url": "https://www.hirundo.io/blog/perplexity-and-cloudflare-decision-models-carry-china-bias",
-      "author": "mishana4life",
+      "id": "hn-50704595",
+      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
+      "url": "https://devicedaw.github.io/",
+      "author": "devicedaw",
       "source": "Hacker News",
       "lang": "en",
-      "published_at": "2026-11-29T15:38:02Z",
+      "published_at": "2026-11-30T19:18:14Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (79 pontos · 55 comentários técnicos).",
+      "description": "Em destaque no Hacker News (50 pontos · 17 comentários técnicos).",
       "topics": [
         "cloud"
       ],
@@ -25,26 +25,167 @@
         "Engenharia",
         "Trending"
       ],
-      "relevance": 80
+      "relevance": 79
     },
     {
-      "id": "hn-50683972",
-      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
-      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
-      "author": "xadz",
+      "id": "hn-50703563",
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "author": "ersinesen",
       "source": "Hacker News",
       "lang": "en",
-      "published_at": "2026-11-29T01:14:32Z",
+      "published_at": "2026-11-30T18:11:45Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (225 pontos · 105 comentários técnicos).",
+      "description": "Em destaque no Hacker News (160 pontos · 140 comentários técnicos).",
       "topics": [
-        "fullstack"
+        "ia"
       ],
       "tags": [
         "Engenharia",
         "Trending"
       ],
-      "relevance": 77
+      "relevance": 81
+    },
+    {
+      "id": "tabnews-ae16257c-6778-4b6b-b14d-77072226620e",
+      "title": "Primeiros passos de segurança numa VPS Ubuntu 24.04",
+      "url": "https://www.tabnews.com.br/fernandochagas/primeiros-passos-de-seguranca-numa-vps-ubuntu-24-04",
+      "author": "fernandochagas",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-11-30T15:40:11.919Z",
+      "reading_time": null,
+      "description": "Discussão técnica na comunidade TabNews (7 tabcoins).",
+      "topics": [
+        "qualidade"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 75
+    },
+    {
+      "id": "devto-5145632",
+      "title": "The Modular Monolith Is What You Actually Want",
+      "url": "https://dev.to/polliog/the-modular-monolith-is-what-you-actually-want-5ec",
+      "author": "Polliog",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-11-30T14:00:00Z",
+      "reading_time": 15,
+      "description": "In January I wrote Microservices Are Killing Your Performance (And Here's the Math). It passed 26,000...",
+      "topics": [
+        "arquitetura",
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "architecture",
+        "typescript",
+        "postgres",
+        "webdev"
+      ],
+      "relevance": 85
+    },
+    {
+      "id": "tabnews-294afcab-dd7b-4739-ae74-4bb6a8b159a4",
+      "title": "Os testes passam mas ainda existe um \"medo\" pra mergear",
+      "url": "https://www.tabnews.com.br/guilhermemichels/os-testes-passam-mas-ainda-existe-um-medo-pra-mergear",
+      "author": "guilhermemichels",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-11-30T13:20:31.811Z",
+      "reading_time": null,
+      "description": "Discussão técnica na comunidade TabNews (3 tabcoins).",
+      "topics": [
+        "qualidade"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 73
+    },
+    {
+      "id": "hn-50699391",
+      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+      "author": "josefinaspidlen",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-11-30T13:15:32Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (285 pontos · 32 comentários técnicos).",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 82
+    },
+    {
+      "id": "hn-50699217",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "url": "https://weights-as-code.pages.dev/",
+      "author": "umjunsik132",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-11-30T13:00:19Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (457 pontos · 148 comentários técnicos).",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 82
+    },
+    {
+      "id": "hn-50698903",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "author": "rreyes1979",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-11-30T12:24:47Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (744 pontos · 381 comentários técnicos).",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 82
+    },
+    {
+      "id": "devto-5146158",
+      "title": "Who Pages You When Your Incident Bot Breaks?",
+      "url": "https://dev.to/le_beltagy/who-pages-you-when-your-incident-bot-breaks-19g3",
+      "author": "Le Beltagy",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-11-29T18:30:27Z",
+      "reading_time": 6,
+      "description": "An AWS incident response drill for the failure nobody gets paged about, with two diagrams and a five-case Python exercise.",
+      "topics": [
+        "cloud",
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "aws",
+        "security",
+        "devops",
+        "sre"
+      ],
+      "relevance": 88
     },
     {
       "id": "devto-5134132",
@@ -66,7 +207,53 @@
         "architecture",
         "productivity"
       ],
-      "relevance": 85
+      "relevance": 86
+    },
+    {
+      "id": "devto-5139990",
+      "title": "Your Agent Said “Done.” The Contract Wasn’t Searchable Yet.",
+      "url": "https://dev.to/deavgprime/your-agent-said-done-the-contract-wasnt-searchable-yet-h2e",
+      "author": "deavgprime",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-11-28T18:23:25Z",
+      "reading_time": 8,
+      "description": "When upload success gets mistaken for readiness: delayed indexing, stale versions, and why an empty search cannot establish signature status.",
+      "topics": [
+        "ia",
+        "arquitetura",
+        "qualidade"
+      ],
+      "tags": [
+        "ai",
+        "agents",
+        "testing",
+        "architecture"
+      ],
+      "relevance": 92
+    },
+    {
+      "id": "devto-5136882",
+      "title": "I killed a SQLite writer mid-commit to see what would survive",
+      "url": "https://dev.to/alexgeorgiev17/i-killed-a-sqlite-writer-mid-commit-to-see-what-would-survive-b38",
+      "author": "Alex Georgiev",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-11-28T11:00:00Z",
+      "reading_time": 7,
+      "description": "I killed and corrupted a WAL-mode SQLite database on purpose: an uncommitted transaction vanished cleanly, but chopping 200 bytes off an otherwise-good WAL file threw away a whole 50-row commit instead of just the damaged part.",
+      "topics": [
+        "arquitetura",
+        "cloud",
+        "qualidade"
+      ],
+      "tags": [
+        "sqlite",
+        "database",
+        "performance",
+        "devops"
+      ],
+      "relevance": 91
     },
     {
       "id": "devto-5134033",
@@ -477,90 +664,6 @@
       "relevance": 83
     },
     {
-      "id": "devto-5102818",
-      "title": "Why millions of agents don't need millions of VMs on Agent Substrate",
-      "url": "https://dev.to/googlecloud/why-millions-of-agents-dont-need-millions-of-vms-on-agent-substrate-2ech",
-      "author": "Elia Secchi",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-23T19:48:10Z",
-      "reading_time": 9,
-      "description": "How stateful agent harnesses run, suspend, and wake in under a second on Agent Substrate 1.0, from one VM to millions of actors.",
-      "topics": [
-        "arquitetura",
-        "cloud"
-      ],
-      "tags": [
-        "agents",
-        "ai",
-        "architecture",
-        "infrastructure"
-      ],
-      "relevance": 85
-    },
-    {
-      "id": "tabnews-c6c772fe-cbd6-4852-8c42-5e49c30a4503",
-      "title": "Indicações para hospedagem/deploy de app e banco",
-      "url": "https://www.tabnews.com.br/navyblueiphone/indicacoes-para-hospedagem-deploy-de-app-e-banco",
-      "author": "navyblueiphone",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-11-23T19:07:55.395Z",
-      "reading_time": null,
-      "description": "Artigo em destaque na comunidade TabNews (4 tabcoins).",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 78
-    },
-    {
-      "id": "devto-5101484",
-      "title": "Blobasaur and the 4th Cross way: how Zerodha's ~35-person tech team keeps shipping open source",
-      "url": "https://dev.to/amananandrai/blobasaur-and-the-4th-cross-way-how-zerodhas-35-person-tech-team-keeps-shipping-open-source-39o9",
-      "author": "amananandrai",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-23T18:43:37Z",
-      "reading_time": 13,
-      "description": "TL;DR: Zerodha just open-sourced Blobasaur, a sharded blob server written in Rust. It speaks the...",
-      "topics": [
-        "arquitetura"
-      ],
-      "tags": [
-        "opensource",
-        "rust",
-        "sqlite",
-        "architecture"
-      ],
-      "relevance": 75
-    },
-    {
-      "id": "devto-5032798",
-      "title": "Proofreader vs. Rewriter vs. Prompt API: Test the Task, Not the Demo",
-      "url": "https://dev.to/gde/proofreader-vs-rewriter-vs-prompt-api-test-the-task-not-the-demo-pi9",
-      "author": "Raju Dandigam",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-23T15:10:00Z",
-      "reading_time": 4,
-      "description": "“Make this message better” is not one task. It can mean correcting a spelling mistake, changing the...",
-      "topics": [
-        "fullstack",
-        "qualidade"
-      ],
-      "tags": [
-        "webdev",
-        "ai",
-        "typescript",
-        "testing"
-      ],
-      "relevance": 79
-    },
-    {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
       "title": "Probing DNS at Cloudflare",
       "url": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
@@ -583,69 +686,6 @@
         "Performance"
       ],
       "relevance": 94
-    },
-    {
-      "id": "devto-5097642",
-      "title": "Why my local Docker registry broke the day I upgraded",
-      "url": "https://dev.to/alexgeorgiev17/why-my-local-docker-registry-broke-the-day-i-upgraded-3olg",
-      "author": "Alex Georgiev",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-23T11:00:00Z",
-      "reading_time": 6,
-      "description": "Docker Engine 29.10 quietly stopped trusting 127.0.0.1 registries once any other insecure registry is configured. I measured exactly when it breaks, which fix only covers one port, and which one doesn't need a daemon restart.",
-      "topics": [
-        "cloud",
-        "qualidade"
-      ],
-      "tags": [
-        "docker",
-        "devops",
-        "security",
-        "containers"
-      ],
-      "relevance": 82
-    },
-    {
-      "id": "devto-4828160",
-      "title": "Netlify Isn't Just a Static CDN: How Atomic Deploys, Edge Isolates, and Content-Addressed Storage Actually Work Under the Hood",
-      "url": "https://dev.to/smtahosin/netlify-isnt-just-a-static-cdn-how-atomic-deploys-edge-isolates-and-content-addressed-storage-5136",
-      "author": "S M Tahosin",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-23T10:34:02Z",
-      "reading_time": 11,
-      "description": "A visual, 10-minute deep dive into Netlify architecture. Learn how content-addressed trees eliminate cache invalidation, how atomic pointer flips guarantee zero asset drift, why Deno V8 edge isolates start in 5ms, and how the Smart CDN routes requests without central bottlenecks.",
-      "topics": [
-        "arquitetura",
-        "cloud"
-      ],
-      "tags": [
-        "netlify",
-        "webdev",
-        "architecture",
-        "devops"
-      ],
-      "relevance": 87
-    },
-    {
-      "id": "tabnews-6587238f-d8f9-47f9-9fa2-545d35a3ac71",
-      "title": "Como publiquei um jogo de estratégia de 1999 como binário nativo Linux ARM64 (ligação estática, instalador SHA-256 e 40 retratos novos)",
-      "url": "https://www.tabnews.com.br/ja2nativeport/como-publiquei-um-jogo-de-estrategia-de-1999-como-binario-nativo-linux-arm64-ligacao-estatica-instalador-sha-256-e-40-retratos-novos",
-      "author": "ja2nativeport",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-11-22T20:34:38.862Z",
-      "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (5 tabcoins).",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 79
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
@@ -1313,25 +1353,6 @@
         "Software Engineering"
       ],
       "relevance": 88
-    },
-    {
-      "id": "tabnews-55cf3f57-5800-4b90-a080-14f5ac1329f1",
-      "title": "Quanto dura o plano Pro do Claude Code? A conta aberta, com fontes e premissas",
-      "url": "https://www.tabnews.com.br/lucasmerlinco/quanto-dura-o-plano-pro-do-claude-code-a-conta-aberta-com-fontes-e-premissas",
-      "author": "lucasmerlinco",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-10-20T17:35:50.941Z",
-      "reading_time": null,
-      "description": "Artigo em destaque na comunidade TabNews (2 tabcoins).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 77
     }
   ]
 }
