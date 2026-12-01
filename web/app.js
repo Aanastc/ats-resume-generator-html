@@ -1516,14 +1516,14 @@ function jobPlace(j) {
 }
 
 const TECH_RE = {
-	php: /\b(php|laravel|moodle|wordpress|symfony|lms)\b/,
+	fde_ai: /forward[- ]deployed|\bfde\b|applied ai|ai engineer|agentic|ai agents?|\bmcp\b|\brag\b|\bllms?\b|generative ai|ia generativa|evals|platform engineer/,
+	data: /\bdata\b|dados|machine learning|\bml\b|\bai\b|\bia\b|\bllm|\brag\b|databricks|analytics/,
 	fullstack: /full[ -]?stack/,
-	frontend: /front[ -]?end|\breact\b|angular|\bvue\b|next\.?js/,
 	backend:
-		/back[ -]?end|\bnode|\bjava\b|python|golang|\bgo\b|\.net|\bc#|kotlin|ruby/,
+		/back[ -]?end|\bnode|\btypescript\b|python|golang|\bgo\b|\bjava\b|\.net|\bc#|kotlin/,
 	devops:
-		/devops|\bsre\b|site reliability|cloud|platform engineer|kubernetes|\baws\b|\bgcp\b|azure|infra/,
-	data: /\bdata\b|dados|machine learning|\bml\b|\bai\b|\bia\b|\bllm|databricks|analytics/,
+		/devops|\bsre\b|site reliability|cloud|platform engineer|kubernetes|\baws\b|\bgcp\b|azure|terraform|infra/,
+	frontend: /front[ -]?end|\breact\b|next\.?js|typescript|angular|\bvue\b/,
 	mobile: /mobile|android|\bios\b|react native|flutter|kotlin|swift/,
 };
 
@@ -1552,18 +1552,18 @@ const JOB_FACETS = [
 	},
 	{
 		key: "tech",
-		label: "Tecnologia",
+		label: "Tecnologia & Tendências",
 		options: [
 			["all", "Todas"],
-			["php", "PHP & Moodle"],
+			["fde_ai", "Tendências IA & FDE 2027"],
+			["data", "Dados & IA"],
 			["fullstack", "Full Stack"],
-			["frontend", "Front-end"],
 			["backend", "Back-end"],
 			["devops", "DevOps & Cloud"],
-			["data", "Dados & IA"],
+			["frontend", "Front-end"],
 			["mobile", "Mobile"],
 		],
-		test: (j, v) => TECH_RE[v].test(jobText(j)),
+		test: (j, v) => Boolean(TECH_RE[v]?.test(jobText(j))),
 	},
 	{
 		key: "source",
@@ -1609,6 +1609,11 @@ const DEFAULT_JOB_FILTERS = {
 	sort: "match",
 };
 let jobFilters = { ...DEFAULT_JOB_FILTERS, ...store.get("job_filters", {}) };
+// Limpa filtro obsoleto "php" caso estivesse salvo no navegador
+if (jobFilters.tech && jobFilters.tech !== "all" && !TECH_RE[jobFilters.tech]) {
+	jobFilters.tech = "all";
+	store.set("job_filters", jobFilters);
+}
 
 function setupJobSearchListeners() {
 	const input = document.getElementById("jobSearchQuery");

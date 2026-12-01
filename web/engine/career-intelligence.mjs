@@ -12,11 +12,63 @@ import {
 } from "./skill-taxonomy.mjs";
 
 export const DEFAULT_MATCH_WEIGHTS = {
+  auto_history_trends: { stack: 26, experience: 20, seniority: 14, architecture: 16, language: 8, location_remote: 10, salary: 6 },
   fullstack: { stack: 25, experience: 20, seniority: 15, architecture: 12, language: 8, location_remote: 12, salary: 8 },
   backend_ai: { stack: 28, experience: 20, seniority: 14, architecture: 14, language: 8, location_remote: 10, salary: 6 },
   cloud_platform: { stack: 24, experience: 20, seniority: 14, architecture: 20, language: 6, location_remote: 10, salary: 6 },
   fde_ai: { stack: 26, experience: 18, seniority: 12, architecture: 16, language: 12, location_remote: 10, salary: 6 }
 };
+
+// Tecnologias legadas que não devem dirigir a estratégia de carreira 2027/28
+const LEGACY_ONLY_RE = /\b(php|wordpress|drupal|joomla|jquery|magento|moodle)\b/i;
+const MODERN_TREND_RE = /\b(typescript|react|next\.?js|node\.?js|python|aws|gcp|docker|kubernetes|terraform|llm|rag|agentic|mcp|forward[- ]deployed|fde|applied ai|platform engineer)\b/i;
+
+/**
+ * Deriva automaticamente as opções de perfil alvo a partir dos cargos reais do currículo
+ * (title + experience[].role) combinados com as tendências de mercado 2027/28.
+ */
+export function buildDynamicRoleProfiles(resume = {}) {
+  const roles = [];
+  const seen = new Set();
+
+  const addRole = (id, label, weightKey = "auto_history_trends") => {
+    const clean = String(label || "").trim();
+    const normKey = clean.toLowerCase();
+    if (!clean || seen.has(normKey)) return;
+    seen.add(normKey);
+    roles.push({ id, label: clean, weightKey });
+  };
+
+  addRole("auto_history_trends", "Automático: Meu Histórico + Tendências 2027/28", "auto_history_trends");
+
+  // Cargos reais extraídos do histórico profissional (resume.title e resume.experience)
+  if (resume?.title) {
+    const primaryTitle = String(resume.title).split("|")[0].trim();
+    if (primaryTitle) addRole(`hist:${primaryTitle}`, `Meu Cargo: ${primaryTitle}`, "fullstack");
+  }
+  for (const exp of resume?.experience || []) {
+    if (!exp?.role) continue;
+    const role = String(exp.role).trim();
+    // Ignora cargos puramente de tecnologias legadas se não houver contexto moderno
+    if (LEGACY_ONLY_RE.test(role) && !MODERN_TREND_RE.test(role)) continue;
+    const wk = /cloud|devops|sre|platform/i.test(role)
+      ? "cloud_platform"
+      : /\bai\b|\bia\b|llm|agent|fde/i.test(role)
+        ? "fde_ai"
+        : /back/i.test(role)
+          ? "backend_ai"
+          : "fullstack";
+    addRole(`hist:${role}`, `Histórico: ${role}`, wk);
+  }
+
+  // Trilhas de tendência de mercado 2027/28
+  addRole("fde_ai", "Tendência 2027: FDE / Applied AI Engineer", "fde_ai");
+  addRole("backend_ai", "Tendência 2027: Backend & AI Agents", "backend_ai");
+  addRole("cloud_platform", "Tendência 2027: Cloud & Platform Engineering", "cloud_platform");
+  addRole("fullstack", "Tendência 2027: Full Stack (TS / React / Node)", "fullstack");
+
+  return roles;
+}
 
 export const DEFAULT_READINESS_WEIGHTS = {
   studyMastery: 25,
@@ -94,16 +146,18 @@ export function scoreJobExplainable(
   job = {},
   {
     skillMap = {},
-    targetRole = "fullstack",
+    targetRole = "auto_history_trends",
     targetSeniority = "mid",
     weights = null,
     expectedMinSalaryUsd = null,
     allJobs = []
   } = {}
 ) {
-  const w = { ...(DEFAULT_MATCH_WEIGHTS[targetRole] || DEFAULT_MATCH_WEIGHTS.fullstack), ...(weights || {}) };
+  const resolvedWeightKey = targetRole.startsWith("hist:") ? "auto_history_trends" : targetRole;
+  const w = { ...(DEFAULT_MATCH_WEIGHTS[resolvedWeightKey] || DEFAULT_MATCH_WEIGHTS.auto_history_trends), ...(weights || {}) };
   const blob = `${job.title || ""} ${(job.tags || []).join(" ")} ${job.description || ""}`;
   const requiredSkills = extractSkillsFromText(blob);
+  const isLegacyOnlyJob = LEGACY_ONLY_RE.test(blob) && !MODERN_TREND_RE.test(blob);
 
   // 1. Stack score & gap separation
   let stackPoints = 0;
@@ -200,10 +254,12 @@ export function scoreJobExplainable(
   ];
 
   const activeWeightSum = dims.reduce((acc, d) => acc + d.weight, 0) || 1;
-  const totalScore = clamp(dims.reduce((acc, d) => acc + d.score * (d.weight / activeWeightSum), 0));
+  let totalScore = clamp(dims.reduce((acc, d) => acc + d.score * (d.weight / activeWeightSum), 0));
+  if (isLegacyOnlyJob) totalScore = clamp(totalScore - 18);
 
-  // Suspicious / reposted flags
+  // Suspicious / reposted / legacy flags
   const flags = [];
+  if (isLegacyOnlyJob) flags.push("legacy_stack_only");
   if (loc.flag) flags.push(loc.flag);
   if ((job.description || "").trim().length < 60 && (job.tags || []).length < 2) {
     flags.push("sparse_description");

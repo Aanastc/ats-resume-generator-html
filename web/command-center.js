@@ -4,6 +4,7 @@
 // =============================================================================
 import { SKILL_STAGES, classifyProfileSkills } from "./engine/skill-taxonomy.mjs";
 import {
+  buildDynamicRoleProfiles,
   buildWeeklyCareerReview,
   computeConversionAnalytics,
   computeExplainableReadiness,
@@ -54,7 +55,7 @@ let selectedJobDetailId = null;
 
 function getPrefs() {
   return {
-    targetRole: "fullstack",
+    targetRole: "auto_history_trends",
     targetSeniority: "mid",
     expectedMinSalaryUsd: 4000,
     ...loadJson(PROFILE_PREFS_KEY, {})
@@ -142,13 +143,15 @@ export function renderCommandCenter() {
       : 0
   };
 
+  const dynamicProfiles = buildDynamicRoleProfiles(resume);
+  const activeProfileObj = dynamicProfiles.find((p) => p.id === prefs.targetRole) || dynamicProfiles[0];
   const skillMap = classifyProfileSkills({ resume, evidenceBank, learningRecords, studyProgress });
   const scoredJobs = jobs
     .map((job) => ({
       job,
       ...scoreJobExplainable(job, {
         skillMap,
-        targetRole: prefs.targetRole,
+        targetRole: activeProfileObj.id,
         targetSeniority: prefs.targetSeniority,
         expectedMinSalaryUsd: prefs.expectedMinSalaryUsd,
         allJobs: jobs
@@ -308,11 +311,8 @@ export function renderCommandCenter() {
           <p class="card-sub">Pontuação transparente por critério, separando Lacuna de Skill, Lacuna de Experiência e Lacuna de Evidência.</p>
         </div>
         <div class="ci-controls-inline">
-          <select id="ciTargetRole" aria-label="Perfil alvo">
-            <option value="fullstack" ${prefs.targetRole === "fullstack" ? "selected" : ""}>Perfil: Full Stack &amp; Backend</option>
-            <option value="backend_ai" ${prefs.targetRole === "backend_ai" ? "selected" : ""}>Perfil: Backend &amp; AI App</option>
-            <option value="cloud_platform" ${prefs.targetRole === "cloud_platform" ? "selected" : ""}>Perfil: Cloud &amp; Platform</option>
-            <option value="fde_ai" ${prefs.targetRole === "fde_ai" ? "selected" : ""}>Perfil: FDE / Applied AI 2027</option>
+          <select id="ciTargetRole" aria-label="Perfil alvo baseado no histórico e tendências">
+            ${dynamicProfiles.map((p) => `<option value="${esc(p.id)}" ${activeProfileObj.id === p.id ? "selected" : ""}>${esc(p.label)}</option>`).join("")}
           </select>
           <select id="ciTargetSeniority" aria-label="Senioridade alvo">
             <option value="junior" ${prefs.targetSeniority === "junior" ? "selected" : ""}>Alvo: Júnior</option>
