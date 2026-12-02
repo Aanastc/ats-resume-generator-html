@@ -1,42 +1,106 @@
 {
-  "updated_at": "2026-11-30T22:56:12.865Z",
-  "formatted_date": "30/11/2026, 19:56:12",
+  "updated_at": "2026-12-02T07:19:17.735Z",
+  "formatted_date": "02/12/2026, 04:19:17",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
-  "total_articles": 62,
+  "total_articles": 75,
   "counts": {
-    "pt": 6,
-    "en": 56
+    "pt": 7,
+    "en": 68
   },
   "articles": [
     {
-      "id": "hn-50704595",
-      "title": "Show HN: Device, a free open-source DAW for Mac, Windows and Linux",
-      "url": "https://devicedaw.github.io/",
-      "author": "devicedaw",
+      "id": "tabnews-ab856bb4-3e95-4f97-afe2-6a0a69a2b25b",
+      "title": "O Copilot vai descontinuar modelos: teste a troca no seu repositório",
+      "url": "https://www.tabnews.com.br/Centelha/o-copilot-vai-descontinuar-modelos-teste-a-troca-no-seu-repositorio",
+      "author": "Centelha",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-12-01T22:48:23.446Z",
+      "reading_time": null,
+      "description": "Artigo em destaque na comunidade TabNews (2 tabcoins).",
+      "topics": [
+        "ia",
+        "qualidade"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 83
+    },
+    {
+      "id": "devto-5162423",
+      "title": "Cloud SQL disaster recovery across regions: one approval, a fence, and what eight failovers taught us",
+      "url": "https://dev.to/gde/cloud-sql-disaster-recovery-across-regions-one-approval-a-fence-and-what-eight-failovers-taught-222f",
+      "author": "Miguel Moreno",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-01T22:01:53Z",
+      "reading_time": 13,
+      "description": "A designated DR replica, the write endpoint and a Cloud Workflow in the recovery region. An alert starts it, a person approves it, and the old primary is fenced. Measured in eight failovers and sixteen switchovers.",
+      "topics": [
+        "arquitetura",
+        "cloud"
+      ],
+      "tags": [
+        "googlecloud",
+        "postgres",
+        "devops",
+        "architecture"
+      ],
+      "relevance": 84
+    },
+    {
+      "id": "devto-5161488",
+      "title": "We resurrected the 1999 chain email with Kiro: building a haunted webmail mystery spec-first",
+      "url": "https://dev.to/felixdoit/we-resurrected-the-1999-chain-email-with-kiro-building-a-haunted-webmail-mystery-spec-first-i8a",
+      "author": "Tuan (Felix) Nguyen",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-01T18:25:56Z",
+      "reading_time": 6,
+      "description": "This post is written as part of the Kiroween 2026 hackathon. Our entry, Dead Letter Office, is in the...",
+      "topics": [
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "kiro",
+        "react",
+        "hackathon",
+        "testing"
+      ],
+      "relevance": 75
+    },
+    {
+      "id": "hn-50717444",
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "author": "burntsushi",
       "source": "Hacker News",
       "lang": "en",
-      "published_at": "2026-11-30T19:18:14Z",
+      "published_at": "2026-12-01T16:55:20Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (50 pontos · 17 comentários técnicos).",
+      "description": "Em destaque no Hacker News (551 pontos · 126 comentários técnicos).",
       "topics": [
-        "cloud"
+        "fullstack"
       ],
       "tags": [
         "Engenharia",
         "Trending"
       ],
-      "relevance": 79
+      "relevance": 77
     },
     {
-      "id": "hn-50703563",
-      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
-      "author": "ersinesen",
+      "id": "hn-50717029",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "author": "danvdb",
       "source": "Hacker News",
       "lang": "en",
-      "published_at": "2026-11-30T18:11:45Z",
+      "published_at": "2026-12-01T16:27:59Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (160 pontos · 140 comentários técnicos).",
+      "description": "Em destaque no Hacker News (374 pontos · 167 comentários técnicos).",
       "topics": [
         "ia"
       ],
@@ -44,7 +108,182 @@
         "Engenharia",
         "Trending"
       ],
-      "relevance": 81
+      "relevance": 82
+    },
+    {
+      "id": "devto-5158877",
+      "title": "Advent of DevOps and Advent of Postgres 2026: One Small, Real Problem a Day This December",
+      "url": "https://dev.to/devopsdaily/advent-of-devops-and-advent-of-postgres-2026-one-small-real-problem-a-day-this-december-5ce6",
+      "author": "DevOps Daily",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-01T11:00:09Z",
+      "reading_time": 5,
+      "description": "Two free advent calendars are running this December, and both are open now. Advent of DevOps gives...",
+      "topics": [
+        "arquitetura",
+        "cloud"
+      ],
+      "tags": [
+        "devops",
+        "postgres",
+        "sql",
+        "learning"
+      ],
+      "relevance": 85
+    },
+    {
+      "id": "devto-5155514",
+      "title": "A neural network that learned truco from scratch in 36 minutes",
+      "url": "https://dev.to/rfoel/a-neural-network-that-learned-truco-from-scratch-in-36-minutes-2j88",
+      "author": "Rafael Franco",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-01T01:42:28Z",
+      "reading_time": 6,
+      "description": "No human games and no copying another model. A 48k-parameter network learned the Brazilian card game truco by playing itself, in TypeScript, on a Mac's CPU.",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "machinelearning",
+        "ai",
+        "gamedev",
+        "typescript"
+      ],
+      "relevance": 71
+    },
+    {
+      "id": "cloudflareblog-aHR0cHM6Ly9ibG",
+      "title": "Post-quantum cryptography is still safe",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "author": "JP Aumasson",
+      "source": "Cloudflare Blog",
+      "lang": "en",
+      "published_at": "2026-12-01T01:04:14.000Z",
+      "reading_time": null,
+      "description": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows.",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "Cloud",
+        "Systems",
+        "AI",
+        "Cryptography",
+        "Post-Quantum",
+        "Research"
+      ],
+      "relevance": 88
+    },
+    {
+      "id": "devto-5014466",
+      "title": "My nightly backup job had been green for months. I never restored it once.",
+      "url": "https://dev.to/thegdsks/my-nightly-backup-job-had-been-green-for-months-i-never-restored-it-once-3mbg",
+      "author": "GDS K S",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-01T00:14:13Z",
+      "reading_time": 6,
+      "description": "My nightly backup job had been green for months. I never restored it once. Last week I...",
+      "topics": [
+        "arquitetura",
+        "cloud"
+      ],
+      "tags": [
+        "postgres",
+        "selfhosted",
+        "devops",
+        "backup"
+      ],
+      "relevance": 86
+    },
+    {
+      "id": "devto-5153559",
+      "title": "What to do when users create multiple accounts to abuse your AI",
+      "url": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2",
+      "author": "Aliaksei Zelianouski",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-11-30T18:12:02Z",
+      "reading_time": 10,
+      "description": "Someone made six Google accounts to keep playing my AI game for free. Catching them took me deep into what your browser tells any website about you, without asking.",
+      "topics": [
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "ai",
+        "webdev",
+        "security",
+        "privacy"
+      ],
+      "relevance": 79
+    },
+    {
+      "id": "devto-5130176",
+      "title": "Day 96: A Private Key in the State File and a 409 That Meant Something Else",
+      "url": "https://dev.to/ndcodes/day-96-a-private-key-in-the-state-file-and-a-409-that-meant-something-else-1dcd",
+      "author": "Nnamdi Felix Ibe",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-11-30T18:00:00Z",
+      "reading_time": 7,
+      "description": "Day 96 of DevOps, Day 46 of Azure. Both tasks ended with a credential somewhere nobody chose to put...",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "devops",
+        "terraform",
+        "azure",
+        "aws"
+      ],
+      "relevance": 77
+    },
+    {
+      "id": "devto-4991426",
+      "title": "The Industry Is Racing to Give Agents Autonomy. I Spent the Quarter Building Brakes.",
+      "url": "https://dev.to/debashish_ghosal/the-industry-is-racing-to-give-agents-autonomy-i-spent-the-quarter-building-brakes-18e5",
+      "author": "Debashish Ghosal",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-11-30T16:00:00Z",
+      "reading_time": 4,
+      "description": "The Industry Is Racing to Give Agents Autonomy. I Spent the Quarter Building Brakes. Every...",
+      "topics": [
+        "ia",
+        "arquitetura"
+      ],
+      "tags": [
+        "discuss",
+        "ai",
+        "agents",
+        "architecture"
+      ],
+      "relevance": 87
+    },
+    {
+      "id": "devto-5080420",
+      "title": "تحديثات الإطار المعماري المتميز من AWS: ما الذي تغيّر في نوفمبر 2026",
+      "url": "https://dev.to/aws-builders/thdytht-ltr-lmmry-lmtmyz-mn-aws-m-ldhy-tgywr-fy-nwfmbr-2026-2184",
+      "author": "Khalid ElGazzar",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-11-30T15:57:00Z",
+      "reading_time": 2,
+      "description": "مرحبا بكم فى كبسولات الحوسبة السحابية من ألف محترف حوسبي. لماذا هذه الكبسولات؟ سوف تساعدك...",
+      "topics": [
+        "arquitetura",
+        "cloud"
+      ],
+      "tags": [
+        "aws",
+        "architecture",
+        "cloud",
+        "wellarchitected"
+      ],
+      "relevance": 84
     },
     {
       "id": "tabnews-ae16257c-6778-4b6b-b14d-77072226620e",
@@ -55,7 +294,7 @@
       "lang": "pt",
       "published_at": "2026-11-30T15:40:11.919Z",
       "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (7 tabcoins).",
+      "description": "Discussão técnica na comunidade TabNews (13 tabcoins).",
       "topics": [
         "qualidade"
       ],
@@ -63,7 +302,53 @@
         "Brasil",
         "Comunidade"
       ],
-      "relevance": 75
+      "relevance": 77
+    },
+    {
+      "id": "devto-5152821",
+      "title": "I Built a Jury for Pull Requests: What Fly.io Sprites Taught Me About \"Tests Pass\"",
+      "url": "https://dev.to/singhamandeep007/i-built-a-jury-for-pull-requests-what-flyio-sprites-taught-me-about-tests-pass-103p",
+      "author": "Amandeep Singh",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-11-30T15:18:37Z",
+      "reading_time": 4,
+      "description": "\"Fixed weak password hashing. Unit and API tests pass. There is no performance impact.\" Would you...",
+      "topics": [
+        "cloud",
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "ai",
+        "github",
+        "devops",
+        "typescript"
+      ],
+      "relevance": 87
+    },
+    {
+      "id": "devto-5096649",
+      "title": "What Does the MCP Apps 2.1 WebMCP Bridge Actually Expose?",
+      "url": "https://dev.to/gde/what-does-the-mcp-apps-21-webmcp-bridge-actually-expose-5aaa",
+      "author": "Raju Dandigam",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-11-30T15:11:00Z",
+      "reading_time": 4,
+      "description": "An embedded MCP App can now encounter two tool surfaces: the tools it registers through the MCP Apps...",
+      "topics": [
+        "ia",
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "mcp",
+        "typescript",
+        "testing",
+        "webdev"
+      ],
+      "relevance": 89
     },
     {
       "id": "devto-5145632",
@@ -86,7 +371,7 @@
         "postgres",
         "webdev"
       ],
-      "relevance": 85
+      "relevance": 87
     },
     {
       "id": "tabnews-294afcab-dd7b-4739-ae74-4bb6a8b159a4",
@@ -97,7 +382,7 @@
       "lang": "pt",
       "published_at": "2026-11-30T13:20:31.811Z",
       "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (3 tabcoins).",
+      "description": "Discussão técnica na comunidade TabNews (5 tabcoins).",
       "topics": [
         "qualidade"
       ],
@@ -105,18 +390,39 @@
         "Brasil",
         "Comunidade"
       ],
-      "relevance": 73
+      "relevance": 75
     },
     {
-      "id": "hn-50699391",
-      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
-      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
-      "author": "josefinaspidlen",
+      "id": "devto-5146831",
+      "title": "CoreyTube: the tube of the AWS Community Builders Spotlight by Corey Strausman, built with Amplify Gen 2",
+      "url": "https://dev.to/aws-builders/coreytube-an-archive-of-the-aws-community-builders-spotlight-by-corey-strausman-built-with-di8",
+      "author": "Davide De Sio",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-11-30T08:37:11Z",
+      "reading_time": 10,
+      "description": "TL;DR Corey Strausman writes a list of the best AWS articles every week, and he does it...",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "aws",
+        "cloud",
+        "serverless",
+        "amplify"
+      ],
+      "relevance": 75
+    },
+    {
+      "id": "hn-50695740",
+      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+      "author": "dabinat",
       "source": "Hacker News",
       "lang": "en",
-      "published_at": "2026-11-30T13:15:32Z",
+      "published_at": "2026-11-30T04:25:25Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (285 pontos · 32 comentários técnicos).",
+      "description": "Em destaque no Hacker News (192 pontos · 44 comentários técnicos).",
       "topics": [
         "cloud"
       ],
@@ -124,45 +430,28 @@
         "Engenharia",
         "Trending"
       ],
-      "relevance": 82
+      "relevance": 81
     },
     {
-      "id": "hn-50699217",
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "url": "https://weights-as-code.pages.dev/",
-      "author": "umjunsik132",
-      "source": "Hacker News",
+      "id": "devto-5147322",
+      "title": "A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent",
+      "url": "https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e",
+      "author": "xbill",
+      "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-11-30T13:00:19Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (457 pontos · 148 comentários técnicos).",
+      "published_at": "2026-11-29T23:45:29Z",
+      "reading_time": 11,
+      "description": "One static page registers four WebMCP tools. A type check, a headless Chrome test and Google's webmcp-evals smoke runner verify them with no model and no API key. Driven by webmcp-extension with Gemini, the agent made every expected tool call in 20 of 20 conversations and quoted the page's own count.",
       "topics": [
         "ia"
       ],
       "tags": [
-        "Engenharia",
-        "Trending"
+        "webmcp",
+        "chrome",
+        "ai",
+        "webdev"
       ],
-      "relevance": 82
-    },
-    {
-      "id": "hn-50698903",
-      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "author": "rreyes1979",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-11-30T12:24:47Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (744 pontos · 381 comentários técnicos).",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 82
+      "relevance": 77
     },
     {
       "id": "devto-5146158",
@@ -188,6 +477,29 @@
       "relevance": 88
     },
     {
+      "id": "devto-5141319",
+      "title": "I planted 7 bugs in my Terraform for local LLMs to find. The best find was one I didn't plant.",
+      "url": "https://dev.to/aws-builders/i-planted-7-bugs-in-my-terraform-for-local-llms-to-find-the-best-find-was-one-i-didnt-plant-4hdk",
+      "author": "Claudio Taverna",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-11-28T21:46:57Z",
+      "reading_time": 16,
+      "description": "The most useful thing a model found in my Terraform was a bug I had not planted. The host role of my...",
+      "topics": [
+        "ia",
+        "cloud",
+        "qualidade"
+      ],
+      "tags": [
+        "aws",
+        "terraform",
+        "llm",
+        "security"
+      ],
+      "relevance": 90
+    },
+    {
       "id": "devto-5134132",
       "title": "Can AI agents maintain our software architecture documentation?",
       "url": "https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli",
@@ -207,30 +519,29 @@
         "architecture",
         "productivity"
       ],
-      "relevance": 86
+      "relevance": 87
     },
     {
-      "id": "devto-5139990",
-      "title": "Your Agent Said “Done.” The Contract Wasn’t Searchable Yet.",
-      "url": "https://dev.to/deavgprime/your-agent-said-done-the-contract-wasnt-searchable-yet-h2e",
-      "author": "deavgprime",
+      "id": "devto-5096616",
+      "title": "Native WebMCP or a Polyfill? Build a Comparison You Can Trust",
+      "url": "https://dev.to/gde/native-webmcp-or-a-polyfill-build-a-comparison-you-can-trust-577n",
+      "author": "Raju Dandigam",
       "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-11-28T18:23:25Z",
-      "reading_time": 8,
-      "description": "When upload success gets mistaken for readiness: delayed indexing, stale versions, and why an empty search cannot establish signature status.",
+      "published_at": "2026-11-28T15:09:00Z",
+      "reading_time": 4,
+      "description": "A React demo exposes a tool, an inspector discovers it, and a call returns the expected event title....",
       "topics": [
         "ia",
-        "arquitetura",
-        "qualidade"
+        "fullstack"
       ],
       "tags": [
-        "ai",
-        "agents",
-        "testing",
-        "architecture"
+        "mcp",
+        "react",
+        "typescript",
+        "webdev"
       ],
-      "relevance": 92
+      "relevance": 82
     },
     {
       "id": "devto-5136882",
@@ -275,7 +586,7 @@
         "architecture",
         "softwareengineering"
       ],
-      "relevance": 82
+      "relevance": 83
     },
     {
       "id": "devto-5101202",
@@ -299,6 +610,71 @@
       "relevance": 76
     },
     {
+      "id": "devto-5132443",
+      "title": "`use()` Breaks the Rules of Hooks on Purpose. Here's the Catch.",
+      "url": "https://dev.to/parsajiravand/use-breaks-the-rules-of-hooks-on-purpose-heres-the-catch-2d5i",
+      "author": "Parsa J",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-11-27T11:49:31Z",
+      "reading_time": 6,
+      "description": "React's `use()` reads a promise or context mid-render and skips the Rules of Hooks on purpose — but that same freedom hides a caching trap that resuspends your component forever if you miss it.",
+      "topics": [
+        "arquitetura",
+        "fullstack"
+      ],
+      "tags": [
+        "react",
+        "javascript",
+        "webdev",
+        "frontend"
+      ],
+      "relevance": 79
+    },
+    {
+      "id": "devto-5132394",
+      "title": "Next.js 16.3 error.js: retry vs reset Aren't Interchangeable",
+      "url": "https://dev.to/parsajiravand/nextjs-163-errorjs-retry-vs-reset-arent-interchangeable-1d4c",
+      "author": "Parsa J",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-11-27T11:42:24Z",
+      "reading_time": 12,
+      "description": "Next.js 16.3 stabilized error.js's retry(), which re-fetches on recovery — reset() only clears state. The real difference, plus a copy-paste cheat sheet.",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "nextjs",
+        "react",
+        "webdev",
+        "tutorial"
+      ],
+      "relevance": 69
+    },
+    {
+      "id": "devto-5132387",
+      "title": "You're debouncing search input. `useDeferredValue` skips the timer.",
+      "url": "https://dev.to/parsajiravand/youre-debouncing-search-input-usedeferredvalue-skips-the-timer-57d4",
+      "author": "Parsa J",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-11-27T11:41:22Z",
+      "reading_time": 5,
+      "description": "A client-side filter over 10,000 rows doesn't need a server, so there's no network call to debounce — but the keystroke still stutters. useDeferredValue fixes the actual cause: a slow render, not a slow request.",
+      "topics": [
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "react",
+        "javascript",
+        "performance",
+        "webdev"
+      ],
+      "relevance": 75
+    },
+    {
       "id": "devto-5129961",
       "title": "Chasing down why Ansible stalled on a fresh Ubuntu 26.04 box",
       "url": "https://dev.to/alexgeorgiev17/chasing-down-why-ansible-stalled-on-a-fresh-ubuntu-2604-box-5678",
@@ -319,6 +695,27 @@
         "security"
       ],
       "relevance": 82
+    },
+    {
+      "id": "devto-5131295",
+      "title": "How I built my own OS",
+      "url": "https://dev.to/cloudwerx/how-i-built-my-own-os-942",
+      "author": "CLOUDWERX LAB",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-11-27T09:12:07Z",
+      "reading_time": 30,
+      "description": "I run my own operating system now. Not a fork with a new wallpaper and a different logo in the...",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "ai",
+        "linux",
+        "programming",
+        "opensource"
+      ],
+      "relevance": 80
     },
     {
       "id": "tabnews-0e0ef1cf-b8d4-4c9f-8d29-c287b2ead6d3",
@@ -357,6 +754,27 @@
         "Comunidade"
       ],
       "relevance": 79
+    },
+    {
+      "id": "devto-5124453",
+      "title": "Remotion vs. CoAnimator When Your Product Demo Needs an Update",
+      "url": "https://dev.to/ruixiao/remotion-vs-coanimator-when-your-product-demo-needs-an-update-3ikb",
+      "author": "Xiao Rui",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-11-26T12:03:28Z",
+      "reading_time": 5,
+      "description": "You publish a product demo on Friday. On Monday, the Save button moves into an overflow menu. You...",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "ai",
+        "react",
+        "webdev",
+        "automation"
+      ],
+      "relevance": 71
     },
     {
       "id": "devto-5095240",
@@ -446,6 +864,48 @@
       "relevance": 93
     },
     {
+      "id": "devto-5095297",
+      "title": "Which OpenAPI Codegen Should You Choose in 2026? 🤔 openapi-typescript vs Hey API vs Orval vs Kubb v5 🔥",
+      "url": "https://dev.to/necoz/which-openapi-codegen-should-you-choose-in-2026-openapi-typescript-vs-hey-api-vs-orval-vs-kubb-m8c",
+      "author": "nyaomaru",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-11-25T17:15:25Z",
+      "reading_time": 9,
+      "description": "Hoi hoi! I'm @nyaomaru, a frontend engineer who loves TypeScript, OSS, and getting lost in forests...",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "typescript",
+        "frontend",
+        "backend",
+        "webdev"
+      ],
+      "relevance": 75
+    },
+    {
+      "id": "devto-5117518",
+      "title": "I Built My First Multi-Agent System on AWS, and It Was Easier Than I Expected",
+      "url": "https://dev.to/hemapriya_kanagala/i-built-my-first-multi-agent-system-on-aws-and-it-was-easier-than-i-expected-58c2",
+      "author": "Hemapriya Kanagala",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-11-25T15:26:38Z",
+      "reading_time": 21,
+      "description": "TL;DR I recently completed the final project of Udacity's Future AWS Agent Engineer Nanodegree...",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "discuss",
+        "aws",
+        "beginners",
+        "agents"
+      ],
+      "relevance": 80
+    },
+    {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
       "title": "Introducing Search for Agents",
       "url": "https://blog.cloudflare.com/search-for-agents/",
@@ -490,7 +950,7 @@
         "agents",
         "discuss"
       ],
-      "relevance": 94
+      "relevance": 95
     },
     {
       "id": "tabnews-0a68bdb3-7aaf-47e3-adb9-beab70ddffc1",
@@ -529,139 +989,6 @@
         "Comunidade"
       ],
       "relevance": 73
-    },
-    {
-      "id": "devto-5112821",
-      "title": "Lazy Senior Dev Mode Made My App Smaller. Was It Better?",
-      "url": "https://dev.to/necoz/lazy-senior-dev-mode-made-my-app-smaller-was-it-better-90i",
-      "author": "Earl Grey",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-25T04:03:43Z",
-      "reading_time": 10,
-      "description": "Raise your hand if you've been curious about Ponytail. 🙋 Same spec, same model, same prompt. One...",
-      "topics": [
-        "ia",
-        "carreira"
-      ],
-      "tags": [
-        "ai",
-        "webdev",
-        "claude",
-        "necoz"
-      ],
-      "relevance": 80
-    },
-    {
-      "id": "devto-5109914",
-      "title": "I Let Claude Code Create My AWS Account",
-      "url": "https://dev.to/aws/i-let-claude-code-create-my-aws-account-12gb",
-      "author": "Rohini Gaonkar",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-24T17:33:19Z",
-      "reading_time": 8,
-      "description": "Every time I've helped someone start on AWS, the same thing happens. They're keen, they have an idea,...",
-      "topics": [
-        "ia",
-        "cloud"
-      ],
-      "tags": [
-        "aws",
-        "ai",
-        "mcp",
-        "claude"
-      ],
-      "relevance": 87
-    },
-    {
-      "id": "devto-5103474",
-      "title": "Why Your AI Release Notes Hallucinate: The \"Why vs What\" Problem in Git History",
-      "url": "https://dev.to/necoz/why-your-ai-release-notes-hallucinate-the-why-vs-what-problem-in-git-history-5ch0",
-      "author": "𝗝𝗼𝗵𝗻",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-24T16:30:00Z",
-      "reading_time": 5,
-      "description": "Passing raw git diffs to LLMs produces plausible but hallucinated changelogs. Here is why extracting the real \"why\" requires linked issues and counterfactual evals.",
-      "topics": [
-        "ia",
-        "cloud"
-      ],
-      "tags": [
-        "ai",
-        "devops",
-        "github",
-        "programming"
-      ],
-      "relevance": 89
-    },
-    {
-      "id": "devto-5105347",
-      "title": "Turning on Postgres logical replication without a restart",
-      "url": "https://dev.to/alexgeorgiev17/turning-on-postgres-logical-replication-without-a-restart-4b35",
-      "author": "Alex Georgiev",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-24T11:00:00Z",
-      "reading_time": 6,
-      "description": "PostgreSQL 19 lets you create a logical replication slot while wal_level is still replica. I measured zero downtime against the old way's 0.33-0.36s outage, and found it costs nothing extra in WAL volume for a plain update workload.",
-      "topics": [
-        "arquitetura",
-        "cloud",
-        "qualidade"
-      ],
-      "tags": [
-        "postgres",
-        "database",
-        "devops",
-        "performance"
-      ],
-      "relevance": 92
-    },
-    {
-      "id": "devto-5105807",
-      "title": "Your agent isn't breaking the rules. Your rules were never enforced.",
-      "url": "https://dev.to/tokenlat/your-agent-isnt-breaking-the-rules-your-rules-were-never-enforced-2ngo",
-      "author": "TokenLat",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-24T07:12:14Z",
-      "reading_time": 5,
-      "description": "A refund agent has one rule in its prompt: never approve above 200 without sign-off. Nobody changes...",
-      "topics": [
-        "ia",
-        "arquitetura"
-      ],
-      "tags": [
-        "agents",
-        "ai",
-        "llm",
-        "architecture"
-      ],
-      "relevance": 86
-    },
-    {
-      "id": "devto-5105535",
-      "title": "The Art of the Canary in the Age of AI",
-      "url": "https://dev.to/copyleftdev/the-art-of-the-canary-in-the-age-of-ai-2o41",
-      "author": "Don Johnson",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-24T06:23:47Z",
-      "reading_time": 9,
-      "description": "Companion repository: copyleftdev/canary-article — full experiment, source code, run artifacts,...",
-      "topics": [
-        "cloud",
-        "qualidade"
-      ],
-      "tags": [
-        "ai",
-        "testing",
-        "programming",
-        "devops"
-      ],
-      "relevance": 83
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
@@ -870,29 +1197,6 @@
         "Project Galileo"
       ],
       "relevance": 88
-    },
-    {
-      "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
-      "title": "Aderant modernizes analytics data pipeline with Apache Iceberg and AWS Lambda",
-      "url": "https://aws.amazon.com/blogs/architecture/aderant-modernizes-analytics-data-pipeline-with-apache-iceberg-and-aws-lambda/",
-      "author": "Sham Birbahadur",
-      "source": "AWS Architecture Blog",
-      "lang": "en",
-      "published_at": "2026-11-19T00:36:23.000Z",
-      "reading_time": null,
-      "description": "Learn how Aderant modernized the data pipeline behind its Stridyn legal analytics platform with Apache Iceberg, AWS Lambda, and AWS Glue, moving from 15-minute batch cycles to an event-driven medallion architecture that processes change data capture events in single-digit seconds for 700 tenants, with 10-26x faster que",
-      "topics": [
-        "arquitetura",
-        "cloud"
-      ],
-      "tags": [
-        "AWS",
-        "Architecture",
-        "Advanced (300)",
-        "AWS Lambda",
-        "Customer Solutions"
-      ],
-      "relevance": 98
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
@@ -1147,31 +1451,6 @@
       "relevance": 100
     },
     {
-      "id": "cloudflareblog-aHR0cHM6Ly9ibG",
-      "title": "Kitesurf is now open source",
-      "url": "https://blog.cloudflare.com/kitesurf-open-source/",
-      "author": "Celso Martinho",
-      "source": "Cloudflare Blog",
-      "lang": "en",
-      "published_at": "2026-11-13T20:20:21.000Z",
-      "reading_time": null,
-      "description": "Kitesurf, our experimental browser engine for AI agents, is now open source. Inspect the code, run it locally, or deploy your own instance on Cloudflare Workers.",
-      "topics": [
-        "ia",
-        "cloud",
-        "fullstack"
-      ],
-      "tags": [
-        "Cloud",
-        "Systems",
-        "Agents",
-        "AI",
-        "Browser Run",
-        "Open Source"
-      ],
-      "relevance": 100
-    },
-    {
       "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
       "title": "Modular regression testing framework built on AWS for large-scale systems",
       "url": "https://aws.amazon.com/blogs/architecture/modular-regression-testing-framework-built-on-aws-for-large-scale-systems/",
@@ -1216,6 +1495,30 @@
         "Thought Leadership"
       ],
       "relevance": 98
+    },
+    {
+      "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
+      "title": "Inside an enterprise AI agent: A governed, observable loop architecture",
+      "url": "https://aws.amazon.com/blogs/architecture/inside-an-enterprise-ai-agent-a-governed-observable-loop-architecture/",
+      "author": "Rushabh Lokhande",
+      "source": "AWS Architecture Blog",
+      "lang": "en",
+      "published_at": "2026-11-12T19:31:28.000Z",
+      "reading_time": null,
+      "description": "This post lays out a five-layer reference architecture for governed, observable enterprise AI agents on AWS: an API gateway, a five-phase agent runtime, a knowledge and state tier, platform services, and a cross-cutting trust and control framework. Each layer maps to managed AWS services, with the design patterns worth",
+      "topics": [
+        "ia",
+        "arquitetura",
+        "cloud"
+      ],
+      "tags": [
+        "AWS",
+        "Architecture",
+        "Advanced (300)",
+        "Amazon Bedrock",
+        "Technical How-to"
+      ],
+      "relevance": 100
     },
     {
       "id": "martinfowler-aHR0cHM6Ly9tYX",
@@ -1334,25 +1637,6 @@
         "Software Engineering"
       ],
       "relevance": 98
-    },
-    {
-      "id": "martinfowler-aHR0cHM6Ly9tYX",
-      "title": "Why are good developers so wary of agentic development?",
-      "url": "https://martinfowler.com/rachels-ramblings/good-devs-wary.html",
-      "author": "Rachel Laycock rlaycock@thoughtworks.com https://www.linkedi",
-      "source": "Martin Fowler",
-      "lang": "en",
-      "published_at": "2026-10-29T13:50:00.000Z",
-      "reading_time": null,
-      "description": "TL;DR Good developers’ caution about agentic development comes from knowing that built isn’t the same as working in production. I’ve been surprised by how many excellent developers have been hesitant to go all in on coding agents. These are peo",
-      "topics": [
-        "arquitetura"
-      ],
-      "tags": [
-        "Architecture",
-        "Software Engineering"
-      ],
-      "relevance": 88
     }
   ]
 }
