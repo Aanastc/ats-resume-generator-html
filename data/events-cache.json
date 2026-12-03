@@ -1,41 +1,15 @@
 {
-  "updated_at": "2026-12-02T07:19:16.232Z",
-  "formatted_date": "02/12/2026, 04:19:16",
+  "updated_at": "2026-12-03T12:05:23.198Z",
+  "formatted_date": "03/12/2026, 09:05:23",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
-  "total_events": 73,
+  "total_events": 76,
   "counts": {
-    "bh": 1,
+    "bh": 4,
     "online_br": 1,
     "online_global": 71,
     "hackathons": 25
   },
   "events": [
-    {
-      "id": "devpost-31960",
-      "event_type": "hackathon",
-      "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
-      "organizer": "ML Empowerment Foundation",
-      "url": "https://ml-build-challenge-4.devpost.com/",
-      "start_date": "2026-11-01T12:00:00Z",
-      "end_date": "2026-12-02T23:59:00Z",
-      "registration_deadline": "2026-12-02T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Nov 01 - Dec 02, 2026 · Temas: Beginner Friendly, Machine Learning/AI, Social Good",
-      "topics": [
-        "ia",
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Beginner Friendly",
-        "Machine Learning/AI",
-        "Social Good"
-      ],
-      "price": "Gratuito · 🏆 $ 0",
-      "source": "Devpost"
-    },
     {
       "id": "confstech-2026-12-03-betterCodePHP",
       "event_type": "event",
@@ -85,28 +59,24 @@
       "source": "Dev.events"
     },
     {
-      "id": "devpost-32246",
-      "event_type": "hackathon",
-      "title": "Fanshawe Hacks",
-      "organizer": "club",
-      "url": "https://fanshawe-hacks.devpost.com/",
-      "start_date": "2026-11-25T12:00:00Z",
-      "end_date": "2026-12-03T23:59:00Z",
-      "registration_deadline": "2026-12-03T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Nov 25 - Dec 03, 2026 · Temas: Machine Learning/AI",
+      "id": "sympla-3674303",
+      "event_type": "event",
+      "title": "IX Workshop de Extensão: Aplicações para a Sustentabilidade e Inteligência de Dados 03/12/2026",
+      "organizer": "Profa. Viviane Cristina Dias - PUC Minas",
+      "url": "https://www.sympla.com.br/evento/ix-workshop-de-extensao-aplicacoes-para-a-sustentabilidade-e-inteligencia-de-dados-03-12-2026/3674303",
+      "start_date": "2026-12-03T19:00:00-03:00",
+      "end_date": "2026-12-03T22:00:00-03:00",
+      "registration_deadline": null,
+      "mode": "bh",
+      "location": "📍 Presencial • Belo Horizonte, MG",
+      "venue": "Pontifícia Universidade Católica de Minas Gerais - Coração Eucarístico - Evento Online",
+      "description": "",
       "topics": [
-        "ia",
-        "hackathon"
+        "arquitetura"
       ],
-      "tags": [
-        "Hackathon",
-        "Machine Learning/AI"
-      ],
-      "price": "Gratuito · 🏆 $ 0",
-      "source": "Devpost"
+      "tags": [],
+      "price": "",
+      "source": "Sympla BH"
     },
     {
       "id": "devpost-32193",
@@ -159,6 +129,26 @@
       "source": "Confs.tech"
     },
     {
+      "id": "sympla-3674305",
+      "event_type": "event",
+      "title": "IX Workshop de Extensão: Aplicações para a Sustentabilidade e Inteligência de Dados 04/12/2026",
+      "organizer": "Profa. Viviane Cristina Dias - PUC Minas",
+      "url": "https://www.sympla.com.br/evento/ix-workshop-de-extensao-aplicacoes-para-a-sustentabilidade-e-inteligencia-de-dados-04-12-2026/3674305",
+      "start_date": "2026-12-04T19:00:00-03:00",
+      "end_date": "2026-12-04T22:00:00-03:00",
+      "registration_deadline": null,
+      "mode": "bh",
+      "location": "📍 Presencial • Belo Horizonte, MG",
+      "venue": "Pontifícia Universidade Católica de Minas Gerais - Coração Eucarístico - Evento Online",
+      "description": "",
+      "topics": [
+        "arquitetura"
+      ],
+      "tags": [],
+      "price": "",
+      "source": "Sympla BH"
+    },
+    {
       "id": "devpost-32133",
       "event_type": "hackathon",
       "title": "Creators AI Winter Challenge",
@@ -185,30 +175,6 @@
       "source": "Devpost"
     },
     {
-      "id": "devpost-31773",
-      "event_type": "hackathon",
-      "title": "LaunchPad Hacks (580k In Prizes!)",
-      "organizer": "Hack4TodayOrg",
-      "url": "https://launchpad-hacks.devpost.com/",
-      "start_date": "2026-10-16T12:00:00Z",
-      "end_date": "2026-12-04T23:59:00Z",
-      "registration_deadline": "2026-12-04T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Premiação: $ 300 · Período: Oct 16 - Dec 04, 2026 · Temas: Beginner Friendly, Open Ended",
-      "topics": [
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Beginner Friendly",
-        "Open Ended"
-      ],
-      "price": "Gratuito · 🏆 $ 300",
-      "source": "Devpost"
-    },
-    {
       "id": "devpost-31667",
       "event_type": "hackathon",
       "title": "Kiroween 2026",
@@ -232,6 +198,30 @@
         "Open Ended"
       ],
       "price": "Gratuito · 🏆 $ 100,000",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-31773",
+      "event_type": "hackathon",
+      "title": "LaunchPad Hacks (580k In Prizes!)",
+      "organizer": "Hack4TodayOrg",
+      "url": "https://launchpad-hacks.devpost.com/",
+      "start_date": "2026-10-16T12:00:00Z",
+      "end_date": "2026-12-04T23:59:00Z",
+      "registration_deadline": "2026-12-04T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 300 · Período: Oct 16 - Dec 04, 2026 · Temas: Beginner Friendly, Open Ended",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Open Ended"
+      ],
+      "price": "Gratuito · 🏆 $ 300",
       "source": "Devpost"
     },
     {
@@ -413,6 +403,31 @@
       "source": "Dev.events"
     },
     {
+      "id": "devpost-32134",
+      "event_type": "hackathon",
+      "title": "Dev Winter of Creativity",
+      "organizer": "Hackspire AI",
+      "url": "https://devwoc.devpost.com/",
+      "start_date": "2026-12-02T12:00:00Z",
+      "end_date": "2026-12-08T23:59:00Z",
+      "registration_deadline": "2026-12-08T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Dec 02 - 08, 2026 · Temas: Enterprise, Low/No Code, Productivity",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Enterprise",
+        "Low/No Code",
+        "Productivity"
+      ],
+      "price": "Gratuito · 🏆 $ 0",
+      "source": "Devpost"
+    },
+    {
       "id": "devpost-31644",
       "event_type": "hackathon",
       "title": "Reddit’s Game of the Day Hackathon",
@@ -460,28 +475,49 @@
       "source": "Agenda Tech Brasil"
     },
     {
-      "id": "devpost-31796",
+      "id": "sympla-3674307",
+      "event_type": "event",
+      "title": "IX Workshop de Extensão: Aplicações para a Sustentabilidade e Inteligência de Dados 09/12026",
+      "organizer": "Profa. Viviane Cristina Dias - PUC Minas",
+      "url": "https://www.sympla.com.br/evento/ix-workshop-de-extensao-aplicacoes-para-a-sustentabilidade-e-inteligencia-de-dados-09-12026/3674307",
+      "start_date": "2026-12-09T18:00:00-03:00",
+      "end_date": "2026-12-09T22:00:00-03:00",
+      "registration_deadline": null,
+      "mode": "bh",
+      "location": "📍 Presencial • Belo Horizonte, MG",
+      "venue": "Pontifícia Universidade Católica de Minas Gerais - Coração Eucarístico - Evento Online",
+      "description": "",
+      "topics": [
+        "arquitetura"
+      ],
+      "tags": [],
+      "price": "",
+      "source": "Sympla BH"
+    },
+    {
+      "id": "devpost-31960",
       "event_type": "hackathon",
-      "title": "SafeSpace Hacks - Judges Needed",
-      "organizer": "SafeSpace",
-      "url": "https://safespace-hacks.devpost.com/",
-      "start_date": "2026-10-17T12:00:00Z",
+      "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
+      "organizer": "ML Empowerment Foundation",
+      "url": "https://ml-build-challenge-4.devpost.com/",
+      "start_date": "2026-11-01T12:00:00Z",
       "end_date": "2026-12-09T23:59:00Z",
       "registration_deadline": "2026-12-09T23:59:00Z",
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Premiação: $ 280 · Período: Oct 17 - Dec 09, 2026 · Temas: Beginner Friendly, Cybersecurity, Social Good",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Nov 01 - Dec 09, 2026 · Temas: Beginner Friendly, Machine Learning/AI, Social Good",
       "topics": [
+        "ia",
         "hackathon"
       ],
       "tags": [
         "Hackathon",
         "Beginner Friendly",
-        "Cybersecurity",
+        "Machine Learning/AI",
         "Social Good"
       ],
-      "price": "Gratuito · 🏆 $ 280",
+      "price": "Gratuito · 🏆 $ 0",
       "source": "Devpost"
     },
     {
@@ -509,6 +545,31 @@
         "Web"
       ],
       "price": "Gratuito · 🏆 $ 0",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-31796",
+      "event_type": "hackathon",
+      "title": "SafeSpace Hacks - Judges Needed",
+      "organizer": "SafeSpace",
+      "url": "https://safespace-hacks.devpost.com/",
+      "start_date": "2026-10-17T12:00:00Z",
+      "end_date": "2026-12-09T23:59:00Z",
+      "registration_deadline": "2026-12-09T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 280 · Período: Oct 17 - Dec 09, 2026 · Temas: Beginner Friendly, Cybersecurity, Social Good",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Cybersecurity",
+        "Social Good"
+      ],
+      "price": "Gratuito · 🏆 $ 280",
       "source": "Devpost"
     },
     {
@@ -607,6 +668,30 @@
       "source": "Dev.events"
     },
     {
+      "id": "devpost-32061",
+      "event_type": "hackathon",
+      "title": "Peninsula Innovation Hackathon",
+      "organizer": "bayhacks",
+      "url": "https://peninsula-innovation-hackathon.devpost.com/",
+      "start_date": "2026-11-10T12:00:00Z",
+      "end_date": "2026-12-10T23:59:00Z",
+      "registration_deadline": "2026-12-10T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Nov 10 - Dec 10, 2026 · Temas: Beginner Friendly, Open Ended",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Open Ended"
+      ],
+      "price": "Gratuito · 🏆 $ 0",
+      "source": "Devpost"
+    },
+    {
       "id": "devpost-31798",
       "event_type": "hackathon",
       "title": "Taskforge",
@@ -652,30 +737,6 @@
         "Social Good"
       ],
       "price": "Gratuito · 🏆 $ 125",
-      "source": "Devpost"
-    },
-    {
-      "id": "devpost-32061",
-      "event_type": "hackathon",
-      "title": "Peninsula Innovation Hackathon",
-      "organizer": "bayhacks",
-      "url": "https://peninsula-innovation-hackathon.devpost.com/",
-      "start_date": "2026-11-10T12:00:00Z",
-      "end_date": "2026-12-10T23:59:00Z",
-      "registration_deadline": "2026-12-10T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Nov 10 - Dec 10, 2026 · Temas: Beginner Friendly, Open Ended",
-      "topics": [
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Beginner Friendly",
-        "Open Ended"
-      ],
-      "price": "Gratuito · 🏆 $ 0",
       "source": "Devpost"
     },
     {
