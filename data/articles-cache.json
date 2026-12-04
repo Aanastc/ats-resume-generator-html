@@ -1,25 +1,44 @@
 {
-  "updated_at": "2026-12-03T12:05:25.358Z",
-  "formatted_date": "03/12/2026, 09:05:25",
+  "updated_at": "2026-12-04T18:26:12.370Z",
+  "formatted_date": "04/12/2026, 15:26:12",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
-  "total_articles": 75,
+  "total_articles": 67,
   "counts": {
     "pt": 9,
-    "en": 66
+    "en": 58
   },
   "articles": [
     {
-      "id": "hn-50740889",
-      "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
-      "url": "https://github.com/dellarb/registreasy",
-      "author": "dellarb",
+      "id": "hn-50760716",
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "author": "jcolot",
       "source": "Hacker News",
       "lang": "en",
-      "published_at": "2026-12-03T04:53:34Z",
+      "published_at": "2026-12-04T13:52:04Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (40 pontos · 19 comentários técnicos).",
+      "description": "Em destaque no Hacker News (175 pontos · 105 comentários técnicos).",
       "topics": [
-        "cloud"
+        "ia"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 81
+    },
+    {
+      "id": "hn-50759957",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "author": "DeepLogin",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-04T12:37:52Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (430 pontos · 151 comentários técnicos).",
+      "topics": [
+        "qualidade"
       ],
       "tags": [
         "Engenharia",
@@ -28,21 +47,152 @@
       "relevance": 78
     },
     {
-      "id": "hn-50735572",
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-      "author": "jekude",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-02T20:28:54Z",
+      "id": "tabnews-35c82046-4459-4c13-9b5f-34aee65ab25d",
+      "title": "Claude Code auto mode: 1 dia só o Bash travou",
+      "url": "https://www.tabnews.com.br/kenimo49/claude-code-auto-mode-1-dia-so-o-bash-travou",
+      "author": "kenimo49",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-12-04T12:00:04.279Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (771 pontos · 496 comentários técnicos).",
+      "description": "Discussão técnica na comunidade TabNews (4 tabcoins).",
       "topics": [
         "ia"
       ],
       "tags": [
-        "Engenharia",
-        "Trending"
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 78
+    },
+    {
+      "id": "devto-5182811",
+      "title": "Build and monitor native iOS app in React and TypeScript with NitroUI and Measure",
+      "url": "https://dev.to/studio1hq/build-and-monitor-native-ios-app-in-react-and-typescript-with-nitroui-and-measure-46ch",
+      "author": "Astrodevil",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-04T10:16:56Z",
+      "reading_time": 9,
+      "description": "More mobile apps now run AI on the phone itself, for things like private meeting notes, receipts...",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "ai",
+        "ios",
+        "mobile",
+        "react"
+      ],
+      "relevance": 70
+    },
+    {
+      "id": "tabnews-c7a2d82b-4d89-4880-ab6b-10824b37dd00",
+      "title": "Checklist de segurança para apps feitos com IA (Lovable, Bolt, Cursor) com Supabase: 10 itens antes de ir para produção",
+      "url": "https://www.tabnews.com.br/launchlatam/checklist-de-seguranca-para-apps-feitos-com-ia-lovable-bolt-cursor-com-supabase-10-itens-antes-de-ir-para-producao",
+      "author": "launchlatam",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-12-04T02:53:18.822Z",
+      "reading_time": null,
+      "description": "Discussão técnica na comunidade TabNews (3 tabcoins).",
+      "topics": [
+        "ia",
+        "qualidade"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 83
+    },
+    {
+      "id": "devto-5014459",
+      "title": "I built a lightweight Coolify-style PaaS: one Go binary, ~200 MB idle, no Postgres to babysit",
+      "url": "https://dev.to/thegdsks/i-built-a-lightweight-coolify-style-paas-one-go-binary-200-mb-idle-no-postgres-to-babysit-5168",
+      "author": "GDS K S",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-03T20:09:21Z",
+      "reading_time": 6,
+      "description": "I built a lightweight Coolify-style PaaS: one Go binary, ~200 MB idle, no Postgres to...",
+      "topics": [
+        "arquitetura",
+        "cloud"
+      ],
+      "tags": [
+        "selfhosted",
+        "devops",
+        "opensource",
+        "go"
+      ],
+      "relevance": 85
+    },
+    {
+      "id": "devto-5096671",
+      "title": "Do Better WebMCP Descriptions Improve Tool Selection? Build a Controlled Evaluation",
+      "url": "https://dev.to/gde/do-better-webmcp-descriptions-improve-tool-selection-build-a-controlled-evaluation-10ai",
+      "author": "Raju Dandigam",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-03T14:53:00Z",
+      "reading_time": 4,
+      "description": "A description such as “Prepare event” leaves several interpretations open. Does the tool read the...",
+      "topics": [
+        "ia",
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "mcp",
+        "ai",
+        "testing",
+        "typescript"
+      ],
+      "relevance": 88
+    },
+    {
+      "id": "cloudflareblog-aHR0cHM6Ly9ibG",
+      "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "author": "JP Aumasson",
+      "source": "Cloudflare Blog",
+      "lang": "en",
+      "published_at": "2026-12-03T12:13:29.000Z",
+      "reading_time": null,
+      "description": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
+      "topics": [
+        "cloud",
+        "qualidade"
+      ],
+      "tags": [
+        "Cloud",
+        "Systems",
+        "Cryptography",
+        "Post-Quantum Cryptography",
+        "Security"
+      ],
+      "relevance": 94
+    },
+    {
+      "id": "devto-5172865",
+      "title": "What this week's quantum-safe SSH warning means for my own servers",
+      "url": "https://dev.to/alexgeorgiev17/what-this-weeks-quantum-safe-ssh-warning-means-for-my-own-servers-37h9",
+      "author": "Alex Georgiev",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-03T11:00:00Z",
+      "reading_time": 8,
+      "description": "I checked what my Ubuntu and Debian boxes actually negotiate for SSH key exchange: the newer post-quantum algorithm costs nothing extra under load, the older default one was about 10% slower on average across 24 trials, and locking in the newer one alone would shut out anything older than OpenSSH 9.9.",
+      "topics": [
+        "cloud",
+        "qualidade"
+      ],
+      "tags": [
+        "security",
+        "ssh",
+        "linux",
+        "devops"
       ],
       "relevance": 82
     },
@@ -64,25 +214,6 @@
         "Comunidade"
       ],
       "relevance": 72
-    },
-    {
-      "id": "hn-50733083",
-      "title": "Laravel Go",
-      "url": "https://github.com/laravel/go",
-      "author": "adrianthedev",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-02T18:16:11Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (250 pontos · 184 comentários técnicos).",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 77
     },
     {
       "id": "devto-5153695",
@@ -193,7 +324,28 @@
         "devops",
         "discuss"
       ],
-      "relevance": 97
+      "relevance": 98
+    },
+    {
+      "id": "devto-5167386",
+      "title": "Understanding Race Conditions in React: When API Responses Arrive Out of Order",
+      "url": "https://dev.to/sneha_kumari/understanding-race-conditions-in-react-when-api-responses-arrive-out-of-order-50kb",
+      "author": "Sneha Kumari",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-02T12:24:29Z",
+      "reading_time": 2,
+      "description": "While learning React and API integration, I came across an interesting problem called a race...",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "react",
+        "javascript",
+        "webdev",
+        "beginners"
+      ],
+      "relevance": 71
     },
     {
       "id": "tabnews-08407549-a132-4d82-a17b-9092d9d62306",
@@ -204,7 +356,7 @@
       "lang": "pt",
       "published_at": "2026-12-02T12:00:03.979Z",
       "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (7 tabcoins).",
+      "description": "Discussão técnica na comunidade TabNews (8 tabcoins).",
       "topics": [
         "ia",
         "qualidade"
@@ -213,7 +365,7 @@
         "Brasil",
         "Comunidade"
       ],
-      "relevance": 85
+      "relevance": 86
     },
     {
       "id": "tabnews-6100b5b2-1150-4bb8-924d-290bc2c6fdaa",
@@ -293,29 +445,29 @@
         "devops",
         "architecture"
       ],
-      "relevance": 86
+      "relevance": 87
     },
     {
-      "id": "devto-5147006",
-      "title": "One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight",
-      "url": "https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj",
-      "author": "𝗝𝗼𝗵𝗻",
+      "id": "devto-5161488",
+      "title": "We resurrected the 1999 chain email with Kiro: building a haunted webmail mystery spec-first",
+      "url": "https://dev.to/felixdoit/we-resurrected-the-1999-chain-email-with-kiro-building-a-haunted-webmail-mystery-spec-first-i8a",
+      "author": "Tuan (Felix) Nguyen",
       "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-12-01T16:30:00Z",
-      "reading_time": 4,
-      "description": "Why standard request-based rate limiting fails for LLM endpoints, how a 10-request test exposed the gap, and a 4-step defense to cap your AI costs.",
+      "published_at": "2026-12-01T18:25:56Z",
+      "reading_time": 6,
+      "description": "This post is written as part of the Kiroween 2026 hackathon. Our entry, Dead Letter Office, is in the...",
       "topics": [
-        "ia",
+        "fullstack",
         "qualidade"
       ],
       "tags": [
-        "ai",
-        "security",
-        "startup",
-        "webdev"
+        "kiro",
+        "react",
+        "hackathon",
+        "testing"
       ],
-      "relevance": 84
+      "relevance": 75
     },
     {
       "id": "devto-5096662",
@@ -337,47 +489,6 @@
         "api"
       ],
       "relevance": 71
-    },
-    {
-      "id": "hn-50715922",
-      "title": "Dfdu: Fast disk usage browser for the terminal and desktop",
-      "url": "https://github.com/jordond/dfdu",
-      "author": "b--l",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-01T15:08:08Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (74 pontos · 21 comentários técnicos).",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 74
-    },
-    {
-      "id": "devto-5158877",
-      "title": "Advent of DevOps and Advent of Postgres 2026: One Small, Real Problem a Day This December",
-      "url": "https://dev.to/devopsdaily/advent-of-devops-and-advent-of-postgres-2026-one-small-real-problem-a-day-this-december-5ce6",
-      "author": "DevOps Daily",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-01T11:00:09Z",
-      "reading_time": 5,
-      "description": "Two free advent calendars are running this December, and both are open now. Advent of DevOps gives...",
-      "topics": [
-        "arquitetura",
-        "cloud"
-      ],
-      "tags": [
-        "devops",
-        "postgres",
-        "sql",
-        "learning"
-      ],
-      "relevance": 85
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
@@ -403,47 +514,26 @@
       "relevance": 88
     },
     {
-      "id": "devto-5153559",
-      "title": "What to do when users create multiple accounts to abuse your AI",
-      "url": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2",
-      "author": "Aliaksei Zelianouski",
+      "id": "devto-5014466",
+      "title": "My nightly backup job had been green for months. I never restored it once.",
+      "url": "https://dev.to/thegdsks/my-nightly-backup-job-had-been-green-for-months-i-never-restored-it-once-3mbg",
+      "author": "GDS K S",
       "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-11-30T18:12:02Z",
-      "reading_time": 10,
-      "description": "Someone made six Google accounts to keep playing my AI game for free. Catching them took me deep into what your browser tells any website about you, without asking.",
+      "published_at": "2026-12-01T00:14:13Z",
+      "reading_time": 6,
+      "description": "My nightly backup job had been green for months. I never restored it once. Last week I...",
       "topics": [
-        "fullstack",
-        "qualidade"
-      ],
-      "tags": [
-        "ai",
-        "webdev",
-        "security",
-        "privacy"
-      ],
-      "relevance": 80
-    },
-    {
-      "id": "devto-5130176",
-      "title": "Day 96: A Private Key in the State File and a 409 That Meant Something Else",
-      "url": "https://dev.to/ndcodes/day-96-a-private-key-in-the-state-file-and-a-409-that-meant-something-else-1dcd",
-      "author": "Nnamdi Felix Ibe",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-30T18:00:00Z",
-      "reading_time": 7,
-      "description": "Day 96 of DevOps, Day 46 of Azure. Both tasks ended with a credential somewhere nobody chose to put...",
-      "topics": [
+        "arquitetura",
         "cloud"
       ],
       "tags": [
+        "postgres",
+        "selfhosted",
         "devops",
-        "terraform",
-        "azure",
-        "aws"
+        "backup"
       ],
-      "relevance": 77
+      "relevance": 86
     },
     {
       "id": "devto-4991426",
@@ -597,69 +687,6 @@
       "relevance": 75
     },
     {
-      "id": "devto-5151123",
-      "title": "The Third Cup: Still Unfinished Things",
-      "url": "https://dev.to/thethirdcup/the-third-cup-still-unfinished-things-2fia",
-      "author": "xulingfeng",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-30T11:16:16Z",
-      "reading_time": 6,
-      "description": "A Young Visitor, an Old Story, and a Conversation That Continues. It was a quiet Monday afternoon...",
-      "topics": [
-        "carreira"
-      ],
-      "tags": [
-        "discuss",
-        "career",
-        "programming",
-        "ai"
-      ],
-      "relevance": 70
-    },
-    {
-      "id": "devto-5146831",
-      "title": "CoreyTube: the tube of the AWS Community Builders Spotlight by Corey Strausman, built with Amplify Gen 2",
-      "url": "https://dev.to/aws-builders/coreytube-an-archive-of-the-aws-community-builders-spotlight-by-corey-strausman-built-with-di8",
-      "author": "Davide De Sio",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-30T08:37:11Z",
-      "reading_time": 10,
-      "description": "TL;DR Corey Strausman writes a list of the best AWS articles every week, and he does it...",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "aws",
-        "cloud",
-        "serverless",
-        "amplify"
-      ],
-      "relevance": 75
-    },
-    {
-      "id": "devto-5147322",
-      "title": "A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent",
-      "url": "https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e",
-      "author": "xbill",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-29T23:45:29Z",
-      "reading_time": 11,
-      "description": "One static page registers four WebMCP tools. A type check, a headless Chrome test and Google's webmcp-evals smoke runner verify them with no model and no API key. Driven by webmcp-extension with Gemini, the agent made every expected tool call in 20 of 20 conversations and quoted the page's own count.",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "webmcp",
-        "chrome",
-        "ai",
-        "webdev"
-      ],
-      "relevance": 77
-    },
-    {
       "id": "devto-5146158",
       "title": "Who Pages You When Your Incident Bot Breaks?",
       "url": "https://dev.to/le_beltagy/who-pages-you-when-your-incident-bot-breaks-19g3",
@@ -703,50 +730,6 @@
         "selfhosted"
       ],
       "relevance": 85
-    },
-    {
-      "id": "devto-5130146",
-      "title": "Day 95: An Empty List That Is True and an Empty List That Is Not",
-      "url": "https://dev.to/ndcodes/day-95-an-empty-list-that-is-true-and-an-empty-list-that-is-not-1edd",
-      "author": "Nnamdi Felix Ibe",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-29T09:00:00Z",
-      "reading_time": 7,
-      "description": "Day 95 of DevOps, Day 45 of Azure. Both tasks printed an empty array, and the two mean opposite...",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "devops",
-        "terraform",
-        "azure",
-        "aws"
-      ],
-      "relevance": 77
-    },
-    {
-      "id": "devto-5141319",
-      "title": "I planted 7 bugs in my Terraform for local LLMs to find. The best find was one I didn't plant.",
-      "url": "https://dev.to/aws-builders/i-planted-7-bugs-in-my-terraform-for-local-llms-to-find-the-best-find-was-one-i-didnt-plant-4hdk",
-      "author": "Claudio Taverna",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-28T21:46:57Z",
-      "reading_time": 16,
-      "description": "The most useful thing a model found in my Terraform was a bug I had not planted. The host role of my...",
-      "topics": [
-        "ia",
-        "cloud",
-        "qualidade"
-      ],
-      "tags": [
-        "aws",
-        "terraform",
-        "llm",
-        "security"
-      ],
-      "relevance": 91
     },
     {
       "id": "devto-5134132",
@@ -837,193 +820,6 @@
         "devops"
       ],
       "relevance": 91
-    },
-    {
-      "id": "devto-5130114",
-      "title": "Day 94: A State File Is Not the Cloud and an Empty String That Deleted Something",
-      "url": "https://dev.to/ndcodes/day-94-a-state-file-is-not-the-cloud-and-an-empty-string-that-deleted-something-hia",
-      "author": "Nnamdi Felix Ibe",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-28T09:00:00Z",
-      "reading_time": 7,
-      "description": "Day 94 of DevOps, Day 44 of Azure. First Terraform task in the series, which closes the Ansible block...",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "devops",
-        "terraform",
-        "azure",
-        "aws"
-      ],
-      "relevance": 77
-    },
-    {
-      "id": "devto-5134033",
-      "title": "Zero Repeat Regressions: The Golden Metric & The Future of Agentic Trust",
-      "url": "https://dev.to/gde/zero-repeat-regressions-the-golden-metric-the-future-of-agentic-trust-4857",
-      "author": "Randal L. Schwartz",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-27T16:31:24Z",
-      "reading_time": 19,
-      "description": "Why we don't code by majority vote, opening our 375-ticket empirical ledger (including what broke), Barry Boehm's $1 : $500 : $25,000 token defect curve, the 4-Layer Verification Stack that lets you ship languages you despise, and how four Dart scars caught a live bug in a Python flight recorder.",
-      "topics": [
-        "arquitetura",
-        "fullstack"
-      ],
-      "tags": [
-        "ai",
-        "programming",
-        "architecture",
-        "softwareengineering"
-      ],
-      "relevance": 83
-    },
-    {
-      "id": "devto-5101202",
-      "title": "Is your cheapest AI task running on your most expensive model?",
-      "url": "https://dev.to/heinrichneb/five-ai-agents-one-simple-job-400000-tokens-i-had-forgotten-one-line-47of",
-      "author": "Heinrich Neb",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-27T15:00:00Z",
-      "reading_time": 4,
-      "description": "Five helper agents read through my repos one day in August. They did a lovely job. They read every...",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "ai",
-        "programming",
-        "productivity",
-        "devops"
-      ],
-      "relevance": 76
-    },
-    {
-      "id": "devto-5129961",
-      "title": "Chasing down why Ansible stalled on a fresh Ubuntu 26.04 box",
-      "url": "https://dev.to/alexgeorgiev17/chasing-down-why-ansible-stalled-on-a-fresh-ubuntu-2604-box-5678",
-      "author": "Alex Georgiev",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-27T11:00:00Z",
-      "reading_time": 7,
-      "description": "Ansible's become hung for about 12-13 seconds against Ubuntu 26.04's new sudo-rs. I measured which Ansible versions actually fix it, which don't, and which workaround holds up.",
-      "topics": [
-        "cloud",
-        "qualidade"
-      ],
-      "tags": [
-        "devops",
-        "linux",
-        "ansible",
-        "security"
-      ],
-      "relevance": 82
-    },
-    {
-      "id": "devto-5131295",
-      "title": "How I built my own OS",
-      "url": "https://dev.to/cloudwerx/how-i-built-my-own-os-942",
-      "author": "CLOUDWERX LAB",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-27T09:12:07Z",
-      "reading_time": 30,
-      "description": "I run my own operating system now. Not a fork with a new wallpaper and a different logo in the...",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "ai",
-        "linux",
-        "programming",
-        "opensource"
-      ],
-      "relevance": 80
-    },
-    {
-      "id": "tabnews-0e0ef1cf-b8d4-4c9f-8d29-c287b2ead6d3",
-      "title": "Pitch: Fiz um app com 61 jogos de tabuleiro em JavaScript puro e busco testadores",
-      "url": "https://www.tabnews.com.br/xstrate/fiz-um-app-com-61-jogos-de-tabuleiro-em-javascript-puro-e-busco-testadores",
-      "author": "xstrate",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-11-27T00:35:48.319Z",
-      "reading_time": null,
-      "description": "Artigo em destaque na comunidade TabNews (2 tabcoins).",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 72
-    },
-    {
-      "id": "tabnews-e07c91d0-89d4-4a48-aeb1-fca0972096cd",
-      "title": "Pitch: O que aprendi criando um sistema de publicação e login com salt:hash no Cloudflare Workers + D1 sem ser programador",
-      "url": "https://www.tabnews.com.br/Dream/pitch-o-que-aprendi-criando-um-sistema-de-publicacao-e-login-com-salthash-no-cloudflare-workers-d1-sem-ser-programador",
-      "author": "Dream",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-11-26T23:10:06.776Z",
-      "reading_time": null,
-      "description": "Artigo em destaque na comunidade TabNews (5 tabcoins).",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 79
-    },
-    {
-      "id": "devto-5126732",
-      "title": "Before You Trust the Canary, Plant a Bug",
-      "url": "https://dev.to/copyleftdev/before-you-trust-the-canary-plant-a-bug-1k5a",
-      "author": "Don Johnson",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-26T18:02:26Z",
-      "reading_time": 10,
-      "description": "Part 2 of The Art of the Canary in the Age of AI. Still no new agent results. This one is...",
-      "topics": [
-        "qualidade"
-      ],
-      "tags": [
-        "ai",
-        "testing",
-        "rust",
-        "programming"
-      ],
-      "relevance": 74
-    },
-    {
-      "id": "devto-5124143",
-      "title": "From a feed full of Fable 5.2 demos to a 20-episode Indian epic: how I built \"The Eighteen Days\"",
-      "url": "https://dev.to/amananandrai/from-a-feed-full-of-fable-52-demos-to-a-20-episode-indian-epic-how-i-built-the-eighteen-days-14mm",
-      "author": "amananandrai",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-26T12:46:19Z",
-      "reading_time": 22,
-      "description": "कर्मण्येवाधिकारस्ते मा फलेषु कदाचन। मा कर्मफलहेतुर्भूर्मा ते सङ्गोऽस्त्वकर्मणि॥ You have a right to...",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "python",
-        "ai",
-        "animation",
-        "showdev"
-      ],
-      "relevance": 73
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
@@ -1353,31 +1149,6 @@
       "relevance": 98
     },
     {
-      "id": "cloudflareblog-aHR0cHM6Ly9ibG",
-      "title": "How Cloudflare WAF helps protect against Java4Shell (CVE-2026-114938)",
-      "url": "https://blog.cloudflare.com/java4shell-waf-protection/",
-      "author": "Denzil Correa",
-      "source": "Cloudflare Blog",
-      "lang": "en",
-      "published_at": "2026-11-18T14:52:10.000Z",
-      "reading_time": null,
-      "description": "Java4Shell is a critical memory-corruption flaw in OpenJDK's Base64 decoder that can lead to remote code execution. Cloudflare has released six WAF managed rules for paid plans that logs matching requests by default. Patch your Java runtimes now.",
-      "topics": [
-        "cloud",
-        "fullstack",
-        "qualidade"
-      ],
-      "tags": [
-        "Cloud",
-        "Systems",
-        "JavaScript",
-        "Managed Rules",
-        "Security",
-        "Vulnerabilities"
-      ],
-      "relevance": 99
-    },
-    {
       "id": "martinfowler-aHR0cHM6Ly9tYX",
       "title": "Data Contracts",
       "url": "https://martinfowler.com/articles/data-contracts.html",
@@ -1626,6 +1397,64 @@
       "published_at": "2026-11-10T14:10:00.000Z",
       "reading_time": null,
       "description": "Long-horizon agents can automate complex tasks that take days or weeks to complete and involve multiple exchanges with people and external syst",
+      "topics": [
+        "arquitetura"
+      ],
+      "tags": [
+        "Architecture",
+        "Software Engineering"
+      ],
+      "relevance": 88
+    },
+    {
+      "id": "martinfowler-aHR0cHM6Ly9tYX",
+      "title": "The Data Product Platform Navigator",
+      "url": "https://martinfowler.com/articles/data-product-platform-nav.html",
+      "author": "Martin Fowler martin@martinfowler.com https://martinfowler.c",
+      "source": "Martin Fowler",
+      "lang": "en",
+      "published_at": "2026-11-05T14:11:00.000Z",
+      "reading_time": null,
+      "description": "Many organizations adopting data mesh and data products face a common challenge. They may be tasked with building a self-service platform for",
+      "topics": [
+        "arquitetura"
+      ],
+      "tags": [
+        "Architecture",
+        "Software Engineering"
+      ],
+      "relevance": 88
+    },
+    {
+      "id": "martinfowler-aHR0cHM6Ly9tYX",
+      "title": "Bliki: LLM Voice",
+      "url": "https://martinfowler.com/bliki/LLM-Voice.html",
+      "author": "Martin Fowler /",
+      "source": "Martin Fowler",
+      "lang": "en",
+      "published_at": "2026-10-29T14:28:00.000Z",
+      "reading_time": null,
+      "description": "Sometimes when I read a post, I get the growing feeling that I'm reading the output of an LLM. I can't necessarily define why, although there are the common tells (it's not the em-dashes, it's the load-bearing tapestries). As I do this my desire to read on atrophies, sometimes to the point of revulsion There are tools ",
+      "topics": [
+        "ia",
+        "arquitetura"
+      ],
+      "tags": [
+        "Architecture",
+        "Software Engineering"
+      ],
+      "relevance": 98
+    },
+    {
+      "id": "martinfowler-aHR0cHM6Ly9tYX",
+      "title": "Why are good developers so wary of agentic development?",
+      "url": "https://martinfowler.com/rachels-ramblings/good-devs-wary.html",
+      "author": "Rachel Laycock rlaycock@thoughtworks.com https://www.linkedi",
+      "source": "Martin Fowler",
+      "lang": "en",
+      "published_at": "2026-10-29T13:50:00.000Z",
+      "reading_time": null,
+      "description": "TL;DR Good developers’ caution about agentic development comes from knowing that built isn’t the same as working in production. I’ve been surprised by how many excellent developers have been hesitant to go all in on coding agents. These are peo",
       "topics": [
         "arquitetura"
       ],

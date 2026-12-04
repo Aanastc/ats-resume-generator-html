@@ -1,109 +1,15 @@
 {
-  "updated_at": "2026-12-03T12:05:23.198Z",
-  "formatted_date": "03/12/2026, 09:05:23",
+  "updated_at": "2026-12-04T18:26:11.769Z",
+  "formatted_date": "04/12/2026, 15:26:11",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
-  "total_events": 76,
+  "total_events": 78,
   "counts": {
-    "bh": 4,
-    "online_br": 1,
+    "bh": 5,
+    "online_br": 2,
     "online_global": 71,
-    "hackathons": 25
+    "hackathons": 26
   },
   "events": [
-    {
-      "id": "confstech-2026-12-03-betterCodePHP",
-      "event_type": "event",
-      "title": "betterCode() PHP",
-      "organizer": "Confs.tech",
-      "url": "https://php.bettercode.eu",
-      "start_date": "2026-12-03T12:00:00Z",
-      "end_date": "2026-12-03T18:00:00Z",
-      "registration_deadline": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Conferência internacional de php.",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "php",
-        "Conferência",
-        "Online"
-      ],
-      "price": "",
-      "source": "Confs.tech"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "Agents in Production 002: AI code you can trust",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/agents-in-production-002-ai-code-you-can-trust-imcg-lk5",
-      "start_date": "2026-12-03T12:00:00Z",
-      "end_date": null,
-      "registration_deadline": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Agents in Production 002: AI code you can trust is happening on December 3, 2026, Online. More information: https://dev.events/conferences/agents-in-production-002-ai-code-you-can-trust-imcg-lk5",
-      "topics": [
-        "ia",
-        "comunidade"
-      ],
-      "tags": [
-        "Artificial Intelligence (AI)",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "sympla-3674303",
-      "event_type": "event",
-      "title": "IX Workshop de Extensão: Aplicações para a Sustentabilidade e Inteligência de Dados 03/12/2026",
-      "organizer": "Profa. Viviane Cristina Dias - PUC Minas",
-      "url": "https://www.sympla.com.br/evento/ix-workshop-de-extensao-aplicacoes-para-a-sustentabilidade-e-inteligencia-de-dados-03-12-2026/3674303",
-      "start_date": "2026-12-03T19:00:00-03:00",
-      "end_date": "2026-12-03T22:00:00-03:00",
-      "registration_deadline": null,
-      "mode": "bh",
-      "location": "📍 Presencial • Belo Horizonte, MG",
-      "venue": "Pontifícia Universidade Católica de Minas Gerais - Coração Eucarístico - Evento Online",
-      "description": "",
-      "topics": [
-        "arquitetura"
-      ],
-      "tags": [],
-      "price": "",
-      "source": "Sympla BH"
-    },
-    {
-      "id": "devpost-32193",
-      "event_type": "hackathon",
-      "title": "DIU Dev Meetup 2026",
-      "organizer": "Data Science Club @ DIU",
-      "url": "https://diu-devthon.devpost.com/",
-      "start_date": "2026-11-22T12:00:00Z",
-      "end_date": "2026-12-03T23:59:00Z",
-      "registration_deadline": "2026-12-03T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Nov 22 - Dec 03, 2026 · Temas: Beginner Friendly, Design, Open Ended",
-      "topics": [
-        "comunidade",
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Beginner Friendly",
-        "Design",
-        "Open Ended"
-      ],
-      "price": "Gratuito · 🏆 $ 0",
-      "source": "Devpost"
-    },
     {
       "id": "confstech-2026-12-04-ReactDayBerlin",
       "event_type": "event",
@@ -175,6 +81,55 @@
       "source": "Devpost"
     },
     {
+      "id": "devpost-31773",
+      "event_type": "hackathon",
+      "title": "LaunchPad Hacks (580k In Prizes!)",
+      "organizer": "Hack4TodayOrg",
+      "url": "https://launchpad-hacks.devpost.com/",
+      "start_date": "2026-10-16T12:00:00Z",
+      "end_date": "2026-12-04T23:59:00Z",
+      "registration_deadline": "2026-12-04T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 300 · Período: Oct 16 - Dec 04, 2026 · Temas: Beginner Friendly, Open Ended",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Open Ended"
+      ],
+      "price": "Gratuito · 🏆 $ 300",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-32134",
+      "event_type": "hackathon",
+      "title": "Dev Winter of Creativity",
+      "organizer": "Hackspire AI",
+      "url": "https://devwoc.devpost.com/",
+      "start_date": "2026-12-02T12:00:00Z",
+      "end_date": "2026-12-04T23:59:00Z",
+      "registration_deadline": "2026-12-04T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Dec 02 - 04, 2026 · Temas: Enterprise, Low/No Code, Productivity",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Enterprise",
+        "Low/No Code",
+        "Productivity"
+      ],
+      "price": "Gratuito · 🏆 $ 0",
+      "source": "Devpost"
+    },
+    {
       "id": "devpost-31667",
       "event_type": "hackathon",
       "title": "Kiroween 2026",
@@ -198,30 +153,6 @@
         "Open Ended"
       ],
       "price": "Gratuito · 🏆 $ 100,000",
-      "source": "Devpost"
-    },
-    {
-      "id": "devpost-31773",
-      "event_type": "hackathon",
-      "title": "LaunchPad Hacks (580k In Prizes!)",
-      "organizer": "Hack4TodayOrg",
-      "url": "https://launchpad-hacks.devpost.com/",
-      "start_date": "2026-10-16T12:00:00Z",
-      "end_date": "2026-12-04T23:59:00Z",
-      "registration_deadline": "2026-12-04T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Premiação: $ 300 · Período: Oct 16 - Dec 04, 2026 · Temas: Beginner Friendly, Open Ended",
-      "topics": [
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Beginner Friendly",
-        "Open Ended"
-      ],
-      "price": "Gratuito · 🏆 $ 300",
       "source": "Devpost"
     },
     {
@@ -250,27 +181,28 @@
       "source": "Devpost"
     },
     {
-      "id": "devpost-32009",
+      "id": "devpost-31789",
       "event_type": "hackathon",
-      "title": "AI for Medicine: A Global Student Hackathon on the Future of Care",
-      "organizer": "Open Health AI Collective",
-      "url": "https://ai-for-medicine.devpost.com/",
-      "start_date": "2026-11-04T12:00:00Z",
+      "title": "STEM2Connect AI Hackathon",
+      "organizer": "STEM2Connect",
+      "url": "https://stem2connect-online-hackathon.devpost.com/",
+      "start_date": "2026-10-17T12:00:00Z",
       "end_date": "2026-12-04T23:59:00Z",
       "registration_deadline": "2026-12-04T23:59:00Z",
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Nov 04 - Dec 04, 2026 · Temas: Beginner Friendly, Health, Machine Learning/AI",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Oct 17 - Dec 04, 2026 · Temas: Beginner Friendly, Education, Web",
       "topics": [
         "ia",
+        "fullstack",
         "hackathon"
       ],
       "tags": [
         "Hackathon",
         "Beginner Friendly",
-        "Health",
-        "Machine Learning/AI"
+        "Education",
+        "Web"
       ],
       "price": "Gratuito · 🏆 $ 0",
       "source": "Devpost"
@@ -294,6 +226,32 @@
       ],
       "tags": [
         "Hackathon",
+        "Machine Learning/AI"
+      ],
+      "price": "Gratuito · 🏆 $ 0",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-32009",
+      "event_type": "hackathon",
+      "title": "AI for Medicine: A Global Student Hackathon on the Future of Care",
+      "organizer": "Open Health AI Collective",
+      "url": "https://ai-for-medicine.devpost.com/",
+      "start_date": "2026-11-04T12:00:00Z",
+      "end_date": "2026-12-06T23:59:00Z",
+      "registration_deadline": "2026-12-06T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Nov 04 - Dec 06, 2026 · Temas: Beginner Friendly, Health, Machine Learning/AI",
+      "topics": [
+        "ia",
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Health",
         "Machine Learning/AI"
       ],
       "price": "Gratuito · 🏆 $ 0",
@@ -324,6 +282,31 @@
         "Web"
       ],
       "price": "Gratuito · 🏆 $ 15,000",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-32220",
+      "event_type": "hackathon",
+      "title": "Zero-G Hacks",
+      "organizer": "Zero-G CAD",
+      "url": "https://zero-g-hacks.devpost.com/",
+      "start_date": "2026-12-04T12:00:00Z",
+      "end_date": "2026-12-07T23:59:00Z",
+      "registration_deadline": "2026-12-07T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 120 · Período: Dec 04 - 07, 2026 · Temas: Beginner Friendly, Design, Open Ended",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Design",
+        "Open Ended"
+      ],
+      "price": "Gratuito · 🏆 $ 120",
       "source": "Devpost"
     },
     {
@@ -403,29 +386,28 @@
       "source": "Dev.events"
     },
     {
-      "id": "devpost-32134",
-      "event_type": "hackathon",
-      "title": "Dev Winter of Creativity",
-      "organizer": "Hackspire AI",
-      "url": "https://devwoc.devpost.com/",
-      "start_date": "2026-12-02T12:00:00Z",
-      "end_date": "2026-12-08T23:59:00Z",
-      "registration_deadline": "2026-12-08T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Dec 02 - 08, 2026 · Temas: Enterprise, Low/No Code, Productivity",
+      "id": "gdg-bh-137407",
+      "event_type": "event",
+      "title": "Cloud Lab BH #03",
+      "organizer": "GDG Belo Horizonte",
+      "url": "https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-cloud-lab-bh-03/",
+      "start_date": "2026-12-08T19:00:00-03:00",
+      "end_date": "2026-12-08T20:00:00-03:00",
+      "registration_deadline": null,
+      "mode": "bh",
+      "location": "📍 Presencial • Belo Horizonte, MG",
+      "venue": "Belo Horizonte, MG",
+      "description": "",
       "topics": [
-        "hackathon"
+        "cloud",
+        "comunidade"
       ],
       "tags": [
-        "Hackathon",
-        "Enterprise",
-        "Low/No Code",
-        "Productivity"
+        "GDG",
+        "Comunidade"
       ],
-      "price": "Gratuito · 🏆 $ 0",
-      "source": "Devpost"
+      "price": "Gratuito",
+      "source": "GDG Belo Horizonte"
     },
     {
       "id": "devpost-31644",
@@ -521,6 +503,31 @@
       "source": "Devpost"
     },
     {
+      "id": "devpost-31796",
+      "event_type": "hackathon",
+      "title": "SafeSpace Hacks - Judges Needed",
+      "organizer": "SafeSpace",
+      "url": "https://safespace-hacks.devpost.com/",
+      "start_date": "2026-10-17T12:00:00Z",
+      "end_date": "2026-12-09T23:59:00Z",
+      "registration_deadline": "2026-12-09T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 280 · Período: Oct 17 - Dec 09, 2026 · Temas: Beginner Friendly, Cybersecurity, Social Good",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Cybersecurity",
+        "Social Good"
+      ],
+      "price": "Gratuito · 🏆 $ 280",
+      "source": "Devpost"
+    },
+    {
       "id": "devpost-31907",
       "event_type": "hackathon",
       "title": "Build Your First AI App",
@@ -545,31 +552,6 @@
         "Web"
       ],
       "price": "Gratuito · 🏆 $ 0",
-      "source": "Devpost"
-    },
-    {
-      "id": "devpost-31796",
-      "event_type": "hackathon",
-      "title": "SafeSpace Hacks - Judges Needed",
-      "organizer": "SafeSpace",
-      "url": "https://safespace-hacks.devpost.com/",
-      "start_date": "2026-10-17T12:00:00Z",
-      "end_date": "2026-12-09T23:59:00Z",
-      "registration_deadline": "2026-12-09T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Premiação: $ 280 · Período: Oct 17 - Dec 09, 2026 · Temas: Beginner Friendly, Cybersecurity, Social Good",
-      "topics": [
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Beginner Friendly",
-        "Cybersecurity",
-        "Social Good"
-      ],
-      "price": "Gratuito · 🏆 $ 280",
       "source": "Devpost"
     },
     {
@@ -639,29 +621,6 @@
       ],
       "tags": [
         "Artificial Intelligence (AI)",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "TechSup Meetup ✕ YADRO",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/tech-sup-meetup-yadro-iexio-lg",
-      "start_date": "2026-12-10T12:00:00Z",
-      "end_date": null,
-      "registration_deadline": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "TechSup Meetup ✕ YADRO is happening on December 10, 2026 in Moscow, Russia, Europe and Online. More information: https://dev.events/conferences/tech-sup-meetup-yadro-iexio-lg",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "IT",
         "meetup"
       ],
       "price": "",
@@ -843,6 +802,30 @@
       "source": "Devpost"
     },
     {
+      "id": "agendabr-2026-12-12-RodadeConversaO",
+      "event_type": "event",
+      "title": "Roda de Conversa Online: Nuvem, Carreira e Certificações AWS",
+      "organizer": "Agenda Tech Brasil",
+      "url": "https://www.meetup.com/aws-sbg-at-fametro-university-center-sede-main-campus/events/317539909/",
+      "start_date": "2026-12-12T09:00:00-03:00",
+      "end_date": "2026-12-12T18:00:00-03:00",
+      "registration_deadline": null,
+      "mode": "online_br",
+      "location": "🌐 Online • Português (BR)",
+      "venue": "",
+      "description": "Evento online listado na Agenda Tech Brasil.",
+      "topics": [
+        "cloud",
+        "comunidade"
+      ],
+      "tags": [
+        "Brasil",
+        "online"
+      ],
+      "price": "",
+      "source": "Agenda Tech Brasil"
+    },
+    {
       "id": "sympla-3657550",
       "event_type": "event",
       "title": "Encontro Anual de Filiados e Voluntários PMI MG",
@@ -935,31 +918,6 @@
         "Open Ended"
       ],
       "price": "Gratuito · 🏆 $ 50,000",
-      "source": "Devpost"
-    },
-    {
-      "id": "devpost-32060",
-      "event_type": "hackathon",
-      "title": "Silicon Valley Buildathon",
-      "organizer": "Silicon Hacks Team",
-      "url": "https://silicon-valley-buildathon.devpost.com/",
-      "start_date": "2026-11-08T12:00:00Z",
-      "end_date": "2026-12-15T23:59:00Z",
-      "registration_deadline": "2026-12-15T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Premiação: $ 500 · Período: Nov 08 - Dec 15, 2026 · Temas: Open Ended, Beginner Friendly, Low/No Code",
-      "topics": [
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Open Ended",
-        "Beginner Friendly",
-        "Low/No Code"
-      ],
-      "price": "Gratuito · 🏆 $ 500",
       "source": "Devpost"
     },
     {
@@ -1103,6 +1061,52 @@
       "tags": [
         "Artificial Intelligence (AI)",
         "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "hackathon",
+      "title": "Speed Demon Part II: Golden Gate Grand Prix",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/speed-demon-part-ii-golden-gate-grand-prix-fmrnqobq",
+      "start_date": "2027-01-29T12:00:00Z",
+      "end_date": null,
+      "registration_deadline": "2027-01-29T12:00:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Speed Demon Part II: Golden Gate Grand Prix is happening on January 29, 2027, Online. More information: https://dev.events/conferences/speed-demon-part-ii-golden-gate-grand-prix-fmrnqobq",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Tech",
+        "hackathon"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "Automation Guild 2027",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/automation-guild-2027-72i0xle",
+      "start_date": "2027-02-08T12:00:00Z",
+      "end_date": null,
+      "registration_deadline": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Automation Guild 2027 is happening on February 8, 2027, Online. More information: https://dev.events/conferences/automation-guild-2027-72i0xle",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "Testing / QA",
+        "conference"
       ],
       "price": "",
       "source": "Dev.events"
@@ -1732,6 +1736,29 @@
       "source": "Confs.tech"
     },
     {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "STARWEST 2027",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/starwest-2027-5dddw7mo",
+      "start_date": "2027-09-19T12:00:00Z",
+      "end_date": null,
+      "registration_deadline": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "STARWEST 2027 is happening on September 19, 2027 in Anaheim, United States, North America and Online. More information: https://dev.events/conferences/starwest-2027-5dddw7mo",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "Testing / QA",
+        "conference"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
       "id": "confstech-2027-09-27-BASTAFall",
       "event_type": "event",
       "title": "BASTA! Fall",
@@ -1849,6 +1876,29 @@
       ],
       "price": "",
       "source": "Confs.tech"
+    },
+    {
+      "id": "gdg-bh-137434",
+      "event_type": "event",
+      "title": "DevFest Belo Horizonte",
+      "organizer": "GDG Belo Horizonte",
+      "url": "https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-devfest-belo-horizonte-3/",
+      "start_date": "2027-11-27T08:00:00-03:00",
+      "end_date": "2027-11-27T18:00:00-03:00",
+      "registration_deadline": null,
+      "mode": "bh",
+      "location": "📍 Presencial • Belo Horizonte, MG",
+      "venue": "Belo Horizonte, MG",
+      "description": "",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "GDG",
+        "Comunidade"
+      ],
+      "price": "Gratuito",
+      "source": "GDG Belo Horizonte"
     }
   ]
 }
