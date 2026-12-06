@@ -1,90 +1,15 @@
 {
-  "updated_at": "2026-12-05T18:27:01.198Z",
-  "formatted_date": "05/12/2026, 15:27:01",
+  "updated_at": "2026-12-06T18:18:35.359Z",
+  "formatted_date": "06/12/2026, 15:18:35",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
-  "total_events": 76,
+  "total_events": 74,
   "counts": {
     "bh": 4,
     "online_br": 2,
-    "online_global": 70,
+    "online_global": 68,
     "hackathons": 26
   },
   "events": [
-    {
-      "id": "devpost-32134",
-      "event_type": "hackathon",
-      "title": "Dev Winter of Creativity",
-      "organizer": "Hackspire AI",
-      "url": "https://devwoc.devpost.com/",
-      "start_date": "2026-12-02T12:00:00Z",
-      "end_date": "2026-12-05T23:59:00Z",
-      "registration_deadline": "2026-12-05T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Dec 02 - 05, 2026 · Temas: Enterprise, Low/No Code, Productivity",
-      "topics": [
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Enterprise",
-        "Low/No Code",
-        "Productivity"
-      ],
-      "price": "Gratuito · 🏆 $ 0",
-      "source": "Devpost"
-    },
-    {
-      "id": "devpost-32301",
-      "event_type": "hackathon",
-      "title": "VassarHacks 2026",
-      "organizer": "VC++",
-      "url": "https://vassarhacks-2026.devpost.com/",
-      "start_date": "2026-12-05T23:59:00Z",
-      "end_date": "2026-12-05T23:59:00Z",
-      "registration_deadline": "2026-12-05T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Premiação: $ 350 · Período: Dec 05, 2026 · Temas: Beginner Friendly, Social Good, Web",
-      "topics": [
-        "fullstack",
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Beginner Friendly",
-        "Social Good",
-        "Web"
-      ],
-      "price": "Gratuito · 🏆 $ 350",
-      "source": "Devpost"
-    },
-    {
-      "id": "devpost-31307",
-      "event_type": "hackathon",
-      "title": "Hack Cats 2026",
-      "organizer": "ACM",
-      "url": "https://hack-cats-2026.devpost.com/",
-      "start_date": "2026-12-05T12:00:00Z",
-      "end_date": "2026-12-06T23:59:00Z",
-      "registration_deadline": "2026-12-06T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Dec 05 - 06, 2026 · Temas: Beginner Friendly, Cybersecurity",
-      "topics": [
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Beginner Friendly",
-        "Cybersecurity"
-      ],
-      "price": "Gratuito · 🏆 $ 0",
-      "source": "Devpost"
-    },
     {
       "id": "devpost-31177",
       "event_type": "hackathon",
@@ -163,33 +88,6 @@
       "source": "Devpost"
     },
     {
-      "id": "devpost-32231",
-      "event_type": "hackathon",
-      "title": "Zyrelyx Global AI Hackathon",
-      "organizer": "Zyrelyx",
-      "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-      "start_date": "2026-12-01T12:00:00Z",
-      "end_date": "2026-12-07T23:59:00Z",
-      "registration_deadline": "2026-12-07T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Premiação: $ 15,000 · Período: Dec 01 - 07, 2026 · Temas: Machine Learning/AI, Open Ended, Web",
-      "topics": [
-        "ia",
-        "fullstack",
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Machine Learning/AI",
-        "Open Ended",
-        "Web"
-      ],
-      "price": "Gratuito · 🏆 $ 15,000",
-      "source": "Devpost"
-    },
-    {
       "id": "devpost-32220",
       "event_type": "hackathon",
       "title": "Zero-G Hacks",
@@ -264,6 +162,31 @@
         "Low/No Code"
       ],
       "price": "Gratuito · 🏆 $ 25,000",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-32134",
+      "event_type": "hackathon",
+      "title": "Dev Winter of Creativity",
+      "organizer": "Hackspire AI",
+      "url": "https://devwoc.devpost.com/",
+      "start_date": "2026-12-02T12:00:00Z",
+      "end_date": "2026-12-07T23:59:00Z",
+      "registration_deadline": "2026-12-07T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Dec 02 - 07, 2026 · Temas: Enterprise, Low/No Code, Productivity",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Enterprise",
+        "Low/No Code",
+        "Productivity"
+      ],
+      "price": "Gratuito · 🏆 $ 0",
       "source": "Devpost"
     },
     {
@@ -434,6 +357,29 @@
       "source": "Devpost"
     },
     {
+      "id": "devpost-32251",
+      "event_type": "hackathon",
+      "title": "TechArenaX Vibe Coding Challenge — Season 01",
+      "organizer": "TecharenaX",
+      "url": "https://techarenax-vcc-s01.devpost.com/",
+      "start_date": "2026-12-06T12:00:00Z",
+      "end_date": "2026-12-09T23:59:00Z",
+      "registration_deadline": "2026-12-09T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 50 · Período: Dec 06 - 09, 2026 · Temas: Beginner Friendly",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly"
+      ],
+      "price": "Gratuito · 🏆 $ 50",
+      "source": "Devpost"
+    },
+    {
       "id": "devpost-31796",
       "event_type": "hackathon",
       "title": "SafeSpace Hacks - Judges Needed",
@@ -558,30 +504,6 @@
       "source": "Dev.events"
     },
     {
-      "id": "devpost-31798",
-      "event_type": "hackathon",
-      "title": "Taskforge",
-      "organizer": "HackathonForEveryone",
-      "url": "https://taskforge.devpost.com/",
-      "start_date": "2026-10-17T12:00:00Z",
-      "end_date": "2026-12-10T23:59:00Z",
-      "registration_deadline": "2026-12-10T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Oct 17 - Dec 10, 2026 · Temas: Beginner Friendly, Quantum",
-      "topics": [
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Beginner Friendly",
-        "Quantum"
-      ],
-      "price": "Gratuito · 🏆 $ 0",
-      "source": "Devpost"
-    },
-    {
       "id": "devpost-32061",
       "event_type": "hackathon",
       "title": "Peninsula Innovation Hackathon",
@@ -601,6 +523,30 @@
         "Hackathon",
         "Beginner Friendly",
         "Open Ended"
+      ],
+      "price": "Gratuito · 🏆 $ 0",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-31798",
+      "event_type": "hackathon",
+      "title": "Taskforge",
+      "organizer": "HackathonForEveryone",
+      "url": "https://taskforge.devpost.com/",
+      "start_date": "2026-10-17T12:00:00Z",
+      "end_date": "2026-12-10T23:59:00Z",
+      "registration_deadline": "2026-12-10T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Oct 17 - Dec 10, 2026 · Temas: Beginner Friendly, Quantum",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Quantum"
       ],
       "price": "Gratuito · 🏆 $ 0",
       "source": "Devpost"
@@ -877,28 +823,55 @@
       "source": "Devpost"
     },
     {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "AWS Notes + re:Invent re:Cap",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/aws-notes-re-invent-re-cap-fkwep7bu",
-      "start_date": "2026-12-16T12:00:00Z",
-      "end_date": null,
-      "registration_deadline": null,
+      "id": "devpost-31083",
+      "event_type": "hackathon",
+      "title": "QNX Global Hackathon",
+      "organizer": "QNX",
+      "url": "https://qnx.devpost.com/",
+      "start_date": "2026-11-02T12:00:00Z",
+      "end_date": "2026-12-15T23:59:00Z",
+      "registration_deadline": "2026-12-15T23:59:00Z",
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "AWS Notes + re:Invent re:Cap is happening on December 16, 2026, Online. More information: https://dev.events/conferences/aws-notes-re-invent-re-cap-fkwep7bu",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 50,000 · Período: Nov 02 - Dec 15, 2026 · Temas: IoT, Machine Learning/AI, Open Ended",
       "topics": [
-        "cloud",
-        "comunidade"
+        "ia",
+        "hackathon"
       ],
       "tags": [
-        "AWS",
-        "meetup"
+        "Hackathon",
+        "IoT",
+        "Machine Learning/AI",
+        "Open Ended"
       ],
-      "price": "",
-      "source": "Dev.events"
+      "price": "Gratuito · 🏆 $ 50,000",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-32060",
+      "event_type": "hackathon",
+      "title": "Silicon Valley Buildathon",
+      "organizer": "Silicon Hacks Team",
+      "url": "https://silicon-valley-buildathon.devpost.com/",
+      "start_date": "2026-11-08T12:00:00Z",
+      "end_date": "2026-12-15T23:59:00Z",
+      "registration_deadline": "2026-12-15T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 500 · Período: Nov 08 - Dec 15, 2026 · Temas: Open Ended, Beginner Friendly, Low/No Code",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Open Ended",
+        "Beginner Friendly",
+        "Low/No Code"
+      ],
+      "price": "Gratuito · 🏆 $ 500",
+      "source": "Devpost"
     },
     {
       "id": "confstech-2026-12-17-AIforDevelopers",
@@ -1737,29 +1710,6 @@
       ],
       "price": "",
       "source": "Confs.tech"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "Update Conference Prague 2027",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/update-conference-prague-2027-x7-tolwm",
-      "start_date": "2027-11-11T12:00:00Z",
-      "end_date": null,
-      "registration_deadline": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Update Conference Prague 2027 is happening on November 11, 2027 in Prague, Czech Republic, Europe and Online. More information: https://dev.events/conferences/update-conference-prague-2027-x7-tolwm",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        ".NET",
-        "conference"
-      ],
-      "price": "",
-      "source": "Dev.events"
     },
     {
       "id": "confstech-2027-11-15-InternationalJavaSc",

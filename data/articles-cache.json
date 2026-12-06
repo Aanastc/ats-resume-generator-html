@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-05T18:27:01.822Z",
-  "formatted_date": "05/12/2026, 15:27:01",
+  "updated_at": "2026-12-06T18:18:36.058Z",
+  "formatted_date": "06/12/2026, 15:18:36",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
-  "total_articles": 70,
+  "total_articles": 74,
   "counts": {
-    "pt": 11,
-    "en": 59
+    "pt": 9,
+    "en": 65
   },
   "articles": [
     {
-      "id": "hn-50775641",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "author": "aghuang",
+      "id": "hn-50784182",
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "author": "Noaidi",
       "source": "Hacker News",
       "lang": "en",
-      "published_at": "2026-12-05T17:22:31Z",
+      "published_at": "2026-12-06T14:46:23Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (163 pontos · 126 comentários técnicos).",
+      "description": "Em destaque no Hacker News (195 pontos · 92 comentários técnicos).",
       "topics": [
         "ia"
       ],
@@ -28,23 +28,84 @@
       "relevance": 81
     },
     {
-      "id": "tabnews-172c4437-94d5-4432-8e3d-1fc284903f75",
-      "title": "Testei Laravel em PHP, Rust e Go",
-      "url": "https://www.tabnews.com.br/beerandcode/testei-laravel-em-php-rust-e-go",
-      "author": "beerandcode",
+      "id": "hn-50783703",
+      "title": "LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "author": "supermatt",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-06T13:36:11Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (335 pontos · 159 comentários técnicos).",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 82
+    },
+    {
+      "id": "devto-5182140",
+      "title": "Illusionist reveal their cards! The mysterry of the 3 words CV!",
+      "url": "https://dev.to/thethirdcup/illusionist-reveal-their-cards-the-mysterry-of-the-3-words-cv-3mm0",
+      "author": "Peter Vivo",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-05T22:25:24Z",
+      "reading_time": 4,
+      "description": "I'm afraid I like to phrase things far too cryptically, and of course nobody takes the time to dig...",
+      "topics": [
+        "arquitetura"
+      ],
+      "tags": [
+        "discuss",
+        "programming",
+        "beginners",
+        "architecture"
+      ],
+      "relevance": 78
+    },
+    {
+      "id": "tabnews-3148732c-8b3a-47df-b663-845f566b6834",
+      "title": "RAG Local com Embeddings BGE e ChromaDB: Como Consultar Manuais e Documentos Técnicos 100% Offline",
+      "url": "https://www.tabnews.com.br/EvandroCarvalho/rag-local-com-embeddings-bge-e-chromadb-como-consultar-manuais-e-documentos-tecnicos-100-por-cento-offline",
+      "author": "EvandroCarvalho",
       "source": "TabNews",
       "lang": "pt",
-      "published_at": "2026-12-05T16:41:38.239Z",
+      "published_at": "2026-12-05T18:18:27.605Z",
       "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (2 tabcoins).",
+      "description": "Discussão técnica na comunidade TabNews (7 tabcoins).",
       "topics": [
-        "fullstack"
+        "ia"
       ],
       "tags": [
         "Brasil",
         "Comunidade"
       ],
-      "relevance": 72
+      "relevance": 79
+    },
+    {
+      "id": "devto-5192639",
+      "title": "Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D",
+      "url": "https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4",
+      "author": "Randal L. Schwartz",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-05T18:13:52Z",
+      "reading_time": 17,
+      "description": "Answering the toughest engineering questions from Part 5: why prose rules still lose 9.87% of the time, the D",
+      "topics": [
+        "arquitetura"
+      ],
+      "tags": [
+        "ai",
+        "programming",
+        "architecture",
+        "softwareengineering"
+      ],
+      "relevance": 77
     },
     {
       "id": "martinfowler-aHR0cHM6Ly9tYX",
@@ -85,23 +146,47 @@
       "relevance": 78
     },
     {
-      "id": "hn-50773105",
-      "title": "OpenAI mcpfs: MCP Filesystem Tools",
-      "url": "https://github.com/openai/mcpfs",
-      "author": "tosh",
-      "source": "Hacker News",
+      "id": "devto-5190566",
+      "title": "The AI Was Right, but the UI Made It Look Wrong",
+      "url": "https://dev.to/soumayaerradi/the-ai-was-right-but-the-ui-made-it-look-wrong-4901",
+      "author": "Soumaya Erradi",
+      "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-12-05T13:06:08Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (71 pontos · 38 comentários técnicos).",
+      "published_at": "2026-12-05T12:05:44Z",
+      "reading_time": 8,
+      "description": "What building a real-time Angular dashboard taught me about snapshots, asynchronous responses, and...",
       "topics": [
-        "ia"
+        "fullstack"
       ],
       "tags": [
-        "Engenharia",
-        "Trending"
+        "angular",
+        "typescript",
+        "ai",
+        "webdev"
       ],
-      "relevance": 79
+      "relevance": 69
+    },
+    {
+      "id": "devto-5186356",
+      "title": "How I keep AI coding agents reviewable on an open-source library",
+      "url": "https://dev.to/sebastianmusial/how-i-keep-ai-coding-agents-reviewable-on-an-open-source-library-2j1p",
+      "author": "Sebastian Musiał",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-05T11:49:50Z",
+      "reading_time": 7,
+      "description": "askdare's first commit is dated 29 October 2026, and 0.8.0 came out on 2 December. In those five...",
+      "topics": [
+        "ia",
+        "fullstack"
+      ],
+      "tags": [
+        "ai",
+        "opensource",
+        "typescript",
+        "productivity"
+      ],
+      "relevance": 80
     },
     {
       "id": "devto-5164931",
@@ -122,45 +207,28 @@
         "azure",
         "aws"
       ],
-      "relevance": 77
+      "relevance": 78
     },
     {
-      "id": "hn-50769342",
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
-      "author": "xhevahir",
-      "source": "Hacker News",
+      "id": "devto-5186906",
+      "title": "Run a Nightscout-style follower on the new AWS Amplify: Postgres, sign-in and the app on one platform",
+      "url": "https://dev.to/aws-heroes/run-a-nightscout-style-follower-on-the-new-aws-amplify-postgres-sign-in-and-the-app-on-one-4bgn",
+      "author": "Vivek V.",
+      "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-12-05T01:56:13Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (245 pontos · 152 comentários técnicos).",
+      "published_at": "2026-12-04T23:27:41Z",
+      "reading_time": 10,
+      "description": "Nightscout is the open-source follower app for blood glucose readings from the CGM (continuous...",
       "topics": [
-        "ia"
+        "arquitetura",
+        "cloud"
       ],
       "tags": [
-        "Engenharia",
-        "Trending"
+        "aws",
+        "amplify",
+        "postgres"
       ],
-      "relevance": 82
-    },
-    {
-      "id": "hn-50768834",
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc/",
-      "author": "maplet",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-05T00:32:42Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (778 pontos · 392 comentários técnicos).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 82
+      "relevance": 85
     },
     {
       "id": "devto-5164871",
@@ -248,28 +316,6 @@
       "relevance": 70
     },
     {
-      "id": "devto-5182479",
-      "title": "I let my coding agents decide without me, and judged them afterwards",
-      "url": "https://dev.to/dsiacci/i-let-my-coding-agents-decide-without-me-and-judged-them-afterwards-c38",
-      "author": "Dominique Siacci",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-04T10:04:04Z",
-      "reading_time": 5,
-      "description": "On a Monday evening in October, I rejected a decision one of my coding agents had taken, because I...",
-      "topics": [
-        "ia",
-        "cloud"
-      ],
-      "tags": [
-        "ai",
-        "agents",
-        "devops",
-        "discuss"
-      ],
-      "relevance": 85
-    },
-    {
       "id": "tabnews-c7a2d82b-4d89-4880-ab6b-10824b37dd00",
       "title": "Checklist de segurança para apps feitos com IA (Lovable, Bolt, Cursor) com Supabase: 10 itens antes de ir para produção",
       "url": "https://www.tabnews.com.br/launchlatam/checklist-de-seguranca-para-apps-feitos-com-ia-lovable-bolt-cursor-com-supabase-10-itens-antes-de-ir-para-producao",
@@ -288,28 +334,6 @@
         "Comunidade"
       ],
       "relevance": 83
-    },
-    {
-      "id": "devto-5014459",
-      "title": "I built a lightweight Coolify-style PaaS: one Go binary, ~200 MB idle, no Postgres to babysit",
-      "url": "https://dev.to/thegdsks/i-built-a-lightweight-coolify-style-paas-one-go-binary-200-mb-idle-no-postgres-to-babysit-5168",
-      "author": "GDS K S",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-03T20:09:21Z",
-      "reading_time": 6,
-      "description": "I built a lightweight Coolify-style PaaS: one Go binary, ~200 MB idle, no Postgres to...",
-      "topics": [
-        "arquitetura",
-        "cloud"
-      ],
-      "tags": [
-        "selfhosted",
-        "devops",
-        "opensource",
-        "go"
-      ],
-      "relevance": 85
     },
     {
       "id": "devto-5176728",
@@ -331,6 +355,29 @@
         "googlecloud",
         "gemini",
         "agents"
+      ],
+      "relevance": 88
+    },
+    {
+      "id": "devto-5096671",
+      "title": "Do Better WebMCP Descriptions Improve Tool Selection? Build a Controlled Evaluation",
+      "url": "https://dev.to/gde/do-better-webmcp-descriptions-improve-tool-selection-build-a-controlled-evaluation-10ai",
+      "author": "Raju Dandigam",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-03T14:53:00Z",
+      "reading_time": 4,
+      "description": "A description such as “Prepare event” leaves several interpretations open. Does the tool read the...",
+      "topics": [
+        "ia",
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "mcp",
+        "ai",
+        "testing",
+        "typescript"
       ],
       "relevance": 88
     },
@@ -359,45 +406,47 @@
       "relevance": 94
     },
     {
-      "id": "devto-5172865",
-      "title": "What this week's quantum-safe SSH warning means for my own servers",
-      "url": "https://dev.to/alexgeorgiev17/what-this-weeks-quantum-safe-ssh-warning-means-for-my-own-servers-37h9",
-      "author": "Alex Georgiev",
+      "id": "devto-5175244",
+      "title": "SQLite for JavaScript bundles, plus a distributed version on Lambda",
+      "url": "https://dev.to/aws/sqlite-for-javascript-bundles-plus-a-distributed-version-on-lambda-3c5g",
+      "author": "Edoardo Dusi",
       "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-12-03T11:00:00Z",
-      "reading_time": 8,
-      "description": "I checked what my Ubuntu and Debian boxes actually negotiate for SSH key exchange: the newer post-quantum algorithm costs nothing extra under load, the older default one was about 10% slower on average across 24 trials, and locking in the newer one alone would shut out anything older than OpenSSH 9.9.",
+      "published_at": "2026-12-03T11:40:34Z",
+      "reading_time": 14,
+      "description": "A JavaScript bundler takes hundreds (sometimes thousands) of modules and turns them into a single...",
       "topics": [
         "cloud",
-        "qualidade"
+        "fullstack"
       ],
       "tags": [
-        "security",
-        "ssh",
-        "linux",
-        "devops"
+        "javascript",
+        "sqlite",
+        "aws",
+        "serverless"
       ],
-      "relevance": 82
+      "relevance": 80
     },
     {
-      "id": "tabnews-ad77770a-58b7-4c78-bf3f-05548e93da68",
-      "title": "Pitch: 🚀FLAI — Framework Local de IA com modelos ollama (Flet + Python)",
-      "url": "https://www.tabnews.com.br/LatinDev/flai-framework-local-de-ia-com-modelos-ollama",
-      "author": "LatinDev",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-12-02T19:14:55.798Z",
-      "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (2 tabcoins).",
+      "id": "devto-5153695",
+      "title": "is-kit Reached 200 Stars ⭐🎉 It's No Longer Just My Project!",
+      "url": "https://dev.to/necoz/is-kit-reached-200-stars-its-no-longer-just-my-project-4l5f",
+      "author": "nyaomaru",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-02T17:50:13Z",
+      "reading_time": 6,
+      "description": "Hoi hoi!👋 YAAAAAY!!! 😸🎉🎉🎉 is-kit has reached 200 GitHub stars!! ⭐ ...",
       "topics": [
         "fullstack"
       ],
       "tags": [
-        "Brasil",
-        "Comunidade"
+        "typescript",
+        "opensource",
+        "webdev",
+        "frontend"
       ],
-      "relevance": 72
+      "relevance": 76
     },
     {
       "id": "devto-5096663",
@@ -420,26 +469,6 @@
         "webdev"
       ],
       "relevance": 82
-    },
-    {
-      "id": "tabnews-07832847-a2d2-47ff-bc4c-8fc03f0838f4",
-      "title": "Pitch: como transformei um site Next.js em app Android com Capacitor — e por que o link do teste fechado quebrava dentro do Instagram",
-      "url": "https://www.tabnews.com.br/YannRio/pitch-como-transformei-um-site-next-js-em-app-android-com-capacitor-e-por-que-o-link-do-teste-fechado-quebrava-dentro-do-instagram",
-      "author": "YannRio",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-12-02T14:27:33.188Z",
-      "reading_time": null,
-      "description": "Artigo em destaque na comunidade TabNews (2 tabcoins).",
-      "topics": [
-        "fullstack",
-        "qualidade"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 78
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
@@ -632,6 +661,27 @@
       "relevance": 75
     },
     {
+      "id": "devto-5096662",
+      "title": "Turn an Event Poster into a Reviewable Draft with Chrome's Prompt API",
+      "url": "https://dev.to/gde/turn-an-event-poster-into-a-reviewable-draft-with-chromes-prompt-api-27kk",
+      "author": "Raju Dandigam",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-01T15:11:00Z",
+      "reading_time": 4,
+      "description": "An event poster looks like a convenient shortcut: upload the image and let an AI model fill the form....",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "ai",
+        "typescript",
+        "webdev",
+        "api"
+      ],
+      "relevance": 71
+    },
+    {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
       "title": "Post-quantum cryptography is still safe",
       "url": "https://blog.cloudflare.com/pq-is-still-safe/",
@@ -675,6 +725,27 @@
         "privacy"
       ],
       "relevance": 81
+    },
+    {
+      "id": "devto-5130176",
+      "title": "Day 96: A Private Key in the State File and a 409 That Meant Something Else",
+      "url": "https://dev.to/ndcodes/day-96-a-private-key-in-the-state-file-and-a-409-that-meant-something-else-1dcd",
+      "author": "Nnamdi Felix Ibe",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-11-30T18:00:00Z",
+      "reading_time": 7,
+      "description": "Day 96 of DevOps, Day 46 of Azure. Both tasks ended with a credential somewhere nobody chose to put...",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "devops",
+        "terraform",
+        "azure",
+        "aws"
+      ],
+      "relevance": 77
     },
     {
       "id": "devto-4991426",
@@ -729,7 +800,7 @@
       "lang": "pt",
       "published_at": "2026-11-30T15:40:11.919Z",
       "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (14 tabcoins).",
+      "description": "Discussão técnica na comunidade TabNews (15 tabcoins).",
       "topics": [
         "qualidade"
       ],
@@ -738,6 +809,29 @@
         "Comunidade"
       ],
       "relevance": 77
+    },
+    {
+      "id": "devto-5096649",
+      "title": "What Does the MCP Apps 2.1 WebMCP Bridge Actually Expose?",
+      "url": "https://dev.to/gde/what-does-the-mcp-apps-21-webmcp-bridge-actually-expose-5aaa",
+      "author": "Raju Dandigam",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-11-30T15:11:00Z",
+      "reading_time": 4,
+      "description": "An embedded MCP App can now encounter two tool surfaces: the tools it registers through the MCP Apps...",
+      "topics": [
+        "ia",
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "mcp",
+        "typescript",
+        "testing",
+        "webdev"
+      ],
+      "relevance": 89
     },
     {
       "id": "devto-5145632",
@@ -803,6 +897,27 @@
       "relevance": 70
     },
     {
+      "id": "devto-5146831",
+      "title": "CoreyTube: the tube of the AWS Community Builders Spotlight by Corey Strausman, built with Amplify Gen 2",
+      "url": "https://dev.to/aws-builders/coreytube-an-archive-of-the-aws-community-builders-spotlight-by-corey-strausman-built-with-di8",
+      "author": "Davide De Sio",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-11-30T08:37:11Z",
+      "reading_time": 10,
+      "description": "TL;DR Corey Strausman writes a list of the best AWS articles every week, and he does it...",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "aws",
+        "cloud",
+        "serverless",
+        "amplify"
+      ],
+      "relevance": 75
+    },
+    {
       "id": "devto-5147322",
       "title": "A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent",
       "url": "https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e",
@@ -845,28 +960,6 @@
         "sre"
       ],
       "relevance": 88
-    },
-    {
-      "id": "devto-5134132",
-      "title": "Can AI agents maintain our software architecture documentation?",
-      "url": "https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli",
-      "author": "Damien Cosset",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-28T19:36:20Z",
-      "reading_time": 7,
-      "description": "Introduction With the advent of AI, documentation has taken a more important place than...",
-      "topics": [
-        "ia",
-        "arquitetura"
-      ],
-      "tags": [
-        "ai",
-        "tooling",
-        "architecture",
-        "productivity"
-      ],
-      "relevance": 87
     },
     {
       "id": "devto-5096616",
