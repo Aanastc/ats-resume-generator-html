@@ -1,25 +1,105 @@
 {
-  "updated_at": "2026-12-06T18:18:36.058Z",
-  "formatted_date": "06/12/2026, 15:18:36",
+  "updated_at": "2026-12-07T23:21:25.452Z",
+  "formatted_date": "07/12/2026, 20:21:25",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
   "total_articles": 74,
   "counts": {
-    "pt": 9,
-    "en": 65
+    "pt": 6,
+    "en": 68
   },
   "articles": [
     {
-      "id": "hn-50784182",
-      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
-      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-      "author": "Noaidi",
+      "id": "hn-50800830",
+      "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "author": "talboren",
       "source": "Hacker News",
       "lang": "en",
-      "published_at": "2026-12-06T14:46:23Z",
+      "published_at": "2026-12-07T21:20:41Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (195 pontos · 92 comentários técnicos).",
+      "description": "Em destaque no Hacker News (89 pontos · 16 comentários técnicos).",
       "topics": [
-        "ia"
+        "cloud"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 80
+    },
+    {
+      "id": "hn-50800677",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "author": "acossta",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-07T21:06:26Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (279 pontos · 51 comentários técnicos).",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 82
+    },
+    {
+      "id": "hn-50799396",
+      "title": "Disruption with GitHub Actions",
+      "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+      "author": "damontal",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-07T19:30:37Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (86 pontos · 50 comentários técnicos).",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 80
+    },
+    {
+      "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
+      "title": "How IBM automated IAM access key governance at enterprise scale",
+      "url": "https://aws.amazon.com/blogs/architecture/how-ibm-automated-iam-access-key-governance-at-enterprise-scale/",
+      "author": "Frank Robinson",
+      "source": "AWS Architecture Blog",
+      "lang": "en",
+      "published_at": "2026-12-07T16:59:46.000Z",
+      "reading_time": null,
+      "description": "IBM's Hyperscaler Center of Excellence built an automated IAM access key governance lifecycle that brought compliance from 49.3% to 100% across more than 200 AWS accounts in 26 days, with over half of non-compliant keys rotated voluntarily before enforcement. Learn the four-pillar architecture and how to apply it in yo",
+      "topics": [
+        "arquitetura",
+        "cloud"
+      ],
+      "tags": [
+        "AWS",
+        "Architecture",
+        "Advanced (300)",
+        "AWS Identity and Access Management (IAM)",
+        "Technical How-to"
+      ],
+      "relevance": 98
+    },
+    {
+      "id": "hn-50797112",
+      "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
+      "url": "https://arxiv.org/abs/2612.07426",
+      "author": "bathory",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-07T16:26:54Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (144 pontos · 100 comentários técnicos).",
+      "topics": [
+        "cloud"
       ],
       "tags": [
         "Engenharia",
@@ -28,23 +108,266 @@
       "relevance": 81
     },
     {
-      "id": "hn-50783703",
-      "title": "LLM UI Smells and How to Avoid Them",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "author": "supermatt",
+      "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
+      "title": "How Bajaj General Insurance achieved sub-second log search with Amazon OpenSearch Service",
+      "url": "https://aws.amazon.com/blogs/architecture/how-bajaj-general-insurance-achieved-sub-second-log-search-with-amazon-opensearch-service/",
+      "author": "Avinash Naik",
+      "source": "AWS Architecture Blog",
+      "lang": "en",
+      "published_at": "2026-12-07T16:11:10.000Z",
+      "reading_time": null,
+      "description": "Bajaj General Insurance modernized its centralized observability platform with Amazon OpenSearch Service, moving off a 15 TB PostgreSQL backend. Learn how tiered storage, Amazon ElastiCache for Redis, and OpenSearch Dashboards cut log search from tens of seconds to milliseconds and gave every engineering team self-serv",
+      "topics": [
+        "arquitetura",
+        "cloud",
+        "fullstack"
+      ],
+      "tags": [
+        "AWS",
+        "Architecture",
+        "Amazon OpenSearch Service",
+        "Customer Solutions"
+      ],
+      "relevance": 100
+    },
+    {
+      "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
+      "title": "How Meltwater boosted Elasticsearch performance with AWS Graviton4",
+      "url": "https://aws.amazon.com/blogs/architecture/how-meltwater-boosted-elasticsearch-performance-with-aws-graviton4/",
+      "author": "Zubin Thomas",
+      "source": "AWS Architecture Blog",
+      "lang": "en",
+      "published_at": "2026-12-07T15:58:41.000Z",
+      "reading_time": null,
+      "description": "Meltwater migrated the warm tier of its 300+ node Elasticsearch cluster from Intel I3en to AWS Graviton4-based Amazon EC2 I8ge instances, achieving more than 2x performance with fewer nodes, lower cost, and zero code changes. Learn the migration approach, results, and lessons for large-scale JVM workloads.",
+      "topics": [
+        "arquitetura",
+        "cloud",
+        "qualidade"
+      ],
+      "tags": [
+        "AWS",
+        "Architecture",
+        "Amazon EC2",
+        "Customer Solutions",
+        "Graviton"
+      ],
+      "relevance": 100
+    },
+    {
+      "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
+      "title": "The Istanbul Bridge Pattern: AWS Local Zones as a PII firewall for generative AI",
+      "url": "https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/",
+      "author": "Orkun Torun",
+      "source": "AWS Architecture Blog",
+      "lang": "en",
+      "published_at": "2026-12-07T15:55:42.000Z",
+      "reading_time": null,
+      "description": "Regulated industries in Türkiye must keep PII in-country, yet frontier AI models run only in nearby Regions. The Istanbul Bridge Pattern uses an AWS Local Zone as a PII firewall: it detects, tokenizes, and stores PII locally, sending only sanitized payloads to Amazon Bedrock in Frankfurt over AWS PrivateLink.",
+      "topics": [
+        "ia",
+        "arquitetura",
+        "cloud"
+      ],
+      "tags": [
+        "AWS",
+        "Architecture",
+        "Advanced (300)",
+        "AWS Local Zones",
+        "Technical How-to"
+      ],
+      "relevance": 100
+    },
+    {
+      "id": "hn-50796259",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "author": "Bender",
       "source": "Hacker News",
       "lang": "en",
-      "published_at": "2026-12-06T13:36:11Z",
+      "published_at": "2026-12-07T15:19:41Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (335 pontos · 159 comentários técnicos).",
+      "description": "Em destaque no Hacker News (160 pontos · 58 comentários técnicos).",
       "topics": [
-        "ia"
+        "qualidade"
       ],
       "tags": [
         "Engenharia",
         "Trending"
       ],
-      "relevance": 82
+      "relevance": 77
+    },
+    {
+      "id": "devto-5096683",
+      "title": "Reuse, Recreate, or Clone? Give Each Browser AI Task the Right Session",
+      "url": "https://dev.to/gde/reuse-recreate-or-clone-give-each-browser-ai-task-the-right-session-5a5k",
+      "author": "Raju Dandigam",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-07T14:55:00Z",
+      "reading_time": 4,
+      "description": "Two event briefs pass through the same browser AI feature. The first mentions a venue and date. The...",
+      "topics": [
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "ai",
+        "webdev",
+        "typescript",
+        "performance"
+      ],
+      "relevance": 78
+    },
+    {
+      "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
+      "title": "Retire your Kafka consumer loop with Amazon MSK and AWS Lambda",
+      "url": "https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/",
+      "author": "Shashwat Priyadarshy",
+      "source": "AWS Architecture Blog",
+      "lang": "en",
+      "published_at": "2026-12-07T14:43:57.000Z",
+      "reading_time": null,
+      "description": "Migrating a hand-built Kafka consumer loop to Amazon MSK and AWS Lambda moves polling, work claiming, retries, and dead-lettering from code you operate into configuration you set. This post shows which pieces become managed and which stay yours, plus three event source mapping behaviors that are easy to get wrong.",
+      "topics": [
+        "arquitetura",
+        "cloud"
+      ],
+      "tags": [
+        "AWS",
+        "Architecture",
+        "Advanced (300)",
+        "Amazon Managed Streaming for Apache Kafka (Amazon MSK)",
+        "AWS Lambda",
+        "Technical How-to"
+      ],
+      "relevance": 98
+    },
+    {
+      "id": "hn-50792971",
+      "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+      "url": "https://wasmdroid.dev/",
+      "author": "lucamark",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-07T09:06:27Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (294 pontos · 60 comentários técnicos).",
+      "topics": [
+        "cloud",
+        "fullstack"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 87
+    },
+    {
+      "id": "devto-5202288",
+      "title": "GKE across two regions: two failover layers, each with its own job",
+      "url": "https://dev.to/gde/gke-across-two-regions-two-failover-layers-each-with-its-own-job-21km",
+      "author": "Miguel Moreno",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-07T04:53:20Z",
+      "reading_time": 17,
+      "description": "A multi-cluster Gateway for traffic from clients, Istio ambient multi-cluster for traffic between services. Each layer measured on its own, then together with a database failover, a zone loss and a region with no nodes.",
+      "topics": [
+        "arquitetura",
+        "cloud"
+      ],
+      "tags": [
+        "googlecloud",
+        "kubernetes",
+        "devops",
+        "architecture"
+      ],
+      "relevance": 86
+    },
+    {
+      "id": "tabnews-7c8b786d-18c2-49eb-9478-99d7e6261df2",
+      "title": "O caos dos apps de recarga de carros elétricos no Brasil é um prato cheio para SaaS, ou um pesadelo de integração ?",
+      "url": "https://www.tabnews.com.br/Oletros/o-caos-dos-apps-de-recarga-de-carros-eletricos-no-brasil-e-um-prato-cheio-para-saas-ou-um-pesadelo-de-integracao",
+      "author": "Oletros",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-12-06T23:00:07.121Z",
+      "reading_time": null,
+      "description": "Discussão técnica na comunidade TabNews (7 tabcoins).",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 74
+    },
+    {
+      "id": "devto-5200697",
+      "title": "Build a Production E-Commerce AI Agent with MCP, Claude, and AWS Strands",
+      "url": "https://dev.to/aws-builders/build-a-production-e-commerce-ai-agent-with-mcp-claude-and-aws-strands-214e",
+      "author": "Olha Piliaieva",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-06T22:54:52Z",
+      "reading_time": 6,
+      "description": "A standard LLM can only talk. It can't look up live data, it can't check inventory, and it definitely...",
+      "topics": [
+        "ia",
+        "cloud",
+        "fullstack"
+      ],
+      "tags": [
+        "ai",
+        "aws",
+        "python",
+        "agents"
+      ],
+      "relevance": 90
+    },
+    {
+      "id": "devto-5199518",
+      "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
+      "url": "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
+      "author": "Earl Grey",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-06T18:28:42Z",
+      "reading_time": 8,
+      "description": "Nobody wanted to ban it. Nobody trusted it as written. TL;DR: I ran a free simulation on BULX, a...",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "ai",
+        "agents",
+        "civictech",
+        "discuss"
+      ],
+      "relevance": 79
+    },
+    {
+      "id": "devto-5195881",
+      "title": "I swapped nginx for Caddy and lost my access log without noticing",
+      "url": "https://dev.to/alexgeorgiev17/i-swapped-nginx-for-caddy-and-lost-my-access-log-without-noticing-2d94",
+      "author": "Alex Georgiev",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-06T11:00:00Z",
+      "reading_time": 8,
+      "description": "I rewrote a working nginx reverse proxy as a Caddyfile: it got about 39% shorter, served a gzip static file at about the same speed, but silently dropped request logging and had no way to reproduce nginx's rate limiting out of the box.",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "nginx",
+        "caddy",
+        "devops",
+        "networking"
+      ],
+      "relevance": 76
     },
     {
       "id": "devto-5182140",
@@ -76,7 +399,7 @@
       "lang": "pt",
       "published_at": "2026-12-05T18:18:27.605Z",
       "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (7 tabcoins).",
+      "description": "Discussão técnica na comunidade TabNews (9 tabcoins).",
       "topics": [
         "ia"
       ],
@@ -84,7 +407,7 @@
         "Brasil",
         "Comunidade"
       ],
-      "relevance": 79
+      "relevance": 80
     },
     {
       "id": "devto-5192639",
@@ -106,6 +429,25 @@
         "softwareengineering"
       ],
       "relevance": 77
+    },
+    {
+      "id": "hn-50774390",
+      "title": "Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)",
+      "url": "https://github.com/gfire-sigs/gvx",
+      "author": "lemonmint",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-05T15:20:15Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (41 pontos · 7 comentários técnicos).",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 78
     },
     {
       "id": "martinfowler-aHR0cHM6Ly9tYX",
@@ -144,6 +486,27 @@
         "Comunidade"
       ],
       "relevance": 78
+    },
+    {
+      "id": "devto-5190773",
+      "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
+      "url": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
+      "author": "Puneet Kumar Mishra",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-05T12:22:36Z",
+      "reading_time": 5,
+      "description": "Yo Developers!! So, a few days ago, I was thinking about building something using AI. I didn't want...",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "ai",
+        "buildinpublic",
+        "opensource",
+        "javascript"
+      ],
+      "relevance": 75
     },
     {
       "id": "devto-5190566",
@@ -208,6 +571,29 @@
         "aws"
       ],
       "relevance": 78
+    },
+    {
+      "id": "devto-5096676",
+      "title": "A Successful Tool Call Can Still Miss the UI Deadline",
+      "url": "https://dev.to/gde/a-successful-tool-call-can-still-miss-the-ui-deadline-2nob",
+      "author": "Raju Dandigam",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-05T02:53:00Z",
+      "reading_time": 4,
+      "description": "An agent renames an event. The tool returns success. A background refresh eventually displays the new...",
+      "topics": [
+        "cloud",
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "ai",
+        "sre",
+        "testing",
+        "typescript"
+      ],
+      "relevance": 87
     },
     {
       "id": "devto-5186906",
@@ -292,48 +678,72 @@
         "productivity",
         "agents"
       ],
-      "relevance": 80
+      "relevance": 81
     },
     {
-      "id": "devto-5182811",
-      "title": "Build and monitor native iOS app in React and TypeScript with NitroUI and Measure",
-      "url": "https://dev.to/studio1hq/build-and-monitor-native-ios-app-in-react-and-typescript-with-nitroui-and-measure-46ch",
-      "author": "Astrodevil",
+      "id": "devto-5177532",
+      "title": "Criptografia Pós-Quântica e CNSA 2.0: do alerta no Bitcoin a uma CLI em Go para auditar RSA e TLS",
+      "url": "https://dev.to/tiagovilasboas/criptografia-pos-quantica-e-cnsa-20-do-alerta-no-bitcoin-a-uma-cli-em-go-para-auditar-rsa-e-tls-3958",
+      "author": "Tiago Vilas Boas (Montanha)",
       "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-04T10:16:56Z",
-      "reading_time": 9,
-      "description": "More mobile apps now run AI on the phone itself, for things like private meeting notes, receipts...",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "ai",
-        "ios",
-        "mobile",
-        "react"
-      ],
-      "relevance": 70
-    },
-    {
-      "id": "tabnews-c7a2d82b-4d89-4880-ab6b-10824b37dd00",
-      "title": "Checklist de segurança para apps feitos com IA (Lovable, Bolt, Cursor) com Supabase: 10 itens antes de ir para produção",
-      "url": "https://www.tabnews.com.br/launchlatam/checklist-de-seguranca-para-apps-feitos-com-ia-lovable-bolt-cursor-com-supabase-10-itens-antes-de-ir-para-producao",
-      "author": "launchlatam",
-      "source": "TabNews",
       "lang": "pt",
-      "published_at": "2026-12-04T02:53:18.822Z",
-      "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (3 tabcoins).",
+      "published_at": "2026-12-04T11:00:00Z",
+      "reading_time": 7,
+      "description": "Guia prático para devs e empresas migrarem para criptografia pós-quântica (CNSA 2.0): entenda o impacto no Bitcoin e audite RSA, TLS e código de IA em Go.",
       "topics": [
-        "ia",
+        "arquitetura",
         "qualidade"
       ],
       "tags": [
-        "Brasil",
-        "Comunidade"
+        "braziliandevs",
+        "ai",
+        "architecture",
+        "security"
       ],
-      "relevance": 83
+      "relevance": 81
+    },
+    {
+      "id": "devto-5182479",
+      "title": "I let my coding agents decide without me, and judged them afterwards",
+      "url": "https://dev.to/dsiacci/i-let-my-coding-agents-decide-without-me-and-judged-them-afterwards-c38",
+      "author": "Dominique Siacci",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-04T10:04:04Z",
+      "reading_time": 5,
+      "description": "On a Monday evening in October, I rejected a decision one of my coding agents had taken, because I...",
+      "topics": [
+        "ia",
+        "cloud"
+      ],
+      "tags": [
+        "ai",
+        "agents",
+        "devops",
+        "discuss"
+      ],
+      "relevance": 86
+    },
+    {
+      "id": "devto-5164803",
+      "title": "Day 98: A Route to a Table and a Requirement That Looked Like Filler",
+      "url": "https://dev.to/ndcodes/day-98-a-route-to-a-table-and-a-requirement-that-looked-like-filler-1b5c",
+      "author": "Nnamdi Felix Ibe",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-03T18:00:00Z",
+      "reading_time": 7,
+      "description": "Day 98 of DevOps, Day 48 of Azure. In both tasks, the property that decides everything lives...",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "devops",
+        "terraform",
+        "azure",
+        "aws"
+      ],
+      "relevance": 77
     },
     {
       "id": "devto-5176728",
@@ -428,6 +838,28 @@
       "relevance": 80
     },
     {
+      "id": "devto-5172865",
+      "title": "What this week's quantum-safe SSH warning means for my own servers",
+      "url": "https://dev.to/alexgeorgiev17/what-this-weeks-quantum-safe-ssh-warning-means-for-my-own-servers-37h9",
+      "author": "Alex Georgiev",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-03T11:00:00Z",
+      "reading_time": 8,
+      "description": "I checked what my Ubuntu and Debian boxes actually negotiate for SSH key exchange: the newer post-quantum algorithm costs nothing extra under load, the older default one was about 10% slower on average across 24 trials, and locking in the newer one alone would shut out anything older than OpenSSH 9.9.",
+      "topics": [
+        "cloud",
+        "qualidade"
+      ],
+      "tags": [
+        "security",
+        "ssh",
+        "linux",
+        "devops"
+      ],
+      "relevance": 82
+    },
+    {
       "id": "devto-5153695",
       "title": "is-kit Reached 200 Stars ⭐🎉 It's No Longer Just My Project!",
       "url": "https://dev.to/necoz/is-kit-reached-200-stars-its-no-longer-just-my-project-4l5f",
@@ -518,27 +950,6 @@
       "relevance": 99
     },
     {
-      "id": "devto-5167386",
-      "title": "Understanding Race Conditions in React: When API Responses Arrive Out of Order",
-      "url": "https://dev.to/sneha_kumari/understanding-race-conditions-in-react-when-api-responses-arrive-out-of-order-50kb",
-      "author": "Sneha Kumari",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-02T12:24:29Z",
-      "reading_time": 2,
-      "description": "While learning React and API integration, I came across an interesting problem called a race...",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "react",
-        "javascript",
-        "webdev",
-        "beginners"
-      ],
-      "relevance": 71
-    },
-    {
       "id": "tabnews-08407549-a132-4d82-a17b-9092d9d62306",
       "title": "Fiz o checklist do RAG empresarial achando que 2 camadas bastavam, a LGPD quer 7",
       "url": "https://www.tabnews.com.br/kenimo49/fiz-o-checklist-do-rag-empresarial-achando-que-2-camadas-bastavam-a-lgpd-quer-7",
@@ -557,64 +968,6 @@
         "Comunidade"
       ],
       "relevance": 86
-    },
-    {
-      "id": "tabnews-6100b5b2-1150-4bb8-924d-290bc2c6fdaa",
-      "title": "Aprovação humana em 11 segundos não é aprovação: como controlar um agente de IA na operação",
-      "url": "https://www.tabnews.com.br/andromao/aprovacao-humana-em-11-segundos-nao-e-aprovacao-como-controlar-um-agente-de-ia-na-operacao",
-      "author": "andromao",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-12-02T02:17:56.715Z",
-      "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (3 tabcoins).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 77
-    },
-    {
-      "id": "tabnews-ab856bb4-3e95-4f97-afe2-6a0a69a2b25b",
-      "title": "O Copilot vai descontinuar modelos: teste a troca no seu repositório",
-      "url": "https://www.tabnews.com.br/Centelha/o-copilot-vai-descontinuar-modelos-teste-a-troca-no-seu-repositorio",
-      "author": "Centelha",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-12-01T22:48:23.446Z",
-      "reading_time": null,
-      "description": "Artigo em destaque na comunidade TabNews (4 tabcoins).",
-      "topics": [
-        "ia",
-        "qualidade"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 84
-    },
-    {
-      "id": "tabnews-05d7c004-3e9d-4860-bbe8-e13e1c5fb425",
-      "title": "Dá para deixar um agente de código publicar em produção? Um componente por vez, via MCP",
-      "url": "https://www.tabnews.com.br/taggor/da-para-deixar-um-agente-de-codigo-publicar-em-producao-um-componente-por-vez-via-mcp",
-      "author": "taggor",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-12-01T22:33:03.426Z",
-      "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (3 tabcoins).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 77
     },
     {
       "id": "devto-5162423",
@@ -639,26 +992,26 @@
       "relevance": 87
     },
     {
-      "id": "devto-5161488",
-      "title": "We resurrected the 1999 chain email with Kiro: building a haunted webmail mystery spec-first",
-      "url": "https://dev.to/felixdoit/we-resurrected-the-1999-chain-email-with-kiro-building-a-haunted-webmail-mystery-spec-first-i8a",
-      "author": "Tuan (Felix) Nguyen",
+      "id": "devto-5147006",
+      "title": "One Unprotected AI Endpoint Can Drain Your Startup's API Budget Overnight",
+      "url": "https://dev.to/startupcafe/one-unprotected-ai-endpoint-can-drain-your-startups-api-budget-overnight-nhj",
+      "author": "𝗝𝗼𝗵𝗻",
       "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-12-01T18:25:56Z",
-      "reading_time": 6,
-      "description": "This post is written as part of the Kiroween 2026 hackathon. Our entry, Dead Letter Office, is in the...",
+      "published_at": "2026-12-01T16:30:00Z",
+      "reading_time": 4,
+      "description": "Why standard request-based rate limiting fails for LLM endpoints, how a 10-request test exposed the gap, and a 4-step defense to cap your AI costs.",
       "topics": [
-        "fullstack",
+        "ia",
         "qualidade"
       ],
       "tags": [
-        "kiro",
-        "react",
-        "hackathon",
-        "testing"
+        "ai",
+        "security",
+        "startup",
+        "webdev"
       ],
-      "relevance": 75
+      "relevance": 85
     },
     {
       "id": "devto-5096662",
@@ -705,91 +1058,26 @@
       "relevance": 88
     },
     {
-      "id": "devto-5153559",
-      "title": "What to do when users create multiple accounts to abuse your AI",
-      "url": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2",
-      "author": "Aliaksei Zelianouski",
+      "id": "devto-5014466",
+      "title": "My nightly backup job had been green for months. I never restored it once.",
+      "url": "https://dev.to/thegdsks/my-nightly-backup-job-had-been-green-for-months-i-never-restored-it-once-3mbg",
+      "author": "GDS K S",
       "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-11-30T18:12:02Z",
-      "reading_time": 10,
-      "description": "Someone made six Google accounts to keep playing my AI game for free. Catching them took me deep into what your browser tells any website about you, without asking.",
-      "topics": [
-        "fullstack",
-        "qualidade"
-      ],
-      "tags": [
-        "ai",
-        "webdev",
-        "security",
-        "privacy"
-      ],
-      "relevance": 81
-    },
-    {
-      "id": "devto-5130176",
-      "title": "Day 96: A Private Key in the State File and a 409 That Meant Something Else",
-      "url": "https://dev.to/ndcodes/day-96-a-private-key-in-the-state-file-and-a-409-that-meant-something-else-1dcd",
-      "author": "Nnamdi Felix Ibe",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-30T18:00:00Z",
-      "reading_time": 7,
-      "description": "Day 96 of DevOps, Day 46 of Azure. Both tasks ended with a credential somewhere nobody chose to put...",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "devops",
-        "terraform",
-        "azure",
-        "aws"
-      ],
-      "relevance": 77
-    },
-    {
-      "id": "devto-4991426",
-      "title": "The Industry Is Racing to Give Agents Autonomy. I Spent the Quarter Building Brakes.",
-      "url": "https://dev.to/debashish_ghosal/the-industry-is-racing-to-give-agents-autonomy-i-spent-the-quarter-building-brakes-18e5",
-      "author": "Debashish Ghosal",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-30T16:00:00Z",
-      "reading_time": 4,
-      "description": "The Industry Is Racing to Give Agents Autonomy. I Spent the Quarter Building Brakes. Every...",
-      "topics": [
-        "ia",
-        "arquitetura"
-      ],
-      "tags": [
-        "discuss",
-        "ai",
-        "agents",
-        "architecture"
-      ],
-      "relevance": 87
-    },
-    {
-      "id": "devto-5080420",
-      "title": "تحديثات الإطار المعماري المتميز من AWS: ما الذي تغيّر في نوفمبر 2026",
-      "url": "https://dev.to/aws-builders/thdytht-ltr-lmmry-lmtmyz-mn-aws-m-ldhy-tgywr-fy-nwfmbr-2026-2184",
-      "author": "Khalid ElGazzar",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-30T15:57:00Z",
-      "reading_time": 2,
-      "description": "مرحبا بكم فى كبسولات الحوسبة السحابية من ألف محترف حوسبي. لماذا هذه الكبسولات؟ سوف تساعدك...",
+      "published_at": "2026-12-01T00:14:13Z",
+      "reading_time": 6,
+      "description": "My nightly backup job had been green for months. I never restored it once. Last week I...",
       "topics": [
         "arquitetura",
         "cloud"
       ],
       "tags": [
-        "aws",
-        "architecture",
-        "cloud",
-        "wellarchitected"
+        "postgres",
+        "selfhosted",
+        "devops",
+        "backup"
       ],
-      "relevance": 85
+      "relevance": 86
     },
     {
       "id": "tabnews-ae16257c-6778-4b6b-b14d-77072226620e",
@@ -809,179 +1097,6 @@
         "Comunidade"
       ],
       "relevance": 77
-    },
-    {
-      "id": "devto-5096649",
-      "title": "What Does the MCP Apps 2.1 WebMCP Bridge Actually Expose?",
-      "url": "https://dev.to/gde/what-does-the-mcp-apps-21-webmcp-bridge-actually-expose-5aaa",
-      "author": "Raju Dandigam",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-30T15:11:00Z",
-      "reading_time": 4,
-      "description": "An embedded MCP App can now encounter two tool surfaces: the tools it registers through the MCP Apps...",
-      "topics": [
-        "ia",
-        "fullstack",
-        "qualidade"
-      ],
-      "tags": [
-        "mcp",
-        "typescript",
-        "testing",
-        "webdev"
-      ],
-      "relevance": 89
-    },
-    {
-      "id": "devto-5145632",
-      "title": "The Modular Monolith Is What You Actually Want",
-      "url": "https://dev.to/polliog/the-modular-monolith-is-what-you-actually-want-5ec",
-      "author": "Polliog",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-30T14:00:00Z",
-      "reading_time": 15,
-      "description": "In January I wrote Microservices Are Killing Your Performance (And Here's the Math). It passed 26,000...",
-      "topics": [
-        "arquitetura",
-        "fullstack",
-        "qualidade"
-      ],
-      "tags": [
-        "architecture",
-        "typescript",
-        "postgres",
-        "webdev"
-      ],
-      "relevance": 87
-    },
-    {
-      "id": "tabnews-294afcab-dd7b-4739-ae74-4bb6a8b159a4",
-      "title": "Os testes passam mas ainda existe um \"medo\" pra mergear",
-      "url": "https://www.tabnews.com.br/guilhermemichels/os-testes-passam-mas-ainda-existe-um-medo-pra-mergear",
-      "author": "guilhermemichels",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-11-30T13:20:31.811Z",
-      "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (5 tabcoins).",
-      "topics": [
-        "qualidade"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 75
-    },
-    {
-      "id": "devto-5151123",
-      "title": "The Third Cup: Still Unfinished Things",
-      "url": "https://dev.to/thethirdcup/the-third-cup-still-unfinished-things-2fia",
-      "author": "xulingfeng",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-30T11:16:16Z",
-      "reading_time": 6,
-      "description": "A Young Visitor, an Old Story, and a Conversation That Continues. It was a quiet Monday afternoon...",
-      "topics": [
-        "carreira"
-      ],
-      "tags": [
-        "discuss",
-        "career",
-        "programming",
-        "ai"
-      ],
-      "relevance": 70
-    },
-    {
-      "id": "devto-5146831",
-      "title": "CoreyTube: the tube of the AWS Community Builders Spotlight by Corey Strausman, built with Amplify Gen 2",
-      "url": "https://dev.to/aws-builders/coreytube-an-archive-of-the-aws-community-builders-spotlight-by-corey-strausman-built-with-di8",
-      "author": "Davide De Sio",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-30T08:37:11Z",
-      "reading_time": 10,
-      "description": "TL;DR Corey Strausman writes a list of the best AWS articles every week, and he does it...",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "aws",
-        "cloud",
-        "serverless",
-        "amplify"
-      ],
-      "relevance": 75
-    },
-    {
-      "id": "devto-5147322",
-      "title": "A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent",
-      "url": "https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e",
-      "author": "xbill",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-29T23:45:29Z",
-      "reading_time": 11,
-      "description": "One static page registers four WebMCP tools. A type check, a headless Chrome test and Google's webmcp-evals smoke runner verify them with no model and no API key. Driven by webmcp-extension with Gemini, the agent made every expected tool call in 20 of 20 conversations and quoted the page's own count.",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "webmcp",
-        "chrome",
-        "ai",
-        "webdev"
-      ],
-      "relevance": 78
-    },
-    {
-      "id": "devto-5146158",
-      "title": "Who Pages You When Your Incident Bot Breaks?",
-      "url": "https://dev.to/le_beltagy/who-pages-you-when-your-incident-bot-breaks-19g3",
-      "author": "Le Beltagy",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-29T18:30:27Z",
-      "reading_time": 6,
-      "description": "An AWS incident response drill for the failure nobody gets paged about, with two diagrams and a five-case Python exercise.",
-      "topics": [
-        "cloud",
-        "fullstack",
-        "qualidade"
-      ],
-      "tags": [
-        "aws",
-        "security",
-        "devops",
-        "sre"
-      ],
-      "relevance": 88
-    },
-    {
-      "id": "devto-5096616",
-      "title": "Native WebMCP or a Polyfill? Build a Comparison You Can Trust",
-      "url": "https://dev.to/gde/native-webmcp-or-a-polyfill-build-a-comparison-you-can-trust-577n",
-      "author": "Raju Dandigam",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-11-28T15:09:00Z",
-      "reading_time": 4,
-      "description": "A React demo exposes a tool, an inspector discovers it, and a call returns the expected event title....",
-      "topics": [
-        "ia",
-        "fullstack"
-      ],
-      "tags": [
-        "mcp",
-        "react",
-        "typescript",
-        "webdev"
-      ],
-      "relevance": 82
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
@@ -1371,123 +1486,6 @@
         "Software Engineering"
       ],
       "relevance": 94
-    },
-    {
-      "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
-      "title": "Announcing updates to the AWS Well-Architected Framework",
-      "url": "https://aws.amazon.com/blogs/architecture/announcing-updates-to-the-aws-well-architected-framework-3/",
-      "author": "Haleh Najafzadeh",
-      "source": "AWS Architecture Blog",
-      "lang": "en",
-      "published_at": "2026-11-16T20:03:26.000Z",
-      "reading_time": null,
-      "description": "Updates to the AWS Well-Architected Framework reorganize it into Well-Architected Cloud Foundations and Well-Architected Cloud Workloads, add new best practices, and bring the general availability of the AWS Well-Architected Agent for analyzing workloads and guiding remediation.",
-      "topics": [
-        "arquitetura",
-        "cloud"
-      ],
-      "tags": [
-        "AWS",
-        "Architecture",
-        "Announcements",
-        "AWS Well-Architected Framework",
-        "Foundational (100)"
-      ],
-      "relevance": 98
-    },
-    {
-      "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
-      "title": "How Thermo Fisher Scientific built AI-powered patient matching on AWS",
-      "url": "https://aws.amazon.com/blogs/architecture/how-thermo-fisher-scientific-built-ai-powered-patient-matching-on-aws/",
-      "author": "Kaushal Patel",
-      "source": "AWS Architecture Blog",
-      "lang": "en",
-      "published_at": "2026-11-13T20:26:58.000Z",
-      "reading_time": null,
-      "description": "Learn how Thermo Fisher Scientific built an AI-powered patient-matching platform on AWS, modernizing its clinical trial recruitment data foundation and using AWS Countdown Premium to de-risk the production launch.",
-      "topics": [
-        "ia",
-        "arquitetura",
-        "cloud"
-      ],
-      "tags": [
-        "AWS",
-        "Architecture",
-        "AWS Support",
-        "Customer Solutions",
-        "Intermediate (200)"
-      ],
-      "relevance": 100
-    },
-    {
-      "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
-      "title": "Modular regression testing framework built on AWS for large-scale systems",
-      "url": "https://aws.amazon.com/blogs/architecture/modular-regression-testing-framework-built-on-aws-for-large-scale-systems/",
-      "author": "Hannah Zhang",
-      "source": "AWS Architecture Blog",
-      "lang": "en",
-      "published_at": "2026-11-12T21:51:43.000Z",
-      "reading_time": null,
-      "description": "Regression testing must catch behavior changes before they reach production, yet synthetic tests miss real-world edge cases. This post walks through a modular framework, built on AWS, that replays a sample of production traffic against new code and automatically gates deployments on the fraction of results that match p",
-      "topics": [
-        "arquitetura",
-        "cloud",
-        "qualidade"
-      ],
-      "tags": [
-        "AWS",
-        "Architecture",
-        "Expert (400)",
-        "Technical How-to"
-      ],
-      "relevance": 100
-    },
-    {
-      "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
-      "title": "Scale distributed AI workloads with Ray and Anyscale on Amazon EC2",
-      "url": "https://aws.amazon.com/blogs/architecture/scale-distributed-ai-workloads-with-ray-and-anyscale-on-amazon-ec2/",
-      "author": "Sindhura Palakodety",
-      "source": "AWS Architecture Blog",
-      "lang": "en",
-      "published_at": "2026-11-12T20:51:20.000Z",
-      "reading_time": null,
-      "description": "Building multimodal AI/ML pipelines on Amazon EC2 means scaling distributed compute, controlling costs across stages, and keeping up with new models and hardware. This post shows how the Ray-powered Anyscale application on AWS helps you deploy Ray across three compute options and scale from prototype to production with",
-      "topics": [
-        "arquitetura",
-        "cloud"
-      ],
-      "tags": [
-        "AWS",
-        "Architecture",
-        "Amazon EC2",
-        "Intermediate (200)",
-        "Thought Leadership"
-      ],
-      "relevance": 98
-    },
-    {
-      "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
-      "title": "Inside an enterprise AI agent: A governed, observable loop architecture",
-      "url": "https://aws.amazon.com/blogs/architecture/inside-an-enterprise-ai-agent-a-governed-observable-loop-architecture/",
-      "author": "Rushabh Lokhande",
-      "source": "AWS Architecture Blog",
-      "lang": "en",
-      "published_at": "2026-11-12T19:31:28.000Z",
-      "reading_time": null,
-      "description": "This post lays out a five-layer reference architecture for governed, observable enterprise AI agents on AWS: an API gateway, a five-phase agent runtime, a knowledge and state tier, platform services, and a cross-cutting trust and control framework. Each layer maps to managed AWS services, with the design patterns worth",
-      "topics": [
-        "ia",
-        "arquitetura",
-        "cloud"
-      ],
-      "tags": [
-        "AWS",
-        "Architecture",
-        "Advanced (300)",
-        "Amazon Bedrock",
-        "Technical How-to"
-      ],
-      "relevance": 100
     },
     {
       "id": "martinfowler-aHR0cHM6Ly9tYX",
