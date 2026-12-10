@@ -1,350 +1,15 @@
 {
-  "updated_at": "2026-12-08T21:36:30.295Z",
-  "formatted_date": "08/12/2026, 18:36:30",
+  "updated_at": "2026-12-10T00:23:39.188Z",
+  "formatted_date": "09/12/2026, 21:23:39",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
-  "total_events": 84,
+  "total_events": 91,
   "counts": {
-    "bh": 4,
-    "online_br": 2,
-    "online_global": 78,
-    "hackathons": 27
+    "bh": 3,
+    "online_br": 1,
+    "online_global": 87,
+    "hackathons": 24
   },
   "events": [
-    {
-      "id": "gdg-bh-137407",
-      "event_type": "event",
-      "title": "Cloud Lab BH #03",
-      "organizer": "GDG Belo Horizonte",
-      "url": "https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-cloud-lab-bh-03/",
-      "start_date": "2026-12-08T19:00:00-03:00",
-      "end_date": "2026-12-08T20:00:00-03:00",
-      "registration_deadline": null,
-      "mode": "bh",
-      "location": "📍 Presencial • Belo Horizonte, MG",
-      "venue": "Belo Horizonte, MG",
-      "description": "",
-      "topics": [
-        "cloud",
-        "comunidade"
-      ],
-      "tags": [
-        "GDG",
-        "Comunidade"
-      ],
-      "price": "Gratuito",
-      "source": "GDG Belo Horizonte"
-    },
-    {
-      "id": "devpost-31644",
-      "event_type": "hackathon",
-      "title": "Reddit’s Game of the Day Hackathon",
-      "organizer": "reddit",
-      "url": "https://redditgameofday2026.devpost.com/",
-      "start_date": "2026-11-11T12:00:00Z",
-      "end_date": "2026-12-08T23:59:00Z",
-      "registration_deadline": "2026-12-08T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Premiação: $ 35,000 · Período: Nov 11 - Dec 08, 2026 · Temas: Beginner Friendly, Gaming",
-      "topics": [
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Beginner Friendly",
-        "Gaming"
-      ],
-      "price": "Gratuito · 🏆 $ 35,000",
-      "source": "Devpost"
-    },
-    {
-      "id": "agendabr-2026-12-09-TDCXPORTOALEGRE",
-      "event_type": "event",
-      "title": "TDCX PORTO ALEGRE",
-      "organizer": "Agenda Tech Brasil",
-      "url": "https://thedevconf.com/tdc/2026/index.html",
-      "start_date": "2026-12-09T09:00:00-03:00",
-      "end_date": "2026-12-10T18:00:00-03:00",
-      "registration_deadline": null,
-      "mode": "online_br",
-      "location": "🌐 Online • Português (BR)",
-      "venue": "",
-      "description": "Evento híbrido listado na Agenda Tech Brasil (Porto Alegre/RS).",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "Brasil",
-        "híbrido"
-      ],
-      "price": "",
-      "source": "Agenda Tech Brasil"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "Durable Execution for .NET Workflows with Dapr, Aspire and Diagrid",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/durable-execution-for-net-workflows-with-dapr-aspire-and-diagrid-317180708",
-      "start_date": "2026-12-09T12:00:00Z",
-      "end_date": null,
-      "registration_deadline": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Durable Execution for .NET Workflows with Dapr, Aspire and Diagrid is happening on December 9, 2026, Online. More information: https://dev.events/conferences/durable-execution-for-net-workflows-with-dapr-aspire-and-diagrid-317180708",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        ".NET",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "NGENIX ICEBREAKER 2026",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/ngenix-icebreaker-2026-d8cm4fkg",
-      "start_date": "2026-12-09T12:00:00Z",
-      "end_date": null,
-      "registration_deadline": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "NGENIX ICEBREAKER 2026 is happening on December 9, 2026, Online. More information: https://dev.events/conferences/ngenix-icebreaker-2026-d8cm4fkg",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "Cybersecurity / InfoSec",
-        "conference"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "hackathon",
-      "title": "Gin issue queue sprint",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/gin-issue-queue-sprint-6i0xirsf",
-      "start_date": "2026-12-09T12:00:00Z",
-      "end_date": null,
-      "registration_deadline": "2026-12-09T12:00:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Gin issue queue sprint is happening on December 9, 2026, Online. More information: https://dev.events/conferences/gin-issue-queue-sprint-6i0xirsf",
-      "topics": [
-        "hackathon"
-      ],
-      "tags": [
-        "Drupal",
-        "hackathon"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "AI Governance for Higher Ed & Public Sector Websites",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/ai-governance-for-higher-ed-and-public-sector-websites-mpvfpqsl",
-      "start_date": "2026-12-09T12:00:00Z",
-      "end_date": null,
-      "registration_deadline": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "AI Governance for Higher Ed & Public Sector Websites is happening on December 9, 2026, Online. More information: https://dev.events/conferences/ai-governance-for-higher-ed-and-public-sector-websites-mpvfpqsl",
-      "topics": [
-        "ia",
-        "comunidade"
-      ],
-      "tags": [
-        "Artificial Intelligence (AI)",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "sympla-3674307",
-      "event_type": "event",
-      "title": "IX Workshop de Extensão: Aplicações para a Sustentabilidade e Inteligência de Dados 09/12026",
-      "organizer": "Profa. Viviane Cristina Dias - PUC Minas",
-      "url": "https://www.sympla.com.br/evento/ix-workshop-de-extensao-aplicacoes-para-a-sustentabilidade-e-inteligencia-de-dados-09-12026/3674307",
-      "start_date": "2026-12-09T18:00:00-03:00",
-      "end_date": "2026-12-09T22:00:00-03:00",
-      "registration_deadline": null,
-      "mode": "bh",
-      "location": "📍 Presencial • Belo Horizonte, MG",
-      "venue": "Pontifícia Universidade Católica de Minas Gerais - Coração Eucarístico - Evento Online",
-      "description": "",
-      "topics": [
-        "arquitetura"
-      ],
-      "tags": [],
-      "price": "",
-      "source": "Sympla BH"
-    },
-    {
-      "id": "devpost-32251",
-      "event_type": "hackathon",
-      "title": "TechArenaX Vibe Coding Challenge — Season 01",
-      "organizer": "TecharenaX",
-      "url": "https://techarenax-vcc-s01.devpost.com/",
-      "start_date": "2026-12-06T12:00:00Z",
-      "end_date": "2026-12-09T23:59:00Z",
-      "registration_deadline": "2026-12-09T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Premiação: $ 50 · Período: Dec 06 - 09, 2026 · Temas: Beginner Friendly",
-      "topics": [
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Beginner Friendly"
-      ],
-      "price": "Gratuito · 🏆 $ 50",
-      "source": "Devpost"
-    },
-    {
-      "id": "devpost-32134",
-      "event_type": "hackathon",
-      "title": "Dev Winter of Creativity",
-      "organizer": "Hackspire AI",
-      "url": "https://devwoc.devpost.com/",
-      "start_date": "2026-12-02T12:00:00Z",
-      "end_date": "2026-12-09T23:59:00Z",
-      "registration_deadline": "2026-12-09T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Dec 02 - 09, 2026 · Temas: Enterprise, Low/No Code, Productivity",
-      "topics": [
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Enterprise",
-        "Low/No Code",
-        "Productivity"
-      ],
-      "price": "Gratuito · 🏆 $ 0",
-      "source": "Devpost"
-    },
-    {
-      "id": "devpost-32133",
-      "event_type": "hackathon",
-      "title": "Creators AI Winter Challenge",
-      "organizer": "Creators AI",
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "start_date": "2026-11-19T12:00:00Z",
-      "end_date": "2026-12-09T23:59:00Z",
-      "registration_deadline": "2026-12-09T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Nov 19 - Dec 09, 2026 · Temas: Enterprise, Fintech, Productivity",
-      "topics": [
-        "ia",
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Enterprise",
-        "Fintech",
-        "Productivity"
-      ],
-      "price": "Gratuito · 🏆 $ 0",
-      "source": "Devpost"
-    },
-    {
-      "id": "devpost-31796",
-      "event_type": "hackathon",
-      "title": "SafeSpace Hacks - Judges Needed",
-      "organizer": "SafeSpace",
-      "url": "https://safespace-hacks.devpost.com/",
-      "start_date": "2026-10-17T12:00:00Z",
-      "end_date": "2026-12-09T23:59:00Z",
-      "registration_deadline": "2026-12-09T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Premiação: $ 280 · Período: Oct 17 - Dec 09, 2026 · Temas: Beginner Friendly, Cybersecurity, Social Good",
-      "topics": [
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Beginner Friendly",
-        "Cybersecurity",
-        "Social Good"
-      ],
-      "price": "Gratuito · 🏆 $ 280",
-      "source": "Devpost"
-    },
-    {
-      "id": "devpost-31907",
-      "event_type": "hackathon",
-      "title": "Build Your First AI App",
-      "organizer": "Yasir Insights",
-      "url": "https://build-your-first-ai-app.devpost.com/",
-      "start_date": "2026-10-27T12:00:00Z",
-      "end_date": "2026-12-09T23:59:00Z",
-      "registration_deadline": "2026-12-09T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Oct 27 - Dec 09, 2026 · Temas: Education, Machine Learning/AI, Web",
-      "topics": [
-        "ia",
-        "fullstack",
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Education",
-        "Machine Learning/AI",
-        "Web"
-      ],
-      "price": "Gratuito · 🏆 $ 0",
-      "source": "Devpost"
-    },
-    {
-      "id": "devpost-32342",
-      "event_type": "hackathon",
-      "title": "HackRift 2026",
-      "organizer": "Singapore Institute of Technology",
-      "url": "https://hackrift-2026-online.devpost.com/",
-      "start_date": "2026-12-08T12:00:00Z",
-      "end_date": "2026-12-09T23:59:00Z",
-      "registration_deadline": "2026-12-09T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Premiação: $ 1,750 · Período: Dec 08 - 09, 2026 · Temas: Machine Learning/AI, Social Good",
-      "topics": [
-        "ia",
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Machine Learning/AI",
-        "Social Good"
-      ],
-      "price": "Gratuito · 🏆 $ 1,750",
-      "source": "Devpost"
-    },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
@@ -440,54 +105,6 @@
       "source": "Dev.events"
     },
     {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "AI and Open Source: threat or opportunity?",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/ai-and-open-source-threat-or-opportunity-tahjsux0",
-      "start_date": "2026-12-10T12:00:00Z",
-      "end_date": null,
-      "registration_deadline": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "AI and Open Source: threat or opportunity? is happening on December 10, 2026, Online. More information: https://dev.events/conferences/ai-and-open-source-threat-or-opportunity-tahjsux0",
-      "topics": [
-        "ia",
-        "comunidade"
-      ],
-      "tags": [
-        "Artificial Intelligence (AI)",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devpost-32061",
-      "event_type": "hackathon",
-      "title": "Peninsula Innovation Hackathon",
-      "organizer": "bayhacks",
-      "url": "https://peninsula-innovation-hackathon.devpost.com/",
-      "start_date": "2026-11-10T12:00:00Z",
-      "end_date": "2026-12-10T23:59:00Z",
-      "registration_deadline": "2026-12-10T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Nov 10 - Dec 10, 2026 · Temas: Beginner Friendly, Open Ended",
-      "topics": [
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Beginner Friendly",
-        "Open Ended"
-      ],
-      "price": "Gratuito · 🏆 $ 0",
-      "source": "Devpost"
-    },
-    {
       "id": "devpost-31797",
       "event_type": "hackathon",
       "title": "Green Shift Hacks",
@@ -536,6 +153,30 @@
       "source": "Devpost"
     },
     {
+      "id": "devpost-32061",
+      "event_type": "hackathon",
+      "title": "Peninsula Innovation Hackathon",
+      "organizer": "bayhacks",
+      "url": "https://peninsula-innovation-hackathon.devpost.com/",
+      "start_date": "2026-11-10T12:00:00Z",
+      "end_date": "2026-12-10T23:59:00Z",
+      "registration_deadline": "2026-12-10T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Nov 10 - Dec 10, 2026 · Temas: Beginner Friendly, Open Ended",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Open Ended"
+      ],
+      "price": "Gratuito · 🏆 $ 0",
+      "source": "Devpost"
+    },
+    {
       "id": "devpost-31994",
       "event_type": "hackathon",
       "title": "AI OpenBuild",
@@ -564,6 +205,99 @@
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
+      "title": "From Insight to Action: Build a Real Workplace App",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/from-insight-to-action-build-a-real-workplace-app-317104193",
+      "start_date": "2026-12-11T12:00:00Z",
+      "end_date": null,
+      "registration_deadline": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "From Insight to Action: Build a Real Workplace App is happening on December 11, 2026, Online. More information: https://dev.events/conferences/from-insight-to-action-build-a-real-workplace-app-317104193",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "Tech",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "Seabug Study Hall on Discord",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/seabug-study-hall-on-discord-317523391",
+      "start_date": "2026-12-11T12:00:00Z",
+      "end_date": null,
+      "registration_deadline": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Seabug Study Hall on Discord is happening on December 11, 2026, Online. More information: https://dev.events/conferences/seabug-study-hall-on-discord-317523391",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "Tech",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "LF Decentralized Trust Webinar: Don’t Panic, Get Agility",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/lf-decentralized-trust-webinar-don-t-panic-get-agility-317753749",
+      "start_date": "2026-12-11T12:00:00Z",
+      "end_date": null,
+      "registration_deadline": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "LF Decentralized Trust Webinar: Don’t Panic, Get Agility is happening on December 11, 2026, Online. More information: https://dev.events/conferences/lf-decentralized-trust-webinar-don-t-panic-get-agility-317753749",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "Tech",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "Global AI Nights - Lima",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/global-ai-nights-lima-317752280",
+      "start_date": "2026-12-11T12:00:00Z",
+      "end_date": null,
+      "registration_deadline": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Global AI Nights - Lima is happening on December 11, 2026, Online. More information: https://dev.events/conferences/global-ai-nights-lima-317752280",
+      "topics": [
+        "ia",
+        "comunidade"
+      ],
+      "tags": [
+        "Artificial Intelligence (AI)",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
       "title": "Dev Tools Roundup 2026",
       "organizer": "Dev.events",
       "url": "https://dev.events/conferences/dev-tools-roundup-2026-317738365",
@@ -579,29 +313,6 @@
       ],
       "tags": [
         "Tech",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "Find a Co-Founder, Help or Join a Tech Startup",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/find-a-co-founder-help-or-join-a-tech-startup-317735905",
-      "start_date": "2026-12-11T12:00:00Z",
-      "end_date": null,
-      "registration_deadline": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Find a Co-Founder, Help or Join a Tech Startup is happening on December 11, 2026, Online. More information: https://dev.events/conferences/find-a-co-founder-help-or-join-a-tech-startup-317735905",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "Startup",
         "meetup"
       ],
       "price": "",
@@ -687,24 +398,47 @@
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "hackathon",
-      "title": "Keep-alive 12.12",
+      "event_type": "event",
+      "title": "⁠ Designing a Safe Widget Catalog: Generative UI in Flutter with A2UI",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/keep-alive-12-12-0f8o8bd",
+      "url": "https://dev.events/conferences/designing-a-safe-widget-catalog-generative-ui-in-flutter-with-a2-ui-317747885",
       "start_date": "2026-12-12T12:00:00Z",
       "end_date": null,
-      "registration_deadline": "2026-12-12T12:00:00Z",
+      "registration_deadline": null,
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "Keep-alive 12.12 is happening on December 12, 2026, Online. More information: https://dev.events/conferences/keep-alive-12-12-0f8o8bd",
+      "description": "⁠ Designing a Safe Widget Catalog: Generative UI in Flutter with A2UI is happening on December 12, 2026, Online. More information: https://dev.events/conferences/designing-a-safe-widget-catalog-generative-ui-in-flutter-with-a2-ui-317747885",
       "topics": [
-        "fullstack",
-        "hackathon"
+        "comunidade"
       ],
       "tags": [
-        "Full-stack",
-        "hackathon"
+        "UI / UX",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "AI Residency Masterclass 09: Vector Embedding & Vector Database (Live)",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/ai-residency-masterclass-09-vector-embedding-and-vector-database-live-317721443",
+      "start_date": "2026-12-12T12:00:00Z",
+      "end_date": null,
+      "registration_deadline": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "AI Residency Masterclass 09: Vector Embedding & Vector Database (Live) is happening on December 12, 2026, Online. More information: https://dev.events/conferences/ai-residency-masterclass-09-vector-embedding-and-vector-database-live-317721443",
+      "topics": [
+        "ia",
+        "comunidade"
+      ],
+      "tags": [
+        "Artificial Intelligence (AI)",
+        "meetup"
       ],
       "price": "",
       "source": "Dev.events"
@@ -783,16 +517,16 @@
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
-      "title": "Enterprise HR Agent: Agentic AI for Smarter HR Decisions",
+      "title": "Enterprise Agent: Agentic AI for Smarter HR Decisions",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/enterprise-hr-agent-agentic-ai-for-smarter-hr-decisions-317524756",
+      "url": "https://dev.events/conferences/enterprise-agent-agentic-ai-for-smarter-hr-decisions-317524756",
       "start_date": "2026-12-13T12:00:00Z",
       "end_date": null,
       "registration_deadline": null,
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "Enterprise HR Agent: Agentic AI for Smarter HR Decisions is happening on December 13, 2026, Online. More information: https://dev.events/conferences/enterprise-hr-agent-agentic-ai-for-smarter-hr-decisions-317524756",
+      "description": "Enterprise Agent: Agentic AI for Smarter HR Decisions is happening on December 13, 2026, Online. More information: https://dev.events/conferences/enterprise-agent-agentic-ai-for-smarter-hr-decisions-317524756",
       "topics": [
         "ia",
         "comunidade"
@@ -800,29 +534,6 @@
       "tags": [
         "Artificial Intelligence (AI)",
         "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "AIGenConf 2026",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/ai-gen-conf-2026-a-jow6sc",
-      "start_date": "2026-12-13T12:00:00Z",
-      "end_date": null,
-      "registration_deadline": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "AIGenConf 2026 is happening on December 13, 2026 in Moscow, Russia, Europe and Online. More information: https://dev.events/conferences/ai-gen-conf-2026-a-jow6sc",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Artificial Intelligence (AI)",
-        "conference"
       ],
       "price": "",
       "source": "Dev.events"
@@ -855,16 +566,16 @@
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
-      "title": "Silicon Valley Business Networking (Online)",
+      "title": "Weekly Dev Chat",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/silicon-valley-business-networking-online-xrmjhtyjcqbsb",
-      "start_date": "2026-12-14T12:00:00Z",
+      "url": "https://dev.events/conferences/weekly-dev-chat-317583568",
+      "start_date": "2026-12-15T12:00:00Z",
       "end_date": null,
       "registration_deadline": null,
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "Silicon Valley Business Networking (Online) is happening on December 14, 2026, Online. More information: https://dev.events/conferences/silicon-valley-business-networking-online-xrmjhtyjcqbsb",
+      "description": "Weekly Dev Chat is happening on December 15, 2026, Online. More information: https://dev.events/conferences/weekly-dev-chat-317583568",
       "topics": [
         "comunidade"
       ],
@@ -878,19 +589,18 @@
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
-      "title": "Azure Infrastructure and API Mangement",
+      "title": "Azure Functions en el mundo agentico",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/azure-infrastructure-and-api-mangement-317648921",
-      "start_date": "2026-12-14T12:00:00Z",
+      "url": "https://dev.events/conferences/azure-functions-en-el-mundo-agentico-317287614",
+      "start_date": "2026-12-15T12:00:00Z",
       "end_date": null,
       "registration_deadline": null,
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "Azure Infrastructure and API Mangement is happening on December 14, 2026, Online. More information: https://dev.events/conferences/azure-infrastructure-and-api-mangement-317648921",
+      "description": "Azure Functions en el mundo agentico is happening on December 15, 2026, Online. More information: https://dev.events/conferences/azure-functions-en-el-mundo-agentico-317287614",
       "topics": [
         "cloud",
-        "fullstack",
         "comunidade"
       ],
       "tags": [
@@ -903,48 +613,50 @@
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
-      "title": "Loop Engineering",
+      "title": "How to Build Your Personal Brand with AI in 2027",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/loop-engineering-317739669",
+      "url": "https://dev.events/conferences/how-to-build-your-personal-brand-with-ai-in-2027-317437807",
       "start_date": "2026-12-15T12:00:00Z",
       "end_date": null,
       "registration_deadline": null,
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "Loop Engineering is happening on December 15, 2026, Online. More information: https://dev.events/conferences/loop-engineering-317739669",
+      "description": "How to Build Your Personal Brand with AI in 2027 is happening on December 15, 2026, Online. More information: https://dev.events/conferences/how-to-build-your-personal-brand-with-ai-in-2027-317437807",
       "topics": [
+        "ia",
         "comunidade"
       ],
       "tags": [
-        "Tech",
+        "Artificial Intelligence (AI)",
         "meetup"
       ],
       "price": "",
       "source": "Dev.events"
     },
     {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "id": "gdg-bh-137752",
       "event_type": "event",
-      "title": "Crash Course: Developing Software Factories",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/crash-course-developing-software-factories-gomxmgca",
-      "start_date": "2026-12-15T12:00:00Z",
-      "end_date": null,
+      "title": "Cloud Lab BH #04",
+      "organizer": "GDG Belo Horizonte",
+      "url": "https://gdg.community.dev/events/details/google-gdg-belo-horizonte-presents-cloud-lab-bh-04/",
+      "start_date": "2026-12-15T19:00:00-03:00",
+      "end_date": "2026-12-15T22:00:00-03:00",
       "registration_deadline": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Crash Course: Developing Software Factories is happening on December 15, 2026, Online. More information: https://dev.events/conferences/crash-course-developing-software-factories-gomxmgca",
+      "mode": "bh",
+      "location": "📍 Presencial • Belo Horizonte, MG",
+      "venue": "Belo Horizonte, MG",
+      "description": "",
       "topics": [
-        "ia"
+        "cloud",
+        "comunidade"
       ],
       "tags": [
-        "Artificial Intelligence (AI)",
-        "masterclass"
+        "GDG",
+        "Comunidade"
       ],
-      "price": "",
-      "source": "Dev.events"
+      "price": "Gratuito",
+      "source": "GDG Belo Horizonte"
     },
     {
       "id": "devpost-31083",
@@ -996,6 +708,30 @@
       ],
       "price": "Gratuito · 🏆 $ 500",
       "source": "Devpost"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "From Microsoft Copilot License to Business Impact: Closing the AI Adoption Gap",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/from-microsoft-copilot-license-to-business-impact-closing-the-ai-adoption-gap-317396585",
+      "start_date": "2026-12-16T12:00:00Z",
+      "end_date": null,
+      "registration_deadline": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "From Microsoft Copilot License to Business Impact: Closing the AI Adoption Gap is happening on December 16, 2026, Online. More information: https://dev.events/conferences/from-microsoft-copilot-license-to-business-impact-closing-the-ai-adoption-gap-317396585",
+      "topics": [
+        "ia",
+        "comunidade"
+      ],
+      "tags": [
+        "Microsoft",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
@@ -1101,22 +837,45 @@
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
-      "title": "No Hype AI: Make AI Useful on Monday",
+      "title": "Build Your Last-Minute Holiday Helper on AWS + re:Invent",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/no-hype-ai-make-ai-useful-on-monday-317736299",
-      "start_date": "2026-12-18T12:00:00Z",
+      "url": "https://dev.events/conferences/build-your-last-minute-holiday-helper-on-aws-re-invent-317755028",
+      "start_date": "2026-12-17T12:00:00Z",
       "end_date": null,
       "registration_deadline": null,
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "No Hype AI: Make AI Useful on Monday is happening on December 18, 2026, Online. More information: https://dev.events/conferences/no-hype-ai-make-ai-useful-on-monday-317736299",
+      "description": "Build Your Last-Minute Holiday Helper on AWS + re:Invent is happening on December 17, 2026, Online. More information: https://dev.events/conferences/build-your-last-minute-holiday-helper-on-aws-re-invent-317755028",
       "topics": [
-        "ia",
+        "cloud",
         "comunidade"
       ],
       "tags": [
-        "Artificial Intelligence (AI)",
+        "AWS",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "SIBB Incubator 2027: Info Session & AMA on the Berlin Startup Stipendium",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/sibb-incubator-2027-info-session-and-ama-on-the-berlin-startup-stipendium-317746224",
+      "start_date": "2026-12-17T12:00:00Z",
+      "end_date": null,
+      "registration_deadline": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "SIBB Incubator 2027: Info Session & AMA on the Berlin Startup Stipendium is happening on December 17, 2026, Online. More information: https://dev.events/conferences/sibb-incubator-2027-info-session-and-ama-on-the-berlin-startup-stipendium-317746224",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "Startup",
         "meetup"
       ],
       "price": "",
@@ -1201,22 +960,46 @@
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
-      "title": "Agentic Enterprise Summit 2026",
+      "title": "Join Biggest Tech Community | Developers, Founders & Mentors",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/agentic-enterprise-summit-2026-xqwrpimu",
+      "url": "https://dev.events/conferences/join-biggest-tech-community-developers-founders-and-mentors-grwtbvyjcqbzb",
       "start_date": "2026-12-19T12:00:00Z",
       "end_date": null,
       "registration_deadline": null,
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "Agentic Enterprise Summit 2026 is happening on December 19, 2026, Online. More information: https://dev.events/conferences/agentic-enterprise-summit-2026-xqwrpimu",
+      "description": "Join Biggest Tech Community | Developers, Founders & Mentors is happening on December 19, 2026, Online. More information: https://dev.events/conferences/join-biggest-tech-community-developers-founders-and-mentors-grwtbvyjcqbzb",
       "topics": [
-        "ia"
+        "comunidade"
       ],
       "tags": [
-        "Artificial Intelligence (AI)",
-        "conference"
+        "Tech",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "Java In Production - Series - Part 1",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/java-in-production-series-part-1-317749976",
+      "start_date": "2026-12-19T12:00:00Z",
+      "end_date": null,
+      "registration_deadline": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Java In Production - Series - Part 1 is happening on December 19, 2026, Online. More information: https://dev.events/conferences/java-in-production-series-part-1-317749976",
+      "topics": [
+        "fullstack",
+        "comunidade"
+      ],
+      "tags": [
+        "Java",
+        "meetup"
       ],
       "price": "",
       "source": "Dev.events"
@@ -1247,23 +1030,148 @@
       "source": "Devpost"
     },
     {
+      "id": "devpost-32218",
+      "event_type": "hackathon",
+      "title": "Global Perceive Drawing Challenge",
+      "organizer": "Perceive",
+      "url": "https://perceive-drawing-challenge.devpost.com/",
+      "start_date": "2026-11-23T12:00:00Z",
+      "end_date": "2026-12-20T23:59:00Z",
+      "registration_deadline": "2026-12-20T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 50 · Período: Nov 23 - Dec 20, 2026 · Temas: Beginner Friendly, Design, Music/Art",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Design",
+        "Music/Art"
+      ],
+      "price": "Gratuito · 🏆 $ 50",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-32161",
+      "event_type": "hackathon",
+      "title": "Hackstead: Winterfest",
+      "organizer": "Hackstead",
+      "url": "https://hackstead.devpost.com/",
+      "start_date": "2026-12-06T12:00:00Z",
+      "end_date": "2026-12-20T23:59:00Z",
+      "registration_deadline": "2026-12-20T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 2,930 · Período: Dec 06 - 20, 2026 · Temas: Beginner Friendly, Machine Learning/AI",
+      "topics": [
+        "ia",
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Machine Learning/AI"
+      ],
+      "price": "Gratuito · 🏆 $ 2,930",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-31795",
+      "event_type": "hackathon",
+      "title": "AccessED Hacks",
+      "organizer": "AccessEDnpo",
+      "url": "https://accessed-hacks.devpost.com/",
+      "start_date": "2026-10-17T12:00:00Z",
+      "end_date": "2026-12-20T23:59:00Z",
+      "registration_deadline": "2026-12-20T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 225 · Período: Oct 17 - Dec 20, 2026 · Temas: Beginner Friendly, Education, Social Good",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Education",
+        "Social Good"
+      ],
+      "price": "Gratuito · 🏆 $ 225",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-30789",
+      "event_type": "hackathon",
+      "title": "Arbiter Hacks V1",
+      "organizer": "Arbiter",
+      "url": "https://arbiter-hacks-v1.devpost.com/",
+      "start_date": "2026-10-20T12:00:00Z",
+      "end_date": "2026-12-21T23:59:00Z",
+      "registration_deadline": "2026-12-21T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 7,800 · Período: Oct 20 - Dec 21, 2026 · Temas: Beginner Friendly, Machine Learning/AI, Open Ended",
+      "topics": [
+        "ia",
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Machine Learning/AI",
+        "Open Ended"
+      ],
+      "price": "Gratuito · 🏆 $ 7,800",
+      "source": "Devpost"
+    },
+    {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
-      "title": "C++ & C# Coding Mentoring & Study Q&A Zoom Interactive CppMSG",
+      "title": "C++ & C# Agentic AI Coding Chatbot Q&A & Code-Review Zoom Interactive CppMSG",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/c-and-c-coding-mentoring-and-study-q-and-a-zoom-interactive-cpp-msg-317658212",
-      "start_date": "2026-12-21T12:00:00Z",
+      "url": "https://dev.events/conferences/c-and-c-agentic-ai-coding-chatbot-q-and-a-and-code-review-zoom-interactive-cpp-msg-317672801",
+      "start_date": "2026-12-22T12:00:00Z",
       "end_date": null,
       "registration_deadline": null,
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "C++ & C# Coding Mentoring & Study Q&A Zoom Interactive CppMSG is happening on December 21, 2026, Online. More information: https://dev.events/conferences/c-and-c-coding-mentoring-and-study-q-and-a-zoom-interactive-cpp-msg-317658212",
+      "description": "C++ & C# Agentic AI Coding Chatbot Q&A & Code-Review Zoom Interactive CppMSG is happening on December 22, 2026, Online. More information: https://dev.events/conferences/c-and-c-agentic-ai-coding-chatbot-q-and-a-and-code-review-zoom-interactive-cpp-msg-317672801",
       "topics": [
+        "ia",
         "comunidade"
       ],
       "tags": [
         "C/C++",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "GitLab Community Office Hours",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/git-lab-community-office-hours-317671004",
+      "start_date": "2026-12-22T12:00:00Z",
+      "end_date": null,
+      "registration_deadline": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "GitLab Community Office Hours is happening on December 22, 2026, Online. More information: https://dev.events/conferences/git-lab-community-office-hours-317671004",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "Tech",
         "meetup"
       ],
       "price": "",
@@ -1293,6 +1201,84 @@
       "source": "Dev.events"
     },
     {
+      "id": "devpost-31572",
+      "event_type": "hackathon",
+      "title": "Codegeist 2026: Build with context. Ship with confidence.",
+      "organizer": "Atlassian",
+      "url": "https://codegeist2026.devpost.com/",
+      "start_date": "2026-10-27T12:00:00Z",
+      "end_date": "2026-12-22T23:59:00Z",
+      "registration_deadline": "2026-12-22T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 120,000 · Período: Oct 27 - Dec 22, 2026 · Temas: Machine Learning/AI, Enterprise, Productivity",
+      "topics": [
+        "ia",
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Machine Learning/AI",
+        "Enterprise",
+        "Productivity"
+      ],
+      "price": "Gratuito · 🏆 $ 120,000",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-32017",
+      "event_type": "hackathon",
+      "title": "Inceptrix 3.0",
+      "organizer": "Tech Council - Jain Univeristy",
+      "url": "https://inceptrix-hackathon.devpost.com/",
+      "start_date": "2026-11-05T12:00:00Z",
+      "end_date": "2026-12-24T23:59:00Z",
+      "registration_deadline": "2026-12-24T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: ₹ 0 · Período: Nov 05 - Dec 24, 2026 · Temas: Beginner Friendly, Education, Web",
+      "topics": [
+        "fullstack",
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Education",
+        "Web"
+      ],
+      "price": "Gratuito · 🏆 ₹ 0",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-32093",
+      "event_type": "hackathon",
+      "title": "FRONTIER//26",
+      "organizer": "LoveHack",
+      "url": "https://frontier26.devpost.com/",
+      "start_date": "2026-12-04T12:00:00Z",
+      "end_date": "2026-12-24T23:59:00Z",
+      "registration_deadline": "2026-12-24T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Dec 04 - 24, 2026 · Temas: Machine Learning/AI, Beginner Friendly, Low/No Code",
+      "topics": [
+        "ia",
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Machine Learning/AI",
+        "Beginner Friendly",
+        "Low/No Code"
+      ],
+      "price": "Gratuito · 🏆 $ 0",
+      "source": "Devpost"
+    },
+    {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
       "title": "What's next for MLT?",
@@ -1318,18 +1304,17 @@
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
-      "title": "Architecture Coaching",
+      "title": "Granite State Code Review Nightly",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/architecture-coaching-317414367",
-      "start_date": "2027-01-04T12:00:00Z",
+      "url": "https://dev.events/conferences/granite-state-code-review-nightly-317756791",
+      "start_date": "2026-12-29T12:00:00Z",
       "end_date": null,
       "registration_deadline": null,
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "Architecture Coaching is happening on January 4, 2027, Online. More information: https://dev.events/conferences/architecture-coaching-317414367",
+      "description": "Granite State Code Review Nightly is happening on December 29, 2026, Online. More information: https://dev.events/conferences/granite-state-code-review-nightly-317756791",
       "topics": [
-        "arquitetura",
         "comunidade"
       ],
       "tags": [
@@ -1342,21 +1327,21 @@
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
-      "title": "Rust Conferences CfP session",
+      "title": "Free Startup Fundraising Office Hours Expert AMA with Angel Investor Scott Fox!",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/rust-conferences-cf-p-session-317045426",
+      "url": "https://dev.events/conferences/free-startup-fundraising-office-hours-expert-ama-with-angel-investor-scott-fox-rnzgcvykccbhb",
       "start_date": "2027-01-05T12:00:00Z",
       "end_date": null,
       "registration_deadline": null,
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "Rust Conferences CfP session is happening on January 5, 2027, Online. More information: https://dev.events/conferences/rust-conferences-cf-p-session-317045426",
+      "description": "Free Startup Fundraising Office Hours Expert AMA with Angel Investor Scott Fox! is happening on January 5, 2027, Online. More information: https://dev.events/conferences/free-startup-fundraising-office-hours-expert-ama-with-angel-investor-scott-fox-rnzgcvykccbhb",
       "topics": [
         "comunidade"
       ],
       "tags": [
-        "Rust",
+        "Startup",
         "meetup"
       ],
       "price": "",
@@ -1364,24 +1349,142 @@
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "hackathon",
-      "title": "Callin.io Hackathon #1",
+      "event_type": "event",
+      "title": "The Weekly Function",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/callin-io-hackathon-1-0qznrph2",
-      "start_date": "2027-01-08T12:00:00Z",
+      "url": "https://dev.events/conferences/the-weekly-function-nnbqbvykccbgb",
+      "start_date": "2027-01-05T12:00:00Z",
       "end_date": null,
-      "registration_deadline": "2027-01-08T12:00:00Z",
+      "registration_deadline": null,
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "Callin.io Hackathon #1 is happening on January 8, 2027, Online. More information: https://dev.events/conferences/callin-io-hackathon-1-0qznrph2",
+      "description": "The Weekly Function is happening on January 5, 2027, Online. More information: https://dev.events/conferences/the-weekly-function-nnbqbvykccbgb",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "Tech",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "ROCAgile: How can we make this easier?",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/roc-agile-how-can-we-make-this-easier-317662780",
+      "start_date": "2027-01-05T12:00:00Z",
+      "end_date": null,
+      "registration_deadline": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "ROCAgile: How can we make this easier? is happening on January 5, 2027, Online. More information: https://dev.events/conferences/roc-agile-how-can-we-make-this-easier-317662780",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "Tech",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "Modernizing Legacy .NET with AI",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/modernizing-legacy-net-with-ai-317751614",
+      "start_date": "2027-01-06T12:00:00Z",
+      "end_date": null,
+      "registration_deadline": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Modernizing Legacy .NET with AI is happening on January 6, 2027 in Spokane, United States, North America and Online. More information: https://dev.events/conferences/modernizing-legacy-net-with-ai-317751614",
       "topics": [
         "ia",
-        "hackathon"
+        "comunidade"
+      ],
+      "tags": [
+        ".NET",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "kubectl: The Command Line That Drives Kubernetes on Azure",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/kubectl-the-command-line-that-drives-kubernetes-on-azure-317467633",
+      "start_date": "2027-01-06T12:00:00Z",
+      "end_date": null,
+      "registration_deadline": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "kubectl: The Command Line That Drives Kubernetes on Azure is happening on January 6, 2027, Online. More information: https://dev.events/conferences/kubectl-the-command-line-that-drives-kubernetes-on-azure-317467633",
+      "topics": [
+        "cloud",
+        "comunidade"
+      ],
+      "tags": [
+        "Docker / Kubernetes",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "Kong Konnect 2027: Platform Roadmap & Vision",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/kong-konnect-2027-platform-roadmap-and-vision-317749498",
+      "start_date": "2027-01-07T12:00:00Z",
+      "end_date": null,
+      "registration_deadline": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Kong Konnect 2027: Platform Roadmap & Vision is happening on January 7, 2027, Online. More information: https://dev.events/conferences/kong-konnect-2027-platform-roadmap-and-vision-317749498",
+      "topics": [
+        "cloud",
+        "comunidade"
+      ],
+      "tags": [
+        "Tech",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "Jan 13 - Physical AI Meetup: General Purpose Robots",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/jan-13-physical-ai-meetup-general-purpose-robots-317750318",
+      "start_date": "2027-01-13T12:00:00Z",
+      "end_date": null,
+      "registration_deadline": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Jan 13 - Physical AI Meetup: General Purpose Robots is happening on January 13, 2027, Online. More information: https://dev.events/conferences/jan-13-physical-ai-meetup-general-purpose-robots-317750318",
+      "topics": [
+        "ia",
+        "comunidade"
       ],
       "tags": [
         "Artificial Intelligence (AI)",
-        "hackathon"
+        "meetup"
       ],
       "price": "",
       "source": "Dev.events"
@@ -1412,25 +1515,50 @@
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
-      "title": "Writeconf 2027",
+      "title": "Personal Daemons: Building a Privacy-Focused AI Assistant - Emmz Rendle",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/writeconf-2027-n6jpayze",
-      "start_date": "2027-02-25T12:00:00Z",
+      "url": "https://dev.events/conferences/personal-daemons-building-a-privacy-focused-ai-assistant-emmz-rendle-317754052",
+      "start_date": "2027-02-22T12:00:00Z",
       "end_date": null,
       "registration_deadline": null,
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "Writeconf 2027 is happening on February 25, 2027 in Moscow, Russia, Europe and Online. More information: https://dev.events/conferences/writeconf-2027-n6jpayze",
+      "description": "Personal Daemons: Building a Privacy-Focused AI Assistant - Emmz Rendle is happening on February 22, 2027 in Nottingham, United Kingdom, Europe and Online. More information: https://dev.events/conferences/personal-daemons-building-a-privacy-focused-ai-assistant-emmz-rendle-317754052",
       "topics": [
+        "ia",
         "comunidade"
       ],
       "tags": [
-        "UI / UX",
-        "conference"
+        "Artificial Intelligence (AI)",
+        "meetup"
       ],
       "price": "",
       "source": "Dev.events"
+    },
+    {
+      "id": "confstech-2027-03-01-JavaLand",
+      "event_type": "event",
+      "title": "JavaLand",
+      "organizer": "Confs.tech",
+      "url": "https://www.javaland.eu",
+      "start_date": "2027-03-01T12:00:00Z",
+      "end_date": "2027-03-03T18:00:00Z",
+      "registration_deadline": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Conferência internacional de javascript.",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "javascript",
+        "Conferência",
+        "Online"
+      ],
+      "price": "",
+      "source": "Confs.tech"
     },
     {
       "id": "confstech-2027-03-01-BASTASpring",
@@ -1455,6 +1583,29 @@
       ],
       "price": "",
       "source": "Confs.tech"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "Community Catch Up",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/community-catch-up-317045433",
+      "start_date": "2027-03-02T12:00:00Z",
+      "end_date": null,
+      "registration_deadline": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Community Catch Up is happening on March 2, 2027, Online. More information: https://dev.events/conferences/community-catch-up-317045433",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "Tech",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
     },
     {
       "id": "confstech-2027-03-12-JSWorldConference",
@@ -1523,6 +1674,29 @@
       "tags": [
         "DevOps",
         "conference"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "Monthly Meeting",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/monthly-meeting-pbmwqtykcgbrb",
+      "start_date": "2027-04-13T12:00:00Z",
+      "end_date": null,
+      "registration_deadline": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Monthly Meeting is happening on April 13, 2027, Online. More information: https://dev.events/conferences/monthly-meeting-pbmwqtykcgbrb",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "Tech",
+        "meetup"
       ],
       "price": "",
       "source": "Dev.events"
