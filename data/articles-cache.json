@@ -1,23 +1,61 @@
 {
-  "updated_at": "2026-12-10T00:23:40.061Z",
-  "formatted_date": "09/12/2026, 21:23:40",
+  "updated_at": "2026-12-11T02:55:53.681Z",
+  "formatted_date": "10/12/2026, 23:55:53",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
-  "total_articles": 66,
+  "total_articles": 75,
   "counts": {
-    "pt": 5,
-    "en": 61
+    "pt": 6,
+    "en": 69
   },
   "articles": [
     {
-      "id": "hn-50829167",
-      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
-      "url": "https://olo-desktop.com/",
-      "author": "akka47",
+      "id": "tabnews-c1bf23c6-a074-44fd-8229-739cdeec4c65",
+      "title": "Space Infinity: um Shoot 'em Up 3D em Voxel com React Three Fiber (sem modelos ou texturas externas)",
+      "url": "https://www.tabnews.com.br/higorsilvarosa/space-infinity-um-shoot-em-up-3d-em-voxel-com-react-three-fiber-sem-modelos-ou-texturas-externas",
+      "author": "higorsilvarosa",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-12-11T01:17:53.365Z",
+      "reading_time": null,
+      "description": "Artigo em destaque na comunidade TabNews (2 tabcoins).",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 72
+    },
+    {
+      "id": "hn-50846892",
+      "title": "Artex: AI autonomous penetration testing system",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "author": "lobo_tuerto",
       "source": "Hacker News",
       "lang": "en",
-      "published_at": "2026-12-09T21:29:44Z",
+      "published_at": "2026-12-11T00:31:36Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (151 pontos · 95 comentários técnicos).",
+      "description": "Em destaque no Hacker News (43 pontos · 16 comentários técnicos).",
+      "topics": [
+        "qualidade"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 74
+    },
+    {
+      "id": "hn-50843120",
+      "title": "Grafana introduces open-weight models for Observability",
+      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+      "author": "shorez",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-10T19:37:37Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (175 pontos · 12 comentários técnicos).",
       "topics": [
         "cloud"
       ],
@@ -26,6 +64,161 @@
         "Trending"
       ],
       "relevance": 81
+    },
+    {
+      "id": "hn-50841026",
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "author": "acossta",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-10T17:17:34Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (426 pontos · 244 comentários técnicos).",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 82
+    },
+    {
+      "id": "devto-5207286",
+      "title": "\"Exactly-once\" doesn't exist when you send an email",
+      "url": "https://dev.to/notifizz/exactly-once-doesnt-exist-when-you-send-an-email-2o81",
+      "author": "Damien Cosset",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-10T15:36:09Z",
+      "reading_time": 9,
+      "description": "There's a comment in our email-sending code whose first line calls the component \"the exactly-once...",
+      "topics": [
+        "arquitetura",
+        "cloud"
+      ],
+      "tags": [
+        "architecture",
+        "programming",
+        "database",
+        "devops"
+      ],
+      "relevance": 84
+    },
+    {
+      "id": "devto-5178640",
+      "title": "Which Three Cypress Tests Would You Keep for Checkout?",
+      "url": "https://dev.to/gde/which-three-cypress-tests-would-you-keep-for-checkout-233m",
+      "author": "Raju Dandigam",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-10T14:58:00Z",
+      "reading_time": 4,
+      "description": "Four travelers got a receipt headed Reservation created. Only one had the booking I would want to...",
+      "topics": [
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "cypress",
+        "testing",
+        "webdev",
+        "typescript"
+      ],
+      "relevance": 77
+    },
+    {
+      "id": "cloudflareblog-aHR0cHM6Ly9ibG",
+      "title": "What we learned from scaling Git to 40 million repos in 3 months",
+      "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
+      "author": "Dina Kozlov",
+      "source": "Cloudflare Blog",
+      "lang": "en",
+      "published_at": "2026-12-10T14:02:57.000Z",
+      "reading_time": null,
+      "description": "Cloudflare Artifacts is now Generally Available (GA) and on the free tier. Here's what we learned from scaling it to more than 40 million repos.",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "Cloud",
+        "Systems",
+        "Cloudflare Workers",
+        "Developer Platform",
+        "Durable Objects"
+      ],
+      "relevance": 88
+    },
+    {
+      "id": "cloudflareblog-aHR0cHM6Ly9ibG",
+      "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+      "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+      "author": "Neil Brown",
+      "source": "Cloudflare Blog",
+      "lang": "en",
+      "published_at": "2026-12-10T14:00:00.000Z",
+      "reading_time": null,
+      "description": "Most tools find cloud misconfigurations after they're live. Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect.",
+      "topics": [
+        "cloud",
+        "qualidade"
+      ],
+      "tags": [
+        "Cloud",
+        "Systems",
+        "AWS",
+        "Cloud Security",
+        "Cloud Workload Security",
+        "Cloudflare One"
+      ],
+      "relevance": 94
+    },
+    {
+      "id": "devto-5228421",
+      "title": "Checking whether my sortable UUIDs actually stayed sorted in Postgres",
+      "url": "https://dev.to/alexgeorgiev17/checking-whether-my-sortable-uuids-actually-stayed-sorted-in-postgres-43cd",
+      "author": "Alex Georgiev",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-10T11:00:00Z",
+      "reading_time": 8,
+      "description": "I generated UUIDv7 fast enough that half of consecutive values came out of order, and the resulting Postgres index ended up less dense than one keyed on plain random UUIDs. A 12-bit monotonic counter fixed it to 89.99% leaf density and zero fragmentation.",
+      "topics": [
+        "arquitetura",
+        "cloud",
+        "qualidade"
+      ],
+      "tags": [
+        "postgres",
+        "database",
+        "devops",
+        "performance"
+      ],
+      "relevance": 93
+    },
+    {
+      "id": "cloudflareblog-aHR0cHM6Ly9ibG",
+      "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "author": "Patrick Nemeroff",
+      "source": "Cloudflare Blog",
+      "lang": "en",
+      "published_at": "2026-12-10T10:00:00.000Z",
+      "reading_time": null,
+      "description": "On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Internet. We are making this announcement now",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "Cloud",
+        "Systems",
+        "1.1.1.1",
+        "DNS",
+        "Policy & Legal",
+        "Privacy"
+      ],
+      "relevance": 88
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
@@ -52,64 +245,26 @@
       "relevance": 94
     },
     {
-      "id": "hn-50826435",
-      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-      "author": "giuliomagnifico",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-09T18:24:12Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (280 pontos · 100 comentários técnicos).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 82
-    },
-    {
-      "id": "devto-5225205",
-      "title": "Smart Model Router for Self-Hosted LLMs: Hybrid Intent Classification, RBAC & Live VRAM Awareness",
-      "url": "https://dev.to/gde/smart-model-router-for-self-hosted-llms-hybrid-intent-classification-rbac-live-vram-awareness-2724",
-      "author": "Mario Ezquerro",
+      "id": "devto-5225406",
+      "title": "Not every decision needs the LLM: an agent design with a gate and a small decider model that brought irreversible errors to zero",
+      "url": "https://dev.to/aws-builders/not-every-decision-needs-the-llm-an-agent-design-with-a-gate-and-a-small-decider-model-that-3j62",
+      "author": "Kento IKEDA",
       "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-12-09T18:09:05Z",
-      "reading_time": 5,
-      "description": "Stop making developers guess between 7B, reasoning, and 32B coding models. Route every AI request automatically using sub-2ms heuristics, optional local Mini-LLM, RBAC, and live Ollama VRAM telemetry.",
+      "published_at": "2026-12-09T18:38:59Z",
+      "reading_time": 12,
+      "description": "When you let an AI agent make decisions, you can hand every one of them to a large LLM. But every...",
       "topics": [
         "ia",
-        "arquitetura"
-      ],
-      "tags": [
-        "ai",
-        "llm",
-        "architecture",
-        "opensource"
-      ],
-      "relevance": 84
-    },
-    {
-      "id": "hn-50825254",
-      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
-      "author": "jbrunclik",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-09T17:01:47Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (375 pontos · 131 comentários técnicos).",
-      "topics": [
         "cloud"
       ],
       "tags": [
-        "Engenharia",
-        "Trending"
+        "ai",
+        "aws",
+        "bedrock",
+        "agents"
       ],
-      "relevance": 82
+      "relevance": 86
     },
     {
       "id": "devto-5222234",
@@ -131,7 +286,51 @@
         "webdev",
         "testing"
       ],
-      "relevance": 79
+      "relevance": 80
+    },
+    {
+      "id": "devto-5178639",
+      "title": "Write Human Feedback to an MLflow Trace from TypeScript and Read It Back",
+      "url": "https://dev.to/gde/write-human-feedback-to-an-mlflow-trace-from-typescript-and-read-it-back-4696",
+      "author": "Raju Dandigam",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-09T14:57:00Z",
+      "reading_time": 4,
+      "description": "I installed the TypeScript SDK, opened the MLflow example, and checked the method I wanted to...",
+      "topics": [
+        "cloud",
+        "fullstack"
+      ],
+      "tags": [
+        "mlflow",
+        "typescript",
+        "ai",
+        "observability"
+      ],
+      "relevance": 82
+    },
+    {
+      "id": "devto-5216973",
+      "title": "Just Use Postgres... on RDS? What the Extension Allowlist Takes Away",
+      "url": "https://dev.to/aws-builders/just-use-postgres-on-rds-what-the-extension-allowlist-takes-away-4kg8",
+      "author": "Polliog",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-09T14:00:00Z",
+      "reading_time": 13,
+      "description": "Last Saturday I tested whether plain Postgres on RDS can take your time series now that Timestream...",
+      "topics": [
+        "arquitetura",
+        "cloud"
+      ],
+      "tags": [
+        "aws",
+        "postgres",
+        "database",
+        "data"
+      ],
+      "relevance": 85
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
@@ -181,6 +380,28 @@
       "relevance": 88
     },
     {
+      "id": "devto-5194531",
+      "title": "Does AWS Credential Daemon slow down your coding agent?",
+      "url": "https://dev.to/aws/does-aws-credential-daemon-slow-down-your-coding-agent-2fl3",
+      "author": "Matheus Guimaraes",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-09T10:00:00Z",
+      "reading_time": 6,
+      "description": "AWS Credential Daemon (credsd) is an open source local service that keeps your AWS credentials sealed...",
+      "topics": [
+        "cloud",
+        "qualidade"
+      ],
+      "tags": [
+        "aws",
+        "ai",
+        "security",
+        "agents"
+      ],
+      "relevance": 80
+    },
+    {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
       "title": "Making sites using Cloudflare easier to find",
       "url": "https://blog.cloudflare.com/ai-discovery/",
@@ -204,23 +425,26 @@
       "relevance": 88
     },
     {
-      "id": "hn-50810026",
-      "title": "Solving the K8s-1M Problem",
-      "url": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/",
-      "author": "g0xA52A2A",
-      "source": "Hacker News",
+      "id": "devto-5178630",
+      "title": "One WebMCP Test Made Two Tool Calls. What Should the Report Count?",
+      "url": "https://dev.to/gde/one-webmcp-test-made-two-tool-calls-what-should-the-report-count-4mga",
+      "author": "Raju Dandigam",
+      "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-12-08T15:59:14Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (81 pontos · 25 comentários técnicos).",
+      "published_at": "2026-12-08T14:57:00Z",
+      "reading_time": 4,
+      "description": "The HTML report had two green steps. I had written exactly one test. Both numbers were correct. The...",
       "topics": [
-        "cloud"
+        "fullstack",
+        "qualidade"
       ],
       "tags": [
-        "Engenharia",
-        "Trending"
+        "webdev",
+        "testing",
+        "ai",
+        "typescript"
       ],
-      "relevance": 80
+      "relevance": 78
     },
     {
       "id": "devto-5215406",
@@ -305,6 +529,28 @@
         "watercooler"
       ],
       "relevance": 71
+    },
+    {
+      "id": "devto-5209268",
+      "title": "DNS Exfiltration From an Air-Gapped VPC: No Route Out Is Not No Way Out",
+      "url": "https://dev.to/heyvaldemar/dns-exfiltration-from-an-air-gapped-vpc-no-route-out-is-not-no-way-out-jgf",
+      "author": "Vladimir Mikhalev",
+      "source": "DEV.to",
+      "lang": "pt",
+      "published_at": "2026-12-07T23:42:18Z",
+      "reading_time": 17,
+      "description": "DNS exfiltration needs no route. In a VPC with no internet gateway and no NAT, a pod and its node still resolved example.com, until a DNS Firewall refused it.",
+      "topics": [
+        "cloud",
+        "qualidade"
+      ],
+      "tags": [
+        "aws",
+        "security",
+        "networking",
+        "firewall"
+      ],
+      "relevance": 80
     },
     {
       "id": "devto-5208629",
@@ -400,6 +646,28 @@
       "relevance": 100
     },
     {
+      "id": "devto-5096683",
+      "title": "Reuse, Recreate, or Clone? Give Each Browser AI Task the Right Session",
+      "url": "https://dev.to/gde/reuse-recreate-or-clone-give-each-browser-ai-task-the-right-session-5a5k",
+      "author": "Raju Dandigam",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-07T14:55:00Z",
+      "reading_time": 4,
+      "description": "Two event briefs pass through the same browser AI feature. The first mentions a venue and date. The...",
+      "topics": [
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "ai",
+        "webdev",
+        "typescript",
+        "performance"
+      ],
+      "relevance": 79
+    },
+    {
       "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
       "title": "Retire your Kafka consumer loop with Amazon MSK and AWS Lambda",
       "url": "https://aws.amazon.com/blogs/architecture/retire-your-kafka-consumer-loop-with-amazon-msk-and-aws-lambda/",
@@ -485,6 +753,29 @@
         "Comunidade"
       ],
       "relevance": 75
+    },
+    {
+      "id": "devto-5200697",
+      "title": "Build a Production E-Commerce AI Agent with MCP, Claude, and AWS Strands",
+      "url": "https://dev.to/aws-builders/build-a-production-e-commerce-ai-agent-with-mcp-claude-and-aws-strands-214e",
+      "author": "Olha Piliaieva",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-06T22:54:52Z",
+      "reading_time": 6,
+      "description": "A standard LLM can only talk. It can't look up live data, it can't check inventory, and it definitely...",
+      "topics": [
+        "ia",
+        "cloud",
+        "fullstack"
+      ],
+      "tags": [
+        "ai",
+        "aws",
+        "python",
+        "agents"
+      ],
+      "relevance": 92
     },
     {
       "id": "devto-5199518",
@@ -629,7 +920,7 @@
         "architecture",
         "softwareengineering"
       ],
-      "relevance": 78
+      "relevance": 79
     },
     {
       "id": "martinfowler-aHR0cHM6Ly9tYX",
@@ -691,6 +982,49 @@
       "relevance": 76
     },
     {
+      "id": "devto-5190566",
+      "title": "The AI Was Right, but the UI Made It Look Wrong",
+      "url": "https://dev.to/soumayaerradi/the-ai-was-right-but-the-ui-made-it-look-wrong-4901",
+      "author": "Soumaya Erradi",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-05T12:05:44Z",
+      "reading_time": 8,
+      "description": "What building a real-time Angular dashboard taught me about snapshots, asynchronous responses, and...",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "angular",
+        "typescript",
+        "ai",
+        "webdev"
+      ],
+      "relevance": 70
+    },
+    {
+      "id": "devto-5186356",
+      "title": "How I keep AI coding agents reviewable on an open-source library",
+      "url": "https://dev.to/sebastianmusial/how-i-keep-ai-coding-agents-reviewable-on-an-open-source-library-2j1p",
+      "author": "Sebastian Musiał",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-05T11:49:50Z",
+      "reading_time": 7,
+      "description": "askdare's first commit is dated 29 October 2026, and 0.8.0 came out on 2 December. In those five...",
+      "topics": [
+        "ia",
+        "fullstack"
+      ],
+      "tags": [
+        "ai",
+        "opensource",
+        "typescript",
+        "productivity"
+      ],
+      "relevance": 81
+    },
+    {
       "id": "devto-5164931",
       "title": "Day 100: An Alarm With No Subscriber and App Gateway Built in Seconds",
       "url": "https://dev.to/ndcodes/day-100-an-alarm-with-no-subscriber-and-app-gateway-built-in-seconds-4g6i",
@@ -710,6 +1044,50 @@
         "aws"
       ],
       "relevance": 78
+    },
+    {
+      "id": "devto-5096676",
+      "title": "A Successful Tool Call Can Still Miss the UI Deadline",
+      "url": "https://dev.to/gde/a-successful-tool-call-can-still-miss-the-ui-deadline-2nob",
+      "author": "Raju Dandigam",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-05T02:53:00Z",
+      "reading_time": 4,
+      "description": "An agent renames an event. The tool returns success. A background refresh eventually displays the new...",
+      "topics": [
+        "cloud",
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "ai",
+        "sre",
+        "testing",
+        "typescript"
+      ],
+      "relevance": 88
+    },
+    {
+      "id": "devto-5186906",
+      "title": "Run a Nightscout-style follower on the new AWS Amplify: Postgres, sign-in and the app on one platform",
+      "url": "https://dev.to/aws-heroes/run-a-nightscout-style-follower-on-the-new-aws-amplify-postgres-sign-in-and-the-app-on-one-4bgn",
+      "author": "Vivek V.",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-04T23:27:41Z",
+      "reading_time": 10,
+      "description": "Nightscout is the open-source follower app for blood glucose readings from the CGM (continuous...",
+      "topics": [
+        "arquitetura",
+        "cloud"
+      ],
+      "tags": [
+        "aws",
+        "amplify",
+        "postgres"
+      ],
+      "relevance": 85
     },
     {
       "id": "devto-5164871",
@@ -864,29 +1242,6 @@
       "relevance": 86
     },
     {
-      "id": "devto-5176728",
-      "title": "How I Turned Gemini Neon Into a Full Video Production Pipeline",
-      "url": "https://dev.to/googleai/how-i-turned-gemini-neon-into-a-full-video-production-pipeline-2k85",
-      "author": "Patrick Kelly",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-03T15:40:37Z",
-      "reading_time": 3,
-      "description": "Part of my job as a staff engineer at Google Cloud is creating content: videos, blogs, and...",
-      "topics": [
-        "ia",
-        "cloud",
-        "carreira"
-      ],
-      "tags": [
-        "ai",
-        "googlecloud",
-        "gemini",
-        "agents"
-      ],
-      "relevance": 88
-    },
-    {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
       "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
       "url": "https://blog.cloudflare.com/project-quantum-leap/",
@@ -909,28 +1264,6 @@
         "Security"
       ],
       "relevance": 94
-    },
-    {
-      "id": "devto-5172865",
-      "title": "What this week's quantum-safe SSH warning means for my own servers",
-      "url": "https://dev.to/alexgeorgiev17/what-this-weeks-quantum-safe-ssh-warning-means-for-my-own-servers-37h9",
-      "author": "Alex Georgiev",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-03T11:00:00Z",
-      "reading_time": 8,
-      "description": "I checked what my Ubuntu and Debian boxes actually negotiate for SSH key exchange: the newer post-quantum algorithm costs nothing extra under load, the older default one was about 10% slower on average across 24 trials, and locking in the newer one alone would shut out anything older than OpenSSH 9.9.",
-      "topics": [
-        "cloud",
-        "qualidade"
-      ],
-      "tags": [
-        "security",
-        "ssh",
-        "linux",
-        "devops"
-      ],
-      "relevance": 82
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
@@ -978,78 +1311,6 @@
         "Research"
       ],
       "relevance": 88
-    },
-    {
-      "id": "cloudflareblog-aHR0cHM6Ly9ibG",
-      "title": "Introducing Search for Agents",
-      "url": "https://blog.cloudflare.com/search-for-agents/",
-      "author": "Celso Martinho",
-      "source": "Cloudflare Blog",
-      "lang": "en",
-      "published_at": "2026-11-25T14:00:00.000Z",
-      "reading_time": null,
-      "description": "Flip one toggle to make your site searchable by AI agents — complete with automatic content indexing, a discoverable search API, and native HTTP QUERY support.",
-      "topics": [
-        "ia",
-        "cloud",
-        "fullstack"
-      ],
-      "tags": [
-        "Cloud",
-        "Systems",
-        "Agents",
-        "AI",
-        "AI Search"
-      ],
-      "relevance": 100
-    },
-    {
-      "id": "cloudflareblog-aHR0cHM6Ly9ibG",
-      "title": "Probing DNS at Cloudflare",
-      "url": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
-      "author": "Doug Aaser",
-      "source": "Cloudflare Blog",
-      "lang": "en",
-      "published_at": "2026-11-23T14:00:00.000Z",
-      "reading_time": null,
-      "description": "At Cloudflare we’ve built tools to enable teams to extend our internal testing framework and build test tooling for networking protocols. This is the story of how this was used for DNS.",
-      "topics": [
-        "cloud",
-        "qualidade"
-      ],
-      "tags": [
-        "Cloud",
-        "Systems",
-        "DNS",
-        "Engineering",
-        "Infrastructure",
-        "Performance"
-      ],
-      "relevance": 94
-    },
-    {
-      "id": "cloudflareblog-aHR0cHM6Ly9ibG",
-      "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
-      "url": "https://blog.cloudflare.com/ruby2shell-waf-protection/",
-      "author": "Daniele Molteni",
-      "source": "Cloudflare Blog",
-      "lang": "en",
-      "published_at": "2026-11-20T20:24:38.000Z",
-      "reading_time": null,
-      "description": "ruby2shell lets attackers corrupt memory in default Rails and Sinatra apps without logging in. Cloudflare WAF blocks it for every customer, including Free plans. Upgrade Ruby now, and use the WAF to cover the gap.",
-      "topics": [
-        "cloud",
-        "qualidade"
-      ],
-      "tags": [
-        "Cloud",
-        "Systems",
-        "Managed Rules",
-        "Security",
-        "Vulnerabilities",
-        "WAF"
-      ],
-      "relevance": 94
     },
     {
       "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
@@ -1373,64 +1634,6 @@
         "Software Engineering"
       ],
       "relevance": 88
-    },
-    {
-      "id": "martinfowler-aHR0cHM6Ly9tYX",
-      "title": "The Data Product Platform Navigator",
-      "url": "https://martinfowler.com/articles/data-product-platform-nav.html",
-      "author": "Martin Fowler martin@martinfowler.com https://martinfowler.c",
-      "source": "Martin Fowler",
-      "lang": "en",
-      "published_at": "2026-11-05T14:11:00.000Z",
-      "reading_time": null,
-      "description": "Many organizations adopting data mesh and data products face a common challenge. They may be tasked with building a self-service platform for",
-      "topics": [
-        "arquitetura"
-      ],
-      "tags": [
-        "Architecture",
-        "Software Engineering"
-      ],
-      "relevance": 88
-    },
-    {
-      "id": "martinfowler-aHR0cHM6Ly9tYX",
-      "title": "Bliki: LLM Voice",
-      "url": "https://martinfowler.com/bliki/LLM-Voice.html",
-      "author": "Martin Fowler /",
-      "source": "Martin Fowler",
-      "lang": "en",
-      "published_at": "2026-10-29T14:28:00.000Z",
-      "reading_time": null,
-      "description": "Sometimes when I read a post, I get the growing feeling that I'm reading the output of an LLM. I can't necessarily define why, although there are the common tells (it's not the em-dashes, it's the load-bearing tapestries). As I do this my desire to read on atrophies, sometimes to the point of revulsion There are tools ",
-      "topics": [
-        "ia",
-        "arquitetura"
-      ],
-      "tags": [
-        "Architecture",
-        "Software Engineering"
-      ],
-      "relevance": 98
-    },
-    {
-      "id": "tabnews-6559f266-a75a-4f33-90cc-4deebcc55d85",
-      "title": "Migrar pro Linux sendo deficiente visual: Alguém conhece uma distro com zoom igual ao do Windows?",
-      "url": "https://www.tabnews.com.br/MatDev/migrar-pro-linux-sendo-deficiente-visual-alguem-conhece-uma-distro-com-zoom-igual-ao-do-windows",
-      "author": "MatDev",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2025-10-31T17:24:37.588Z",
-      "reading_time": null,
-      "description": "Artigo em destaque na comunidade TabNews (4 tabcoins).",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 78
     }
   ]
 }
