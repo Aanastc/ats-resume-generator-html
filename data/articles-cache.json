@@ -1,42 +1,23 @@
 {
-  "updated_at": "2026-12-12T02:55:09.427Z",
-  "formatted_date": "11/12/2026, 23:55:09",
+  "updated_at": "2026-12-13T01:37:09.183Z",
+  "formatted_date": "12/12/2026, 22:37:09",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
   "total_articles": 71,
   "counts": {
-    "pt": 5,
-    "en": 66
+    "pt": 4,
+    "en": 67
   },
   "articles": [
     {
-      "id": "hn-50859326",
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "author": "waximabbax",
+      "id": "hn-50870672",
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "author": "pelican0",
       "source": "Hacker News",
       "lang": "en",
-      "published_at": "2026-12-11T21:12:51Z",
+      "published_at": "2026-12-12T22:48:46Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (258 pontos · 107 comentários técnicos).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 82
-    },
-    {
-      "id": "hn-50855968",
-      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "url": "https://arxiv.org/abs/2509.24372",
-      "author": "mrkn1",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-11T17:12:56Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (183 pontos · 39 comentários técnicos).",
+      "description": "Em destaque no Hacker News (132 pontos · 85 comentários técnicos).",
       "topics": [
         "ia"
       ],
@@ -47,15 +28,15 @@
       "relevance": 81
     },
     {
-      "id": "hn-50855390",
-      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-      "url": "https://twitter.com/jcenters/status/2131159012800626885",
-      "author": "tosh",
+      "id": "hn-50869544",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "author": "serdemozkan",
       "source": "Hacker News",
       "lang": "en",
-      "published_at": "2026-12-11T16:36:22Z",
+      "published_at": "2026-12-12T21:00:02Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (358 pontos · 258 comentários técnicos).",
+      "description": "Em destaque no Hacker News (132 pontos · 104 comentários técnicos).",
       "topics": [
         "ia"
       ],
@@ -63,7 +44,92 @@
         "Engenharia",
         "Trending"
       ],
-      "relevance": 82
+      "relevance": 81
+    },
+    {
+      "id": "hn-50867581",
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "author": "throwaway887228",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-12T17:42:47Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (273 pontos · 73 comentários técnicos).",
+      "topics": [
+        "qualidade"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 78
+    },
+    {
+      "id": "hn-50867211",
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "author": "coryalthoff",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-12T17:04:55Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (155 pontos · 128 comentários técnicos).",
+      "topics": [
+        "qualidade"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 77
+    },
+    {
+      "id": "devto-5241906",
+      "title": "GitLab prompt injection or context? The hidden AI block on issue pages, and how to check your server",
+      "url": "https://dev.to/axrisi/gitlab-prompt-injection-or-context-the-hidden-ai-block-on-issue-pages-and-how-to-check-your-server-16fe",
+      "author": "Nikoloz Turazashvili (@axrisi)",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-11T18:45:00Z",
+      "reading_time": 9,
+      "description": "GitLab puts a hidden block of text for AI agents on its work item pages. What the original wording said, who can edit it, what changed on December 11 and how to check you",
+      "topics": [
+        "ia",
+        "cloud",
+        "qualidade"
+      ],
+      "tags": [
+        "gitlab",
+        "ai",
+        "security",
+        "devops"
+      ],
+      "relevance": 90
+    },
+    {
+      "id": "devto-5240765",
+      "title": "The Research Colony: Pheromones, Genomes, and Negative Memory",
+      "url": "https://dev.to/necoz/the-research-colony-pheromones-genomes-and-negative-memory-1p2j",
+      "author": "Pavel Kazantsev 💎",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-11T16:20:24Z",
+      "reading_time": 5,
+      "description": "👋 Hey Necoz! This is my first post here, and I’m really happy to join you 💚 LLMs can generate...",
+      "topics": [
+        "ia",
+        "arquitetura",
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "ai",
+        "python",
+        "testing",
+        "architecture"
+      ],
+      "relevance": 99
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
@@ -88,6 +154,29 @@
         "Post-Quantum"
       ],
       "relevance": 94
+    },
+    {
+      "id": "devto-5178688",
+      "title": "Which Parts of a WebMCP Tool Schema Reach Gemini?",
+      "url": "https://dev.to/gde/which-parts-of-a-webmcp-tool-schema-reach-gemini-3j8i",
+      "author": "Raju Dandigam",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-11T14:58:00Z",
+      "reading_time": 3,
+      "description": "My WebMCP tool declared that a route could be a string or a number. In the object prepared for one...",
+      "topics": [
+        "ia",
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "webdev",
+        "ai",
+        "typescript",
+        "testing"
+      ],
+      "relevance": 88
     },
     {
       "id": "devto-5216811",
@@ -134,25 +223,6 @@
       "relevance": 88
     },
     {
-      "id": "hn-50852005",
-      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "author": "theorchid",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-11T12:28:05Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (1845 pontos · 894 comentários técnicos).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 82
-    },
-    {
       "id": "devto-5236772",
       "title": "Switching a Node script to ES modules cost more than I expected",
       "url": "https://dev.to/alexgeorgiev17/switching-a-node-script-to-es-modules-cost-more-than-i-expected-358c",
@@ -176,6 +246,49 @@
       "relevance": 86
     },
     {
+      "id": "devto-5236300",
+      "title": "Losing a Hackathon Is Cheap: Study the Winners",
+      "url": "https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig",
+      "author": "Daniel Nwaneri",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-11T08:58:12Z",
+      "reading_time": 4,
+      "description": "On December 10, the winners of the Presage SmartSpectra SDK Challenge were announced, and let's just...",
+      "topics": [
+        "carreira"
+      ],
+      "tags": [
+        "hackathon",
+        "ai",
+        "devjournal",
+        "career"
+      ],
+      "relevance": 68
+    },
+    {
+      "id": "devto-5178098",
+      "title": "How We Built an AI Context Layer for Dozens of Services",
+      "url": "https://dev.to/astronaut27/how-we-built-an-ai-context-layer-for-dozens-of-services-427f",
+      "author": "astronaut",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-11T08:57:30Z",
+      "reading_time": 13,
+      "description": "We have dozens of services. Data flows through several of them, and the services belong to different...",
+      "topics": [
+        "ia",
+        "arquitetura"
+      ],
+      "tags": [
+        "ai",
+        "llm",
+        "agents",
+        "architecture"
+      ],
+      "relevance": 84
+    },
+    {
       "id": "devto-5234801",
       "title": "TypeScript Is Not Your Friend: The Illusion of Safety",
       "url": "https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58",
@@ -194,7 +307,45 @@
         "webdev",
         "beginners"
       ],
-      "relevance": 75
+      "relevance": 76
+    },
+    {
+      "id": "tabnews-1b5bbcb9-0df1-4697-8e66-5c566ce3ec79",
+      "title": "Pitch: Peça para o Claude publicar seu app no seu próprio servidor (open source)",
+      "url": "https://www.tabnews.com.br/gdsks/pitch-peca-para-o-claude-publicar-seu-app-no-seu-proprio-servidor-open-source",
+      "author": "gdsks",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-12-11T05:33:58.839Z",
+      "reading_time": null,
+      "description": "Discussão técnica na comunidade TabNews (2 tabcoins).",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 77
+    },
+    {
+      "id": "tabnews-5fad2625-8308-413a-bcfb-9610949386fd",
+      "title": "Dev full stack com trabalho fixo: como vocês montaram uma segunda renda sem largar o emprego?",
+      "url": "https://www.tabnews.com.br/GeffersonSouza/dev-full-stack-com-trabalho-fixo-como-voces-montaram-uma-segunda-renda-sem-largar-o-emprego",
+      "author": "GeffersonSouza",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-12-10T22:55:40.985Z",
+      "reading_time": null,
+      "description": "Artigo em destaque na comunidade TabNews (2 tabcoins).",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 72
     },
     {
       "id": "devto-5207286",
@@ -239,6 +390,28 @@
         "typescript"
       ],
       "relevance": 78
+    },
+    {
+      "id": "devto-5232262",
+      "title": "Your Fine-Tune Has a Partner. Ship Them Together or Not at All.",
+      "url": "https://dev.to/aws-builders/your-fine-tune-has-a-partner-ship-them-together-or-not-at-all-34po",
+      "author": "Chidozie Uzoegwu",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-10T14:45:12Z",
+      "reading_time": 11,
+      "description": "A fine-tuned model is trained against one system prompt, and the service has to send that exact text on every call. My dataset builder broke the pair without an error: it baked an old stub into 2,956 rows. This builds a check that proves the pair before you pay for a training run on Amazon Bedrock and gates every chang",
+      "topics": [
+        "ia",
+        "cloud"
+      ],
+      "tags": [
+        "aws",
+        "machinelearning",
+        "ai",
+        "llm"
+      ],
+      "relevance": 86
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
@@ -578,6 +751,28 @@
         "typescript"
       ],
       "relevance": 78
+    },
+    {
+      "id": "devto-5214760",
+      "title": "Learning RAG, Part 1: The simplest RAG that actually works",
+      "url": "https://dev.to/hi_iam_chris/learning-rag-part-1-the-simplest-rag-that-actually-works-69h",
+      "author": "Kristijan Pajtasev",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-08T13:05:46Z",
+      "reading_time": 10,
+      "description": "Intro If you spent any time around AI lately, you probably heard about RAG. It sounds...",
+      "topics": [
+        "ia",
+        "fullstack"
+      ],
+      "tags": [
+        "ai",
+        "rag",
+        "typescript",
+        "javascript"
+      ],
+      "relevance": 79
     },
     {
       "id": "devto-5214449",
@@ -953,46 +1148,6 @@
       "relevance": 78
     },
     {
-      "id": "tabnews-3148732c-8b3a-47df-b663-845f566b6834",
-      "title": "RAG Local com Embeddings BGE e ChromaDB: Como Consultar Manuais e Documentos Técnicos 100% Offline",
-      "url": "https://www.tabnews.com.br/EvandroCarvalho/rag-local-com-embeddings-bge-e-chromadb-como-consultar-manuais-e-documentos-tecnicos-100-por-cento-offline",
-      "author": "EvandroCarvalho",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-12-05T18:18:27.605Z",
-      "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (9 tabcoins).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 80
-    },
-    {
-      "id": "devto-5192639",
-      "title": "Why Your AGENTS.md Rots: The 9.87% Reflex Ceiling, the D",
-      "url": "https://dev.to/gde/why-your-agentsmd-rots-the-987-reflex-ceiling-the-d-n-c-law-and-keeping-agent-guardrails-3dj4",
-      "author": "Randal L. Schwartz",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-05T18:13:52Z",
-      "reading_time": 17,
-      "description": "Answering the toughest engineering questions from Part 5: why prose rules still lose 9.87% of the time, the D",
-      "topics": [
-        "arquitetura"
-      ],
-      "tags": [
-        "ai",
-        "programming",
-        "architecture",
-        "softwareengineering"
-      ],
-      "relevance": 79
-    },
-    {
       "id": "martinfowler-aHR0cHM6Ly9tYX",
       "title": "Fragments: December 5",
       "url": "https://martinfowler.com/fragments/2026-12-05.html",
@@ -1010,133 +1165,6 @@
         "Software Engineering"
       ],
       "relevance": 88
-    },
-    {
-      "id": "tabnews-3ecc418b-6810-448c-a0bb-371791d63c26",
-      "title": "Como instalar o RustFS (S3) com Docker e Caddy numa VPS",
-      "url": "https://www.tabnews.com.br/fernandochagas/como-instalar-o-rustfs-s3-com-docker-e-caddy-numa-vps",
-      "author": "fernandochagas",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-12-05T13:49:13.007Z",
-      "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (5 tabcoins).",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 79
-    },
-    {
-      "id": "devto-5190773",
-      "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
-      "url": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
-      "author": "Puneet Kumar Mishra",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-05T12:22:36Z",
-      "reading_time": 5,
-      "description": "Yo Developers!! So, a few days ago, I was thinking about building something using AI. I didn't want...",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "ai",
-        "buildinpublic",
-        "opensource",
-        "javascript"
-      ],
-      "relevance": 76
-    },
-    {
-      "id": "devto-5190566",
-      "title": "The AI Was Right, but the UI Made It Look Wrong",
-      "url": "https://dev.to/soumayaerradi/the-ai-was-right-but-the-ui-made-it-look-wrong-4901",
-      "author": "Soumaya Erradi",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-05T12:05:44Z",
-      "reading_time": 8,
-      "description": "What building a real-time Angular dashboard taught me about snapshots, asynchronous responses, and...",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "angular",
-        "typescript",
-        "ai",
-        "webdev"
-      ],
-      "relevance": 70
-    },
-    {
-      "id": "devto-5186356",
-      "title": "How I keep AI coding agents reviewable on an open-source library",
-      "url": "https://dev.to/sebastianmusial/how-i-keep-ai-coding-agents-reviewable-on-an-open-source-library-2j1p",
-      "author": "Sebastian Musiał",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-05T11:49:50Z",
-      "reading_time": 7,
-      "description": "askdare's first commit is dated 29 October 2026, and 0.8.0 came out on 2 December. In those five...",
-      "topics": [
-        "ia",
-        "fullstack"
-      ],
-      "tags": [
-        "ai",
-        "opensource",
-        "typescript",
-        "productivity"
-      ],
-      "relevance": 81
-    },
-    {
-      "id": "devto-5189049",
-      "title": "What happens to MongoDB writes when the primary dies",
-      "url": "https://dev.to/alexgeorgiev17/what-happens-to-mongodb-writes-when-the-primary-dies-4c9g",
-      "author": "Alex Georgiev",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-05T11:00:00Z",
-      "reading_time": 6,
-      "description": "I killed a MongoDB primary mid-write with SIGKILL and measured a write outage of roughly 10.4 seconds across three trials, while asking the same primary to step down gracefully produced no failed writes at all.",
-      "topics": [
-        "arquitetura",
-        "cloud",
-        "qualidade"
-      ],
-      "tags": [
-        "mongodb",
-        "database",
-        "devops",
-        "performance"
-      ],
-      "relevance": 91
-    },
-    {
-      "id": "devto-5164931",
-      "title": "Day 100: An Alarm With No Subscriber and App Gateway Built in Seconds",
-      "url": "https://dev.to/ndcodes/day-100-an-alarm-with-no-subscriber-and-app-gateway-built-in-seconds-4g6i",
-      "author": "Nnamdi Felix Ibe",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-05T10:00:00Z",
-      "reading_time": 7,
-      "description": "Day 100 of DevOps, Day 50 of Azure. The last ones, and the two halves, say opposite things about the...",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "devops",
-        "terraform",
-        "azure",
-        "aws"
-      ],
-      "relevance": 78
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
@@ -1484,25 +1512,6 @@
         "Software Engineering"
       ],
       "relevance": 88
-    },
-    {
-      "id": "tabnews-fbe6108f-95d5-4185-a415-57435916b372",
-      "title": "Vale a pena lançar um SaaS sem publicar na Play Store e App Store?",
-      "url": "https://www.tabnews.com.br/jefersonolivaras/vale-a-pena-lancar-um-saas-sem-publicar-na-play-store-e-app-store",
-      "author": "jefersonolivaras",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-11-07T02:51:21.467Z",
-      "reading_time": null,
-      "description": "Artigo em destaque na comunidade TabNews (4 tabcoins).",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 73
     },
     {
       "id": "martinfowler-aHR0cHM6Ly9tYX",
