@@ -1,88 +1,134 @@
 {
-  "updated_at": "2026-12-13T01:37:09.183Z",
-  "formatted_date": "12/12/2026, 22:37:09",
+  "updated_at": "2026-12-14T01:24:16.122Z",
+  "formatted_date": "13/12/2026, 22:24:16",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
   "total_articles": 71,
   "counts": {
-    "pt": 4,
-    "en": 67
+    "pt": 6,
+    "en": 65
   },
   "articles": [
     {
-      "id": "hn-50870672",
-      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-      "url": "https://math.mit.edu/~drew/erh/",
-      "author": "pelican0",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-12T22:48:46Z",
+      "id": "tabnews-0857a5a9-8184-411f-9db5-865ead823b0a",
+      "title": "Pitch: LiWD v0.2.0 Linux in Windows Desktop agora com 6 distros disponíveis para você instalar no Windows",
+      "url": "https://www.tabnews.com.br/TitenQ/liwd-v0-2-0-linux-in-windows-desktop-agora-com-6-distros-disponiveis-para-voce-instalar-no-windows",
+      "author": "TitenQ",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-12-13T21:09:15.980Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (132 pontos · 85 comentários técnicos).",
+      "description": "Artigo em destaque na comunidade TabNews (4 tabcoins).",
       "topics": [
-        "ia"
+        "cloud"
       ],
       "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 81
-    },
-    {
-      "id": "hn-50869544",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-      "author": "serdemozkan",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-12T21:00:02Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (132 pontos · 104 comentários técnicos).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 81
-    },
-    {
-      "id": "hn-50867581",
-      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-      "author": "throwaway887228",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-12T17:42:47Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (273 pontos · 73 comentários técnicos).",
-      "topics": [
-        "qualidade"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
+        "Brasil",
+        "Comunidade"
       ],
       "relevance": 78
     },
     {
-      "id": "hn-50867211",
-      "title": "Critical security update in Home Assistant 2026.12.2",
-      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
-      "author": "coryalthoff",
+      "id": "hn-50880229",
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "author": "ADevWithAnIdea",
       "source": "Hacker News",
       "lang": "en",
-      "published_at": "2026-12-12T17:04:55Z",
+      "published_at": "2026-12-13T19:39:58Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (155 pontos · 128 comentários técnicos).",
+      "description": "Em destaque no Hacker News (350 pontos · 156 comentários técnicos).",
       "topics": [
-        "qualidade"
+        "cloud"
       ],
       "tags": [
         "Engenharia",
         "Trending"
       ],
-      "relevance": 77
+      "relevance": 82
+    },
+    {
+      "id": "devto-5254987",
+      "title": "Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers",
+      "url": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30",
+      "author": "Athreya aka Maneshwar",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-13T14:02:59Z",
+      "reading_time": 13,
+      "description": "Hello, I'm Maneshwar, and I'm building LiveReview — a blast-radius aware AI code review built for...",
+      "topics": [
+        "ia",
+        "cloud",
+        "qualidade"
+      ],
+      "tags": [
+        "blender",
+        "ai",
+        "devops",
+        "showdev"
+      ],
+      "relevance": 94
+    },
+    {
+      "id": "devto-5252441",
+      "title": "Keeping health check noise out of a Caddy access log",
+      "url": "https://dev.to/alexgeorgiev17/keeping-health-check-noise-out-of-a-caddy-access-log-3hp0",
+      "author": "Alex Georgiev",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-13T11:00:00Z",
+      "reading_time": 7,
+      "description": "Caddy 2.11.8 added a log_level directive. I tested it against 2.11.7, ran it under 30 concurrent requests with zero mismatches, and checked whether it actually hides anything.",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "caddy",
+        "devops",
+        "networking",
+        "docker"
+      ],
+      "relevance": 75
+    },
+    {
+      "id": "hn-50869724",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "author": "xnx",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-12T21:18:38Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (405 pontos · 137 comentários técnicos).",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 82
+    },
+    {
+      "id": "devto-5102095",
+      "title": "Temporal Nexus: Durable Calls Across Namespaces Without a Shared Database",
+      "url": "https://dev.to/andriiboyko/temporal-nexus-durable-calls-across-namespaces-without-a-shared-database-i54",
+      "author": "Andrii B.",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-12T19:00:36Z",
+      "reading_time": 16,
+      "description": "The cheapest way to connect two teams' Temporal workflows is to put them in the same namespace. It's...",
+      "topics": [
+        "arquitetura"
+      ],
+      "tags": [
+        "go",
+        "architecture",
+        "distributedsystems",
+        "temporal"
+      ],
+      "relevance": 74
     },
     {
       "id": "devto-5241906",
@@ -105,7 +151,7 @@
         "security",
         "devops"
       ],
-      "relevance": 90
+      "relevance": 91
     },
     {
       "id": "devto-5240765",
@@ -318,7 +364,7 @@
       "lang": "pt",
       "published_at": "2026-12-11T05:33:58.839Z",
       "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (2 tabcoins).",
+      "description": "Discussão técnica na comunidade TabNews (3 tabcoins).",
       "topics": [
         "ia"
       ],
@@ -614,7 +660,7 @@
         "database",
         "data"
       ],
-      "relevance": 85
+      "relevance": 86
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
@@ -729,6 +775,28 @@
         "Crawlers"
       ],
       "relevance": 88
+    },
+    {
+      "id": "devto-5216957",
+      "title": "Splitting roles between the model and code in an LLM agent: what I measured with Open Yet?, a top-5 entry in an AWS challenge",
+      "url": "https://dev.to/aws-builders/splitting-roles-between-the-model-and-code-in-an-llm-agent-what-i-measured-with-open-yet-a-top-5-49a1",
+      "author": "Kento IKEDA",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-08T18:56:36Z",
+      "reading_time": 12,
+      "description": "When you build an agent on an LLM, it's tempting to hand everything to the model. Have it read the...",
+      "topics": [
+        "ia",
+        "cloud"
+      ],
+      "tags": [
+        "ai",
+        "aws",
+        "bedrock",
+        "agents"
+      ],
+      "relevance": 86
     },
     {
       "id": "devto-5178630",
@@ -1060,92 +1128,6 @@
         "Comunidade"
       ],
       "relevance": 75
-    },
-    {
-      "id": "devto-5200697",
-      "title": "Build a Production E-Commerce AI Agent with MCP, Claude, and AWS Strands",
-      "url": "https://dev.to/aws-builders/build-a-production-e-commerce-ai-agent-with-mcp-claude-and-aws-strands-214e",
-      "author": "Olha Piliaieva",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-06T22:54:52Z",
-      "reading_time": 6,
-      "description": "A standard LLM can only talk. It can't look up live data, it can't check inventory, and it definitely...",
-      "topics": [
-        "ia",
-        "cloud",
-        "fullstack"
-      ],
-      "tags": [
-        "ai",
-        "aws",
-        "python",
-        "agents"
-      ],
-      "relevance": 92
-    },
-    {
-      "id": "devto-5199518",
-      "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
-      "url": "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
-      "author": "Earl Grey",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-06T18:28:42Z",
-      "reading_time": 8,
-      "description": "Nobody wanted to ban it. Nobody trusted it as written. TL;DR: I ran a free simulation on BULX, a...",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "ai",
-        "agents",
-        "civictech",
-        "discuss"
-      ],
-      "relevance": 80
-    },
-    {
-      "id": "devto-5195881",
-      "title": "I swapped nginx for Caddy and lost my access log without noticing",
-      "url": "https://dev.to/alexgeorgiev17/i-swapped-nginx-for-caddy-and-lost-my-access-log-without-noticing-2d94",
-      "author": "Alex Georgiev",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-06T11:00:00Z",
-      "reading_time": 8,
-      "description": "I rewrote a working nginx reverse proxy as a Caddyfile: it got about 39% shorter, served a gzip static file at about the same speed, but silently dropped request logging and had no way to reproduce nginx's rate limiting out of the box.",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "nginx",
-        "caddy",
-        "devops",
-        "networking"
-      ],
-      "relevance": 77
-    },
-    {
-      "id": "devto-5182140",
-      "title": "Illusionist reveal their cards! The mysterry of the 3 words CV!",
-      "url": "https://dev.to/thethirdcup/illusionist-reveal-their-cards-the-mysterry-of-the-3-words-cv-3mm0",
-      "author": "Peter Vivo",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-05T22:25:24Z",
-      "reading_time": 4,
-      "description": "I'm afraid I like to phrase things far too cryptically, and of course nobody takes the time to dig...",
-      "topics": [
-        "arquitetura"
-      ],
-      "tags": [
-        "discuss",
-        "programming",
-        "beginners",
-        "architecture"
-      ],
-      "relevance": 78
     },
     {
       "id": "martinfowler-aHR0cHM6Ly9tYX",
@@ -1551,6 +1533,25 @@
         "Software Engineering"
       ],
       "relevance": 98
+    },
+    {
+      "id": "tabnews-aee53e72-3404-4d23-8b20-0d5c52a71bb1",
+      "title": "Pitch: API de geolocalização devolvendo 429 só em produção: o que aconteceu no Cloudflare e como resolvi",
+      "url": "https://www.tabnews.com.br/katiabelokon/api-de-geolocalizacao-devolvendo-429-so-em-producao-o-que-aconteceu-no-cloudflare-e-como-resolvi",
+      "author": "katiabelokon",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-10-28T08:11:16.377Z",
+      "reading_time": null,
+      "description": "Artigo em destaque na comunidade TabNews (3 tabcoins).",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 77
     }
   ]
 }
