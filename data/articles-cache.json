@@ -1,61 +1,23 @@
 {
-  "updated_at": "2026-12-16T04:33:40.449Z",
-  "formatted_date": "16/12/2026, 01:33:40",
+  "updated_at": "2026-12-16T19:41:03.662Z",
+  "formatted_date": "16/12/2026, 16:41:03",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
   "total_articles": 60,
   "counts": {
-    "pt": 6,
-    "en": 54
+    "pt": 8,
+    "en": 52
   },
   "articles": [
     {
-      "id": "hn-50913660",
-      "title": "Way faster lossless compression with LLMs",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "author": "fzliu",
+      "id": "hn-50921547",
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "author": "acossta",
       "source": "Hacker News",
       "lang": "en",
-      "published_at": "2026-12-16T01:42:12Z",
+      "published_at": "2026-12-16T16:03:28Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (54 pontos · 16 comentários técnicos).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 79
-    },
-    {
-      "id": "hn-50912948",
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "author": "zdw",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-16T00:26:59Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (341 pontos · 66 comentários técnicos).",
-      "topics": [
-        "qualidade"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 78
-    },
-    {
-      "id": "hn-50911482",
-      "title": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "author": "ravenical",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-15T22:07:20Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (274 pontos · 90 comentários técnicos).",
+      "description": "Em destaque no Hacker News (481 pontos · 227 comentários técnicos).",
       "topics": [
         "ia"
       ],
@@ -66,53 +28,15 @@
       "relevance": 82
     },
     {
-      "id": "hn-50910525",
-      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "url": "https://www.health100.com/phr_privacy_policy",
-      "author": "sklargh",
+      "id": "hn-50920909",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "author": "alfanick",
       "source": "Hacker News",
       "lang": "en",
-      "published_at": "2026-12-15T20:48:44Z",
+      "published_at": "2026-12-16T15:19:06Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (351 pontos · 100 comentários técnicos).",
-      "topics": [
-        "qualidade"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 78
-    },
-    {
-      "id": "hn-50906767",
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "author": "jo3_l",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-15T16:19:24Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (176 pontos · 107 comentários técnicos).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 81
-    },
-    {
-      "id": "hn-50905666",
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "author": "technics256",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-15T14:53:47Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (366 pontos · 125 comentários técnicos).",
+      "description": "Em destaque no Hacker News (264 pontos · 77 comentários técnicos).",
       "topics": [
         "ia"
       ],
@@ -121,6 +45,156 @@
         "Trending"
       ],
       "relevance": 82
+    },
+    {
+      "id": "tabnews-c8448334-f022-4aae-bccf-eb1ce9b5c38d",
+      "title": "Pitch: WhatsApp por REST + webhook, com exemplo Node.js sem dependências",
+      "url": "https://www.tabnews.com.br/iagovelasco/pitch-whatsapp-por-rest-webhook-com-exemplo-node-js-sem-dependencias",
+      "author": "iagovelasco",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-12-16T14:05:56.117Z",
+      "reading_time": null,
+      "description": "Artigo em destaque na comunidade TabNews (7 tabcoins).",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 74
+    },
+    {
+      "id": "cloudflareblog-aHR0cHM6Ly9ibG",
+      "title": "A year in milliseconds: 2026 Radar Year in Review",
+      "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
+      "author": "Lai Yi Ohlsen",
+      "source": "Cloudflare Blog",
+      "lang": "en",
+      "published_at": "2026-12-16T14:01:07.000Z",
+      "reading_time": null,
+      "description": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "Cloud",
+        "Systems",
+        "AI",
+        "Bots",
+        "Internet Traffic",
+        "Radar"
+      ],
+      "relevance": 88
+    },
+    {
+      "id": "cloudflareblog-aHR0cHM6Ly9ibG",
+      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+      "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
+      "author": "Eric Falcão",
+      "source": "Cloudflare Blog",
+      "lang": "en",
+      "published_at": "2026-12-16T14:00:00.000Z",
+      "reading_time": null,
+      "description": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
+      "topics": [
+        "ia",
+        "cloud"
+      ],
+      "tags": [
+        "Cloud",
+        "Systems",
+        "Authentication",
+        "Cloudflare Workers",
+        "Developer Platform",
+        "Identity"
+      ],
+      "relevance": 98
+    },
+    {
+      "id": "cloudflareblog-aHR0cHM6Ly9ibG",
+      "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+      "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+      "author": "Anant Jain",
+      "source": "Cloudflare Blog",
+      "lang": "en",
+      "published_at": "2026-12-16T14:00:00.000Z",
+      "reading_time": null,
+      "description": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "Cloud",
+        "Systems",
+        "AI",
+        "AI Search",
+        "Bots",
+        "Crawlers"
+      ],
+      "relevance": 88
+    },
+    {
+      "id": "hn-50917360",
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "url": "https://cloud-lab-lovis.vercel.app",
+      "author": "Ericuka",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-16T10:14:21Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (395 pontos · 78 comentários técnicos).",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 77
+    },
+    {
+      "id": "devto-5276404",
+      "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
+      "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+      "author": "Sylwia Laskowska",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-16T08:37:07Z",
+      "reading_time": 9,
+      "description": "Will nobody use browsers anymore, with pieces of websites popping up inside our conversations with...",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "ai",
+        "mcp",
+        "agents",
+        "webdev"
+      ],
+      "relevance": 80
+    },
+    {
+      "id": "devto-5274406",
+      "title": "I ask this question 1 year ago and still no one is able to answer it: \"We Automated Writing Code. But WHO Is Going to Understand the System?\"",
+      "url": "https://dev.to/marcosomma/i-ask-this-question-1-year-ago-and-still-no-one-is-able-to-answer-it-we-automated-writing-code-4cgb",
+      "author": "marcosomma",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-15T16:50:31Z",
+      "reading_time": 9,
+      "description": "Some considerations after spending a few months keeping my mouth shut and observing the evolution of...",
+      "topics": [
+        "arquitetura"
+      ],
+      "tags": [
+        "ai",
+        "architecture",
+        "discuss",
+        "softwareengineering"
+      ],
+      "relevance": 77
     },
     {
       "id": "martinfowler-aHR0cHM6Ly9tYX",
@@ -183,7 +257,26 @@
         "ai",
         "devops"
       ],
-      "relevance": 83
+      "relevance": 84
+    },
+    {
+      "id": "tabnews-6ddb0b91-e05a-47c2-ba9d-2ebce70ee56f",
+      "title": "Todos os meus projetos rodam na AWS por US$ 6 por mês",
+      "url": "https://www.tabnews.com.br/rfoel/todos-os-meus-projetos-rodam-na-aws-por-us-6-por-mes",
+      "author": "rfoel",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-12-15T12:59:45.531Z",
+      "reading_time": null,
+      "description": "Discussão técnica na comunidade TabNews (10 tabcoins).",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 80
     },
     {
       "id": "devto-5270507",
@@ -206,7 +299,7 @@
         "softwareengineering",
         "testing"
       ],
-      "relevance": 82
+      "relevance": 83
     },
     {
       "id": "tabnews-38fe3679-6336-4e31-8a0a-170868e34aa7",
@@ -410,7 +503,7 @@
       "lang": "pt",
       "published_at": "2026-12-12T01:25:44.395Z",
       "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (3 tabcoins).",
+      "description": "Discussão técnica na comunidade TabNews (4 tabcoins).",
       "topics": [
         "arquitetura"
       ],
@@ -418,7 +511,7 @@
         "Brasil",
         "Comunidade"
       ],
-      "relevance": 77
+      "relevance": 78
     },
     {
       "id": "devto-5241906",
@@ -536,27 +629,6 @@
         "performance"
       ],
       "relevance": 86
-    },
-    {
-      "id": "devto-5236300",
-      "title": "Losing a Hackathon Is Cheap: Study the Winners",
-      "url": "https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig",
-      "author": "Daniel Nwaneri",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-11T08:58:12Z",
-      "reading_time": 4,
-      "description": "On December 10, the winners of the Presage SmartSpectra SDK Challenge were announced, and let's just...",
-      "topics": [
-        "carreira"
-      ],
-      "tags": [
-        "hackathon",
-        "ai",
-        "devjournal",
-        "career"
-      ],
-      "relevance": 69
     },
     {
       "id": "devto-5178098",
@@ -754,77 +826,6 @@
       "relevance": 77
     },
     {
-      "id": "cloudflareblog-aHR0cHM6Ly9ibG",
-      "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
-      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
-      "author": "Dan Jones",
-      "source": "Cloudflare Blog",
-      "lang": "en",
-      "published_at": "2026-12-09T20:27:24.000Z",
-      "reading_time": null,
-      "description": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.",
-      "topics": [
-        "cloud",
-        "qualidade"
-      ],
-      "tags": [
-        "Cloud",
-        "Systems",
-        "Agents",
-        "AI",
-        "Application Security",
-        "Open Source"
-      ],
-      "relevance": 94
-    },
-    {
-      "id": "cloudflareblog-aHR0cHM6Ly9ibG",
-      "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
-      "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
-      "author": "Jonas Weichenhain",
-      "source": "Cloudflare Blog",
-      "lang": "en",
-      "published_at": "2026-12-09T14:00:00.000Z",
-      "reading_time": null,
-      "description": "Cloudflare RUM now integrates with our tag manager Zaraz, letting you collect performance data with visitor consent, including in the European Economic Area, the UK, and Switzerland. RUM excludes these regions by default on Free plans.",
-      "topics": [
-        "cloud",
-        "qualidade"
-      ],
-      "tags": [
-        "Cloud",
-        "Systems",
-        "Internship Experience",
-        "Performance",
-        "Product News",
-        "Speed & Reliability"
-      ],
-      "relevance": 94
-    },
-    {
-      "id": "cloudflareblog-aHR0cHM6Ly9ibG",
-      "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
-      "url": "https://blog.cloudflare.com/freedom-on-the-net/",
-      "author": "Patrick Day",
-      "source": "Cloudflare Blog",
-      "lang": "en",
-      "published_at": "2026-12-09T14:00:00.000Z",
-      "reading_time": null,
-      "description": "Global Internet freedom has declined for 16 consecutive years, and funding cuts threaten independent monitoring. Starting in 2027, Cloudflare will become the first private-sector lead sponsor of Freedom House’s Freedom on the Net report.",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "Cloud",
-        "Systems",
-        "Human Rights",
-        "Impact",
-        "Internet Freedom",
-        "Policy & Legal"
-      ],
-      "relevance": 88
-    },
-    {
       "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
       "title": "How Bajaj General Insurance achieved sub-second log search with Amazon OpenSearch Service",
       "url": "https://aws.amazon.com/blogs/architecture/how-bajaj-general-insurance-achieved-sub-second-log-search-with-amazon-opensearch-service/",
@@ -937,25 +938,6 @@
         "Software Engineering"
       ],
       "relevance": 88
-    },
-    {
-      "id": "tabnews-ae16257c-6778-4b6b-b14d-77072226620e",
-      "title": "Primeiros passos de segurança numa VPS Ubuntu 24.04",
-      "url": "https://www.tabnews.com.br/fernandochagas/primeiros-passos-de-seguranca-numa-vps-ubuntu-24-04",
-      "author": "fernandochagas",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-11-30T15:40:11.919Z",
-      "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (15 tabcoins).",
-      "topics": [
-        "qualidade"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 77
     },
     {
       "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
@@ -1298,6 +1280,25 @@
         "Software Engineering"
       ],
       "relevance": 88
+    },
+    {
+      "id": "tabnews-1d60096f-c44c-4744-a5da-5ee12de9afd2",
+      "title": "[PITCH] Se trocar Claude por Codex faz seu agente esquecer tudo, você realmente possui esse agente?",
+      "url": "https://www.tabnews.com.br/robsonpradodev/pitch-se-trocar-claude-por-codex-faz-seu-agente-esquecer-tudo-voce-realmente-possui-esse-agente",
+      "author": "robsonpradodev",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-08-11T21:12:24.900Z",
+      "reading_time": null,
+      "description": "Discussão técnica na comunidade TabNews (2 tabcoins).",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 77
     }
   ]
 }

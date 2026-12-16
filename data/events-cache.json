@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-16T04:33:39.942Z",
-  "formatted_date": "16/12/2026, 01:33:39",
+  "updated_at": "2026-12-16T19:41:02.903Z",
+  "formatted_date": "16/12/2026, 16:41:02",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
-  "total_events": 86,
+  "total_events": 87,
   "counts": {
     "bh": 2,
     "online_br": 0,
-    "online_global": 84,
-    "hackathons": 23
+    "online_global": 85,
+    "hackathons": 24
   },
   "events": [
     {
@@ -81,32 +81,6 @@
       ],
       "price": "",
       "source": "Dev.events"
-    },
-    {
-      "id": "devpost-31960",
-      "event_type": "hackathon",
-      "title": "ML Empowerment Build Challenge 4.0 (250K IN PRIZES!)",
-      "organizer": "ML Empowerment Foundation",
-      "url": "https://ml-build-challenge-4.devpost.com/",
-      "start_date": "2026-11-01T12:00:00Z",
-      "end_date": "2026-12-16T23:59:00Z",
-      "registration_deadline": "2026-12-16T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Nov 01 - Dec 16, 2026 · Temas: Beginner Friendly, Machine Learning/AI, Social Good",
-      "topics": [
-        "ia",
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Beginner Friendly",
-        "Machine Learning/AI",
-        "Social Good"
-      ],
-      "price": "Gratuito · 🏆 $ 0",
-      "source": "Devpost"
     },
     {
       "id": "devpost-32339",
@@ -433,7 +407,7 @@
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Premiação: $ 3,260 · Período: Dec 10 - 18, 2026 · Temas: Education, Beginner Friendly, Productivity",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Dec 10 - 18, 2026 · Temas: Education, Beginner Friendly, Productivity",
       "topics": [
         "hackathon"
       ],
@@ -443,7 +417,7 @@
         "Beginner Friendly",
         "Productivity"
       ],
-      "price": "Gratuito · 🏆 $ 3,260",
+      "price": "Gratuito · 🏆 $ 0",
       "source": "Devpost"
     },
     {
@@ -472,6 +446,31 @@
       "source": "Devpost"
     },
     {
+      "id": "devpost-32318",
+      "event_type": "hackathon",
+      "title": "Hack4Service: AcessHack",
+      "organizer": "Hack4Service",
+      "url": "https://hack4service-neurohack.devpost.com/",
+      "start_date": "2026-12-07T12:00:00Z",
+      "end_date": "2026-12-18T23:59:00Z",
+      "registration_deadline": "2026-12-18T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 35 · Período: Dec 07 - 18, 2026 · Temas: Design, Education, Health",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Design",
+        "Education",
+        "Health"
+      ],
+      "price": "Gratuito · 🏆 $ 35",
+      "source": "Devpost"
+    },
+    {
       "id": "devpost-31480",
       "event_type": "hackathon",
       "title": "AI Agents for Founders Challenge — HETIC 2026",
@@ -495,31 +494,6 @@
         "Productivity"
       ],
       "price": "Gratuito · 🏆 € 1,000",
-      "source": "Devpost"
-    },
-    {
-      "id": "devpost-32318",
-      "event_type": "hackathon",
-      "title": "Hack4Service: AcessHack",
-      "organizer": "Hack4Service",
-      "url": "https://hack4service-neurohack.devpost.com/",
-      "start_date": "2026-12-07T12:00:00Z",
-      "end_date": "2026-12-18T23:59:00Z",
-      "registration_deadline": "2026-12-18T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Premiação: $ 35 · Período: Dec 07 - 18, 2026 · Temas: Design, Education, Health",
-      "topics": [
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Design",
-        "Education",
-        "Health"
-      ],
-      "price": "Gratuito · 🏆 $ 35",
       "source": "Devpost"
     },
     {
@@ -919,26 +893,27 @@
       "source": "Devpost"
     },
     {
-      "id": "devpost-32372",
+      "id": "devpost-32370",
       "event_type": "hackathon",
-      "title": "Smart Infrastructure",
+      "title": "Future Materials",
       "organizer": "GlobalInnovationLeague",
-      "url": "https://smart-infrastructure.devpost.com/",
+      "url": "https://future-materials.devpost.com/",
       "start_date": "2026-12-10T12:00:00Z",
       "end_date": "2026-12-26T23:59:00Z",
       "registration_deadline": "2026-12-26T23:59:00Z",
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Dec 10 - 26, 2026 · Temas: Beginner Friendly, Education, Low/No Code",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Dec 10 - 26, 2026 · Temas: Beginner Friendly, Design, DevOps",
       "topics": [
+        "cloud",
         "hackathon"
       ],
       "tags": [
         "Hackathon",
         "Beginner Friendly",
-        "Education",
-        "Low/No Code"
+        "Design",
+        "DevOps"
       ],
       "price": "Gratuito · 🏆 $ 0",
       "source": "Devpost"
@@ -969,27 +944,75 @@
       "source": "Devpost"
     },
     {
-      "id": "devpost-32370",
+      "id": "devpost-32372",
       "event_type": "hackathon",
-      "title": "Future Materials",
+      "title": "Smart Infrastructure",
       "organizer": "GlobalInnovationLeague",
-      "url": "https://future-materials.devpost.com/",
+      "url": "https://smart-infrastructure.devpost.com/",
       "start_date": "2026-12-10T12:00:00Z",
       "end_date": "2026-12-26T23:59:00Z",
       "registration_deadline": "2026-12-26T23:59:00Z",
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Dec 10 - 26, 2026 · Temas: Beginner Friendly, Design, DevOps",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Dec 10 - 26, 2026 · Temas: Beginner Friendly, Education, Low/No Code",
       "topics": [
-        "cloud",
         "hackathon"
       ],
       "tags": [
         "Hackathon",
         "Beginner Friendly",
-        "Design",
-        "DevOps"
+        "Education",
+        "Low/No Code"
+      ],
+      "price": "Gratuito · 🏆 $ 0",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-32334",
+      "event_type": "hackathon",
+      "title": "BioDiscovery: Exploring the Science of Life",
+      "organizer": "GlobalInnovationLeague",
+      "url": "https://biodiscovery.devpost.com/",
+      "start_date": "2026-12-05T12:00:00Z",
+      "end_date": "2026-12-26T23:59:00Z",
+      "registration_deadline": "2026-12-26T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Dec 05 - 26, 2026 · Temas: Beginner Friendly, COVID-19, Education",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "COVID-19",
+        "Education"
+      ],
+      "price": "Gratuito · 🏆 $ 0",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-32335",
+      "event_type": "hackathon",
+      "title": "NeuroQuest - Exploring the Science of the Mind",
+      "organizer": "GlobalInnovationLeague",
+      "url": "https://neuro-quest.devpost.com/",
+      "start_date": "2026-12-05T12:00:00Z",
+      "end_date": "2026-12-26T23:59:00Z",
+      "registration_deadline": "2026-12-26T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Premiação: $ 0 · Período: Dec 05 - 26, 2026 · Temas: Databases, Design",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Databases",
+        "Design"
       ],
       "price": "Gratuito · 🏆 $ 0",
       "source": "Devpost"
