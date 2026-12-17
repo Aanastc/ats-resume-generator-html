@@ -1,25 +1,107 @@
 {
-  "updated_at": "2026-12-16T19:41:03.662Z",
-  "formatted_date": "16/12/2026, 16:41:03",
+  "updated_at": "2026-12-17T16:06:26.829Z",
+  "formatted_date": "17/12/2026, 13:06:26",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
-  "total_articles": 60,
+  "total_articles": 71,
   "counts": {
-    "pt": 8,
-    "en": 52
+    "pt": 10,
+    "en": 61
   },
   "articles": [
     {
-      "id": "hn-50921547",
-      "title": "Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "author": "acossta",
+      "id": "martinfowler-aHR0cHM6Ly9tYX",
+      "title": "Owning the story and outsourcing visuals to AI",
+      "url": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
+      "author": "Martin Fowler martin@martinfowler.com https://martinfowler.c",
+      "source": "Martin Fowler",
+      "lang": "en",
+      "published_at": "2026-12-17T14:36:00.000Z",
+      "reading_time": null,
+      "description": "AI can generate your slides and videos, but it does best after you've nailed your narrative. Writing your narrative as a speech or script g",
+      "topics": [
+        "arquitetura"
+      ],
+      "tags": [
+        "Architecture",
+        "Software Engineering"
+      ],
+      "relevance": 88
+    },
+    {
+      "id": "hn-50936130",
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+      "author": "petecooper",
       "source": "Hacker News",
       "lang": "en",
-      "published_at": "2026-12-16T16:03:28Z",
+      "published_at": "2026-12-17T14:22:02Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (481 pontos · 227 comentários técnicos).",
+      "description": "Em destaque no Hacker News (98 pontos · 23 comentários técnicos).",
       "topics": [
-        "ia"
+        "arquitetura",
+        "fullstack"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 85
+    },
+    {
+      "id": "devto-5289874",
+      "title": "What happened when I pointed a Valkey replica at my Redis primary",
+      "url": "https://dev.to/alexgeorgiev17/what-happened-when-i-pointed-a-valkey-replica-at-my-redis-primary-32i9",
+      "author": "Alex Georgiev",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-17T11:00:00Z",
+      "reading_time": 7,
+      "description": "I pointed a Valkey 9.2 replica at a live Redis 8.4 primary to see if a REPLICAOF migration actually works. It failed in all 3 trials, the reverse direction synced cleanly in under 6 seconds, and the usual DUMP/RESTORE workaround failed both ways too.",
+      "topics": [
+        "arquitetura",
+        "cloud"
+      ],
+      "tags": [
+        "redis",
+        "valkey",
+        "database",
+        "devops"
+      ],
+      "relevance": 85
+    },
+    {
+      "id": "devto-5291640",
+      "title": "Local Kubernetes on your Mac, without Docker Desktop",
+      "url": "https://dev.to/necoz/local-kubernetes-on-your-mac-without-docker-desktop-1l34",
+      "author": "Manly Beach Labs",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-17T09:00:29Z",
+      "reading_time": 5,
+      "description": "At some point most developers want a Kubernetes cluster on their own computer. Maybe you are learning...",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "kubernetes",
+        "docker",
+        "opensource",
+        "devops"
+      ],
+      "relevance": 78
+    },
+    {
+      "id": "hn-50928210",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "author": "MarcScott",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-17T00:04:32Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (564 pontos · 241 comentários técnicos).",
+      "topics": [
+        "cloud"
       ],
       "tags": [
         "Engenharia",
@@ -28,23 +110,102 @@
       "relevance": 82
     },
     {
-      "id": "hn-50920909",
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "url": "https://github.com/saadkamal/opensky",
-      "author": "alfanick",
-      "source": "Hacker News",
+      "id": "devto-5287439",
+      "title": "A Strands Multi-Agent Loop on Bedrock AgentCore, With IAM Between Every Agent",
+      "url": "https://dev.to/aws-builders/a-strands-multi-agent-loop-on-bedrock-agentcore-with-iam-between-every-agent-4m85",
+      "author": "xbill",
+      "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-12-16T15:19:06Z",
+      "published_at": "2026-12-16T22:11:37Z",
+      "reading_time": 12,
+      "description": "Three Strands Agents A2A servers deployed to Amazon Bedrock AgentCore Runtime from a code zip, with the web app on Amazon ECS Express Mode. Every call between them is signed with SigV4. Ten runs: 10 courses, a median of 18.9 s, and the judge's loop back to the researcher ran once.",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "aws",
+        "strands",
+        "a2a",
+        "agents"
+      ],
+      "relevance": 75
+    },
+    {
+      "id": "tabnews-239dde37-0081-441b-b6d5-7109573b75dc",
+      "title": "Pitch: Abri sob licença MIT o framework de governança (AGENTS.md + JSON Schema) que uso para orquestrar agentes de IA em produção",
+      "url": "https://www.tabnews.com.br/superpiposo/abri-sob-licenca-mit-o-framework-de-governanca-agents-md-json-schema-que-uso-para-orquestrar-agentes-de-ia-em-producao",
+      "author": "superpiposo",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-12-16T22:00:54.507Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (264 pontos · 77 comentários técnicos).",
+      "description": "Discussão técnica na comunidade TabNews (3 tabcoins).",
       "topics": [
         "ia"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 77
+    },
+    {
+      "id": "hn-50925121",
+      "title": "Upcoming Critical PHP Security Release",
+      "url": "https://www.php.net/archive/2026.php",
+      "author": "xd",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-16T19:56:01Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (355 pontos · 220 comentários técnicos).",
+      "topics": [
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 83
+    },
+    {
+      "id": "hn-50923985",
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "author": "wondersky",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-16T18:45:47Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (406 pontos · 101 comentários técnicos).",
+      "topics": [
+        "arquitetura"
       ],
       "tags": [
         "Engenharia",
         "Trending"
       ],
       "relevance": 82
+    },
+    {
+      "id": "tabnews-3c4ffba8-7345-4be0-be03-672b40cbe925",
+      "title": "OpenAI: Exploits dinâmicos feitos por IA",
+      "url": "https://www.tabnews.com.br/Silva97/openai-exploits-dinamicos-feitos-por-ia",
+      "author": "Silva97",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-12-16T17:39:22.737Z",
+      "reading_time": null,
+      "description": "Discussão técnica na comunidade TabNews (6 tabcoins).",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 79
     },
     {
       "id": "tabnews-c8448334-f022-4aae-bccf-eb1ce9b5c38d",
@@ -87,6 +248,27 @@
         "Radar"
       ],
       "relevance": 88
+    },
+    {
+      "id": "devto-5216966",
+      "title": "Deleting One User From Your Data Lake: GDPR Erasure on Iceberg Tables in S3",
+      "url": "https://dev.to/aws-builders/deleting-one-user-from-your-data-lake-gdpr-erasure-on-iceberg-tables-in-s3-31n6",
+      "author": "Polliog",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-16T14:00:00Z",
+      "reading_time": 13,
+      "description": "A user emails you: delete my data. You run this on your Iceberg events table: DELETE FROM events...",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "aws",
+        "dataengineering",
+        "privacy",
+        "iceberg"
+      ],
+      "relevance": 74
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
@@ -136,25 +318,6 @@
       "relevance": 88
     },
     {
-      "id": "hn-50917360",
-      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-      "url": "https://cloud-lab-lovis.vercel.app",
-      "author": "Ericuka",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-16T10:14:21Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (395 pontos · 78 comentários técnicos).",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 77
-    },
-    {
       "id": "devto-5276404",
       "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
       "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
@@ -176,6 +339,27 @@
       "relevance": 80
     },
     {
+      "id": "devto-5280399",
+      "title": "Nobody Orders the Documentation ☕",
+      "url": "https://dev.to/thethirdcup/nobody-orders-the-documentation-1m1o",
+      "author": "Nnamdi Felix Ibe",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-16T07:31:42Z",
+      "reading_time": 4,
+      "description": "First time in here. I have been reading from the window for a few weeks, and today I finally came in...",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "discuss",
+        "ai",
+        "devops",
+        "documentation"
+      ],
+      "relevance": 79
+    },
+    {
       "id": "devto-5274406",
       "title": "I ask this question 1 year ago and still no one is able to answer it: \"We Automated Writing Code. But WHO Is Going to Understand the System?\"",
       "url": "https://dev.to/marcosomma/i-ask-this-question-1-year-ago-and-still-no-one-is-able-to-answer-it-we-automated-writing-code-4cgb",
@@ -194,7 +378,29 @@
         "discuss",
         "softwareengineering"
       ],
-      "relevance": 77
+      "relevance": 78
+    },
+    {
+      "id": "devto-5273987",
+      "title": "Car-Free Check: Can You Get There Without a Car, at the Hour You Need To?",
+      "url": "https://dev.to/aws-builders/car-free-check-can-you-get-there-without-a-car-at-the-hour-you-need-to-2n4f",
+      "author": "xbill",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-15T15:52:36Z",
+      "reading_time": 7,
+      "description": "A trip check for people in Mercer County, NJ who don't drive, built with the AWS Amplify skill in the AWS Agent Toolkit and deployed on AWS Amplify with Amazon Location Service.",
+      "topics": [
+        "cloud",
+        "fullstack"
+      ],
+      "tags": [
+        "aws",
+        "amplify",
+        "nextjs",
+        "transit"
+      ],
+      "relevance": 80
     },
     {
       "id": "martinfowler-aHR0cHM6Ly9tYX",
@@ -257,7 +463,7 @@
         "ai",
         "devops"
       ],
-      "relevance": 84
+      "relevance": 85
     },
     {
       "id": "tabnews-6ddb0b91-e05a-47c2-ba9d-2ebce70ee56f",
@@ -268,7 +474,7 @@
       "lang": "pt",
       "published_at": "2026-12-15T12:59:45.531Z",
       "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (10 tabcoins).",
+      "description": "Discussão técnica na comunidade TabNews (12 tabcoins).",
       "topics": [
         "cloud"
       ],
@@ -300,6 +506,28 @@
         "testing"
       ],
       "relevance": 83
+    },
+    {
+      "id": "devto-5266719",
+      "title": "How I compiled AWS Emulator to WebAssembly for in-browser AWS workshops",
+      "url": "https://dev.to/aws/how-i-compiled-aws-emulator-to-webassembly-for-in-browser-aws-workshops-2em5",
+      "author": "Salih Guler",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-14T23:29:52Z",
+      "reading_time": 9,
+      "description": "I had been working with AWS Emulator for a while before its public release. While we were having a...",
+      "topics": [
+        "cloud",
+        "fullstack"
+      ],
+      "tags": [
+        "aws",
+        "webassembly",
+        "rust",
+        "webdev"
+      ],
+      "relevance": 81
     },
     {
       "id": "tabnews-38fe3679-6336-4e31-8a0a-170868e34aa7",
@@ -474,25 +702,25 @@
       "relevance": 74
     },
     {
-      "id": "devto-5245071",
-      "title": "What stays running after I delete a DigitalOcean autoscale pool",
-      "url": "https://dev.to/alexgeorgiev17/what-stays-running-after-i-delete-a-digitalocean-autoscale-pool-4hnk",
-      "author": "Alex Georgiev",
+      "id": "devto-5246295",
+      "title": "Scale EKS Workers to Zero on SQS Queue Depth with KEDA (Part 2)",
+      "url": "https://dev.to/aws-builders/scale-eks-workers-to-zero-on-sqs-queue-depth-with-keda-part-2-1hn2",
+      "author": "JM Rifkhan",
       "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-12-12T07:49:05Z",
-      "reading_time": 7,
-      "description": "I created Droplets directly and through DigitalOcean's Autoscale Pools and timed both to active (25 to 36 seconds either way), then found that deleting a pool with a plain DELETE call leaves its Droplet running.",
+      "published_at": "2026-12-12T09:05:31Z",
+      "reading_time": 12,
+      "description": "In Part 1 we built a job pipeline. An upload to S3 triggers a Lambda, the Lambda queues a job in SQS,...",
       "topics": [
+        "arquitetura",
         "cloud"
       ],
       "tags": [
-        "digitalocean",
-        "cloud",
-        "devops",
-        "infrastructure"
+        "aws",
+        "kubernetes",
+        "keda"
       ],
-      "relevance": 75
+      "relevance": 84
     },
     {
       "id": "tabnews-0ae78ab3-1276-4609-91fa-f05adf8fdc4b",
@@ -544,7 +772,7 @@
       "source": "DEV.to",
       "lang": "en",
       "published_at": "2026-12-11T16:20:24Z",
-      "reading_time": 5,
+      "reading_time": 6,
       "description": "👋 Hey Necoz! This is my first post here, and I’m really happy to join you 💚 LLMs can generate...",
       "topics": [
         "ia",
@@ -583,6 +811,27 @@
         "Post-Quantum"
       ],
       "relevance": 94
+    },
+    {
+      "id": "devto-5216811",
+      "title": "Your Athena Bill Is a File Layout Problem",
+      "url": "https://dev.to/aws-builders/your-athena-bill-is-a-file-layout-problem-4il4",
+      "author": "Polliog",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-11T14:00:00Z",
+      "reading_time": 11,
+      "description": "Amazon Athena has one of the simplest price tags on AWS: $5 per TB of data scanned, rounded up to the...",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "aws",
+        "dataengineering",
+        "athena",
+        "data"
+      ],
+      "relevance": 75
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
@@ -628,7 +877,28 @@
         "devops",
         "performance"
       ],
-      "relevance": 86
+      "relevance": 87
+    },
+    {
+      "id": "devto-5236300",
+      "title": "Losing a Hackathon Is Cheap: Study the Winners",
+      "url": "https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig",
+      "author": "Daniel Nwaneri",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-11T08:58:12Z",
+      "reading_time": 4,
+      "description": "On December 10, the winners of the Presage SmartSpectra SDK Challenge were announced, and let's just...",
+      "topics": [
+        "carreira"
+      ],
+      "tags": [
+        "hackathon",
+        "ai",
+        "devjournal",
+        "career"
+      ],
+      "relevance": 69
     },
     {
       "id": "devto-5178098",
@@ -689,6 +959,29 @@
         "Comunidade"
       ],
       "relevance": 72
+    },
+    {
+      "id": "devto-5233615",
+      "title": "\"It worked in the AWS CLI\" does not confirm the API: the gaps between AI knowledge, the docs, the AWS CLI, and the real API",
+      "url": "https://dev.to/aws-builders/it-worked-in-the-aws-cli-does-not-confirm-the-api-the-gaps-between-ai-knowledge-the-docs-the-47ad",
+      "author": "Kento IKEDA",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-10T18:39:55Z",
+      "reading_time": 14,
+      "description": "When I want to check the finer details of an API while building on AWS services, I ask an AI coding...",
+      "topics": [
+        "ia",
+        "cloud",
+        "qualidade"
+      ],
+      "tags": [
+        "ai",
+        "aws",
+        "awscli",
+        "testing"
+      ],
+      "relevance": 91
     },
     {
       "id": "devto-5207286",
@@ -759,29 +1052,6 @@
       "relevance": 94
     },
     {
-      "id": "devto-5228421",
-      "title": "Checking whether my sortable UUIDs actually stayed sorted in Postgres",
-      "url": "https://dev.to/alexgeorgiev17/checking-whether-my-sortable-uuids-actually-stayed-sorted-in-postgres-43cd",
-      "author": "Alex Georgiev",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-10T11:00:00Z",
-      "reading_time": 8,
-      "description": "I generated UUIDv7 fast enough that half of consecutive values came out of order, and the resulting Postgres index ended up less dense than one keyed on plain random UUIDs. A 12-bit monotonic counter fixed it to 89.99% leaf density and zero fragmentation.",
-      "topics": [
-        "arquitetura",
-        "cloud",
-        "qualidade"
-      ],
-      "tags": [
-        "postgres",
-        "database",
-        "devops",
-        "performance"
-      ],
-      "relevance": 93
-    },
-    {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
       "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
       "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
@@ -803,27 +1073,6 @@
         "Privacy"
       ],
       "relevance": 88
-    },
-    {
-      "id": "devto-5207716",
-      "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
-      "url": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
-      "author": "Daniel Balcarek",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-10T08:02:14Z",
-      "reading_time": 8,
-      "description": "Recently, I've seen a few posts about unit testing in the AI age, and I've also spoken with several...",
-      "topics": [
-        "qualidade"
-      ],
-      "tags": [
-        "ai",
-        "testing",
-        "programming",
-        "discuss"
-      ],
-      "relevance": 77
     },
     {
       "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
@@ -938,6 +1187,25 @@
         "Software Engineering"
       ],
       "relevance": 88
+    },
+    {
+      "id": "tabnews-ae16257c-6778-4b6b-b14d-77072226620e",
+      "title": "Primeiros passos de segurança numa VPS Ubuntu 24.04",
+      "url": "https://www.tabnews.com.br/fernandochagas/primeiros-passos-de-seguranca-numa-vps-ubuntu-24-04",
+      "author": "fernandochagas",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-11-30T15:40:11.919Z",
+      "reading_time": null,
+      "description": "Discussão técnica na comunidade TabNews (15 tabcoins).",
+      "topics": [
+        "qualidade"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 77
     },
     {
       "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
@@ -1261,44 +1529,6 @@
         "Software Engineering"
       ],
       "relevance": 88
-    },
-    {
-      "id": "martinfowler-aHR0cHM6Ly9tYX",
-      "title": "The Data Product Platform Navigator",
-      "url": "https://martinfowler.com/articles/data-product-platform-nav.html",
-      "author": "Martin Fowler martin@martinfowler.com https://martinfowler.c",
-      "source": "Martin Fowler",
-      "lang": "en",
-      "published_at": "2026-11-05T14:11:00.000Z",
-      "reading_time": null,
-      "description": "Many organizations adopting data mesh and data products face a common challenge. They may be tasked with building a self-service platform for",
-      "topics": [
-        "arquitetura"
-      ],
-      "tags": [
-        "Architecture",
-        "Software Engineering"
-      ],
-      "relevance": 88
-    },
-    {
-      "id": "tabnews-1d60096f-c44c-4744-a5da-5ee12de9afd2",
-      "title": "[PITCH] Se trocar Claude por Codex faz seu agente esquecer tudo, você realmente possui esse agente?",
-      "url": "https://www.tabnews.com.br/robsonpradodev/pitch-se-trocar-claude-por-codex-faz-seu-agente-esquecer-tudo-voce-realmente-possui-esse-agente",
-      "author": "robsonpradodev",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-08-11T21:12:24.900Z",
-      "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (2 tabcoins).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 77
     }
   ]
 }
