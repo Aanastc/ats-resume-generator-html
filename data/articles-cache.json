@@ -1,13 +1,266 @@
 {
-  "updated_at": "2026-12-17T16:06:26.829Z",
-  "formatted_date": "17/12/2026, 13:06:26",
+  "updated_at": "2026-12-18T15:57:50.864Z",
+  "formatted_date": "18/12/2026, 12:57:50",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
-  "total_articles": 71,
+  "total_articles": 72,
   "counts": {
-    "pt": 10,
+    "pt": 11,
     "en": 61
   },
   "articles": [
+    {
+      "id": "devto-5301479",
+      "title": "Did your Axum API save a receipt or just read the order twice?",
+      "url": "https://dev.to/encore/did-your-axum-api-save-a-receipt-or-just-read-the-order-twice-3ne0",
+      "author": "Marcus Kohlberg",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-18T09:01:07Z",
+      "reading_time": 3,
+      "description": "A test writes a receipt for a paid order. It reads the receipt back and gets exactly the JSON it...",
+      "topics": [
+        "cloud",
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "rust",
+        "testing",
+        "aws",
+        "backend"
+      ],
+      "relevance": 89
+    },
+    {
+      "id": "devto-5301476",
+      "title": "How to test a Go background worker after the API returns 202",
+      "url": "https://dev.to/encore/how-to-test-a-go-background-worker-after-the-api-returns-202-lgp",
+      "author": "Marcus Kohlberg",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-18T09:00:48Z",
+      "reading_time": 4,
+      "description": "A receipt endpoint can return 202 Accepted on every request while its worker is broken. A test that...",
+      "topics": [
+        "cloud",
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "go",
+        "aws",
+        "backend",
+        "testing"
+      ],
+      "relevance": 89
+    },
+    {
+      "id": "devto-5301465",
+      "title": "Add a queue to a CommonJS Express app without converting it to TypeScript",
+      "url": "https://dev.to/encore/add-a-queue-to-a-commonjs-express-app-without-converting-it-to-typescript-p86",
+      "author": "Marcus Kohlberg",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-18T08:59:16Z",
+      "reading_time": 5,
+      "description": "Your Express project has dozens of files that start with require(). You want to add a background job....",
+      "topics": [
+        "cloud",
+        "fullstack"
+      ],
+      "tags": [
+        "javascript",
+        "express",
+        "node",
+        "aws"
+      ],
+      "relevance": 83
+    },
+    {
+      "id": "devto-5300108",
+      "title": "Perplexity Rebuilt Its Agent Harness Like a CPU. Here's the Architecture.",
+      "url": "https://dev.to/amananandrai/perplexity-rebuilt-its-agent-harness-like-a-cpu-heres-the-architecture-3h8d",
+      "author": "amananandrai",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-18T07:08:15Z",
+      "reading_time": 8,
+      "description": "This is my explainer of Perplexity's research post The emerging computer architecture of intelligence...",
+      "topics": [
+        "ia",
+        "arquitetura"
+      ],
+      "tags": [
+        "ai",
+        "agents",
+        "architecture",
+        "llm"
+      ],
+      "relevance": 86
+    },
+    {
+      "id": "hn-50947421",
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "author": "goodburb",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-18T05:40:48Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (454 pontos · 133 comentários técnicos).",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 82
+    },
+    {
+      "id": "hn-50947359",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "author": "bigwhite",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-18T05:30:04Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (207 pontos · 95 comentários técnicos).",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 82
+    },
+    {
+      "id": "hn-50946331",
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "url": "https://arxiv.org/abs/2612.26424",
+      "author": "matt_d",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-18T02:53:49Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (164 pontos · 47 comentários técnicos).",
+      "topics": [
+        "qualidade"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 77
+    },
+    {
+      "id": "devto-5298366",
+      "title": "Managed Kafka disaster recovery across regions: one address, one approval, every confirmed message delivered",
+      "url": "https://dev.to/gde/managed-kafka-disaster-recovery-across-regions-one-address-one-approval-every-confirmed-message-14bb",
+      "author": "Miguel Moreno",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-18T02:30:44Z",
+      "reading_time": 16,
+      "description": "Two Managed Kafka clusters in two regions, MirrorMaker 2 between them, a Kafka proxy in front of the clients and a workflow that asks a human before anything changes. 81,297 confirmed messages, 100% delivered.",
+      "topics": [
+        "arquitetura",
+        "cloud"
+      ],
+      "tags": [
+        "googlecloud",
+        "kafka",
+        "devops",
+        "architecture"
+      ],
+      "relevance": 86
+    },
+    {
+      "id": "devto-5296922",
+      "title": "How SynthID hides a watermark in AI text (and why it skips code)",
+      "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d",
+      "author": "Tilde A. Thurium",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-17T21:24:34Z",
+      "reading_time": 7,
+      "description": "A couple of years ago you could catch AI images by counting fingers. Models got better, and people...",
+      "topics": [
+        "ia",
+        "fullstack"
+      ],
+      "tags": [
+        "ai",
+        "gemini",
+        "machinelearning",
+        "python"
+      ],
+      "relevance": 82
+    },
+    {
+      "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
+      "title": "How we built a composable clinical data layer at Merck & Co., Inc.",
+      "url": "https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/",
+      "author": "Andrei Maksimov",
+      "source": "AWS Architecture Blog",
+      "lang": "en",
+      "published_at": "2026-12-17T18:37:53.000Z",
+      "reading_time": null,
+      "description": "Merck and AWS Professional Services built the Clinical Data Layer, a serverless platform that separates reusable clinical data-processing capabilities from the workflows that use them. This post walks through the architecture and shows how specification-driven composition generates standardized submission datasets insi",
+      "topics": [
+        "arquitetura",
+        "cloud"
+      ],
+      "tags": [
+        "AWS",
+        "Architecture",
+        "Advanced (300)",
+        "AWS Step Functions",
+        "Customer Solutions",
+        "Life Sciences"
+      ],
+      "relevance": 98
+    },
+    {
+      "id": "hn-50938868",
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "author": "acossta",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-17T17:05:34Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (644 pontos · 385 comentários técnicos).",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 82
+    },
+    {
+      "id": "tabnews-25cb6cbd-ca15-45eb-9088-0a170f7aba55",
+      "title": "O problema do SaaS não é a Empresa de IA, mas sim a IA.",
+      "url": "https://www.tabnews.com.br/welovetech/o-problema-do-saas-nao-e-a-empresa-de-ia-mas-sim-a-ia",
+      "author": "welovetech",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-12-17T17:03:14.522Z",
+      "reading_time": null,
+      "description": "Artigo em destaque na comunidade TabNews (5 tabcoins).",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 74
+    },
     {
       "id": "martinfowler-aHR0cHM6Ly9tYX",
       "title": "Owning the story and outsourcing visuals to AI",
@@ -28,84 +281,24 @@
       "relevance": 88
     },
     {
-      "id": "hn-50936130",
-      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
-      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-      "author": "petecooper",
-      "source": "Hacker News",
+      "id": "devto-5242894",
+      "title": "Your Type Is Not Your Contract",
+      "url": "https://dev.to/kenwalger/your-type-is-not-your-contract-5c4j",
+      "author": "Ken W Alger",
+      "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-12-17T14:22:02Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (98 pontos · 23 comentários técnicos).",
+      "published_at": "2026-12-17T14:07:00Z",
+      "reading_time": 10,
+      "description": "What type systems guarantee, what they don't, and why the distinction matters. Here is a Java method...",
       "topics": [
         "arquitetura",
         "fullstack"
       ],
       "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 85
-    },
-    {
-      "id": "devto-5289874",
-      "title": "What happened when I pointed a Valkey replica at my Redis primary",
-      "url": "https://dev.to/alexgeorgiev17/what-happened-when-i-pointed-a-valkey-replica-at-my-redis-primary-32i9",
-      "author": "Alex Georgiev",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-17T11:00:00Z",
-      "reading_time": 7,
-      "description": "I pointed a Valkey 9.2 replica at a live Redis 8.4 primary to see if a REPLICAOF migration actually works. It failed in all 3 trials, the reverse direction synced cleanly in under 6 seconds, and the usual DUMP/RESTORE workaround failed both ways too.",
-      "topics": [
-        "arquitetura",
-        "cloud"
-      ],
-      "tags": [
-        "redis",
-        "valkey",
-        "database",
-        "devops"
-      ],
-      "relevance": 85
-    },
-    {
-      "id": "devto-5291640",
-      "title": "Local Kubernetes on your Mac, without Docker Desktop",
-      "url": "https://dev.to/necoz/local-kubernetes-on-your-mac-without-docker-desktop-1l34",
-      "author": "Manly Beach Labs",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-17T09:00:29Z",
-      "reading_time": 5,
-      "description": "At some point most developers want a Kubernetes cluster on their own computer. Maybe you are learning...",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "kubernetes",
-        "docker",
-        "opensource",
-        "devops"
-      ],
-      "relevance": 78
-    },
-    {
-      "id": "hn-50928210",
-      "title": "Linux privilege escalation on every kernel from v4.20",
-      "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "author": "MarcScott",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-17T00:04:32Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (564 pontos · 241 comentários técnicos).",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
+        "typescript",
+        "programming",
+        "architecture",
+        "ai"
       ],
       "relevance": 82
     },
@@ -150,43 +343,25 @@
       "relevance": 77
     },
     {
-      "id": "hn-50925121",
-      "title": "Upcoming Critical PHP Security Release",
-      "url": "https://www.php.net/archive/2026.php",
-      "author": "xd",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-16T19:56:01Z",
+      "id": "tabnews-4e222cf9-f041-450f-b837-6e09acd144b1",
+      "title": "2 anos mantendo um SaaS multi-tenant sozinho: da VPS configurada na marra ao incidente de segurança e à escala com agentes de IA",
+      "url": "https://www.tabnews.com.br/superpiposo/2-anos-mantendo-um-saas-multi-tenant-sozinho-da-vps-configurada-na-marra-ao-incidente-de-seguranca-e-a-escala-com-agentes-de-ia",
+      "author": "superpiposo",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-12-16T17:46:38.548Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (355 pontos · 220 comentários técnicos).",
+      "description": "Artigo em destaque na comunidade TabNews (4 tabcoins).",
       "topics": [
+        "ia",
         "fullstack",
         "qualidade"
       ],
       "tags": [
-        "Engenharia",
-        "Trending"
+        "Brasil",
+        "Comunidade"
       ],
-      "relevance": 83
-    },
-    {
-      "id": "hn-50923985",
-      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-      "author": "wondersky",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-16T18:45:47Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (406 pontos · 101 comentários técnicos).",
-      "topics": [
-        "arquitetura"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 82
+      "relevance": 89
     },
     {
       "id": "tabnews-3c4ffba8-7345-4be0-be03-672b40cbe925",
@@ -197,7 +372,7 @@
       "lang": "pt",
       "published_at": "2026-12-16T17:39:22.737Z",
       "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (6 tabcoins).",
+      "description": "Discussão técnica na comunidade TabNews (7 tabcoins).",
       "topics": [
         "ia"
       ],
@@ -208,6 +383,71 @@
       "relevance": 79
     },
     {
+      "id": "devto-5284758",
+      "title": "Show DEV: Forxé Cozy Cabin (PART 3) — 10-Day Advent Wall Calendar & Transistor Radio Mixer 🎄📻",
+      "url": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-3-10-day-advent-wall-calendar-transistor-radio-mixer-31c8",
+      "author": "QuantumTechCoder",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-16T16:17:54Z",
+      "reading_time": 5,
+      "description": "Part 3 of our zero-asset interactive Christmas web app: revealing the wooden-and-linen 10-Day Advent Wall Calendar, a right-click vintage Transistor Radio sound mixer modal with master mute, and Cloudflare edge-verified daily unlocks.",
+      "topics": [
+        "cloud",
+        "fullstack"
+      ],
+      "tags": [
+        "showdev",
+        "react",
+        "webdev",
+        "discuss"
+      ],
+      "relevance": 83
+    },
+    {
+      "id": "devto-5270163",
+      "title": "React 19 ViewTransition Not Animating? I Counted the Calls",
+      "url": "https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip",
+      "author": "Shubhra Pokhariya",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-16T14:42:37Z",
+      "reading_time": 10,
+      "description": "My <ViewTransition> did nothing. I'd wrapped a card, clicked the button, and the card changed...",
+      "topics": [
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "react",
+        "javascript",
+        "webdev",
+        "debugging"
+      ],
+      "relevance": 80
+    },
+    {
+      "id": "devto-5283893",
+      "title": "SneakPeek: New update rolling in to Forxe Cozy Cabin in a few hours!",
+      "url": "https://dev.to/necoz/sneakpeek-new-update-rolling-in-to-forxe-cozy-cabin-in-a-few-hours-4l8c",
+      "author": "QuantumTechCoder",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-16T14:20:12Z",
+      "reading_time": 1,
+      "description": "Ever saw that blank CRT screen? well now it loads http://dev.to (with some questionable issues...",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "webdev",
+        "necoz",
+        "react",
+        "discuss"
+      ],
+      "relevance": 73
+    },
+    {
       "id": "tabnews-c8448334-f022-4aae-bccf-eb1ce9b5c38d",
       "title": "Pitch: WhatsApp por REST + webhook, com exemplo Node.js sem dependências",
       "url": "https://www.tabnews.com.br/iagovelasco/pitch-whatsapp-por-rest-webhook-com-exemplo-node-js-sem-dependencias",
@@ -216,7 +456,7 @@
       "lang": "pt",
       "published_at": "2026-12-16T14:05:56.117Z",
       "reading_time": null,
-      "description": "Artigo em destaque na comunidade TabNews (7 tabcoins).",
+      "description": "Artigo em destaque na comunidade TabNews (6 tabcoins).",
       "topics": [
         "fullstack"
       ],
@@ -336,28 +576,29 @@
         "agents",
         "webdev"
       ],
-      "relevance": 80
+      "relevance": 81
     },
     {
-      "id": "devto-5280399",
-      "title": "Nobody Orders the Documentation ☕",
-      "url": "https://dev.to/thethirdcup/nobody-orders-the-documentation-1m1o",
-      "author": "Nnamdi Felix Ibe",
+      "id": "devto-5252804",
+      "title": "Your React Compiler Is Opting Out and Not Telling You",
+      "url": "https://dev.to/johnnylemonny/your-react-compiler-is-opting-out-and-not-telling-you-3ckl",
+      "author": "𝗝𝗼𝗵𝗻",
       "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-12-16T07:31:42Z",
-      "reading_time": 4,
-      "description": "First time in here. I have been reading from the window for a few weeks, and today I finally came in...",
+      "published_at": "2026-12-15T17:30:00Z",
+      "reading_time": 3,
+      "description": "React Compiler skips components it can't prove safe — and the build stays green. Here's how I find the silent bailouts and make them fail CI.",
       "topics": [
-        "cloud"
+        "fullstack",
+        "qualidade"
       ],
       "tags": [
-        "discuss",
-        "ai",
-        "devops",
-        "documentation"
+        "react",
+        "javascript",
+        "performance",
+        "webdev"
       ],
-      "relevance": 79
+      "relevance": 78
     },
     {
       "id": "devto-5274406",
@@ -381,26 +622,25 @@
       "relevance": 78
     },
     {
-      "id": "devto-5273987",
-      "title": "Car-Free Check: Can You Get There Without a Car, at the Hour You Need To?",
-      "url": "https://dev.to/aws-builders/car-free-check-can-you-get-there-without-a-car-at-the-hour-you-need-to-2n4f",
-      "author": "xbill",
+      "id": "devto-5273448",
+      "title": "Read, Write and Lock NFC Tags from a React App with Web NFC",
+      "url": "https://dev.to/devpato/read-write-and-lock-nfc-tags-from-a-react-app-with-web-nfc-134f",
+      "author": "Pato",
       "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-12-15T15:52:36Z",
+      "published_at": "2026-12-15T14:40:03Z",
       "reading_time": 7,
-      "description": "A trip check for people in Mercer County, NJ who don't drive, built with the AWS Amplify skill in the AWS Agent Toolkit and deployed on AWS Amplify with Amazon Location Service.",
+      "description": "Your phone has had an NFC chip for years. It's the thing that makes tap-to-pay work. What most web...",
       "topics": [
-        "cloud",
         "fullstack"
       ],
       "tags": [
-        "aws",
-        "amplify",
-        "nextjs",
-        "transit"
+        "react",
+        "javascript",
+        "webdev",
+        "nfc"
       ],
-      "relevance": 80
+      "relevance": 69
     },
     {
       "id": "martinfowler-aHR0cHM6Ly9tYX",
@@ -420,6 +660,28 @@
         "Software Engineering"
       ],
       "relevance": 88
+    },
+    {
+      "id": "devto-5263513",
+      "title": "Show DEV: Building RepoChronology — Interactive Architecture Graphs, Guided Spotlights & Live Sandboxes (PART: 2)",
+      "url": "https://dev.to/necoz/show-dev-building-repochronology-interactive-architecture-graphs-guided-spotlights-live-1n79",
+      "author": "QuantumTechCoder",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-15T14:28:01Z",
+      "reading_time": 2,
+      "description": "Part 2 of the RepoChronology series: building an interactive pan/zoom/drag Architecture Graph, Guided Code Spotlights, Annotated Diffs, and Director's Commentary.",
+      "topics": [
+        "arquitetura",
+        "fullstack"
+      ],
+      "tags": [
+        "showdev",
+        "react",
+        "discuss",
+        "typescript"
+      ],
+      "relevance": 82
     },
     {
       "id": "devto-5272813",
@@ -483,29 +745,6 @@
         "Comunidade"
       ],
       "relevance": 80
-    },
-    {
-      "id": "devto-5270507",
-      "title": "State of Software Development 2026: Should We Still Write Code for Humans?",
-      "url": "https://dev.to/gde/state-of-software-development-2026-should-we-still-write-code-for-humans-31n5",
-      "author": "Daniel Gwerzman",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-15T09:07:01Z",
-      "reading_time": 17,
-      "description": "For most of my career, the most important testing document in a project wasn't a test. It was a...",
-      "topics": [
-        "arquitetura",
-        "qualidade",
-        "carreira"
-      ],
-      "tags": [
-        "architecture",
-        "softwaredevelopment",
-        "softwareengineering",
-        "testing"
-      ],
-      "relevance": 83
     },
     {
       "id": "devto-5266719",
@@ -660,27 +899,6 @@
       "relevance": 95
     },
     {
-      "id": "devto-5252441",
-      "title": "Keeping health check noise out of a Caddy access log",
-      "url": "https://dev.to/alexgeorgiev17/keeping-health-check-noise-out-of-a-caddy-access-log-3hp0",
-      "author": "Alex Georgiev",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-13T11:00:00Z",
-      "reading_time": 7,
-      "description": "Caddy 2.11.8 added a log_level directive. I tested it against 2.11.7, ran it under 30 concurrent requests with zero mismatches, and checked whether it actually hides anything.",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "caddy",
-        "devops",
-        "networking",
-        "docker"
-      ],
-      "relevance": 77
-    },
-    {
       "id": "devto-5102095",
       "title": "Temporal Nexus: Durable Calls Across Namespaces Without a Shared Database",
       "url": "https://dev.to/andriiboyko/temporal-nexus-durable-calls-across-namespaces-without-a-shared-database-i54",
@@ -702,25 +920,23 @@
       "relevance": 74
     },
     {
-      "id": "devto-5246295",
-      "title": "Scale EKS Workers to Zero on SQS Queue Depth with KEDA (Part 2)",
-      "url": "https://dev.to/aws-builders/scale-eks-workers-to-zero-on-sqs-queue-depth-with-keda-part-2-1hn2",
-      "author": "JM Rifkhan",
+      "id": "devto-5246283",
+      "title": "This Week In React #309 : Motion, shadcn, Laravel | RN 0.89, NitroUI, Yoga, SwiftPM | TypeScript, TC39, Hono",
+      "url": "https://dev.to/sebastienlorber/this-week-in-react-309-motion-shadcn-laravel-rn-089-nitroui-yoga-swiftpm-typescript-kdi",
+      "author": "Sebastien Lorber",
       "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-12-12T09:05:31Z",
-      "reading_time": 12,
-      "description": "In Part 1 we built a job pipeline. An upload to S3 triggers a Lambda, the Lambda queues a job in SQS,...",
+      "published_at": "2026-12-12T09:03:10Z",
+      "reading_time": 11,
+      "description": "Hi everyone, Seb and Jan here 👋! This week is rather quiet on the React side. Motion 15 ships an...",
       "topics": [
-        "arquitetura",
-        "cloud"
+        "fullstack"
       ],
       "tags": [
-        "aws",
-        "kubernetes",
-        "keda"
+        "react",
+        "reactnative"
       ],
-      "relevance": 84
+      "relevance": 69
     },
     {
       "id": "tabnews-0ae78ab3-1276-4609-91fa-f05adf8fdc4b",
@@ -740,29 +956,6 @@
         "Comunidade"
       ],
       "relevance": 78
-    },
-    {
-      "id": "devto-5241906",
-      "title": "GitLab prompt injection or context? The hidden AI block on issue pages, and how to check your server",
-      "url": "https://dev.to/axrisi/gitlab-prompt-injection-or-context-the-hidden-ai-block-on-issue-pages-and-how-to-check-your-server-16fe",
-      "author": "Nikoloz Turazashvili (@axrisi)",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-11T18:45:00Z",
-      "reading_time": 9,
-      "description": "GitLab puts a hidden block of text for AI agents on its work item pages. What the original wording said, who can edit it, what changed on December 11 and how to check you",
-      "topics": [
-        "ia",
-        "cloud",
-        "qualidade"
-      ],
-      "tags": [
-        "gitlab",
-        "ai",
-        "security",
-        "devops"
-      ],
-      "relevance": 91
     },
     {
       "id": "devto-5240765",
@@ -813,27 +1006,6 @@
       "relevance": 94
     },
     {
-      "id": "devto-5216811",
-      "title": "Your Athena Bill Is a File Layout Problem",
-      "url": "https://dev.to/aws-builders/your-athena-bill-is-a-file-layout-problem-4il4",
-      "author": "Polliog",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-11T14:00:00Z",
-      "reading_time": 11,
-      "description": "Amazon Athena has one of the simplest price tags on AWS: $5 per TB of data scanned, rounded up to the...",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "aws",
-        "dataengineering",
-        "athena",
-        "data"
-      ],
-      "relevance": 75
-    },
-    {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
       "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
       "url": "https://blog.cloudflare.com/open-sourcing-infire/",
@@ -855,155 +1027,6 @@
         "Open Source"
       ],
       "relevance": 88
-    },
-    {
-      "id": "devto-5236772",
-      "title": "Switching a Node script to ES modules cost more than I expected",
-      "url": "https://dev.to/alexgeorgiev17/switching-a-node-script-to-es-modules-cost-more-than-i-expected-358c",
-      "author": "Alex Georgiev",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-11T11:00:00Z",
-      "reading_time": 7,
-      "description": "I converted a small Node app from CommonJS to ES modules and measured startup time rise from about 32ms to 52ms, plus 4.4MB more resident memory, before finding the four places the conversion genuinely broke something.",
-      "topics": [
-        "cloud",
-        "fullstack",
-        "qualidade"
-      ],
-      "tags": [
-        "node",
-        "javascript",
-        "devops",
-        "performance"
-      ],
-      "relevance": 87
-    },
-    {
-      "id": "devto-5236300",
-      "title": "Losing a Hackathon Is Cheap: Study the Winners",
-      "url": "https://dev.to/dannwaneri/losing-a-hackathon-is-cheap-study-the-winners-25ig",
-      "author": "Daniel Nwaneri",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-11T08:58:12Z",
-      "reading_time": 4,
-      "description": "On December 10, the winners of the Presage SmartSpectra SDK Challenge were announced, and let's just...",
-      "topics": [
-        "carreira"
-      ],
-      "tags": [
-        "hackathon",
-        "ai",
-        "devjournal",
-        "career"
-      ],
-      "relevance": 69
-    },
-    {
-      "id": "devto-5178098",
-      "title": "How We Built an AI Context Layer for Dozens of Services",
-      "url": "https://dev.to/astronaut27/how-we-built-an-ai-context-layer-for-dozens-of-services-427f",
-      "author": "astronaut",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-11T08:57:30Z",
-      "reading_time": 13,
-      "description": "We have dozens of services. Data flows through several of them, and the services belong to different...",
-      "topics": [
-        "ia",
-        "arquitetura"
-      ],
-      "tags": [
-        "ai",
-        "llm",
-        "agents",
-        "architecture"
-      ],
-      "relevance": 84
-    },
-    {
-      "id": "tabnews-1b5bbcb9-0df1-4697-8e66-5c566ce3ec79",
-      "title": "Pitch: Peça para o Claude publicar seu app no seu próprio servidor (open source)",
-      "url": "https://www.tabnews.com.br/gdsks/pitch-peca-para-o-claude-publicar-seu-app-no-seu-proprio-servidor-open-source",
-      "author": "gdsks",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-12-11T05:33:58.839Z",
-      "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (3 tabcoins).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 77
-    },
-    {
-      "id": "tabnews-5fad2625-8308-413a-bcfb-9610949386fd",
-      "title": "Dev full stack com trabalho fixo: como vocês montaram uma segunda renda sem largar o emprego?",
-      "url": "https://www.tabnews.com.br/GeffersonSouza/dev-full-stack-com-trabalho-fixo-como-voces-montaram-uma-segunda-renda-sem-largar-o-emprego",
-      "author": "GeffersonSouza",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-12-10T22:55:40.985Z",
-      "reading_time": null,
-      "description": "Artigo em destaque na comunidade TabNews (2 tabcoins).",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 72
-    },
-    {
-      "id": "devto-5233615",
-      "title": "\"It worked in the AWS CLI\" does not confirm the API: the gaps between AI knowledge, the docs, the AWS CLI, and the real API",
-      "url": "https://dev.to/aws-builders/it-worked-in-the-aws-cli-does-not-confirm-the-api-the-gaps-between-ai-knowledge-the-docs-the-47ad",
-      "author": "Kento IKEDA",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-10T18:39:55Z",
-      "reading_time": 14,
-      "description": "When I want to check the finer details of an API while building on AWS services, I ask an AI coding...",
-      "topics": [
-        "ia",
-        "cloud",
-        "qualidade"
-      ],
-      "tags": [
-        "ai",
-        "aws",
-        "awscli",
-        "testing"
-      ],
-      "relevance": 91
-    },
-    {
-      "id": "devto-5207286",
-      "title": "\"Exactly-once\" doesn't exist when you send an email",
-      "url": "https://dev.to/notifizz/exactly-once-doesnt-exist-when-you-send-an-email-2o81",
-      "author": "Damien Cosset",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-10T15:36:09Z",
-      "reading_time": 9,
-      "description": "There's a comment in our email-sending code whose first line calls the component \"the exactly-once...",
-      "topics": [
-        "arquitetura",
-        "cloud"
-      ],
-      "tags": [
-        "architecture",
-        "programming",
-        "database",
-        "devops"
-      ],
-      "relevance": 85
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
@@ -1187,25 +1210,6 @@
         "Software Engineering"
       ],
       "relevance": 88
-    },
-    {
-      "id": "tabnews-ae16257c-6778-4b6b-b14d-77072226620e",
-      "title": "Primeiros passos de segurança numa VPS Ubuntu 24.04",
-      "url": "https://www.tabnews.com.br/fernandochagas/primeiros-passos-de-seguranca-numa-vps-ubuntu-24-04",
-      "author": "fernandochagas",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-11-30T15:40:11.919Z",
-      "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (15 tabcoins).",
-      "topics": [
-        "qualidade"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 77
     },
     {
       "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
@@ -1429,29 +1433,6 @@
       "relevance": 94
     },
     {
-      "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
-      "title": "Announcing updates to the AWS Well-Architected Framework",
-      "url": "https://aws.amazon.com/blogs/architecture/announcing-updates-to-the-aws-well-architected-framework-3/",
-      "author": "Haleh Najafzadeh",
-      "source": "AWS Architecture Blog",
-      "lang": "en",
-      "published_at": "2026-11-16T20:03:26.000Z",
-      "reading_time": null,
-      "description": "Updates to the AWS Well-Architected Framework reorganize it into Well-Architected Cloud Foundations and Well-Architected Cloud Workloads, add new best practices, and bring the general availability of the AWS Well-Architected Agent for analyzing workloads and guiding remediation.",
-      "topics": [
-        "arquitetura",
-        "cloud"
-      ],
-      "tags": [
-        "AWS",
-        "Architecture",
-        "Announcements",
-        "AWS Well-Architected Framework",
-        "Foundational (100)"
-      ],
-      "relevance": 98
-    },
-    {
       "id": "martinfowler-aHR0cHM6Ly9tYX",
       "title": "Bliki: Generated Glossary",
       "url": "https://martinfowler.com/bliki/GeneratedGlossary.html",
@@ -1529,6 +1510,45 @@
         "Software Engineering"
       ],
       "relevance": 88
+    },
+    {
+      "id": "tabnews-770daba6-04c5-4db7-913a-ce56a70a453e",
+      "title": "Quase quebrei meu SaaS no primeiro dia por causa do Claude Haiku",
+      "url": "https://www.tabnews.com.br/lemes/quase-quebrei-meu-saas-no-primeiro-dia-por-causa-do-claude-haiku",
+      "author": "lemes",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-03-20T23:05:22.784Z",
+      "reading_time": null,
+      "description": "Discussão técnica na comunidade TabNews (8 tabcoins).",
+      "topics": [
+        "ia",
+        "fullstack"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 85
+    },
+    {
+      "id": "tabnews-7a18cced-2e37-4bc8-a5b8-da2f2a0b8508",
+      "title": "Pitch: Criei uma ferramenta gratuita que analisa seu currículo como os sistemas ATS das empresas fazem",
+      "url": "https://www.tabnews.com.br/alone/criei-uma-ferramenta-gratuita-que-analisa-seu-curriculo-como-os-sistemas-ats-das-empresas-fazem",
+      "author": "alone",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2025-06-25T19:34:37.142Z",
+      "reading_time": null,
+      "description": "Artigo em destaque na comunidade TabNews (21 tabcoins).",
+      "topics": [
+        "carreira"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 72
     }
   ]
 }
