@@ -1,25 +1,87 @@
 {
-  "updated_at": "2026-12-20T15:27:18.365Z",
-  "formatted_date": "20/12/2026, 12:27:18",
+  "updated_at": "2026-12-21T19:30:19.943Z",
+  "formatted_date": "21/12/2026, 16:30:19",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
-  "total_articles": 61,
+  "total_articles": 70,
   "counts": {
     "pt": 11,
-    "en": 50
+    "en": 59
   },
   "articles": [
     {
-      "id": "hn-50975635",
-      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-      "author": "ferfumarma",
+      "id": "hn-50994725",
+      "title": "Claude sabotaged latest Strata 0.2.35 release",
+      "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+      "author": "bens74",
       "source": "Hacker News",
       "lang": "en",
-      "published_at": "2026-12-20T11:13:15Z",
+      "published_at": "2026-12-21T18:40:23Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (277 pontos · 156 comentários técnicos).",
+      "description": "Em destaque no Hacker News (121 pontos · 17 comentários técnicos).",
       "topics": [
-        "cloud"
+        "ia"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 80
+    },
+    {
+      "id": "tabnews-d719d75d-7853-4e77-b697-c1bdfa5eb565",
+      "title": "Fiz um joguinho para estudar System Design de forma visual",
+      "url": "https://www.tabnews.com.br/gstv/fiz-um-joguinho-para-estudar-system-design-de-forma-visual",
+      "author": "gstv",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-12-21T17:43:43.662Z",
+      "reading_time": null,
+      "description": "Artigo em destaque na comunidade TabNews (3 tabcoins).",
+      "topics": [
+        "arquitetura"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 77
+    },
+    {
+      "id": "cloudflareblog-aHR0cHM6Ly9ibG",
+      "title": "Introducing global rate limiting",
+      "url": "https://blog.cloudflare.com/global-rate-limiting/",
+      "author": "Andrew Jeffery",
+      "source": "Cloudflare Blog",
+      "lang": "en",
+      "published_at": "2026-12-21T14:00:00.000Z",
+      "reading_time": null,
+      "description": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
+      "topics": [
+        "cloud",
+        "qualidade"
+      ],
+      "tags": [
+        "Cloud",
+        "Systems",
+        "DDoS",
+        "Engineering",
+        "Product News",
+        "Security"
+      ],
+      "relevance": 94
+    },
+    {
+      "id": "hn-50990681",
+      "title": "OpenAI Voyager",
+      "url": "https://openai.com/index/voyager/",
+      "author": "thm",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-21T13:58:01Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (427 pontos · 327 comentários técnicos).",
+      "topics": [
+        "ia"
       ],
       "tags": [
         "Engenharia",
@@ -28,15 +90,15 @@
       "relevance": 82
     },
     {
-      "id": "hn-50974454",
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "author": "colinmcd",
+      "id": "hn-50983461",
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "author": "tomclancy",
       "source": "Hacker News",
       "lang": "en",
-      "published_at": "2026-12-20T07:48:49Z",
+      "published_at": "2026-12-21T00:22:16Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (331 pontos · 87 comentários técnicos).",
+      "description": "Em destaque no Hacker News (285 pontos · 112 comentários técnicos).",
       "topics": [
         "fullstack"
       ],
@@ -47,42 +109,25 @@
       "relevance": 77
     },
     {
-      "id": "hn-50972864",
-      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-      "url": "https://github.com/gianklug/esp-dect",
-      "author": "coderion",
-      "source": "Hacker News",
+      "id": "devto-5318411",
+      "title": "I fired a burst of requests at DigitalOcean's new quota endpoint",
+      "url": "https://dev.to/alexgeorgiev17/i-fired-a-burst-of-requests-at-digitaloceans-new-quota-endpoint-bbf",
+      "author": "Alex Georgiev",
+      "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-12-20T02:43:03Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (127 pontos · 44 comentários técnicos).",
+      "published_at": "2026-12-20T10:40:23Z",
+      "reading_time": 6,
+      "description": "DigitalOcean's new resource-limits endpoint reports a 15-domain cap for my account, and creating them one at a time landed on exactly that number in three separate runs. Firing twenty requests at once didn't always agree - one burst left all 20 standing, independently confirmed with a separate listing call.",
       "topics": [
         "cloud"
       ],
       "tags": [
-        "Engenharia",
-        "Trending"
+        "digitalocean",
+        "api",
+        "devops",
+        "networking"
       ],
-      "relevance": 81
-    },
-    {
-      "id": "hn-50971112",
-      "title": "Don't pay Claude API rates",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "author": "lukasschwab",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-19T22:47:07Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (881 pontos · 402 comentários técnicos).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 82
+      "relevance": 76
     },
     {
       "id": "tabnews-ac9438f6-9cbf-49e9-a15c-7dab3597cebe",
@@ -123,26 +168,6 @@
       "relevance": 77
     },
     {
-      "id": "hn-50965782",
-      "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "author": "taubek",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-19T15:15:45Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (425 pontos · 378 comentários técnicos).",
-      "topics": [
-        "cloud",
-        "carreira"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 82
-    },
-    {
       "id": "tabnews-89591989-f1e9-42e5-ae7e-4ba55bc8b98f",
       "title": "MCP no NestJS e o que muda quando a IA ganha permissão nas suas APIs",
       "url": "https://www.tabnews.com.br/Tomaz/mcp-no-nestjs-e-o-que-muda-quando-a-ia-ganha-permissao-nas-suas-apis",
@@ -160,6 +185,25 @@
         "Comunidade"
       ],
       "relevance": 77
+    },
+    {
+      "id": "hn-50959387",
+      "title": "Good Rag: Typography details and meticulous typesetting",
+      "url": "https://goodrag.design/",
+      "author": "hn-aarvin",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-19T00:03:29Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (104 pontos · 32 comentários técnicos).",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 80
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
@@ -185,6 +229,28 @@
       "relevance": 94
     },
     {
+      "id": "devto-5301674",
+      "title": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
+      "url": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
+      "author": "Shubhra Pokhariya",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-18T15:17:01Z",
+      "reading_time": 7,
+      "description": "By 6 AM, Pip had finished every job on the list. No queue. No pending orders. No complaints. No...",
+      "topics": [
+        "ia",
+        "qualidade"
+      ],
+      "tags": [
+        "ai",
+        "security",
+        "testing",
+        "discuss"
+      ],
+      "relevance": 86
+    },
+    {
       "id": "devto-5178815",
       "title": "Postgres Is Healthy. Can My Agent Use Its Database Yet?",
       "url": "https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133",
@@ -208,27 +274,25 @@
       "relevance": 93
     },
     {
-      "id": "devto-5299695",
-      "title": "I measured what patching Keycloak's new broker bug actually costs",
-      "url": "https://dev.to/alexgeorgiev17/i-measured-what-patching-keycloaks-new-broker-bug-actually-costs-3m5g",
-      "author": "Alex Georgiev",
+      "id": "devto-5302442",
+      "title": "Lovable Now Builds Native iOS and Android Apps: Expo Codebase, 20 Free Credits and the Store Limits",
+      "url": "https://dev.to/paullovelace/lovable-now-builds-native-ios-and-android-apps-expo-codebase-20-free-credits-and-the-store-limits-4o29",
+      "author": "Paul Lovelace",
       "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-12-18T11:00:00Z",
-      "reading_time": 8,
-      "description": "Keycloak 26.8.3 fixed a critical identity-broker flaw this week. I upgraded a real broker setup to find out what that costs: a database-compatible patch with no new migrations, and the one obvious workaround that leaves broker-only users unable to log in at all.",
+      "published_at": "2026-12-18T10:36:58Z",
+      "reading_time": 6,
+      "description": "Lovable launched native iOS and Android app building in beta on December 17, 2026: one Expo and React Native codebase, every plan, up to 20 free credits for the first mobile app until December 31, plus Apple $99 a year and Google Play $25 store costs. Limits, credit math and who should try it, honestly.",
       "topics": [
-        "arquitetura",
-        "cloud",
-        "qualidade"
+        "fullstack"
       ],
       "tags": [
-        "keycloak",
-        "security",
-        "devops",
-        "docker"
+        "ai",
+        "mobile",
+        "react",
+        "webdev"
       ],
-      "relevance": 91
+      "relevance": 69
     },
     {
       "id": "devto-5300108",
@@ -273,6 +337,28 @@
         "architecture"
       ],
       "relevance": 86
+    },
+    {
+      "id": "devto-5296922",
+      "title": "How SynthID hides a watermark in AI text (and why it skips code)",
+      "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d",
+      "author": "Tilde A. Thurium",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-17T21:24:34Z",
+      "reading_time": 7,
+      "description": "A couple of years ago you could catch AI images by counting fingers. Models got better, and people...",
+      "topics": [
+        "ia",
+        "fullstack"
+      ],
+      "tags": [
+        "ai",
+        "gemini",
+        "machinelearning",
+        "python"
+      ],
+      "relevance": 83
     },
     {
       "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
@@ -471,7 +557,7 @@
       "lang": "pt",
       "published_at": "2026-12-16T17:39:22.737Z",
       "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (7 tabcoins).",
+      "description": "Discussão técnica na comunidade TabNews (6 tabcoins).",
       "topics": [
         "ia"
       ],
@@ -480,6 +566,71 @@
         "Comunidade"
       ],
       "relevance": 79
+    },
+    {
+      "id": "devto-5284758",
+      "title": "Show DEV: Forxé Cozy Cabin (PART 3) — 10-Day Advent Wall Calendar & Transistor Radio Mixer 🎄📻",
+      "url": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-3-10-day-advent-wall-calendar-transistor-radio-mixer-31c8",
+      "author": "QuantumTechCoder",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-16T16:17:54Z",
+      "reading_time": 5,
+      "description": "Part 3 of our zero-asset interactive Christmas web app: revealing the wooden-and-linen 10-Day Advent Wall Calendar, a right-click vintage Transistor Radio sound mixer modal with master mute, and Cloudflare edge-verified daily unlocks.",
+      "topics": [
+        "cloud",
+        "fullstack"
+      ],
+      "tags": [
+        "showdev",
+        "react",
+        "webdev",
+        "discuss"
+      ],
+      "relevance": 83
+    },
+    {
+      "id": "devto-5270163",
+      "title": "React 19 ViewTransition Not Animating? I Counted the Calls",
+      "url": "https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip",
+      "author": "Shubhra Pokhariya",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-16T14:42:37Z",
+      "reading_time": 10,
+      "description": "My <ViewTransition> did nothing. I'd wrapped a card, clicked the button, and the card changed...",
+      "topics": [
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "react",
+        "javascript",
+        "webdev",
+        "debugging"
+      ],
+      "relevance": 80
+    },
+    {
+      "id": "devto-5283893",
+      "title": "SneakPeek: New update rolling in to Forxe Cozy Cabin in a few hours!",
+      "url": "https://dev.to/necoz/sneakpeek-new-update-rolling-in-to-forxe-cozy-cabin-in-a-few-hours-4l8c",
+      "author": "QuantumTechCoder",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-16T14:20:12Z",
+      "reading_time": 1,
+      "description": "Ever saw that blank CRT screen? well now it loads http://dev.to (with some questionable issues...",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "webdev",
+        "necoz",
+        "react",
+        "discuss"
+      ],
+      "relevance": 73
     },
     {
       "id": "tabnews-c8448334-f022-4aae-bccf-eb1ce9b5c38d",
@@ -571,6 +722,27 @@
       "relevance": 88
     },
     {
+      "id": "devto-5276404",
+      "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
+      "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+      "author": "Sylwia Laskowska",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-16T08:37:07Z",
+      "reading_time": 9,
+      "description": "Will nobody use browsers anymore, with pieces of websites popping up inside our conversations with...",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "ai",
+        "mcp",
+        "agents",
+        "webdev"
+      ],
+      "relevance": 81
+    },
+    {
       "id": "devto-5280399",
       "title": "Nobody Orders the Documentation ☕",
       "url": "https://dev.to/thethirdcup/nobody-orders-the-documentation-1m1o",
@@ -590,6 +762,28 @@
         "documentation"
       ],
       "relevance": 79
+    },
+    {
+      "id": "devto-5252804",
+      "title": "Your React Compiler Is Opting Out and Not Telling You",
+      "url": "https://dev.to/johnnylemonny/your-react-compiler-is-opting-out-and-not-telling-you-3ckl",
+      "author": "𝗝𝗼𝗵𝗻",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-15T17:30:00Z",
+      "reading_time": 3,
+      "description": "React Compiler skips components it can't prove safe — and the build stays green. Here's how I find the silent bailouts and make them fail CI.",
+      "topics": [
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "react",
+        "javascript",
+        "performance",
+        "webdev"
+      ],
+      "relevance": 78
     },
     {
       "id": "devto-5274406",
@@ -613,6 +807,27 @@
       "relevance": 78
     },
     {
+      "id": "devto-5273448",
+      "title": "Read, Write and Lock NFC Tags from a React App with Web NFC",
+      "url": "https://dev.to/devpato/read-write-and-lock-nfc-tags-from-a-react-app-with-web-nfc-134f",
+      "author": "Pato",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-15T14:40:03Z",
+      "reading_time": 7,
+      "description": "Your phone has had an NFC chip for years. It's the thing that makes tap-to-pay work. What most web...",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "react",
+        "javascript",
+        "webdev",
+        "nfc"
+      ],
+      "relevance": 69
+    },
+    {
       "id": "martinfowler-aHR0cHM6Ly9tYX",
       "title": "Fragments: December 15",
       "url": "https://martinfowler.com/fragments/2026-12-15.html",
@@ -630,6 +845,28 @@
         "Software Engineering"
       ],
       "relevance": 88
+    },
+    {
+      "id": "devto-5263513",
+      "title": "Show DEV: Building RepoChronology — Interactive Architecture Graphs, Guided Spotlights & Live Sandboxes (PART: 2)",
+      "url": "https://dev.to/necoz/show-dev-building-repochronology-interactive-architecture-graphs-guided-spotlights-live-1n79",
+      "author": "QuantumTechCoder",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-15T14:28:01Z",
+      "reading_time": 2,
+      "description": "Part 2 of the RepoChronology series: building an interactive pan/zoom/drag Architecture Graph, Guided Code Spotlights, Annotated Diffs, and Director's Commentary.",
+      "topics": [
+        "arquitetura",
+        "fullstack"
+      ],
+      "tags": [
+        "showdev",
+        "react",
+        "discuss",
+        "typescript"
+      ],
+      "relevance": 82
     },
     {
       "id": "devto-5272813",
@@ -784,25 +1021,6 @@
       "relevance": 88
     },
     {
-      "id": "tabnews-0857a5a9-8184-411f-9db5-865ead823b0a",
-      "title": "Pitch: LiWD v0.2.0 Linux in Windows Desktop agora com 6 distros disponíveis para você instalar no Windows",
-      "url": "https://www.tabnews.com.br/TitenQ/liwd-v0-2-0-linux-in-windows-desktop-agora-com-6-distros-disponiveis-para-voce-instalar-no-windows",
-      "author": "TitenQ",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-12-13T21:09:15.980Z",
-      "reading_time": null,
-      "description": "Artigo em destaque na comunidade TabNews (5 tabcoins).",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 79
-    },
-    {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
       "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
       "url": "https://blog.cloudflare.com/pq-your-domain/",
@@ -870,30 +1088,6 @@
         "Durable Objects"
       ],
       "relevance": 88
-    },
-    {
-      "id": "cloudflareblog-aHR0cHM6Ly9ibG",
-      "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
-      "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
-      "author": "Neil Brown",
-      "source": "Cloudflare Blog",
-      "lang": "en",
-      "published_at": "2026-12-10T14:00:00.000Z",
-      "reading_time": null,
-      "description": "Most tools find cloud misconfigurations after they're live. Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect.",
-      "topics": [
-        "cloud",
-        "qualidade"
-      ],
-      "tags": [
-        "Cloud",
-        "Systems",
-        "AWS",
-        "Cloud Security",
-        "Cloud Workload Security",
-        "Cloudflare One"
-      ],
-      "relevance": 94
     },
     {
       "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
