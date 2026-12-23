@@ -143,21 +143,37 @@ export function renderCommandCenter() {
       : 0
   };
 
-  const dynamicProfiles = buildDynamicRoleProfiles(resume);
-  const activeProfileObj = dynamicProfiles.find((p) => p.id === prefs.targetRole) || dynamicProfiles[0];
-  const skillMap = classifyProfileSkills({ resume, evidenceBank, learningRecords, studyProgress });
+  const careerProfile = window.careerProfile || null;
+  const enrichedResume = careerProfile
+    ? {
+      ...resume,
+      skills: [
+        ...(Array.isArray(resume?.skills) ? resume.skills : []),
+        ...(Array.isArray(careerProfile.skills) && careerProfile.skills.length
+          ? [{ group: "Perfil de Carreira", items: [careerProfile.skills.join(", ")] }]
+          : []),
+      ],
+      education: [
+        ...(Array.isArray(resume?.education) ? resume.education : []),
+        ...(careerProfile.education ? [{ degree: careerProfile.education, institution: "", date: "" }] : []),
+      ],
+    }
+    : resume;
+  const skillMap = classifyProfileSkills({ resume: enrichedResume, evidenceBank, learningRecords, studyProgress });
   const scoredJobs = jobs
     .map((job) => ({
       job,
       ...scoreJobExplainable(job, {
         skillMap,
-        targetRole: activeProfileObj.id,
-        targetSeniority: prefs.targetSeniority,
+        targetRole: "auto_history_trends",
+        targetSeniority: prefs.targetSeniority || "mid",
         expectedMinSalaryUsd: prefs.expectedMinSalaryUsd,
         allJobs: jobs
       })
     }))
     .sort((a, b) => b.totalScore - a.totalScore);
+  const compatibleJobs = scoredJobs.filter((j) => j.totalScore >= 55);
+  const displayJobs = compatibleJobs.length ? compatibleJobs : scoredJobs;
 
   const skillGap = computeSkillGapRadar({ jobs, skillMap, marketSnapshots: snapshots });
   const analytics = computeConversionAnalytics(applications);
@@ -307,13 +323,11 @@ export function renderCommandCenter() {
     <section class="card ci-section">
       <div class="ci-section-head">
         <div>
-          <h2 class="card-title">Job Intelligence — Match Explicável por Perfil</h2>
-          <p class="card-sub">Pontuação transparente por critério, separando Lacuna de Skill, Lacuna de Experiência e Lacuna de Evidência.</p>
+          <h2 class="card-title">Job Intelligence — Todas as Vagas Compatíveis (${displayJobs.length})</h2>
+          <p class="card-sub">Match automático baseado em todos os seus conhecimentos, habilidades, experiências e formação — independente do título da vaga.</p>
         </div>
         <div class="ci-controls-inline">
-          <select id="ciTargetRole" aria-label="Perfil alvo baseado no histórico e tendências">
-            ${dynamicProfiles.map((p) => `<option value="${esc(p.id)}" ${activeProfileObj.id === p.id ? "selected" : ""}>${esc(p.label)}</option>`).join("")}
-          </select>
+          <span class="meta-chip sector">✨ Automático (todos os títulos)</span>
           <select id="ciTargetSeniority" aria-label="Senioridade alvo">
             <option value="junior" ${prefs.targetSeniority === "junior" ? "selected" : ""}>Alvo: Júnior</option>
             <option value="mid" ${prefs.targetSeniority === "mid" ? "selected" : ""}>Alvo: Pleno / Mid</option>
@@ -322,7 +336,7 @@ export function renderCommandCenter() {
         </div>
       </div>
 
-      ${!scoredJobs.length ? `
+      ${!displayJobs.length ? `
         <div class="empty-state">
           <p>Nenhuma vaga carregada ainda. Abra a aba <strong>Vagas</strong> para carregar ou atualizar o feed diário.</p>
           <button type="button" class="btn btn-primary btn-sm" data-open-tab="tab-jobs">Ir para Vagas</button>
@@ -330,7 +344,7 @@ export function renderCommandCenter() {
       ` : `
         <div class="ci-match-layout">
           <div class="ci-job-list">
-            ${scoredJobs.slice(0, 8).map((item) => `
+            ${displayJobs.slice(0, 30).map((item) => `
               <button type="button" class="ci-job-pick ${selectedJob && String(selectedJob.jobId) === String(item.jobId) ? "active" : ""}" data-pick-job="${esc(item.jobId)}">
                 <div>
                   <strong>${esc(item.title)}</strong>
