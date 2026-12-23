@@ -2816,7 +2816,102 @@ let onboardingAiKit = null;
 let onboardingKitLang = "pt";
 let onboardingUploadedResume = null;
 let onboardingStep = 1;
+let profilePopupSnoozed = false;
 const OB_TOTAL_STEPS = 5;
+
+function computeProfileCompleteness(profile) {
+	if (!profile) return { pct: 0, isComplete: false, missing: [] };
+	const checks = [
+		{
+			id: "basic",
+			ok: Boolean(profile.name && profile.role && profile.area),
+			label: "Objetivo e área de atuação",
+			step: 1,
+		},
+		{
+			id: "skills",
+			ok: Array.isArray(profile.skills) && profile.skills.length >= 2,
+			label: "Principais habilidades (mín. 2)",
+			step: 2,
+		},
+		{
+			id: "education",
+			ok: Boolean(profile.education && String(profile.education).trim().length > 2),
+			label: "Formação ou curso principal",
+			step: 2,
+		},
+		{
+			id: "location",
+			ok: Boolean(profile.city && String(profile.city).trim().length > 1),
+			label: "Cidade / localização e preferências de vagas",
+			step: 3,
+		},
+		{
+			id: "experiences",
+			ok:
+				(Array.isArray(profile.experiences_raw) && profile.experiences_raw.length > 0) ||
+				Boolean(profile.top_project || profile.highlight),
+			label: "Experiências com suas palavras",
+			step: 4,
+		},
+		{
+			id: "links_ai",
+			ok: Boolean(profile.linkedin || profile.portfolio || profile.github || profile.ai_kit),
+			label: "Links profissionais ou Kit IA (PT/EN)",
+			step: 5,
+		},
+	];
+	const doneCount = checks.filter((c) => c.ok).length;
+	const pct = Math.round((doneCount / checks.length) * 100);
+	const missing = checks.filter((c) => !c.ok);
+	return { pct, isComplete: missing.length === 0, missing };
+}
+
+function updateProfileCompletionUI() {
+	const dot = document.getElementById("profileIncompleteDot");
+	const popup = document.getElementById("profileReminderPopup");
+	const isReadyScreen = document.body.classList.contains("auth-ready");
+
+	if (!cloudUser || !careerProfile) {
+		dot?.classList.add("hidden");
+		popup?.classList.add("hidden");
+		return;
+	}
+
+	const { pct, isComplete, missing } = computeProfileCompleteness(careerProfile);
+	if (dot) {
+		dot.classList.toggle("hidden", isComplete);
+		dot.title = isComplete
+			? "Perfil completo"
+			: `Perfil ${pct}% completo — faltam ${missing.length} ${missing.length === 1 ? "item" : "itens"}`;
+	}
+
+	if (!popup) return;
+	if (isComplete || !isReadyScreen || profilePopupSnoozed) {
+		popup.classList.add("hidden");
+		return;
+	}
+
+	const titleEl = document.getElementById("prpTitle");
+	const fillEl = document.getElementById("prpProgressFill");
+	const listEl = document.getElementById("prpMissingList");
+	if (titleEl) titleEl.textContent = `Complete seu perfil (${pct}%)`;
+	if (fillEl) fillEl.style.width = `${pct}%`;
+	if (listEl) {
+		listEl.innerHTML = missing
+			.map(
+				(m) => `<li><button type="button" class="prp-missing-btn" data-prp-step="${m.step}"><span>${escapeHtml(m.label)}</span><span class="muted">Passo ${m.step} →</span></button></li>`,
+			)
+			.join("");
+		listEl.querySelectorAll("[data-prp-step]").forEach((btn) => {
+			btn.addEventListener("click", () => {
+				const step = Number(btn.dataset.prpStep) || 1;
+				openOnboarding({ isEdit: true, hasExistingResume: true, initialStep: step });
+			});
+		});
+	}
+	popup.classList.remove("hidden");
+}
 
 const AREA_SKILL_PRESETS = {
 	"Administração & Gestão": ["Excel Avançado", "Power BI", "Gestão de Projetos", "SAP / ERP", "Indicadores (KPIs)", "Planejamento Estratégico", "Processos / BPM", "Atendimento ao Cliente", "Liderança", "Pacote Office"],
@@ -2890,6 +2985,7 @@ function setAppAuthState(state) {
 	document.body.classList.add(`auth-${state}`);
 	document.getElementById("authLanding")?.classList.toggle("hidden", state !== "required");
 	document.getElementById("onboardingView")?.classList.toggle("hidden", state !== "onboarding");
+	updateProfileCompletionUI();
 }
 
 function onCloud(cb) {
@@ -3276,7 +3372,7 @@ function renderObAiKitPreview() {
 	});
 }
 
-function openOnboarding({ isEdit = false, hasExistingResume = false } = {}) {
+function openOnboarding({ isEdit = false, hasExistingResume = false, initialStep = 1 } = {}) {
 	onboardingContext = { isEdit, hasExistingResume };
 	const emailEl = document.getElementById("onboardingUserEmail");
 	if (emailEl && cloudUser) emailEl.textContent = cloudUser.email;
@@ -3408,7 +3504,7 @@ function openOnboarding({ isEdit = false, hasExistingResume = false } = {}) {
 		saveBtn.querySelector("span").textContent = isEdit ? "Salvar alterações" : "Salvar perfil e começar";
 	}
 
-	setObStep(1);
+	setObStep(initialStep);
 	setAppAuthState("onboarding");
 	window.scrollTo({ top: 0, behavior: "instant" });
 }
@@ -3601,6 +3697,33 @@ function setupOnboarding() {
 		});
 	});
 	document.getElementById("btnObPrev")?.addEventListener("click", () => setObStep(onboardingStep - 1));
+	document.getElementById("btnObSkipLater")?.addEventListener("click", () => {
+		const name = document.getElementById("obName")?.value.trim();
+		const role = document.getElementById("obRole")?.value.trim();
+		if (!name || !role) {
+			const errEl = document.getElementById("onboardingError");
+			if (errEl) {
+				errEl.textContent = "Preencha apenas seu nome e cargo/profissão (Passo 1) para entrar agora e completar o resto depois.";
+				errEl.hidden = false;
+			}
+			setObStep(1);
+			return;
+		}
+		profilePopupSnoozed = false;
+		document.getElementById("onboardingForm")?.requestSubmit();
+	});
+	document.getElementById("btnPrpMinimize")?.addEventListener("click", () => {
+		profilePopupSnoozed = true;
+		updateProfileCompletionUI();
+	});
+	document.getElementById("btnPrpLater")?.addEventListener("click", () => {
+		profilePopupSnoozed = true;
+		updateProfileCompletionUI();
+	});
+	document.getElementById("btnPrpCompleteNow")?.addEventListener("click", () => {
+		const { missing } = computeProfileCompleteness(careerProfile);
+		openOnboarding({ isEdit: true, hasExistingResume: true, initialStep: missing[0]?.step || 2 });
+	});
 	document.getElementById("btnObNext")?.addEventListener("click", () => {
 		if (onboardingStep === 1) {
 			const name = document.getElementById("obName")?.value.trim();
@@ -3855,11 +3978,13 @@ function setupOnboarding() {
 
 			applyCareerProfileToUI();
 			window.dispatchEvent(new CustomEvent("career-profile-updated", { detail: profile }));
+			const comp = computeProfileCompleteness(profile);
+			if (comp.isComplete) profilePopupSnoozed = false;
 			setAppAuthState("ready");
 			notify(
-				onboardingContext.isEdit
-					? "Perfil de carreira atualizado! Vagas e eventos reordenados para você."
-					: `Bem-vinda(o), ${name.split(" ")[0]}! Seu Career Studio foi personalizado.`,
+				comp.isComplete
+					? "Perfil 100% completo! Tudo personalizado para a sua carreira."
+					: `Perfil salvo (${comp.pct}%)! Você pode completar os itens restantes quando quiser.`,
 				"success",
 			);
 		} catch (err) {

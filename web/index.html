@@ -189,11 +189,11 @@
 
         <!-- Stepper visual dos 5 passos -->
         <nav class="ob-stepper" id="obStepper" aria-label="Etapas do cadastro">
-          <button type="button" class="ob-step-pill active" data-ob-goto="1" aria-current="step"><span>1</span> Objetivo</button>
+          <button type="button" class="ob-step-pill active" data-ob-goto="1" aria-current="step"><span>1</span> Essencial *</button>
           <button type="button" class="ob-step-pill" data-ob-goto="2"><span>2</span> Habilidades</button>
           <button type="button" class="ob-step-pill" data-ob-goto="3"><span>3</span> Vagas &amp; Local</button>
           <button type="button" class="ob-step-pill" data-ob-goto="4"><span>4</span> Experiências</button>
-          <button type="button" class="ob-step-pill" data-ob-goto="5"><span>5</span> IA &amp; Finalizar</button>
+          <button type="button" class="ob-step-pill" data-ob-goto="5"><span>5</span> IA &amp; Links</button>
         </nav>
 
         <form id="onboardingForm" novalidate>
@@ -508,9 +508,10 @@
             <button type="button" id="btnCancelOnboarding" class="btn btn-ghost hidden">Cancelar</button>
             <button type="button" id="btnObPrev" class="btn btn-secondary hidden">← Voltar</button>
             <span class="spacer" style="flex:1"></span>
+            <button type="button" id="btnObSkipLater" class="btn btn-ghost">Preencher o resto depois</button>
             <button type="button" id="btnObNext" class="btn btn-primary btn-lg">Próximo passo →</button>
             <button type="submit" id="btnSaveOnboarding" class="btn btn-primary btn-lg hidden">
-              <svg aria-hidden="true"><use href="#i-check"/></svg><span>Salvar perfil e começar</span>
+              <svg aria-hidden="true"><use href="#i-check"/></svg><span>Salvar perfil completo</span>
             </button>
           </div>
         </form>
@@ -576,7 +577,7 @@
             <button type="button" id="btnSignOut" class="btn btn-icon-only" title="Sair da conta" aria-label="Sair da conta"><svg aria-hidden="true"><use href="#i-logout"/></svg></button>
           </div>
           <button type="button" id="btnEditProfile" class="btn btn-ghost btn-block hidden" title="Editar dados da sua carreira para personalizar vagas, eventos e currículo">
-            <svg aria-hidden="true"><use href="#i-users"/></svg><span>Perfil de carreira</span>
+            <svg aria-hidden="true"><use href="#i-users"/></svg><span>Perfil de carreira</span><span id="profileIncompleteDot" class="profile-notif-dot hidden" aria-label="Perfil incompleto"></span>
           </button>
         </div>
         <button type="button" id="btnSyncPortfolio" class="btn btn-ghost btn-block" title="Busca os dados mais recentes do seu portfólio no GitHub">
@@ -1398,6 +1399,26 @@
       </form>
     </div>
   </div>
+
+  <!-- Pop-up persistente de perfil incompleto (some quando completar 100%) -->
+  <aside id="profileReminderPopup" class="profile-reminder-popup hidden" role="dialog" aria-label="Complete seu perfil de carreira">
+    <div class="prp-head">
+      <div class="prp-title-wrap">
+        <span class="profile-notif-dot" aria-hidden="true"></span>
+        <strong id="prpTitle">Complete seu perfil (40%)</strong>
+      </div>
+      <button type="button" id="btnPrpMinimize" class="btn btn-icon-only" title="Minimizar por agora" aria-label="Minimizar lembrete">
+        <svg aria-hidden="true"><use href="#i-x"/></svg>
+      </button>
+    </div>
+    <div class="prp-progress-track"><div id="prpProgressFill" class="prp-progress-fill" style="width:40%"></div></div>
+    <p class="prp-sub">Preencha o que falta para melhorar seu currículo, match de vagas e textos da IA:</p>
+    <ul id="prpMissingList" class="prp-missing-list"></ul>
+    <div class="prp-actions">
+      <button type="button" id="btnPrpLater" class="btn btn-ghost btn-sm">Depois</button>
+      <button type="button" id="btnPrpCompleteNow" class="btn btn-primary btn-sm">Completar agora</button>
+    </div>
+  </aside>
 
   <!-- Notificações -->
   <div id="toasts" class="toasts" aria-live="polite"></div>
