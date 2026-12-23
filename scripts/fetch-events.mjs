@@ -4,6 +4,7 @@ import {
   cleanText,
   classifyEventLocation,
   detectEventTopics,
+  extractEventPrice,
   getEffectiveEventDate,
   isHackathonEvent,
   isTechEvent,
@@ -41,7 +42,8 @@ function normalizeEvent(raw) {
   const desc = cleanText(raw.description || "");
   const tags = [...new Set((raw.tags || []).map((t) => cleanText(t)).filter(Boolean))].slice(0, 8);
   const isHack = raw.event_type === "hackathon" || isHackathonEvent(title, desc, tags, raw.source);
-  const registrationDeadline = isHack ? (raw.registration_deadline || raw.start_date || raw.end_date) : (raw.registration_deadline || null);
+  const registrationStart = raw.registration_start || null;
+  const registrationDeadline = isHack ? (raw.registration_deadline || raw.end_date || raw.start_date) : (raw.registration_deadline || null);
   const effectiveDate = isHack ? registrationDeadline : raw.start_date;
 
   if (!isUpcomingEvent(effectiveDate)) return null;
@@ -62,22 +64,27 @@ function normalizeEvent(raw) {
   const topics = detectEventTopics(title, desc, tags);
   if (isHack && !topics.includes("hackathon")) topics.unshift("hackathon");
 
+  const price = cleanText(raw.price || "") || (raw.isFree ? "Gratuito" : "") || extractEventPrice(desc);
+  const prize = cleanText(raw.prize || "");
+
   return {
     id: raw.id,
     event_type: isHack ? "hackathon" : "event",
     title,
     organizer: cleanText(raw.organizer || raw.source || "Comunidade Tech"),
     url: raw.url,
+    registration_start: registrationStart,
+    registration_deadline: registrationDeadline,
     start_date: raw.start_date || registrationDeadline,
     end_date: raw.end_date || null,
-    registration_deadline: registrationDeadline,
     mode: loc.mode,
     location: loc.label,
     venue: cleanText(raw.venue || ""),
     description: desc.slice(0, 420),
     topics,
     tags,
-    price: raw.price || (raw.isFree ? "Gratuito" : ""),
+    price,
+    ...(prize ? { prize } : {}),
     source: raw.source
   };
 }
@@ -239,6 +246,10 @@ async function fetchAgendaTechBrSource() {
           const endIso = `${yearBlock.ano}-${mm}-${lastDay}T18:00:00-03:00`;
           const tipo = String(ev.tipo || "").toLowerCase();
 
+          const evPrice = ev.gratuito === true
+            ? "Gratuito"
+            : cleanText(ev.preco || ev.valor || ev.price || ev.inscricao || "");
+
           out.push(
             normalizeEvent({
               id: `agendabr-${yearBlock.ano}-${mm}-${firstDay}-${String(ev.nome || "").slice(0, 18).replace(/\W+/g, "")}`,
@@ -254,6 +265,7 @@ async function fetchAgendaTechBrSource() {
               isHybrid: tipo.includes("híbrido") || tipo.includes("hibrido"),
               description: `Evento ${ev.tipo || "tech"} listado na Agenda Tech Brasil${ev.cidade ? ` (${ev.cidade}/${ev.uf})` : ""}.`,
               tags: ["Brasil", ev.tipo || "Tech"].filter(Boolean),
+              price: evPrice,
               source: "Agenda Tech Brasil"
             })
           );
@@ -289,6 +301,7 @@ async function fetchConfsTechSource() {
     if (!block?.items) continue;
     for (const c of block.items) {
       if (!c.online && !/brazil|brasil/i.test(c.country || "")) continue;
+      const confPrice = c.free === true ? "Gratuito" : cleanText(c.price || c.ticketPrice || "");
       out.push(
         normalizeEvent({
           id: `confstech-${c.startDate}-${String(c.name || "").slice(0, 20).replace(/\W+/g, "")}`,
@@ -302,6 +315,7 @@ async function fetchConfsTechSource() {
           isOnline: Boolean(c.online),
           description: `Conferência internacional de ${block.topic}${c.cfpUrl ? " (Call for Papers aberto)" : ""}.`,
           tags: [block.topic, "Conferência", ...(c.online ? ["Online"] : [])],
+          price: confPrice,
           source: "Confs.tech"
         })
       );

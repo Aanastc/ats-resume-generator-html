@@ -104,6 +104,80 @@
       "token": "d2l",
       "name": "D2L (Brightspace)",
       "sector": "edtech"
+    },
+    {
+      "token": "datadog",
+      "name": "Datadog",
+      "sector": "tech"
+    },
+    {
+      "token": "cloudflare",
+      "name": "Cloudflare",
+      "sector": "tech"
+    },
+    {
+      "token": "stripe",
+      "name": "Stripe",
+      "sector": "tech"
+    },
+    {
+      "token": "twilio",
+      "name": "Twilio",
+      "sector": "tech"
+    },
+    {
+      "token": "mongodb",
+      "name": "MongoDB",
+      "sector": "tech"
+    },
+    {
+      "token": "postman",
+      "name": "Postman",
+      "sector": "tech"
+    },
+    {
+      "token": "figma",
+      "name": "Figma",
+      "sector": "tech"
+    },
+    {
+      "token": "brex",
+      "name": "Brex",
+      "sector": "tech"
+    },
+    {
+      "token": "hubspot",
+      "name": "HubSpot",
+      "sector": "tech"
+    },
+    {
+      "token": "airtable",
+      "name": "Airtable",
+      "sector": "tech"
+    },
+    {
+      "token": "coinbase",
+      "name": "Coinbase",
+      "sector": "tech"
+    },
+    {
+      "token": "hotmart",
+      "name": "Hotmart",
+      "sector": "edtech",
+      "city": "Belo Horizonte",
+      "br": true
+    },
+    {
+      "token": "olist",
+      "name": "Olist",
+      "sector": "tech",
+      "br": true
+    },
+    {
+      "token": "ifood",
+      "name": "iFood",
+      "sector": "tech",
+      "br": true
     }
   ],
   "lever": [
@@ -175,6 +249,41 @@
       "token": "absorblms",
       "name": "Absorb LMS",
       "sector": "edtech"
+    },
+    {
+      "token": "linear",
+      "name": "Linear",
+      "sector": "tech"
+    },
+    {
+      "token": "notion",
+      "name": "Notion",
+      "sector": "tech"
+    },
+    {
+      "token": "posthog",
+      "name": "PostHog",
+      "sector": "tech"
+    },
+    {
+      "token": "vanta",
+      "name": "Vanta",
+      "sector": "tech"
+    },
+    {
+      "token": "ramp",
+      "name": "Ramp",
+      "sector": "tech"
+    },
+    {
+      "token": "resend",
+      "name": "Resend",
+      "sector": "tech"
+    },
+    {
+      "token": "render",
+      "name": "Render",
+      "sector": "tech"
     }
   ],
   "gupy": [
@@ -381,6 +490,51 @@
     {
       "token": "seazone",
       "name": "Seazone",
+      "sector": "tech"
+    },
+    {
+      "token": "totvs",
+      "name": "TOTVS",
+      "sector": "tech"
+    },
+    {
+      "token": "ambevtech",
+      "name": "Ambev Tech",
+      "sector": "tech"
+    },
+    {
+      "token": "zup",
+      "name": "Zup Innovation",
+      "sector": "tech"
+    },
+    {
+      "token": "magazineluiza",
+      "name": "Magalu",
+      "sector": "tech"
+    },
+    {
+      "token": "grupoboticario",
+      "name": "Grupo Boticário",
+      "sector": "tech"
+    },
+    {
+      "token": "globo",
+      "name": "Globo",
+      "sector": "tech"
+    },
+    {
+      "token": "btgpactual",
+      "name": "BTG Pactual",
+      "sector": "tech"
+    },
+    {
+      "token": "xpinc",
+      "name": "XP Inc.",
+      "sector": "tech"
+    },
+    {
+      "token": "natura",
+      "name": "Natura &Co",
       "sector": "tech"
     }
   ],

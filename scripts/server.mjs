@@ -11,7 +11,8 @@ import { renderToHtml } from "../lib/render-files.mjs";
 import { buildJobsResponse } from "../lib/jobs-filter.mjs";
 import { buildEventsResponse } from "../lib/events.mjs";
 import { buildArticlesResponse } from "../lib/articles.mjs";
-import { adviseCareer, optimizeResume } from "../lib/gemini.mjs";
+import { checkRateLimit } from "../lib/runtime.mjs";
+import { adviseCareer, generateCareerKit, optimizeResume, parseUploadedResume } from "../lib/gemini.mjs";
 import { talentHandler } from "../lib/talent.mjs";
 import { projectIdeasHandler } from "../lib/project-ideas.mjs";
 import { atsScoreHandler } from "../lib/ats-handler.mjs";
@@ -30,10 +31,11 @@ app.use((req, res, next) => {
   res.setHeader("X-Frame-Options", "SAMEORIGIN");
   res.setHeader("Referrer-Policy", "strict-origin-when-cross-origin");
   res.setHeader("Permissions-Policy", "camera=(), microphone=(self), geolocation=()");
+  res.setHeader("X-Permitted-Cross-Domain-Policies", "none");
   next();
 });
 
-app.use(express.json({ limit: "2mb" }));
+app.use(express.json({ limit: "6mb" }));
 app.use(express.static(path.join(root, "web")));
 
 const dataDir = path.join(root, "data");
@@ -166,8 +168,16 @@ app.post("/api/ats-score", (req, res) => atsScoreHandler(req, res, { root }));
 
 // Otimização com Gemini
 app.post("/api/optimize", async (req, res) => {
+  const rl = checkRateLimit(req, { bucket: "optimize", max: 25, windowMs: 60_000 });
+  if (!rl.allowed) {
+    res.setHeader("Retry-After", String(rl.retryAfterSec || 60));
+    return res.status(429).json({ error: "Muitas requisições de IA em sequência. Aguarde 1 minuto." });
+  }
   const mode = req.query?.mode || req.body?.mode || "optimize";
-  const { resume, jobDescription, customApiKey, language, question, context } = req.body || {};
+  const { resume, jobDescription, customApiKey, language, question, context, profile, experiences, fileBase64, mimeType, textContent, fileName } = req.body || {};
+  if (fileBase64 && String(fileBase64).length > 5_800_000) {
+    return res.status(413).json({ error: "Arquivo muito grande (máximo 4 MB)." });
+  }
   const apiKey = customApiKey || process.env.GEMINI_API_KEY;
 
   if (!apiKey) {
@@ -179,6 +189,12 @@ app.post("/api/optimize", async (req, res) => {
   try {
     if (mode === "advisor") {
       return res.json(await adviseCareer({ question, context, apiKey }));
+    }
+    if (mode === "career_kit") {
+      return res.json(await generateCareerKit({ profile, experiences, apiKey }));
+    }
+    if (mode === "parse_cv") {
+      return res.json(await parseUploadedResume({ fileBase64, mimeType, textContent, fileName, apiKey }));
     }
     res.json(await optimizeResume({ resume, jobDescription, apiKey, language }));
   } catch (err) {

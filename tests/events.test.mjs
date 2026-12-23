@@ -4,6 +4,7 @@ import {
   buildGoogleCalendarUrl,
   classifyEventLocation,
   detectEventTopics,
+  extractEventPrice,
   filterEvents,
   getEffectiveEventDate,
   isHackathonEvent,
@@ -145,7 +146,12 @@ test("hackathons aceitam presencial em qualquer cidade de MG e online PT/EN, usa
   });
   assert.equal(parsed.length, 1);
   assert.equal(parsed[0].event_type, "hackathon");
+  assert.equal(parsed[0].registration_start, "2026-11-20T12:00:00Z");
   assert.equal(parsed[0].registration_deadline, "2026-12-22T23:59:00Z");
+  assert.equal(parsed[0].start_date, "2026-11-20T12:00:00Z");
+  assert.equal(parsed[0].end_date, "2026-12-22T23:59:00Z");
+  assert.equal(parsed[0].price, "Gratuito");
+  assert.equal(parsed[0].prize, "$20,000");
 
   // filterEvents usa registration_deadline para hackathons e filtra por kind="hackathon"
   const now = new Date("2026-11-29T12:00:00-03:00");
@@ -192,4 +198,23 @@ test("hackathons aceitam presencial em qualquer cidade de MG e online PT/EN, usa
   // Google Calendar agenda o prazo de inscrição do hackathon
   const calUrl = buildGoogleCalendarUrl(onlyHacks[0]);
   assert.match(calUrl, /Inscri%C3%A7%C3%A3o\+Hackathon|Inscri.*Hackathon/);
+});
+
+test("extractEventPrice e parseSymplaEvents extraem valor da inscrição sem confundir com premiação", () => {
+  assert.equal(extractEventPrice("Ingressos a partir de R$ 80,00 no lote 1"), "a partir de R$ 80,00");
+  assert.equal(extractEventPrice("Evento 100% gratuito com certificado"), "Gratuito");
+  assert.equal(extractEventPrice("Conference ticket US$ 199 online"), "US$ 199");
+  // Não deve confundir premiação com valor da inscrição
+  assert.equal(extractEventPrice("Hackathon online. Premiação: $20,000 em prêmios"), "");
+
+  const paidHtml = String.raw`{"url":"https://www.sympla.com.br/evento/summit-cloud-bh/999111","start_date_formats":{"pt":"Qua, 18 Nov - 2026 · 18:30"},"organizer":{"name":"Cloud BH"},"end_date_formats":{"pt":"Qua, 18 Nov - 2026 · 21:00"},"name":"Summit Cloud BH","city":"Belo Horizonte","state":"MG","is_free":false,"min_price":120}`;
+  const freeHtml = String.raw`{"url":"https://www.sympla.com.br/evento-online/meetup-ia/999222","start_date_formats":{"pt":"Qui, 19 Nov - 2026 · 19:00"},"organizer":{"name":"IA Brasil"},"end_date_formats":{"pt":"Qui, 19 Nov - 2026 · 21:00"},"name":"Meetup IA Brasil","is_free":true}`;
+
+  const paidList = parseSymplaEvents(paidHtml, { defaultCity: "Belo Horizonte", defaultState: "MG" });
+  assert.equal(paidList.length, 1);
+  assert.equal(paidList[0].price, "A partir de R$ 120,00");
+
+  const freeList = parseSymplaEvents(freeHtml, { defaultOnline: true });
+  assert.equal(freeList.length, 1);
+  assert.equal(freeList[0].price, "Gratuito");
 });

@@ -1804,8 +1804,9 @@ function applyJobFilters() {
 	const fromCompanies = visible.filter(
 		(j) => j.source_type === "empresa",
 	).length;
+	const highMatch = visible.filter((j) => j.score >= 98).length;
 	document.getElementById("jobsCount").innerHTML = allJobs.length
-		? `<strong>${visible.length}</strong> de ${allJobs.length} vagas · ${fromCompanies} direto do site da empresa`
+		? `<strong>${visible.length}</strong> de ${allJobs.length} vagas · ${fromCompanies} direto do site da empresa${highMatch ? ` · <strong>🔥 ${highMatch} com 98%+ match</strong>` : ""}`
 		: "Nenhuma vaga no banco ainda.";
 
 	const list = document.getElementById("jobsList");
@@ -1842,6 +1843,12 @@ function applyJobFilters() {
 
 function getCandidateSkillsList() {
 	const skills = [];
+	if (Array.isArray(careerProfile?.skills)) {
+		careerProfile.skills.forEach((s) => {
+			const clean = String(s || "").trim();
+			if (clean.length > 1) skills.push(clean);
+		});
+	}
 	(currentResume?.skills || []).forEach((group) => {
 		(group.items || []).forEach((item) =>
 			skills.push(
@@ -1956,14 +1963,33 @@ function evaluateJobMatch(job, candidateSkills) {
 		missingSkills.push(label);
 	}
 
-	let score = 50 + Math.min(30, uniqueMatches.length * 5);
+	// Score explicável: recompensa alta cobertura real da stack + zero requisitos faltantes + alinhamento de cargo/localidade
+	const totalDetected = uniqueMatches.length + missingSkills.length;
+	const coverage = totalDetected > 0 ? uniqueMatches.length / totalDetected : 0.65;
+	let score = 52 + Math.min(28, uniqueMatches.length * 6);
+	if (uniqueMatches.length >= 2 && missingSkills.length === 0) {
+		score += 14; // 100% dos requisitos detectados estão no perfil
+	} else if (coverage >= 0.8 && uniqueMatches.length >= 2) {
+		score += 9;
+	} else {
+		score -= Math.min(18, missingSkills.length * 4);
+	}
+
+	// Bônus por alinhamento com o cargo-alvo do perfil/currículo
+	const targetRoleText = norm(`${careerProfile?.role || ""} ${careerProfile?.area || ""} ${currentResume?.title || ""}`);
+	const titleNorm = norm(job.title || "");
+	const roleKeywords = ["full stack", "fullstack", "software engineer", "backend", "back-end", "frontend", "front-end", "cloud", "devops", "ai engineer", "node", "react", "python", "typescript"];
+	if (roleKeywords.some((kw) => targetRoleText.includes(kw) && titleNorm.includes(kw))) {
+		score += 5;
+	}
+
 	const isHealthcare = job.sector === "saude";
 	const isEdTech = job.sector === "edtech";
-	if (isHealthcare || isEdTech) score += 10; // setores-alvo
-	if (job.location_type === "bh") score += 8;
-	else if (job.location_type === "remote") score += 6;
+	if (isHealthcare || isEdTech) score += 6;
+	if (job.location_type === "bh") score += 6;
+	else if (job.location_type === "remote") score += 5;
 	if (job.source_type === "empresa") score += 2;
-	score = Math.max(35, Math.min(99, score));
+	score = Math.max(35, Math.min(99, Math.round(score)));
 	return {
 		score,
 		matchedSkills: uniqueMatches.slice(0, 6),
@@ -2747,6 +2773,20 @@ const EMPTY_RESUME = {
 };
 let cloudUnsubs = [];
 let authMode = "signin";
+let landingAuthMode = "signin";
+let careerProfile = null;
+let onboardingContext = { isEdit: false, hasExistingResume: false };
+let onboardingAiKit = null;
+let onboardingKitLang = "pt";
+let onboardingUploadedResume = null;
+const CAREER_PROFILE_LOCAL_PREFIX = "cs_career_profile_v1_";
+
+function setAppAuthState(state) {
+	document.body.classList.remove("auth-checking", "auth-required", "auth-onboarding", "auth-ready");
+	document.body.classList.add(`auth-${state}`);
+	document.getElementById("authLanding")?.classList.toggle("hidden", state !== "required");
+	document.getElementById("onboardingView")?.classList.toggle("hidden", state !== "onboarding");
+}
 
 function onCloud(cb) {
 	if (window.cloud) cb(window.cloud);
@@ -2756,16 +2796,1043 @@ function onCloud(cb) {
 		});
 }
 
+function setLandingAuthMode(mode) {
+	landingAuthMode = mode;
+	const isSignup = mode === "signup";
+	const isReset = mode === "reset";
+	document.querySelectorAll("[data-landing-mode]").forEach((b) => {
+		const on = b.dataset.landingMode === mode;
+		b.classList.toggle("active", on);
+		b.setAttribute("aria-selected", String(on));
+	});
+	const title = document.getElementById("landingAuthTitle");
+	if (title) {
+		title.textContent = isSignup
+			? "Criar sua conta"
+			: isReset
+				? "Recuperar senha"
+				: "Entrar no Career Studio";
+	}
+	const nameGroup = document.getElementById("landingNameGroup");
+	const passGroup = document.getElementById("landingPasswordGroup");
+	const passHint = document.getElementById("landingPasswordHint");
+	const passInput = document.getElementById("landingAuthPassword");
+	const submitBtn = document.getElementById("landingAuthSubmit");
+	const forgotBtn = document.getElementById("landingBtnForgot");
+	const googleBtn = document.getElementById("landingBtnGoogle");
+	const divider = document.querySelector("#authLanding .divider");
+	const seg = document.querySelector("#authLanding .segmented");
+
+	if (nameGroup) nameGroup.hidden = !isSignup;
+	if (passGroup) passGroup.hidden = isReset;
+	if (passHint) passHint.hidden = !isSignup;
+	if (passInput) passInput.autocomplete = isSignup ? "new-password" : "current-password";
+	if (submitBtn) {
+		submitBtn.textContent = isSignup
+			? "Criar conta com e-mail"
+			: isReset
+				? "Enviar link de recuperação"
+				: "Entrar com e-mail";
+	}
+	if (forgotBtn) {
+		forgotBtn.textContent = isReset ? "Voltar para o login" : "Esqueci minha senha";
+		forgotBtn.hidden = isSignup;
+	}
+	if (googleBtn) googleBtn.hidden = isReset;
+	if (divider) divider.hidden = isReset;
+	if (seg) seg.hidden = isReset;
+	showLandingAuthError("");
+}
+
+function showLandingAuthError(msg) {
+	const el = document.getElementById("landingAuthError");
+	if (!el) return;
+	el.textContent = msg;
+	el.hidden = !msg;
+}
+
+async function runLandingAuth(action, onSuccess) {
+	const submit = document.getElementById("landingAuthSubmit");
+	const google = document.getElementById("landingBtnGoogle");
+	if (submit) submit.disabled = true;
+	if (google) google.disabled = true;
+	showLandingAuthError("");
+	try {
+		if (!window.cloud) throw new Error("Serviço de login indisponível no momento. Recarregue a página.");
+		const result = await action();
+		if (result === null) return;
+		if (onSuccess) onSuccess();
+	} catch (err) {
+		showLandingAuthError(err.message || "Não foi possível concluir. Tente novamente.");
+		if (err?.code === "auth/configuration-not-found" || err?.code === "auth/operation-not-allowed" || err?.code === "auth/unauthorized-domain") {
+			document.getElementById("landingBtnLocalDemo")?.classList.remove("hidden");
+		}
+	} finally {
+		if (submit) submit.disabled = false;
+		if (google) google.disabled = false;
+	}
+}
+
+function setupLandingAuth() {
+	document.querySelectorAll("[data-landing-mode]").forEach((b) =>
+		b.addEventListener("click", () => setLandingAuthMode(b.dataset.landingMode)),
+	);
+	document.getElementById("landingBtnGoogle")?.addEventListener("click", () =>
+		runLandingAuth(() => window.cloud.signInWithGoogle()),
+	);
+	document.getElementById("landingBtnForgot")?.addEventListener("click", () =>
+		setLandingAuthMode(landingAuthMode === "reset" ? "signin" : "reset"),
+	);
+	document.getElementById("landingBtnLocalDemo")?.addEventListener("click", () => {
+		cloudUser = {
+			uid: "local-user",
+			name: "Visitante Local",
+			email: "modo-local@navegador",
+			photo: null,
+			verified: true,
+			provider: "local",
+			isOwner: true,
+			isLocalFallback: true,
+		};
+		renderAccount();
+		const localProfile = store.get(`${CAREER_PROFILE_LOCAL_PREFIX}${cloudUser.uid}`, null);
+		careerProfile = localProfile;
+		window.careerProfile = localProfile;
+		if (!careerProfile) {
+			openOnboarding({ isEdit: false, hasExistingResume: false });
+		} else {
+			applyCareerProfileToUI();
+			setAppAuthState("ready");
+		}
+		notify("Modo local ativado neste navegador. Ative o Firebase Auth no console para login Google na nuvem.", "info", { timeout: 8000 });
+	});
+	document.getElementById("landingAuthForm")?.addEventListener("submit", (e) => {
+		e.preventDefault();
+		const name = document.getElementById("landingAuthName")?.value || "";
+		const email = document.getElementById("landingAuthEmail")?.value || "";
+		const password = document.getElementById("landingAuthPassword")?.value || "";
+		if (landingAuthMode === "reset") {
+			return runLandingAuth(
+				() => window.cloud.resetPassword(email),
+				() => {
+					notify("Enviamos um link para redefinir a senha. Confira seu e-mail.", "success", { timeout: 8000 });
+					setLandingAuthMode("signin");
+				},
+			);
+		}
+		if (landingAuthMode === "signup" && password.length < 6) {
+			return showLandingAuthError("A senha precisa ter pelo menos 6 caracteres.");
+		}
+		runLandingAuth(() =>
+			landingAuthMode === "signup"
+				? window.cloud.signUp(name, email, password)
+				: window.cloud.signInWithEmail(email, password),
+		);
+	});
+}
+
+function buildResumeFromProfile(profile, user) {
+	const base = JSON.parse(JSON.stringify(EMPTY_RESUME));
+	const locParts = [profile.city, profile.state].filter(Boolean).join(", ");
+	const modText = (profile.modalities || []).join(" | ");
+	const aiPt = profile.ai_kit?.pt || null;
+	base.name = (profile.name || user?.name || "Seu nome").toUpperCase();
+	base.title = aiPt?.title || profile.role || `${profile.area || "Tecnologia"} (${profile.seniority || "Pleno"})`;
+	base.email = user?.email || "";
+	base.location = [locParts, modText].filter(Boolean).join(" · ");
+	base.linkedin_url = profile.linkedin || "";
+	base.github_url = profile.github || "";
+	base.website_url = profile.portfolio || "";
+	base.modalities = (profile.contracts || []).join(", ");
+	base.skills = profile.skills?.length
+		? [{ group: profile.area || "Principais Tecnologias", items: [profile.skills.join(", ")] }]
+		: [];
+	base.languages = (profile.languages || []).map((lang) => ({ language: lang, level: "" }));
+	if (profile.education) {
+		base.education = [{ degree: profile.education, institution: "", date: "" }];
+	}
+	const skillsSnippet = (profile.skills || []).slice(0, 6).join(", ");
+	base.summary =
+		aiPt?.summary ||
+		[
+			`${profile.role || "Profissional de Tecnologia"} (${profile.seniority || "Pleno"})`,
+			skillsSnippet ? `com foco em ${skillsSnippet}.` : ".",
+			modText ? `Disponível para atuação ${modText}.` : "",
+		]
+			.filter(Boolean)
+			.join(" ")
+			.replace(/\s+\./g, ".");
+
+	if (Array.isArray(aiPt?.experiences) && aiPt.experiences.length) {
+		base.experience = aiPt.experiences.map((ex) => ({
+			role: ex.role || profile.role || "Experiência",
+			company: ex.company || "",
+			date: ex.date || "",
+			bullets: Array.isArray(ex.bullets) ? ex.bullets.filter(Boolean) : [],
+		}));
+	} else if (Array.isArray(profile.experiences_raw) && profile.experiences_raw.length) {
+		base.experience = profile.experiences_raw
+			.filter((ex) => ex.role || ex.company || ex.what_i_did || ex.impact)
+			.map((ex) => ({
+				role: ex.role || profile.role || "Experiência",
+				company: ex.company || "",
+				date: ex.period || "",
+				bullets: [ex.what_i_did, ex.impact].map((s) => String(s || "").trim()).filter(Boolean),
+			}));
+	}
+	return base;
+}
+
+function createObExpCard(data = {}, idx = 0) {
+	const card = document.createElement("div");
+	card.className = "ob-exp-card";
+	card.innerHTML = `
+		<div class="ob-exp-card-head">
+			<span>Experiência #${idx + 1}</span>
+			<button type="button" class="btn btn-danger-ghost btn-sm" data-del-ob-exp>Remover</button>
+		</div>
+		<div class="grid-3">
+			<div class="form-group"><label>Cargo / Papel</label><input type="text" data-ob-exp-role placeholder="Ex.: Desenvolvedora Full Stack" value="${escapeHtml(data.role || "")}"></div>
+			<div class="form-group"><label>Empresa ou Projeto</label><input type="text" data-ob-exp-company placeholder="Ex.: Empresa X ou Projeto Freelance" value="${escapeHtml(data.company || "")}"></div>
+			<div class="form-group"><label>Período</label><input type="text" data-ob-exp-period placeholder="Ex.: 2024 – Atual" value="${escapeHtml(data.period || "")}"></div>
+		</div>
+		<div class="form-group">
+			<label>Descreva com suas palavras o que você fazia no dia a dia</label>
+			<textarea rows="2" data-ob-exp-what placeholder="Ex.: Eu criava telas em React, corrigia bugs na API em Node.js, integrava pagamentos e ajudava nas entregas...">${escapeHtml(data.what_i_did || "")}</textarea>
+		</div>
+		<div class="form-group">
+			<label>Qual problema você resolveu ou resultado gerou? (opcional)</label>
+			<textarea rows="2" data-ob-exp-impact placeholder="Ex.: Automatizei um processo manual que levava horas, reduzi erros em produção ou lancei um módulo novo...">${escapeHtml(data.impact || "")}</textarea>
+		</div>
+	`;
+	card.querySelector("[data-del-ob-exp]")?.addEventListener("click", () => {
+		const list = document.getElementById("obExperiencesList");
+		if (list && list.children.length > 1) {
+			card.remove();
+			renumberObExpCards();
+		} else {
+			card.querySelectorAll("input, textarea").forEach((el) => (el.value = ""));
+		}
+	});
+	return card;
+}
+
+function renumberObExpCards() {
+	document.querySelectorAll("#obExperiencesList .ob-exp-card").forEach((c, i) => {
+		const span = c.querySelector(".ob-exp-card-head span");
+		if (span) span.textContent = `Experiência #${i + 1}`;
+	});
+}
+
+function renderObExperienceRows(list = []) {
+	const box = document.getElementById("obExperiencesList");
+	if (!box) return;
+	box.innerHTML = "";
+	const rows = Array.isArray(list) && list.length ? list : [{}];
+	rows.forEach((item, idx) => box.appendChild(createObExpCard(item, idx)));
+}
+
+function collectObExperiences() {
+	const rows = [];
+	document.querySelectorAll("#obExperiencesList .ob-exp-card").forEach((c) => {
+		const role = c.querySelector("[data-ob-exp-role]")?.value.trim() || "";
+		const company = c.querySelector("[data-ob-exp-company]")?.value.trim() || "";
+		const period = c.querySelector("[data-ob-exp-period]")?.value.trim() || "";
+		const what_i_did = c.querySelector("[data-ob-exp-what]")?.value.trim() || "";
+		const impact = c.querySelector("[data-ob-exp-impact]")?.value.trim() || "";
+		if (role || company || period || what_i_did || impact) {
+			rows.push({ role, company, period, what_i_did, impact });
+		}
+	});
+	return rows;
+}
+
+function buildFallbackCareerKit(profile, experiences) {
+	const name = profile.name || "Profissional";
+	const role = profile.role || profile.area || "Tecnologia";
+	const skillsStr = (profile.skills || []).slice(0, 6).join(", ");
+	const modStr = (profile.modalities || []).join(" / ");
+	const ptExps = experiences.map((ex) => ({
+		role: ex.role || role,
+		company: ex.company || "Projeto / Empresa",
+		date: ex.period || "",
+		bullets: [ex.what_i_did, ex.impact].filter(Boolean),
+	}));
+	const enExps = ptExps.map((ex) => ({ ...ex }));
+	return {
+		pt: {
+			title: `${role}${profile.seniority ? ` (${profile.seniority})` : ""}`,
+			summary: `${role} (${profile.seniority || "Pleno"})${skillsStr ? ` com atuação prática em ${skillsStr}` : ""}. ${profile.highlight || "Foco em entregas confiáveis, qualidade de código e resolução de problemas reais."}${modStr ? ` Disponível para ${modStr}.` : ""}`,
+			linkedin_headline: `${role}${skillsStr ? ` | ${skillsStr}` : ""}`,
+			gupy_intro: `Olá! Sou ${name}, ${role} (${profile.seniority || "Pleno"}).${skillsStr ? ` Trabalho com ${skillsStr}.` : ""} ${profile.highlight || "Busco desafios onde eu possa gerar impacto técnico e evoluir continuamente."}`,
+			cover_letter: `Olá,\n\nMeu nome é ${name} e atuo como ${role} (${profile.seniority || "Pleno"})${skillsStr ? `, com experiência prática em ${skillsStr}` : ""}.\n\n${experiences[0]?.what_i_did || profile.highlight || "Ao longo da minha trajetória, participei do desenvolvimento e melhoria de soluções focadas em resultado e qualidade."}\n\nTenho grande interesse em contribuir com a equipe${modStr ? ` em formato ${modStr}` : ""} e fico à disposição para conversarmos sobre como minha experiência pode agregar ao time.\n\nAtenciosamente,\n${name}`,
+			interview_pitch: `Sou ${name}, ${role} com ${profile.years_experience || "experiência prática"} na área${skillsStr ? `, atuando principalmente com ${skillsStr}` : ""}. ${profile.top_project || profile.highlight || "Meu foco é entregar soluções confiáveis e evoluir continuamente com o time."}`,
+			challenge_star: profile.biggest_challenge ? `Em um desafio recente: ${profile.biggest_challenge}` : "",
+			why_moving_answer: profile.why_moving || "",
+			experiences: ptExps,
+		},
+		en: {
+			title: `${role}${profile.seniority ? ` (${profile.seniority})` : ""}`,
+			summary: `${role} (${profile.seniority || "Mid-level"})${skillsStr ? ` experienced with ${skillsStr}` : ""}. Focused on delivering reliable software and solving real business problems.${modStr ? ` Open to ${modStr}.` : ""}`,
+			linkedin_headline: `${role}${skillsStr ? ` | ${skillsStr}` : ""}`,
+			gupy_intro: `Hi! I'm ${name}, a ${role}${skillsStr ? ` focused on ${skillsStr}` : ""}. I enjoy building reliable products and collaborating with teams to solve real-world engineering challenges.`,
+			cover_letter: `Hello Hiring Team,\n\nMy name is ${name}, and I am a ${role}${skillsStr ? ` working with ${skillsStr}` : ""}.\n\nThroughout my experience, I have contributed to building, maintaining, and improving production systems with a focus on quality and practical impact.\n\nI would love the opportunity to discuss how my background aligns with your team's goals.\n\nBest regards,\n${name}`,
+			interview_pitch: `I'm ${name}, a ${role}${skillsStr ? ` working with ${skillsStr}` : ""}. I focus on building reliable solutions and collaborating closely with teams to solve real business and technical problems.`,
+			challenge_star: "",
+			why_moving_answer: "",
+			experiences: enExps,
+		},
+	};
+}
+
+function renderObAiKitPreview() {
+	const box = document.getElementById("obAiKitPreview");
+	const content = document.getElementById("obAiKitContent");
+	if (!box || !content) return;
+	if (!onboardingAiKit) {
+		box.classList.add("hidden");
+		return;
+	}
+	box.classList.remove("hidden");
+	document.querySelectorAll("[data-ob-kit-lang]").forEach((btn) => {
+		const on = btn.dataset.obKitLang === onboardingKitLang;
+		btn.classList.toggle("active", on);
+		btn.setAttribute("aria-selected", String(on));
+	});
+
+	const langData = onboardingAiKit[onboardingKitLang] || onboardingAiKit.pt || {};
+	const isEn = onboardingKitLang === "en";
+	const blocks = [
+		{ id: "summary", title: isEn ? "ATS Professional Summary (Resume)" : "Resumo Profissional ATS (Currículo)", text: langData.summary || "" },
+		{ id: "headline", title: isEn ? "LinkedIn Headline" : "Headline para LinkedIn", text: langData.linkedin_headline || "" },
+		{ id: "gupy", title: isEn ? "About / Tell Us About Yourself (Greenhouse, Lever, Workday, LinkedIn)" : "Texto “Apresente-se / Sobre” (Gupy, LinkedIn, Greenhouse, Workday)", text: langData.gupy_intro || "" },
+		{ id: "cover", title: isEn ? "Cover Letter (Ready to Send)" : "Carta de Apresentação (Pronta para Enviar)", text: langData.cover_letter || "" },
+		{ id: "pitch", title: isEn ? "30s Interview Pitch (“Tell me about yourself”)" : "Pitch de Entrevista (“Fale sobre você” em 30s)", text: langData.interview_pitch || "" },
+		{ id: "challenge", title: isEn ? "STAR Answer — Biggest Challenge" : "Resposta STAR — Maior Desafio Superado", text: langData.challenge_star || "" },
+		{ id: "why_moving", title: isEn ? "Interview Answer — Why Looking for a New Role" : "Resposta de Entrevista — Por que busca nova oportunidade", text: langData.why_moving_answer || "" },
+	];
+
+	const exps = Array.isArray(langData.experiences) ? langData.experiences : [];
+	const expPlainText = exps
+		.map((ex) => `${ex.role || ""}${ex.company ? ` — ${ex.company}` : ""}${ex.date ? ` (${ex.date})` : ""}\n${(ex.bullets || []).map((b) => `• ${b}`).join("\n")}`)
+		.join("\n\n");
+
+	content.innerHTML =
+		blocks
+			.filter((b) => b.text)
+			.map(
+				(b) => `
+			<div class="ob-kit-block">
+				<div class="ob-kit-block-head">
+					<strong>${escapeHtml(b.title)}</strong>
+					<button type="button" class="btn btn-ghost btn-sm" data-copy-kit="${b.id}">${icon("copy")}<span>Copiar</span></button>
+				</div>
+				<p class="ob-kit-text">${escapeHtml(b.text)}</p>
+			</div>`,
+			)
+			.join("") +
+		(exps.length
+			? `<div class="ob-kit-block">
+				<div class="ob-kit-block-head">
+					<strong>${isEn ? "ATS-Optimized Experience Bullets" : "Experiências Otimizadas para Currículo ATS"}</strong>
+					<button type="button" class="btn btn-ghost btn-sm" data-copy-kit="experiences">${icon("copy")}<span>Copiar</span></button>
+				</div>
+				${exps
+					.map(
+						(ex) => `<div class="ob-kit-exp">
+					<strong>${escapeHtml(ex.role || "")}${ex.company ? ` · ${escapeHtml(ex.company)}` : ""}</strong>${ex.date ? ` <span class="muted">(${escapeHtml(ex.date)})</span>` : ""}
+					<ul>${(ex.bullets || []).map((b) => `<li>${escapeHtml(b)}</li>`).join("")}</ul>
+				</div>`,
+					)
+					.join("")}
+			</div>`
+			: "");
+
+	const copyMap = {
+		summary: langData.summary || "",
+		headline: langData.linkedin_headline || "",
+		gupy: langData.gupy_intro || "",
+		cover: langData.cover_letter || "",
+		pitch: langData.interview_pitch || "",
+		challenge: langData.challenge_star || "",
+		why_moving: langData.why_moving_answer || "",
+		experiences: expPlainText,
+	};
+	content.querySelectorAll("[data-copy-kit]").forEach((btn) => {
+		btn.addEventListener("click", async () => {
+			const txt = copyMap[btn.dataset.copyKit] || "";
+			if (!txt) return;
+			try {
+				await navigator.clipboard.writeText(txt);
+				notify("Texto copiado!", "success");
+			} catch {
+				notify("Não foi possível copiar automaticamente.", "error");
+			}
+		});
+	});
+}
+
+function openOnboarding({ isEdit = false, hasExistingResume = false } = {}) {
+	onboardingContext = { isEdit, hasExistingResume };
+	const emailEl = document.getElementById("onboardingUserEmail");
+	if (emailEl && cloudUser) emailEl.textContent = cloudUser.email;
+
+	const src = careerProfile || {};
+	const nameEl = document.getElementById("obName");
+	const roleEl = document.getElementById("obRole");
+	const areaEl = document.getElementById("obArea");
+	const senEl = document.getElementById("obSeniority");
+	const cityEl = document.getElementById("obCity");
+	const stateEl = document.getElementById("obState");
+	const liEl = document.getElementById("obLinkedin");
+	const ghEl = document.getElementById("obGithub");
+	const pfEl = document.getElementById("obPortfolio");
+	const extraEl = document.getElementById("obSkillsExtra");
+	const errEl = document.getElementById("onboardingError");
+
+	if (errEl) {
+		errEl.textContent = "";
+		errEl.hidden = true;
+	}
+	if (nameEl) nameEl.value = src.name || cloudUser?.name || "";
+	if (roleEl) roleEl.value = src.role || "";
+	if (areaEl && src.area) areaEl.value = src.area;
+	if (senEl && src.seniority) senEl.value = src.seniority;
+	const yearsEl = document.getElementById("obYearsExp");
+	if (yearsEl && src.years_experience) yearsEl.value = src.years_experience;
+	const availEl = document.getElementById("obAvailability");
+	if (availEl && src.availability) availEl.value = src.availability;
+	const salCltEl = document.getElementById("obSalaryClt");
+	if (salCltEl) salCltEl.value = src.salary_clt || "";
+	const salPjEl = document.getElementById("obSalaryPj");
+	if (salPjEl) salPjEl.value = src.salary_pj || "";
+	const sizeEl = document.getElementById("obCompanySize");
+	if (sizeEl && src.company_size) sizeEl.value = src.company_size;
+	const eduEl = document.getElementById("obEducation");
+	if (eduEl) eduEl.value = src.education || "";
+	const certEl = document.getElementById("obCertifications");
+	if (certEl) certEl.value = src.certifications || "";
+	const learnEl = document.getElementById("obLearningGoals");
+	if (learnEl) learnEl.value = src.learning_goals || "";
+	const projEl = document.getElementById("obTopProject");
+	if (projEl) projEl.value = src.top_project || "";
+	const chalEl = document.getElementById("obBiggestChallenge");
+	if (chalEl) chalEl.value = src.biggest_challenge || "";
+	const whyEl = document.getElementById("obWhyMoving");
+	if (whyEl) whyEl.value = src.why_moving || "";
+	const selectedSectors = new Set(src.sectors || []);
+	document.querySelectorAll("#obSectors [data-ob-sector]").forEach((btn) => {
+		const active = selectedSectors.has(btn.dataset.obSector);
+		btn.classList.toggle("active", active);
+		btn.setAttribute("aria-pressed", String(active));
+	});
+	if (cityEl) cityEl.value = src.city || "";
+	if (stateEl) stateEl.value = src.state || "";
+	if (liEl) liEl.value = src.linkedin || "";
+	if (ghEl) ghEl.value = src.github || "";
+	if (pfEl) pfEl.value = src.portfolio || "";
+
+	const presetSkills = new Set();
+	document.querySelectorAll("#obSkillChips [data-ob-skill]").forEach((btn) => {
+		presetSkills.add(btn.dataset.obSkill.toLowerCase());
+		const active = (src.skills || []).some((s) => s.toLowerCase() === btn.dataset.obSkill.toLowerCase());
+		btn.classList.toggle("active", active);
+		btn.setAttribute("aria-pressed", String(active));
+	});
+	if (extraEl) {
+		extraEl.value = (src.skills || []).filter((s) => !presetSkills.has(s.toLowerCase())).join(", ");
+	}
+
+	const selectedLangs = new Set(src.languages?.length ? src.languages : ["Português"]);
+	document.querySelectorAll("#obLanguages input[type='checkbox']").forEach((cb) => {
+		cb.checked = selectedLangs.has(cb.value);
+	});
+	const selectedMods = new Set(src.modalities?.length ? src.modalities : ["Remoto"]);
+	document.querySelectorAll("#obModalities input[type='checkbox']").forEach((cb) => {
+		if (cb.value === "Freelance") {
+			cb.checked = (src.contracts || []).includes("Freelance");
+		} else {
+			cb.checked = selectedMods.has(cb.value);
+		}
+	});
+	const scopeEl = document.getElementById("obJobScope");
+	if (scopeEl) scopeEl.value = src.job_scope || "both";
+	const contractEl = document.getElementById("obContractPref");
+	if (contractEl) {
+		if (src.contract_pref) contractEl.value = src.contract_pref;
+		else if ((src.contracts || []).includes("CLT") && !(src.contracts || []).includes("PJ")) contractEl.value = "clt";
+		else if ((src.contracts || []).includes("PJ") && !(src.contracts || []).includes("CLT")) contractEl.value = "pj";
+		else contractEl.value = "both";
+	}
+
+	const selectedInterests = new Set(src.interests || []);
+	document.querySelectorAll("#obInterests [data-ob-interest]").forEach((btn) => {
+		const active = selectedInterests.has(btn.dataset.obInterest);
+		btn.classList.toggle("active", active);
+		btn.setAttribute("aria-pressed", String(active));
+	});
+
+	renderObExperienceRows(src.experiences_raw || []);
+	const hlEl = document.getElementById("obHighlight");
+	if (hlEl) hlEl.value = src.highlight || "";
+	onboardingAiKit = src.ai_kit || null;
+	onboardingKitLang = "pt";
+	onboardingUploadedResume = null;
+	const uploadStatus = document.getElementById("obCvUploadStatus");
+	if (uploadStatus) {
+		uploadStatus.textContent = "";
+		uploadStatus.className = "ob-upload-status hidden";
+	}
+	document.getElementById("btnObRemoveCv")?.classList.add("hidden");
+	const cvFileInput = document.getElementById("obCvFileInput");
+	if (cvFileInput) cvFileInput.value = "";
+	const choiceTitle = document.getElementById("obResumeChoiceProfileTitle");
+	if (choiceTitle) choiceTitle.textContent = "Gerar currículo inicial com IA a partir das minhas respostas";
+	const aiStatusEl = document.getElementById("obAiStatus");
+	if (aiStatusEl) aiStatusEl.textContent = onboardingAiKit ? "Kit PT e EN salvo no seu perfil." : "";
+	renderObAiKitPreview();
+
+	const choiceGroup = document.getElementById("obResumeChoiceGroup");
+	if (choiceGroup) {
+		choiceGroup.classList.toggle("hidden", isEdit || hasExistingResume);
+		if (!isEdit && !hasExistingResume) {
+			const defaultChoice = cloudUser?.isOwner ? "template" : "profile";
+			const radio = choiceGroup.querySelector(`input[name="obResumeStart"][value="${defaultChoice}"]`);
+			if (radio) radio.checked = true;
+		}
+	}
+
+	document.getElementById("btnCancelOnboarding")?.classList.toggle("hidden", !isEdit);
+	const saveBtn = document.getElementById("btnSaveOnboarding");
+	if (saveBtn) {
+		saveBtn.querySelector("span").textContent = isEdit ? "Salvar alterações" : "Salvar perfil e começar";
+	}
+
+	setAppAuthState("onboarding");
+	window.scrollTo({ top: 0, behavior: "instant" });
+}
+
+function applyParsedResumeToOnboarding(parsed, fileName = "") {
+	const r = parsed?.resume || parsed;
+	const p = parsed?.profile || {};
+	if (!r || typeof r !== "object") return;
+
+	onboardingUploadedResume = {
+		...JSON.parse(JSON.stringify(EMPTY_RESUME)),
+		...r,
+		name: r.name || cloudUser?.name || "Seu nome",
+		email: r.email || cloudUser?.email || "",
+	};
+
+	const setIfVal = (id, val) => {
+		const el = document.getElementById(id);
+		if (el && val) el.value = val;
+	};
+	setIfVal("obName", p.name || r.name);
+	setIfVal("obRole", p.role || r.title);
+	setIfVal("obArea", p.area);
+	setIfVal("obSeniority", p.seniority);
+	setIfVal("obCity", p.city);
+	setIfVal("obState", p.state);
+	setIfVal("obEducation", p.education || (r.education?.[0] ? `${r.education[0].degree || ""}${r.education[0].institution ? ` — ${r.education[0].institution}` : ""}` : ""));
+	setIfVal("obCertifications", p.certifications);
+	setIfVal("obLinkedin", p.linkedin || r.linkedin_url);
+	setIfVal("obGithub", p.github || r.github_url);
+	setIfVal("obPortfolio", p.portfolio || r.website_url);
+
+	const extractedSkills = Array.isArray(p.skills) && p.skills.length
+		? p.skills
+		: (r.skills || []).flatMap((g) => (g.items || []).flatMap((i) => String(i).split(/[,;]+/).map((s) => s.trim()).filter(Boolean)));
+	if (extractedSkills.length) {
+		const preset = new Set();
+		document.querySelectorAll("#obSkillChips [data-ob-skill]").forEach((btn) => {
+			preset.add(btn.dataset.obSkill.toLowerCase());
+			const match = extractedSkills.some((s) => s.toLowerCase() === btn.dataset.obSkill.toLowerCase());
+			if (match) {
+				btn.classList.add("active");
+				btn.setAttribute("aria-pressed", "true");
+			}
+		});
+		const extras = [...new Set(extractedSkills.filter((s) => !preset.has(s.toLowerCase())))].slice(0, 15);
+		const extraEl = document.getElementById("obSkillsExtra");
+		if (extraEl && extras.length) extraEl.value = extras.join(", ");
+	}
+
+	if (Array.isArray(p.languages) && p.languages.length) {
+		const langSet = new Set(p.languages.map((l) => l.toLowerCase()));
+		document.querySelectorAll("#obLanguages input[type='checkbox']").forEach((cb) => {
+			if (langSet.has(cb.value.toLowerCase())) cb.checked = true;
+		});
+	}
+
+	const exps = Array.isArray(p.experiences_raw) && p.experiences_raw.length
+		? p.experiences_raw
+		: (r.experience || []).map((ex) => ({
+			role: ex.role || "",
+			company: ex.company || "",
+			period: ex.date || "",
+			what_i_did: (ex.bullets || []).join(" "),
+			impact: "",
+		}));
+	if (exps.length) renderObExperienceRows(exps);
+
+	const choiceTitle = document.getElementById("obResumeChoiceProfileTitle");
+	if (choiceTitle) {
+		choiceTitle.textContent = `Usar o currículo enviado (${fileName || "CV importado"}) como base`;
+	}
+	const profileRadio = document.querySelector('input[name="obResumeStart"][value="profile"]');
+	if (profileRadio) profileRadio.checked = true;
+}
+
+async function handleOnboardingCvFile(file) {
+	if (!file) return;
+	const statusEl = document.getElementById("obCvUploadStatus");
+	const removeBtn = document.getElementById("btnObRemoveCv");
+	const uploadBtn = document.getElementById("btnObUploadCv");
+	const setStatus = (msg, cls = "") => {
+		if (!statusEl) return;
+		statusEl.textContent = msg;
+		statusEl.className = `ob-upload-status ${cls}`.trim();
+	};
+
+	if (file.size > 4 * 1024 * 1024) {
+		setStatus("Arquivo muito grande (máximo 4 MB).", "error");
+		return;
+	}
+
+	const lowerName = file.name.toLowerCase();
+	if (lowerName.endsWith(".json")) {
+		try {
+			const text = await file.text();
+			const json = JSON.parse(text);
+			applyParsedResumeToOnboarding({ resume: json }, file.name);
+			setStatus(`✅ Currículo JSON "${file.name}" importado! Revise os campos preenchidos abaixo.`, "ok");
+			removeBtn?.classList.remove("hidden");
+		} catch {
+			setStatus("Arquivo JSON inválido.", "error");
+		}
+		return;
+	}
+
+	if (uploadBtn) uploadBtn.disabled = true;
+	setStatus(`Lendo "${file.name}" com IA para preencher seu perfil automaticamente…`);
+	try {
+		const payload = {
+			mode: "parse_cv",
+			fileName: file.name,
+			mimeType: file.type || "",
+			customApiKey: customApiKeyInput?.value?.trim() || undefined,
+		};
+		if (lowerName.endsWith(".txt") || lowerName.endsWith(".md")) {
+			payload.textContent = await file.text();
+		} else {
+			payload.fileBase64 = await new Promise((resolve, reject) => {
+				const reader = new FileReader();
+				reader.onload = () => resolve(String(reader.result || ""));
+				reader.onerror = () => reject(new Error("Falha ao ler arquivo."));
+				reader.readAsDataURL(file);
+			});
+		}
+
+		const res = await fetch("/api/optimize", {
+			method: "POST",
+			headers: { "Content-Type": "application/json" },
+			body: JSON.stringify(payload),
+		});
+		const data = await res.json().catch(() => null);
+		if (!res.ok || !data?.resume) {
+			throw new Error(data?.error || "Não foi possível extrair os dados do currículo.");
+		}
+		applyParsedResumeToOnboarding(data, file.name);
+		setStatus(`✅ Currículo "${file.name}" analisado com sucesso! Os campos abaixo foram preenchidos automaticamente.`, "ok");
+		removeBtn?.classList.remove("hidden");
+	} catch (err) {
+		setStatus(`Não foi possível ler "${file.name}": ${err.message}. Você pode preencher os campos abaixo e a IA gera seu currículo inicial.`, "error");
+	} finally {
+		if (uploadBtn) uploadBtn.disabled = false;
+	}
+}
+
+function setupOnboarding() {
+	const cvInput = document.getElementById("obCvFileInput");
+	const dropzone = document.getElementById("obCvDropzone");
+	document.getElementById("btnObUploadCv")?.addEventListener("click", () => cvInput?.click());
+	cvInput?.addEventListener("change", () => {
+		if (cvInput.files?.[0]) handleOnboardingCvFile(cvInput.files[0]);
+	});
+	document.getElementById("btnObRemoveCv")?.addEventListener("click", () => {
+		onboardingUploadedResume = null;
+		if (cvInput) cvInput.value = "";
+		document.getElementById("btnObRemoveCv")?.classList.add("hidden");
+		const st = document.getElementById("obCvUploadStatus");
+		if (st) st.className = "ob-upload-status hidden";
+		const choiceTitle = document.getElementById("obResumeChoiceProfileTitle");
+		if (choiceTitle) choiceTitle.textContent = "Gerar currículo inicial com IA a partir das minhas respostas";
+	});
+	if (dropzone) {
+		dropzone.addEventListener("dragover", (e) => {
+			e.preventDefault();
+			dropzone.classList.add("dragover");
+		});
+		dropzone.addEventListener("dragleave", () => dropzone.classList.remove("dragover"));
+		dropzone.addEventListener("drop", (e) => {
+			e.preventDefault();
+			dropzone.classList.remove("dragover");
+			const f = e.dataTransfer?.files?.[0];
+			if (f) handleOnboardingCvFile(f);
+		});
+	}
+	document.querySelectorAll("#obSkillChips [data-ob-skill]").forEach((btn) => {
+		btn.addEventListener("click", () => {
+			const next = !btn.classList.contains("active");
+			btn.classList.toggle("active", next);
+			btn.setAttribute("aria-pressed", String(next));
+		});
+	});
+	document.querySelectorAll("#obInterests [data-ob-interest]").forEach((btn) => {
+		btn.addEventListener("click", () => {
+			const next = !btn.classList.contains("active");
+			btn.classList.toggle("active", next);
+			btn.setAttribute("aria-pressed", String(next));
+		});
+	});
+	document.querySelectorAll("#obSectors [data-ob-sector]").forEach((btn) => {
+		btn.addEventListener("click", () => {
+			const next = !btn.classList.contains("active");
+			btn.classList.toggle("active", next);
+			btn.setAttribute("aria-pressed", String(next));
+		});
+	});
+	document.getElementById("btnOnboardingSignOut")?.addEventListener("click", async () => {
+		if (cloudUser?.isLocalFallback) {
+			cloudUser = null;
+			careerProfile = null;
+			window.careerProfile = null;
+			setAppAuthState("required");
+			return;
+		}
+		await window.cloud.signOut();
+	});
+	document.getElementById("btnCancelOnboarding")?.addEventListener("click", () => {
+		setAppAuthState("ready");
+	});
+	document.getElementById("btnAddObExp")?.addEventListener("click", () => {
+		const list = document.getElementById("obExperiencesList");
+		if (!list) return;
+		list.appendChild(createObExpCard({}, list.children.length));
+	});
+	document.querySelectorAll("[data-ob-kit-lang]").forEach((btn) => {
+		btn.addEventListener("click", () => {
+			onboardingKitLang = btn.dataset.obKitLang || "pt";
+			renderObAiKitPreview();
+		});
+	});
+	document.getElementById("btnGenerateCareerKit")?.addEventListener("click", async () => {
+		const btn = document.getElementById("btnGenerateCareerKit");
+		const statusEl = document.getElementById("obAiStatus");
+		const experiences = collectObExperiences();
+		const chipSkills = [...document.querySelectorAll("#obSkillChips [data-ob-skill].active")].map((b) => b.dataset.obSkill);
+		const extraSkills = (document.getElementById("obSkillsExtra")?.value || "")
+			.split(/[,;]+/)
+			.map((s) => s.trim())
+			.filter(Boolean);
+		const draftProfile = {
+			name: document.getElementById("obName")?.value.trim() || cloudUser?.name || "",
+			role: document.getElementById("obRole")?.value.trim() || "",
+			area: document.getElementById("obArea")?.value || "Full Stack",
+			seniority: document.getElementById("obSeniority")?.value || "Pleno",
+			years_experience: document.getElementById("obYearsExp")?.value || "",
+			availability: document.getElementById("obAvailability")?.value || "",
+			skills: [...new Set([...chipSkills, ...extraSkills])],
+			languages: [...document.querySelectorAll("#obLanguages input:checked")].map((cb) => cb.value),
+			city: document.getElementById("obCity")?.value.trim() || "",
+			state: (document.getElementById("obState")?.value.trim() || "").toUpperCase(),
+			job_scope: document.getElementById("obJobScope")?.value || "both",
+			contract_pref: document.getElementById("obContractPref")?.value || "both",
+			salary_clt: document.getElementById("obSalaryClt")?.value.trim() || "",
+			salary_pj: document.getElementById("obSalaryPj")?.value.trim() || "",
+			company_size: document.getElementById("obCompanySize")?.value || "",
+			sectors: [...document.querySelectorAll("#obSectors [data-ob-sector].active")].map((b) => b.dataset.obSector),
+			education: document.getElementById("obEducation")?.value.trim() || "",
+			certifications: document.getElementById("obCertifications")?.value.trim() || "",
+			learning_goals: document.getElementById("obLearningGoals")?.value.trim() || "",
+			top_project: document.getElementById("obTopProject")?.value.trim() || "",
+			biggest_challenge: document.getElementById("obBiggestChallenge")?.value.trim() || "",
+			why_moving: document.getElementById("obWhyMoving")?.value.trim() || "",
+			modalities: [...document.querySelectorAll("#obModalities input:checked")].map((cb) => cb.value).filter((v) => v !== "Freelance"),
+			contracts: (() => {
+				const cp = document.getElementById("obContractPref")?.value || "both";
+				const arr = cp === "clt" ? ["CLT"] : cp === "pj" ? ["PJ"] : ["CLT", "PJ"];
+				if (document.getElementById("obFreelance")?.checked) arr.push("Freelance");
+				return arr;
+			})(),
+			highlight: document.getElementById("obHighlight")?.value.trim() || "",
+		};
+
+		if (!draftProfile.role && !experiences.length && !draftProfile.highlight) {
+			if (statusEl) statusEl.textContent = "Preencha ao menos o cargo-alvo ou uma experiência para a IA aprimorar.";
+			return;
+		}
+
+		if (btn) btn.disabled = true;
+		if (statusEl) statusEl.textContent = "A IA está gerando seu currículo ATS, carta e textos para sites em PT e EN…";
+		try {
+			const res = await fetch("/api/optimize", {
+				method: "POST",
+				headers: { "Content-Type": "application/json" },
+				body: JSON.stringify({
+					mode: "career_kit",
+					profile: draftProfile,
+					experiences,
+					customApiKey: customApiKeyInput?.value?.trim() || undefined,
+				}),
+			});
+			const data = await res.json().catch(() => null);
+			if (!res.ok || !data?.pt) {
+				throw new Error(data?.error || "IA indisponível");
+			}
+			onboardingAiKit = data;
+			if (statusEl) statusEl.textContent = "Pronto! Kit gerado em Português e Inglês.";
+			renderObAiKitPreview();
+		} catch (err) {
+			onboardingAiKit = buildFallbackCareerKit(draftProfile, experiences);
+			if (statusEl) statusEl.textContent = `Rascunho estruturado localmente (${err.message || "sem IA no momento"}).`;
+			renderObAiKitPreview();
+		} finally {
+			if (btn) btn.disabled = false;
+		}
+	});
+	document.getElementById("onboardingForm")?.addEventListener("submit", async (e) => {
+		e.preventDefault();
+		const errEl = document.getElementById("onboardingError");
+		const name = document.getElementById("obName")?.value.trim() || "";
+		const role = document.getElementById("obRole")?.value.trim() || "";
+		if (!name || !role) {
+			if (errEl) {
+				errEl.textContent = "Informe seu nome completo e o cargo-alvo para personalizar a plataforma.";
+				errEl.hidden = false;
+			}
+			return;
+		}
+		if (errEl) errEl.hidden = true;
+
+		const chipSkills = [...document.querySelectorAll("#obSkillChips [data-ob-skill].active")].map((b) => b.dataset.obSkill);
+		const extraSkills = (document.getElementById("obSkillsExtra")?.value || "")
+			.split(/[,;]+/)
+			.map((s) => s.trim())
+			.filter(Boolean);
+		const skills = [...new Set([...chipSkills, ...extraSkills])];
+		const languages = [...document.querySelectorAll("#obLanguages input:checked")].map((cb) => cb.value);
+		const modalities = [...document.querySelectorAll("#obModalities input:checked")].map((cb) => cb.value).filter((v) => v !== "Freelance");
+		const job_scope = document.getElementById("obJobScope")?.value || "both";
+		const contract_pref = document.getElementById("obContractPref")?.value || "both";
+		const contracts = contract_pref === "clt" ? ["CLT"] : contract_pref === "pj" ? ["PJ"] : ["CLT", "PJ"];
+		if (document.getElementById("obFreelance")?.checked) contracts.push("Freelance");
+		const interests = [...document.querySelectorAll("#obInterests [data-ob-interest].active")].map((b) => b.dataset.obInterest);
+
+		const profile = {
+			name,
+			role,
+			area: document.getElementById("obArea")?.value || "Full Stack",
+			seniority: document.getElementById("obSeniority")?.value || "Pleno",
+			years_experience: document.getElementById("obYearsExp")?.value || "",
+			availability: document.getElementById("obAvailability")?.value || "",
+			skills,
+			languages,
+			city: document.getElementById("obCity")?.value.trim() || "",
+			state: (document.getElementById("obState")?.value.trim() || "").toUpperCase(),
+			job_scope,
+			contract_pref,
+			salary_clt: document.getElementById("obSalaryClt")?.value.trim() || "",
+			salary_pj: document.getElementById("obSalaryPj")?.value.trim() || "",
+			company_size: document.getElementById("obCompanySize")?.value || "",
+			sectors: [...document.querySelectorAll("#obSectors [data-ob-sector].active")].map((b) => b.dataset.obSector),
+			education: document.getElementById("obEducation")?.value.trim() || "",
+			certifications: document.getElementById("obCertifications")?.value.trim() || "",
+			learning_goals: document.getElementById("obLearningGoals")?.value.trim() || "",
+			top_project: document.getElementById("obTopProject")?.value.trim() || "",
+			biggest_challenge: document.getElementById("obBiggestChallenge")?.value.trim() || "",
+			why_moving: document.getElementById("obWhyMoving")?.value.trim() || "",
+			modalities,
+			contracts,
+			interests,
+			experiences_raw: collectObExperiences(),
+			highlight: document.getElementById("obHighlight")?.value.trim() || "",
+			ai_kit: onboardingAiKit || null,
+			linkedin: document.getElementById("obLinkedin")?.value.trim() || "",
+			github: document.getElementById("obGithub")?.value.trim() || "",
+			portfolio: document.getElementById("obPortfolio")?.value.trim() || "",
+			updated_at: new Date().toISOString(),
+		};
+
+		const saveBtn = document.getElementById("btnSaveOnboarding");
+		if (saveBtn) saveBtn.disabled = true;
+		try {
+			const wantsProfileResume =
+				!onboardingContext.isEdit &&
+				!onboardingContext.hasExistingResume &&
+				(document.querySelector('input[name="obResumeStart"]:checked')?.value || "profile") === "profile";
+
+			// Se a pessoa NÃO subiu CV e ainda não rodou a IA, gera automaticamente pela IA antes de montar o CV inicial
+			if (wantsProfileResume && !onboardingUploadedResume && !onboardingAiKit) {
+				if (saveBtn) saveBtn.querySelector("span").textContent = "Gerando seu currículo com IA…";
+				try {
+					const aiRes = await fetch("/api/optimize", {
+						method: "POST",
+						headers: { "Content-Type": "application/json" },
+						body: JSON.stringify({
+							mode: "career_kit",
+							profile,
+							experiences: profile.experiences_raw,
+							customApiKey: customApiKeyInput?.value?.trim() || undefined,
+						}),
+					});
+					const aiData = await aiRes.json().catch(() => null);
+					if (aiRes.ok && aiData?.pt) {
+						onboardingAiKit = aiData;
+						profile.ai_kit = aiData;
+					}
+				} catch {
+					// segue com fallback determinístico em buildResumeFromProfile
+				}
+			}
+
+			careerProfile = profile;
+			window.careerProfile = profile;
+			if (cloudUser?.uid) {
+				store.set(`${CAREER_PROFILE_LOCAL_PREFIX}${cloudUser.uid}`, profile);
+			}
+			if (!cloudUser?.isLocalFallback && window.cloud?.user) {
+				await window.cloud.save("profile", { profile });
+			}
+
+			if (!onboardingContext.isEdit && !onboardingContext.hasExistingResume) {
+				const resumeChoice = document.querySelector('input[name="obResumeStart"]:checked')?.value || "profile";
+				if (resumeChoice === "profile") {
+					currentResume = onboardingUploadedResume
+						? {
+							...onboardingUploadedResume,
+							summary: profile.ai_kit?.pt?.summary || onboardingUploadedResume.summary,
+							experience: profile.ai_kit?.pt?.experiences?.length
+								? profile.ai_kit.pt.experiences
+								: onboardingUploadedResume.experience,
+						}
+						: buildResumeFromProfile(profile, cloudUser);
+					refreshResumeViews();
+				}
+				if (!cloudUser?.isLocalFallback && window.cloud?.user) {
+					await window.cloud.save("resume", { resume: currentResume });
+				}
+			}
+
+			applyCareerProfileToUI();
+			window.dispatchEvent(new CustomEvent("career-profile-updated", { detail: profile }));
+			setAppAuthState("ready");
+			notify(
+				onboardingContext.isEdit
+					? "Perfil de carreira atualizado! Vagas e eventos reordenados para você."
+					: `Bem-vinda(o), ${name.split(" ")[0]}! Seu Career Studio foi personalizado.`,
+				"success",
+			);
+		} catch (err) {
+			if (errEl) {
+				errEl.textContent = "Não foi possível salvar seu perfil: " + (err.message || "tente novamente.");
+				errEl.hidden = false;
+			}
+		} finally {
+			if (saveBtn) saveBtn.disabled = false;
+		}
+	});
+}
+
+function applyCareerProfileToUI() {
+	const jobsPane = document.getElementById("tab-jobs");
+	if (jobsPane) {
+		let bar = document.getElementById("jobsProfileBar");
+		if (!bar) {
+			bar = document.createElement("div");
+			bar.id = "jobsProfileBar";
+			bar.className = "profile-banner hidden";
+			const toolbar = jobsPane.querySelector(".jobs-toolbar");
+			if (toolbar) toolbar.before(bar);
+		}
+		if (careerProfile) {
+			const scopeLabel =
+				careerProfile.job_scope === "national"
+					? "Vagas Nacionais (BR)"
+					: careerProfile.job_scope === "international"
+						? "Vagas Internacionais"
+						: "Nacionais e Internacionais";
+			const contractLabel = (careerProfile.contracts || []).join(" / ");
+			const parts = [
+				careerProfile.role,
+				careerProfile.seniority,
+				scopeLabel,
+				contractLabel,
+				[careerProfile.city, careerProfile.state].filter(Boolean).join("/"),
+			].filter(Boolean);
+			const topSkills = (careerProfile.skills || []).slice(0, 5).join(", ");
+			bar.innerHTML = `
+				<div><strong>🎯 Match personalizado:</strong> ${escapeHtml(parts.join(" · "))}${topSkills ? ` — <span class="muted">${escapeHtml(topSkills)}</span>` : ""}</div>
+				<button type="button" class="link-btn" id="btnJobsEditProfile">Editar perfil</button>
+			`;
+			bar.classList.remove("hidden");
+			bar.querySelector("#btnJobsEditProfile")?.addEventListener("click", () => openOnboarding({ isEdit: true, hasExistingResume: true }));
+		} else {
+			bar.classList.add("hidden");
+		}
+	}
+
+	if (careerProfile?.ai_kit?.pt) {
+		const gupyEl = document.getElementById("kitGupyIntro");
+		const hlEl = document.getElementById("kitLinkedinHeadline");
+		if (gupyEl && careerProfile.ai_kit.pt.gupy_intro) {
+			gupyEl.value = careerProfile.ai_kit.pt.gupy_intro;
+		}
+		if (hlEl && careerProfile.ai_kit.pt.linkedin_headline) {
+			hlEl.value = careerProfile.ai_kit.pt.linkedin_headline;
+		}
+	}
+
+	if (allJobs.length) applyJobFilters();
+	if (allEvents.length) renderEvents();
+	if (typeof allArticles !== "undefined" && allArticles.length) renderArticles();
+}
+
 function setupAccount() {
+	setupLandingAuth();
+	setupOnboarding();
+
+	let cloudInitialized = false;
 	onCloud((cloud) => {
-		document.getElementById("accountBox").classList.remove("hidden");
+		cloudInitialized = true;
+		document.getElementById("accountBox")?.classList.remove("hidden");
 		cloud.onAuthChange(handleAuthChange);
 	});
 
+	// Fallback caso Firebase não carregue (ex.: offline ou bloqueador)
+	setTimeout(() => {
+		if (!cloudInitialized && !window.cloud) {
+			setAppAuthState("required");
+			showLandingAuthError("Não foi possível conectar ao servidor de autenticação. Verifique sua conexão e recarregue.");
+		}
+	}, 5000);
+
 	document
 		.getElementById("btnSignIn")
-		.addEventListener("click", () => openAuthModal("signin"));
-	document.getElementById("btnSignOut").addEventListener("click", async () => {
+		?.addEventListener("click", () => openAuthModal("signin"));
+	document.getElementById("btnEditProfile")?.addEventListener("click", () =>
+		openOnboarding({ isEdit: true, hasExistingResume: true }),
+	);
+	document.getElementById("btnSignOut")?.addEventListener("click", async () => {
+		if (cloudUser?.isLocalFallback) {
+			cloudUser = null;
+			careerProfile = null;
+			window.careerProfile = null;
+			setAppAuthState("required");
+			notify("Você saiu do modo local.", "info");
+			return;
+		}
 		await window.cloud.signOut();
 		notify("Você saiu da conta. Os dados continuam salvos nela.", "info");
 	});
@@ -2899,12 +3966,13 @@ async function runAuth(action, onSuccess) {
 
 function renderAccount() {
 	const info = document.getElementById("accountInfo");
-	document.getElementById("btnSignIn").classList.toggle("hidden", !!cloudUser);
-	info.classList.toggle("hidden", !cloudUser);
+	document.getElementById("btnSignIn")?.classList.toggle("hidden", !!cloudUser);
+	document.getElementById("btnEditProfile")?.classList.toggle("hidden", !cloudUser);
+	info?.classList.toggle("hidden", !cloudUser);
 	// "Sincronizar portfólio" puxa o portfólio da dona do app: oculto para outras contas
 	document
 		.getElementById("btnSyncPortfolio")
-		.classList.toggle("hidden", !!cloudUser && !cloudUser.isOwner);
+		?.classList.toggle("hidden", !!cloudUser && !cloudUser.isOwner);
 	if (!cloudUser) return;
 	const avatar = document.getElementById("accountAvatar");
 	const initials = (cloudUser.name || cloudUser.email || "?")
@@ -2913,16 +3981,21 @@ function renderAccount() {
 		.slice(0, 2)
 		.map((s) => s[0].toUpperCase())
 		.join("");
-	avatar.innerHTML = cloudUser.photo
-		? `<img src="${escapeHtml(cloudUser.photo)}" alt="" referrerpolicy="no-referrer">`
-		: escapeHtml(initials);
+	if (avatar) {
+		avatar.innerHTML = cloudUser.photo
+			? `<img src="${escapeHtml(cloudUser.photo)}" alt="" referrerpolicy="no-referrer">`
+			: escapeHtml(initials);
+	}
 	const nameEl = document.getElementById("accountName");
-	nameEl.textContent = cloudUser.name || cloudUser.email;
-	nameEl.title = cloudUser.email;
+	if (nameEl) {
+		nameEl.textContent = careerProfile?.name || cloudUser.name || cloudUser.email;
+		nameEl.title = cloudUser.email;
+	}
 }
 
 function setSyncStatus(text, state = "ok") {
 	const el = document.getElementById("accountStatus");
+	if (!el) return;
 	el.className = `account-status ${state}`;
 	el.querySelector("span").textContent = text;
 }
@@ -2934,29 +4007,41 @@ async function handleAuthChange() {
 	renderAccount();
 
 	if (!cloudUser) {
-		jobTracking = store.get(TRACK_LOCAL_KEY, {}); // volta para o acompanhamento salvo no navegador
-		renderApplications();
-		if (allJobs.length) applyJobFilters();
-		if (talentState.platforms.length) renderTalentTracker();
+		careerProfile = null;
+		window.careerProfile = null;
+		setAppAuthState("required");
+		jobTracking = store.get(TRACK_LOCAL_KEY, {});
 		return;
 	}
 
 	setSyncStatus("Sincronizando…", "busy");
 	try {
-		// 1) Currículo: o da conta tem prioridade. Conta nova escolhe como começar.
-		const saved = await window.cloud.load("resume");
-		if (saved?.resume) {
-			currentResume = saved.resume;
+		// 1) Carrega currículo e perfil de carreira da conta
+		const [savedResume, savedProfile] = await Promise.all([
+			window.cloud.load("resume").catch(() => null),
+			window.cloud.load("profile").catch(() => null),
+		]);
+
+		const hasExistingResume = Boolean(savedResume?.resume);
+		if (hasExistingResume) {
+			currentResume = savedResume.resume;
 			refreshResumeViews();
+		}
+
+		const localProfile = store.get(`${CAREER_PROFILE_LOCAL_PREFIX}${cloudUser.uid}`, null);
+		careerProfile = savedProfile?.profile || localProfile || null;
+		window.careerProfile = careerProfile;
+
+		if (!careerProfile) {
+			// Primeiro acesso: abre a página de cadastro de perfil de carreira
+			openOnboarding({ isEdit: false, hasExistingResume });
 		} else {
-			const choice = await askFirstResume();
-			if (choice === "blank") {
-				currentResume = JSON.parse(JSON.stringify(EMPTY_RESUME));
-				currentResume.name = cloudUser.name || currentResume.name;
-				currentResume.email = cloudUser.email || "";
-				refreshResumeViews();
+			if (!hasExistingResume) {
+				await window.cloud.save("resume", { resume: currentResume });
 			}
-			await window.cloud.save("resume", { resume: currentResume });
+			renderAccount();
+			applyCareerProfileToUI();
+			setAppAuthState("ready");
 		}
 
 		// 2) Cadastros: junta navegador + nuvem e acompanha mudanças de outros dispositivos
@@ -3794,12 +4879,15 @@ function setupEvents() {
 		e.preventDefault();
 		const title = document.getElementById("hkTitle")?.value.trim();
 		const organizer = document.getElementById("hkOrg")?.value.trim() || "Comunidade / Organização";
+		const regStart = document.getElementById("hkRegStart")?.value;
 		const deadline = document.getElementById("hkDeadline")?.value;
 		const startDate = document.getElementById("hkStartDate")?.value;
+		const endDate = document.getElementById("hkEndDate")?.value;
+		const price = document.getElementById("hkPrice")?.value.trim() || "";
 		const mode = document.getElementById("hkMode")?.value || "online_br";
 		const city = document.getElementById("hkCity")?.value.trim() || "Belo Horizonte";
 		const url = document.getElementById("hkUrl")?.value.trim();
-		const prize = document.getElementById("hkPrize")?.value.trim();
+		const prize = document.getElementById("hkPrize")?.value.trim() || "";
 		if (!title || !deadline || !url) return;
 
 		const locationLabel =
@@ -3816,15 +4904,18 @@ function setupEvents() {
 			title,
 			organizer,
 			url,
+			registration_start: regStart ? `${regStart}T00:00:00-03:00` : null,
 			registration_deadline: `${deadline}T23:59:00-03:00`,
-			start_date: startDate ? `${startDate}T09:00:00-03:00` : `${deadline}T23:59:00-03:00`,
+			start_date: startDate ? `${startDate}T09:00:00-03:00` : null,
+			end_date: endDate ? `${endDate}T18:00:00-03:00` : null,
 			mode,
 			location: locationLabel,
 			venue: mode === "bh" ? `${city}, MG` : "Online",
 			description: prize || "Hackathon cadastrado manualmente com prazo de inscrição monitorado.",
 			topics: ["hackathon"],
 			tags: ["Hackathon"],
-			price: prize || "Inscrição obrigatória",
+			price,
+			prize,
 			source: "Cadastrado por você",
 		};
 
@@ -3899,6 +4990,83 @@ async function loadEvents(forceRefresh = false) {
 	}
 }
 
+function formatShortDateBR(iso) {
+	if (!iso) return "";
+	const d = new Date(iso);
+	if (Number.isNaN(d.getTime())) return "";
+	const curYear = new Date().getFullYear();
+	const opts = { day: "2-digit", month: "2-digit", timeZone: "America/Sao_Paulo" };
+	if (d.getFullYear() !== curYear) opts.year = "numeric";
+	return d.toLocaleDateString("pt-BR", opts);
+}
+
+function formatDateRangeBR(startIso, endIso) {
+	const s = formatShortDateBR(startIso);
+	const e = formatShortDateBR(endIso);
+	if (s && e && s !== e) return `${s} a ${e}`;
+	return s || e || "";
+}
+
+function parseEventPriceAndPrize(ev) {
+	let rawPrice = String(ev?.price || "").trim();
+	let prize = String(ev?.prize || "").trim();
+
+	// Compatibilidade com itens antigos em cache no formato "Gratuito · 🏆 $20,000"
+	if (!prize && /🏆/.test(rawPrice)) {
+		const parts = rawPrice.split(/·/).map((p) => p.trim()).filter(Boolean);
+		const prizePart = parts.find((p) => p.includes("🏆"));
+		const feePart = parts.find((p) => !p.includes("🏆"));
+		if (prizePart) prize = prizePart.replace(/🏆\s*/, "").trim();
+		rawPrice = feePart || "";
+	}
+
+	let priceInfo = null;
+	if (rawPrice && !/^inscri[cç][aã]o obrigat[oó]ria$/i.test(rawPrice)) {
+		const isFree = /^(gratuito|gratuita|gr[aá]tis|free|entrada franca|r\$\s*0(?:[.,]00)?)$/i.test(rawPrice);
+		priceInfo = {
+			label: isFree ? "Inscrição: Gratuita" : `Inscrição: ${rawPrice}`,
+			isFree,
+		};
+	}
+
+	return { priceInfo, prize };
+}
+
+function buildEventScheduleItems(ev, isHack) {
+	const items = [];
+	const regStart =
+		ev.registration_start ||
+		(isHack && ev.source === "Devpost" && ev.start_date && ev.registration_deadline ? ev.start_date : null);
+	const regEnd = ev.registration_deadline || null;
+
+	if (regStart || regEnd) {
+		let regText = "";
+		if (regStart && regEnd) {
+			regText = formatDateRangeBR(regStart, regEnd);
+		} else if (regEnd) {
+			regText = `até ${formatShortDateBR(regEnd)}`;
+		} else if (regStart) {
+			regText = `a partir de ${formatShortDateBR(regStart)}`;
+		}
+		if (regText) items.push({ kind: "reg", label: "Inscrições", value: regText });
+	}
+
+	const evStart = ev.start_date || null;
+	const evEnd = ev.end_date || null;
+	const isMultiDay = evStart && evEnd && formatShortDateBR(evStart) !== formatShortDateBR(evEnd);
+
+	if (isHack || items.length > 0 || isMultiDay) {
+		const evText = formatDateRangeBR(evStart, evEnd);
+		if (evText) {
+			items.push({ kind: "event", label: "Evento", value: evText });
+		} else if (isHack) {
+			items.push({ kind: "event", label: "Evento", value: "Data a confirmar" });
+		}
+	}
+
+	return items;
+}
+
 function buildEventCalendarUrl(ev) {
 	const isHack = ev.event_type === "hackathon";
 	const effIso = getEffectiveEventIso(ev);
@@ -3908,12 +5076,14 @@ function buildEventCalendarUrl(ev) {
 		!isHack && ev.end_date && !Number.isNaN(new Date(ev.end_date).getTime())
 			? new Date(ev.end_date)
 			: new Date(start.getTime() + 2 * 3600000);
+	const schedule = buildEventScheduleItems(ev, isHack).map((s) => `${s.label}: ${s.value}`);
+	const { priceInfo } = parseEventPriceAndPrize(ev);
 	const fmt = (d) => d.toISOString().replace(/[-:]/g, "").replace(/\.\d{3}Z$/, "Z");
 	const params = new URLSearchParams({
 		action: "TEMPLATE",
 		text: isHack ? `[Inscrição Hackathon] ${ev.title || "Hackathon"}` : (ev.title || "Evento Tech"),
 		dates: `${fmt(start)}/${fmt(end)}`,
-		details: [ev.description, ev.url ? `Link: ${ev.url}` : ""].filter(Boolean).join("\n\n"),
+		details: [...schedule, priceInfo ? priceInfo.label : "", ev.description, ev.url ? `Link: ${ev.url}` : ""].filter(Boolean).join("\n\n"),
 		location: ev.venue || ev.location || "Online",
 	});
 	return `https://calendar.google.com/calendar/render?${params.toString()}`;
@@ -4077,13 +5247,13 @@ function renderEvents() {
 		const modeClass = ev.mode === "bh" ? "mode-bh" : ev.mode === "online_br" ? "mode-online-br" : "mode-online-global";
 		const calUrl = buildEventCalendarUrl(ev);
 
-		const deadlineShort = effIso
-			? new Date(effIso).toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit", timeZone: "America/Sao_Paulo" })
-			: "";
-		const eventStartShort =
-			isHack && ev.start_date && String(ev.start_date).slice(0, 10) !== String(effIso).slice(0, 10)
-				? new Date(ev.start_date).toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit", timeZone: "America/Sao_Paulo" })
-				: "";
+		const deadlineShort = formatShortDateBR(effIso);
+		const scheduleItems = buildEventScheduleItems(ev, isHack);
+		const { priceInfo, prize } = parseEventPriceAndPrize(ev);
+		const matchesProfileInterest = Boolean(
+			careerProfile?.interests?.length &&
+				(ev.topics || []).some((t) => careerProfile.interests.includes(t)),
+		);
 
 		const card = document.createElement("article");
 		card.className = `event-card ${ev.mode === "bh" ? "event-bh" : ""} ${isHack ? "event-hackathon" : ""}`;
@@ -4098,14 +5268,17 @@ function renderEvents() {
 				<div class="event-head">
 					<div>
 						<h3 class="event-title">${escapeHtml(ev.title)}</h3>
-						<div class="event-org">${escapeHtml(ev.organizer)}${ev.venue && ev.mode === "bh" ? ` · ${escapeHtml(ev.venue)}` : ""}${eventStartShort ? ` · Evento em ${escapeHtml(eventStartShort)}` : ""}</div>
+						<div class="event-org">${escapeHtml(ev.organizer)}${ev.venue && ev.mode === "bh" ? ` · ${escapeHtml(ev.venue)}` : ""}</div>
 					</div>
 				</div>
+				${scheduleItems.length ? `<div class="event-schedule">${scheduleItems.map((item) => `<span class="event-schedule-item ${item.kind === "reg" ? "is-reg" : "is-event"}"><strong>${escapeHtml(item.label)}:</strong> ${escapeHtml(item.value)}</span>`).join("")}</div>` : ""}
 				<div class="event-badges">
-					${isHack ? `<span class="event-pill hackathon-tag">🏆 Hackathon · Inscrição até ${escapeHtml(deadlineShort)}</span>` : ""}
+					${matchesProfileInterest ? `<span class="event-pill profile-match">✨ Para seu perfil</span>` : ""}
+					${isHack ? `<span class="event-pill hackathon-tag">🏆 Hackathon</span>` : ""}
 					${dt.soonLabel ? `<span class="event-pill soon-tag">${escapeHtml(isHack ? `Inscrição: ${dt.soonLabel}` : dt.soonLabel)}</span>` : ""}
 					<span class="event-pill ${modeClass}">${escapeHtml(ev.location)}</span>
-					${ev.price ? `<span class="event-pill free">${escapeHtml(ev.price)}</span>` : ""}
+					${priceInfo ? `<span class="event-pill ${priceInfo.isFree ? "free" : "paid"}">${priceInfo.isFree ? "" : "🎟️ "}${escapeHtml(priceInfo.label)}</span>` : ""}
+					${prize ? `<span class="event-pill prize-tag">🏆 Premiação: ${escapeHtml(prize)}</span>` : ""}
 					${(ev.topics || []).filter((t) => !(isHack && t === "hackathon")).slice(0, 3).map((t) => `<span class="event-pill">${escapeHtml(EVENT_TOPIC_LABELS[t] || t)}</span>`).join("")}
 				</div>
 				${ev.description ? `<p class="event-desc">${escapeHtml(ev.description)}</p>` : ""}

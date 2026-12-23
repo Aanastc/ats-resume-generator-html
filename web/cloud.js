@@ -54,7 +54,8 @@ const AUTH_ERRORS = {
   "auth/popup-closed-by-user": null, // a pessoa fechou a janela: não é erro
   "auth/cancelled-popup-request": null,
   "auth/unauthorized-domain": "Este endereço não está autorizado no Firebase (Authentication → Settings → Authorized domains).",
-  "auth/operation-not-allowed": "Este método de login não está ativado no Firebase (Authentication → Sign-in method)."
+  "auth/operation-not-allowed": "Este método de login não está ativado no Firebase (Authentication → Sign-in method).",
+  "auth/configuration-not-found": "O Firebase Authentication ainda não foi ativado no projeto jobs-3a608. Acesse o Console do Firebase → Authentication → Começar e ative Google e E-mail/Senha."
 };
 
 function friendly(err) {

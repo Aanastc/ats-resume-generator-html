@@ -13,9 +13,11 @@ import {
   fetchHimalayas,
   fetchJobicy,
   fetchLever,
+  fetchLinkedInPublicJobs,
   fetchMoodleOrg,
   fetchProgramaThor,
   fetchRemoteOK,
+  fetchWeWorkRemotely,
   fetchWorkable,
   fetchRemotive,
   fetchWithTimeout,
@@ -97,15 +99,17 @@ export async function collectJobs({ verifyLinks = true, now = new Date() } = {})
   ];
   const otherTasks = [
     ["Moodle.org Jobs", fetchMoodleOrg],
-    ["ProgramaThor (PHP/Laravel)", fetchProgramaThor],
+    ["ProgramaThor", fetchProgramaThor],
     ["Himalayas", fetchHimalayas],
     ["Remotive", fetchRemotive],
     ["Jobicy", fetchJobicy],
     ["Remote OK", fetchRemoteOK],
+    ["We Work Remotely", fetchWeWorkRemotely],
+    ["LinkedIn Jobs", fetchLinkedInPublicJobs],
     ["Comunidades GitHub", fetchGitHubCommunities]
   ];
 
-  const results = await mapLimit([...companyTasks, ...otherTasks], 6, ([label, fn]) => runSource(label, fn, report, previousJobs));
+  const results = await mapLimit([...companyTasks, ...otherTasks], 10, ([label, fn]) => runSource(label, fn, report, previousJobs));
   const raw = results.flat().filter((j) => j && !j.error);
 
   // 1) Regras anti-fantasma

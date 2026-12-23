@@ -11,7 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="app.css">
 </head>
-<body>
+<body class="auth-checking">
   <!-- Ícones (sprite SVG reutilizado em toda a interface) -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <defs>
@@ -63,6 +63,445 @@
 
   <a href="#mainContent" class="skip-link">Pular para o conteúdo principal</a>
 
+  <!-- ===================== Auth Gate: Carregando sessão ===================== -->
+  <div id="authGateLoading" class="auth-gate-loading" role="status" aria-live="polite">
+    <div class="auth-gate-loader-card">
+      <div class="brand-mark"><svg aria-hidden="true"><use href="#i-briefcase"/></svg></div>
+      <div class="spinner"></div>
+      <p>Verificando sua conta…</p>
+    </div>
+  </div>
+
+  <!-- ===================== Home / Login obrigatório ===================== -->
+  <div id="authLanding" class="auth-landing hidden">
+    <div class="auth-landing-inner">
+      <section class="landing-hero">
+        <div class="landing-brand">
+          <div class="brand-mark" aria-hidden="true"><svg><use href="#i-briefcase"/></svg></div>
+          <div>
+            <div class="brand-name">Career Studio</div>
+            <div class="brand-sub">Plataforma de Carreira Personalizada</div>
+          </div>
+        </div>
+        <h1 class="landing-title">Seu painel de carreira, <span>sob medida</span> para o seu perfil.</h1>
+        <p class="landing-lead">
+          Entre com sua conta Google ou e-mail e conte qual é a sua área, stack, senioridade e cidade.
+          O Career Studio adapta seu currículo ATS, calcula o match real das vagas e destaca eventos, hackathons e conteúdos feitos para você.
+        </p>
+        <div class="landing-features">
+          <div class="landing-feature">
+            <div class="landing-feature-icon"><svg aria-hidden="true"><use href="#i-sparkles"/></svg></div>
+            <div>
+              <strong>Currículo ATS com IA</strong>
+              <p>Adapte seu currículo para cada vaga sem inventar experiências, com exportação em PDF e DOCX.</p>
+            </div>
+          </div>
+          <div class="landing-feature">
+            <div class="landing-feature-icon"><svg aria-hidden="true"><use href="#i-briefcase"/></svg></div>
+            <div>
+              <strong>Vagas com Match Real</strong>
+              <p>Pontuação baseada na sua stack, modalidade e senioridade, com painel completo de candidaturas.</p>
+            </div>
+          </div>
+          <div class="landing-feature">
+            <div class="landing-feature-icon"><svg aria-hidden="true"><use href="#i-calendar"/></svg></div>
+            <div>
+              <strong>Eventos &amp; Hackathons</strong>
+              <p>Datas de início/fim das inscrições, data do evento e valor da inscrição em um só lugar.</p>
+            </div>
+          </div>
+          <div class="landing-feature">
+            <div class="landing-feature-icon"><svg aria-hidden="true"><use href="#i-graduation"/></svg></div>
+            <div>
+              <strong>Entrevistas &amp; Estudos</strong>
+              <p>Simulador de entrevistas, Learning Hub e artigos técnicos alinhados aos seus temas de interesse.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="landing-auth-card" aria-labelledby="landingAuthTitle">
+        <h2 id="landingAuthTitle">Entrar no Career Studio</h2>
+        <p class="muted landing-auth-sub">Crie sua conta em segundos com o Google para personalizar sua experiência.</p>
+
+        <div class="segmented" role="tablist">
+          <button type="button" role="tab" data-landing-mode="signin" class="active" aria-selected="true">Entrar</button>
+          <button type="button" role="tab" data-landing-mode="signup" aria-selected="false">Criar conta</button>
+        </div>
+
+        <button type="button" id="landingBtnGoogle" class="btn btn-primary btn-lg btn-wide landing-google-btn">
+          <svg class="google" aria-hidden="true"><use href="#i-google"/></svg>
+          <span>Continuar com Google</span>
+        </button>
+
+        <div class="divider"><span>ou com e-mail</span></div>
+
+        <form id="landingAuthForm" novalidate>
+          <div class="form-group" id="landingNameGroup" hidden>
+            <label for="landingAuthName">Nome completo</label>
+            <input id="landingAuthName" type="text" autocomplete="name" placeholder="Como quer ser chamada(o)">
+          </div>
+          <div class="form-group">
+            <label for="landingAuthEmail">E-mail</label>
+            <input id="landingAuthEmail" type="email" autocomplete="email" placeholder="voce@exemplo.com" required>
+          </div>
+          <div class="form-group" id="landingPasswordGroup">
+            <label for="landingAuthPassword">Senha</label>
+            <input id="landingAuthPassword" type="password" autocomplete="current-password" minlength="6" required>
+            <p class="hint" id="landingPasswordHint" hidden>Mínimo de 6 caracteres.</p>
+          </div>
+          <p id="landingAuthError" class="form-error" role="alert" hidden></p>
+          <button type="submit" id="landingAuthSubmit" class="btn btn-secondary btn-lg btn-wide">Entrar com e-mail</button>
+          <button type="button" id="landingBtnForgot" class="link-btn forgot">Esqueci minha senha</button>
+          <button type="button" id="landingBtnLocalDemo" class="btn btn-ghost btn-sm btn-wide hidden" style="margin-top:8px">Continuar localmente neste navegador (testar agora)</button>
+        </form>
+
+        <p class="landing-privacy-note">
+          <svg aria-hidden="true"><use href="#i-shield"/></svg>
+          <span>Seus dados ficam salvos apenas na sua conta privada e sincronizados entre dispositivos.</span>
+        </p>
+      </section>
+    </div>
+  </div>
+
+  <!-- ===================== Página de Cadastro / Perfil de Carreira ===================== -->
+  <div id="onboardingView" class="onboarding-view hidden" role="region" aria-labelledby="onboardingTitle">
+    <div class="onboarding-shell">
+      <header class="onboarding-header">
+        <div class="landing-brand">
+          <div class="brand-mark" aria-hidden="true"><svg><use href="#i-briefcase"/></svg></div>
+          <div>
+            <div class="brand-name">Career Studio</div>
+            <div class="brand-sub" id="onboardingUserEmail"></div>
+          </div>
+        </div>
+        <button type="button" id="btnOnboardingSignOut" class="btn btn-ghost btn-sm">
+          <svg aria-hidden="true"><use href="#i-logout"/></svg><span>Sair</span>
+        </button>
+      </header>
+
+      <div class="onboarding-card">
+        <div class="onboarding-intro">
+          <span class="onboarding-kicker">Perfil de Carreira</span>
+          <h1 id="onboardingTitle">Personalize o Career Studio para a sua carreira</h1>
+          <p class="muted">Preencha seus objetivos, tecnologias e preferências. Usamos esses dados para trazer vagas com match real, eventos e hackathons relevantes, artigos e montar seu currículo base.</p>
+        </div>
+
+        <form id="onboardingForm" novalidate>
+          <!-- Bloco 0: Upload opcional de currículo existente -->
+          <div class="onboarding-section ob-upload-section">
+            <div class="ob-upload-box" id="obCvDropzone">
+              <div class="ob-upload-info">
+                <div class="landing-feature-icon"><svg aria-hidden="true"><use href="#i-file"/></svg></div>
+                <div>
+                  <strong>Já tem um currículo pronto? Suba aqui para preencher tudo automaticamente (opcional)</strong>
+                  <p class="muted" style="font-size:12.5px;margin:2px 0 0">Aceita <strong>PDF, DOCX, TXT ou JSON</strong> (até 4 MB). Se você ainda não tem currículo, pule esta parte — a IA vai gerar seu currículo inicial a partir das perguntas abaixo.</p>
+                </div>
+              </div>
+              <div class="ob-upload-actions">
+                <input type="file" id="obCvFileInput" accept=".pdf,.docx,.txt,.md,.json,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain,application/json" hidden>
+                <button type="button" id="btnObUploadCv" class="btn btn-secondary btn-sm">
+                  <svg aria-hidden="true"><use href="#i-file"/></svg><span>Subir currículo</span>
+                </button>
+                <button type="button" id="btnObRemoveCv" class="btn btn-danger-ghost btn-sm hidden">Remover</button>
+              </div>
+            </div>
+            <div id="obCvUploadStatus" class="ob-upload-status hidden" aria-live="polite"></div>
+          </div>
+
+          <!-- Bloco 1: Identificação e objetivo -->
+          <div class="onboarding-section">
+            <h2>1. Objetivo profissional</h2>
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="obName">Nome completo *</label>
+                <input id="obName" type="text" required placeholder="Seu nome completo">
+              </div>
+              <div class="form-group">
+                <label for="obRole">Cargo-alvo / Título profissional *</label>
+                <input id="obRole" type="text" required placeholder="Ex.: Engenheira de Software Full Stack">
+              </div>
+              <div class="form-group">
+                <label for="obArea">Área principal</label>
+                <select id="obArea">
+                  <option value="Full Stack">Full Stack</option>
+                  <option value="Backend">Backend</option>
+                  <option value="Frontend">Frontend</option>
+                  <option value="Cloud & DevOps">Cloud &amp; DevOps</option>
+                  <option value="IA & Dados">IA &amp; Dados</option>
+                  <option value="Mobile">Mobile</option>
+                  <option value="QA & Segurança">QA &amp; Segurança</option>
+                  <option value="Produto & Design">Produto &amp; Design</option>
+                  <option value="Outra">Outra área tech</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="obSeniority">Senioridade</label>
+                <select id="obSeniority">
+                  <option value="Estágio">Estágio</option>
+                  <option value="Júnior">Júnior</option>
+                  <option value="Pleno" selected>Pleno</option>
+                  <option value="Sênior">Sênior</option>
+                  <option value="Staff / Lead">Staff / Tech Lead</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="obYearsExp">Tempo de experiência na área</label>
+                <select id="obYearsExp">
+                  <option value="Menos de 1 ano">Menos de 1 ano</option>
+                  <option value="1 a 2 anos">1 a 2 anos</option>
+                  <option value="3 a 5 anos" selected>3 a 5 anos</option>
+                  <option value="5 a 8 anos">5 a 8 anos</option>
+                  <option value="Mais de 8 anos">Mais de 8 anos</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="obAvailability">Momento atual / disponibilidade</label>
+                <select id="obAvailability">
+                  <option value="Disponível para início imediato">Buscando ativamente (início imediato)</option>
+                  <option value="Empregado(a), aberto(a) a propostas (aviso 15–30 dias)">Empregado(a), aberto(a) a propostas (aviso 15–30 dias)</option>
+                  <option value="Em transição de carreira">Em transição de carreira</option>
+                  <option value="Buscando primeira oportunidade / estágio">Estudante / buscando primeira oportunidade</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bloco 2: Stack e idiomas -->
+          <div class="onboarding-section">
+            <h2>2. Principais tecnologias e idiomas</h2>
+            <p class="onboarding-hint">Selecione as tecnologias que você domina ou quer focar (usadas no match de vagas e no currículo).</p>
+            <div id="obSkillChips" class="ob-chips" role="group" aria-label="Tecnologias principais">
+              <button type="button" class="chip" data-ob-skill="React">React</button>
+              <button type="button" class="chip" data-ob-skill="TypeScript">TypeScript</button>
+              <button type="button" class="chip" data-ob-skill="JavaScript">JavaScript</button>
+              <button type="button" class="chip" data-ob-skill="Node.js">Node.js</button>
+              <button type="button" class="chip" data-ob-skill="Python">Python</button>
+              <button type="button" class="chip" data-ob-skill="Java">Java</button>
+              <button type="button" class="chip" data-ob-skill="PHP">PHP</button>
+              <button type="button" class="chip" data-ob-skill="C# / .NET">C# / .NET</button>
+              <button type="button" class="chip" data-ob-skill="Go">Go</button>
+              <button type="button" class="chip" data-ob-skill="PostgreSQL">PostgreSQL</button>
+              <button type="button" class="chip" data-ob-skill="AWS">AWS</button>
+              <button type="button" class="chip" data-ob-skill="Docker">Docker</button>
+              <button type="button" class="chip" data-ob-skill="Kubernetes">Kubernetes</button>
+              <button type="button" class="chip" data-ob-skill="IA / LLMs">IA / LLMs</button>
+              <button type="button" class="chip" data-ob-skill="React Native">React Native</button>
+              <button type="button" class="chip" data-ob-skill="SQL">SQL</button>
+            </div>
+            <div class="grid-2" style="margin-top:10px">
+              <div class="form-group">
+                <label for="obSkillsExtra">Outras tecnologias / ferramentas (separadas por vírgula)</label>
+                <input id="obSkillsExtra" type="text" placeholder="Ex.: Next.js, Redis, Terraform, Power BI, Figma">
+              </div>
+              <div class="form-group">
+                <label>Idiomas de trabalho</label>
+                <div class="ob-checks" id="obLanguages">
+                  <label class="ob-check"><input type="checkbox" value="Português" checked><span>Português</span></label>
+                  <label class="ob-check"><input type="checkbox" value="Inglês"><span>Inglês</span></label>
+                  <label class="ob-check"><input type="checkbox" value="Espanhol"><span>Espanhol</span></label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bloco 3: Localização, modalidade e temas -->
+          <div class="onboarding-section">
+            <h2>3. Localização, modalidade e temas de interesse</h2>
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="obCity">Cidade</label>
+                <input id="obCity" type="text" placeholder="Ex.: Belo Horizonte, São Paulo, Recife">
+              </div>
+              <div class="form-group">
+                <label for="obState">Estado (UF)</label>
+                <input id="obState" type="text" maxlength="2" placeholder="Ex.: MG, SP, RJ">
+              </div>
+            </div>
+            <div class="grid-3" style="margin-top:8px">
+              <div class="form-group">
+                <label for="obJobScope">Abrangência das vagas *</label>
+                <select id="obJobScope">
+                  <option value="both" selected>Nacionais e Internacionais (ambas)</option>
+                  <option value="national">Somente Nacionais (Brasil)</option>
+                  <option value="international">Somente Internacionais (Global / USD-EUR)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="obContractPref">Tipo de contratação (CLT / PJ) *</label>
+                <select id="obContractPref">
+                  <option value="both" selected>CLT e PJ (ambos)</option>
+                  <option value="clt">Somente CLT</option>
+                  <option value="pj">Somente PJ</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Modalidade preferida</label>
+                <div class="ob-checks" id="obModalities">
+                  <label class="ob-check"><input type="checkbox" value="Remoto" checked><span>Remoto</span></label>
+                  <label class="ob-check"><input type="checkbox" value="Híbrido"><span>Híbrido</span></label>
+                  <label class="ob-check"><input type="checkbox" value="Presencial"><span>Presencial</span></label>
+                  <label class="ob-check"><input type="checkbox" value="Freelance" id="obFreelance"><span>Aceito Freelance</span></label>
+                </div>
+              </div>
+            </div>
+            <div class="grid-3" style="margin-top:8px">
+              <div class="form-group">
+                <label for="obSalaryClt">Pretensão salarial CLT (opcional)</label>
+                <input id="obSalaryClt" type="text" placeholder="Ex.: R$ 8.000 – R$ 12.000">
+              </div>
+              <div class="form-group">
+                <label for="obSalaryPj">Pretensão PJ / Internacional (opcional)</label>
+                <input id="obSalaryPj" type="text" placeholder="Ex.: R$ 13.000 PJ ou US$ 4.000/mês">
+              </div>
+              <div class="form-group">
+                <label for="obCompanySize">Porte de empresa preferido</label>
+                <select id="obCompanySize">
+                  <option value="Qualquer porte">Qualquer porte</option>
+                  <option value="Startups e Scale-ups">Startups / Scale-ups</option>
+                  <option value="Médias empresas">Médias empresas</option>
+                  <option value="Grandes empresas e Multinacionais">Grandes empresas / Multinacionais</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group" style="margin-top:8px">
+              <label>Setores / segmentos em que gostaria de atuar</label>
+              <div class="ob-chips" id="obSectors" role="group" aria-label="Setores de interesse">
+                <button type="button" class="chip" data-ob-sector="Tech / SaaS">Tech / SaaS</button>
+                <button type="button" class="chip" data-ob-sector="FinTech / Bancos">FinTech / Bancos</button>
+                <button type="button" class="chip" data-ob-sector="HealthTech / Saúde">HealthTech / Saúde</button>
+                <button type="button" class="chip" data-ob-sector="EdTech / Educação">EdTech / Educação</button>
+                <button type="button" class="chip" data-ob-sector="E-commerce / Varejo">E-commerce / Varejo</button>
+                <button type="button" class="chip" data-ob-sector="IA & Dados">IA &amp; Dados</button>
+                <button type="button" class="chip" data-ob-sector="Consultoria / Software House">Consultoria / Software House</button>
+                <button type="button" class="chip" data-ob-sector="Indústria / Agro / Logística">Indústria / Agro / Logística</button>
+              </div>
+            </div>
+            <div class="form-group" style="margin-top:8px">
+              <label>Temas de interesse (para destacar Eventos, Hackathons e Artigos)</label>
+              <div class="ob-chips" id="obInterests" role="group" aria-label="Temas de interesse">
+                <button type="button" class="chip" data-ob-interest="ia">IA &amp; Agentes</button>
+                <button type="button" class="chip" data-ob-interest="cloud">Cloud &amp; DevOps</button>
+                <button type="button" class="chip" data-ob-interest="fullstack">Full Stack &amp; Web</button>
+                <button type="button" class="chip" data-ob-interest="arquitetura">Arquitetura &amp; Dados</button>
+                <button type="button" class="chip" data-ob-interest="hackathon">Hackathons</button>
+                <button type="button" class="chip" data-ob-interest="saude">Saúde &amp; HealthTech</button>
+                <button type="button" class="chip" data-ob-interest="edtech">EdTech &amp; Educação</button>
+                <button type="button" class="chip" data-ob-interest="comunidade">Comunidade &amp; Carreira</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bloco 4: Formação, Certificações e Metas de Estudo -->
+          <div class="onboarding-section">
+            <h2>4. Formação, certificações e o que quer aprender</h2>
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="obEducation">Formação acadêmica (curso, instituição e status/ano)</label>
+                <input id="obEducation" type="text" placeholder="Ex.: Engenharia de Software — PUC Minas (Concluído 2025)">
+              </div>
+              <div class="form-group">
+                <label for="obCertifications">Certificações ou cursos de destaque (opcional)</label>
+                <input id="obCertifications" type="text" placeholder="Ex.: AWS Cloud Practitioner, Kubernetes, Inglês C1">
+              </div>
+            </div>
+            <div class="form-group" style="margin-top:8px">
+              <label for="obLearningGoals">O que você quer aprender ou evoluir nos próximos 6 meses? (usado no Learning Hub e Artigos)</label>
+              <input id="obLearningGoals" type="text" placeholder="Ex.: System Design, Kubernetes, Agentes de IA / RAG, Inglês para entrevistas">
+            </div>
+          </div>
+
+          <!-- Bloco 5: Experiências com suas palavras (IA melhora para CV, Carta e Sites PT/EN) -->
+          <div class="onboarding-section">
+            <div class="ob-section-head">
+              <div>
+                <h2>5. Conte suas experiências e histórias com suas palavras (a IA aprimora em PT e EN)</h2>
+                <p class="onboarding-hint" style="margin:2px 0 0">Não precisa escrever formalmente. Escreva do seu jeito o que fez, projetos e desafios — a IA gera bullets para currículo ATS, carta de apresentação, textos para Gupy/LinkedIn/Greenhouse/Workday e respostas prontas para entrevista em Português e Inglês (sem inventar nada).</p>
+              </div>
+              <button type="button" id="btnAddObExp" class="btn btn-secondary btn-sm">
+                <svg aria-hidden="true"><use href="#i-plus"/></svg><span>Adicionar experiência</span>
+              </button>
+            </div>
+
+            <div id="obExperiencesList" class="ob-exp-list"></div>
+
+            <div class="grid-2" style="margin-top:12px">
+              <div class="form-group">
+                <label for="obTopProject">Projeto que você tem mais orgulho (pessoal, acadêmico ou empresa)</label>
+                <textarea id="obTopProject" rows="2" placeholder="Ex.: Criei um sistema de agendamentos em React + Node que reduziu erros de cadastro..."></textarea>
+              </div>
+              <div class="form-group">
+                <label for="obBiggestChallenge">Maior desafio técnico ou profissional que você superou</label>
+                <textarea id="obBiggestChallenge" rows="2" placeholder="Ex.: Peguei um sistema legado sem testes e consegui estabilizar as integrações..."></textarea>
+              </div>
+              <div class="form-group">
+                <label for="obWhyMoving">Por que está buscando uma nova oportunidade agora?</label>
+                <textarea id="obWhyMoving" rows="2" placeholder="Ex.: Busco projetos com maior escala técnica, ambiente de produto ou atuação internacional..."></textarea>
+              </div>
+              <div class="form-group">
+                <label for="obHighlight">O que você mais quer destacar para recrutadores? (opcional)</label>
+                <textarea id="obHighlight" rows="2" placeholder="Ex.: Experiência com sistemas em produção, projetos próprios no portfólio, transição de carreira, facilidade com IA…"></textarea>
+              </div>
+            </div>
+
+            <div class="ob-ai-bar">
+              <button type="button" id="btnGenerateCareerKit" class="btn btn-primary">
+                <svg aria-hidden="true"><use href="#i-sparkles"/></svg><span>Melhorar com IA (CV + Carta + Sites em PT e EN)</span>
+              </button>
+              <span id="obAiStatus" class="muted" style="font-size:12.5px"></span>
+            </div>
+
+            <div id="obAiKitPreview" class="ob-ai-preview hidden">
+              <div class="ob-ai-preview-head">
+                <div>
+                  <strong>✨ Kit gerado pela IA (pronto para currículo, carta e sites de vagas)</strong>
+                  <p class="muted" style="font-size:12px;margin:2px 0 0">Revise, copie o que precisar ou salve o perfil para aplicar automaticamente no seu currículo base e no kit Gupy/LinkedIn.</p>
+                </div>
+                <div class="segmented ob-lang-tabs" role="tablist">
+                  <button type="button" role="tab" data-ob-kit-lang="pt" class="active" aria-selected="true">🇧🇷 Português</button>
+                  <button type="button" role="tab" data-ob-kit-lang="en" aria-selected="false">🇺🇸 English</button>
+                </div>
+              </div>
+              <div id="obAiKitContent" class="ob-ai-kit-grid"></div>
+            </div>
+          </div>
+
+          <!-- Bloco 6: Links e currículo inicial -->
+          <div class="onboarding-section">
+            <h2>6. Links profissionais (opcionais)</h2>
+            <div class="grid-3">
+              <div class="form-group"><label for="obLinkedin">LinkedIn</label><input id="obLinkedin" type="url" placeholder="https://linkedin.com/in/..."></div>
+              <div class="form-group"><label for="obGithub">GitHub</label><input id="obGithub" type="url" placeholder="https://github.com/..."></div>
+              <div class="form-group"><label for="obPortfolio">Portfólio / Site</label><input id="obPortfolio" type="url" placeholder="https://..."></div>
+            </div>
+            <div id="obResumeChoiceGroup" class="form-group" style="margin-top:12px">
+              <label>Como deseja iniciar seu currículo base?</label>
+              <div class="ob-radio-grid">
+                <label class="ob-radio-card">
+                  <input type="radio" name="obResumeStart" value="profile" checked>
+                  <span><strong id="obResumeChoiceProfileTitle">Gerar currículo inicial com IA a partir das minhas respostas</strong><small id="obResumeChoiceProfileSub">Se você subiu um CV acima, usamos ele como base; caso contrário, a IA cria seu currículo ATS completo a partir do seu cadastro.</small></span>
+                </label>
+                <label class="ob-radio-card">
+                  <input type="radio" name="obResumeStart" value="template">
+                  <span><strong>Usar currículo modelo pronto</strong><small>Mantém o currículo de exemplo completo para você adaptar depois.</small></span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <p id="onboardingError" class="form-error" role="alert" hidden></p>
+
+          <div class="onboarding-actions">
+            <button type="button" id="btnCancelOnboarding" class="btn btn-secondary hidden">Cancelar</button>
+            <button type="submit" id="btnSaveOnboarding" class="btn btn-primary btn-lg">
+              <svg aria-hidden="true"><use href="#i-check"/></svg><span>Salvar perfil e começar</span>
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
   <div class="app-shell">
     <!-- ===================== Sidebar ===================== -->
     <aside class="sidebar" aria-label="Menu lateral">
@@ -97,6 +536,7 @@
 
         <div class="nav-group-label" aria-hidden="true" data-i18n="nav_group_career">Carreira</div>
         <button type="button" class="nav-item tab-btn" data-tab="tab-jobs"><svg aria-hidden="true"><use href="#i-briefcase"/></svg><span data-i18n="nav_jobs">Vagas</span><span id="jobsNavCount" class="nav-count" aria-hidden="true"></span></button>
+        <button type="button" class="nav-item tab-btn" data-tab="tab-freelas"><svg aria-hidden="true"><use href="#i-sparkles"/></svg><span>Freelas &amp; Renda Extra</span><span id="freelasNavCount" class="nav-count" aria-hidden="true"></span></button>
         <button type="button" class="nav-item tab-btn" data-tab="tab-applications"><svg aria-hidden="true"><use href="#i-table"/></svg><span data-i18n="nav_applications">Candidaturas</span><span id="appsNavCount" class="nav-count" aria-hidden="true"></span></button>
         <button type="button" class="nav-item tab-btn" data-tab="tab-interviews"><svg aria-hidden="true"><use href="#i-target"/></svg><span data-i18n="nav_interviews">Entrevistas &amp; Áudio</span><span id="interviewsNavCount" class="nav-count" aria-hidden="true"></span></button>
         <button type="button" class="nav-item tab-btn" data-tab="tab-network"><svg aria-hidden="true"><use href="#i-users"/></svg><span data-i18n="nav_network">Recrutadores &amp; Remotas</span></button>
@@ -111,9 +551,6 @@
 
       <div class="sidebar-footer">
         <div id="accountBox" class="account hidden">
-          <button type="button" id="btnSignIn" class="btn btn-secondary btn-block" title="Sincroniza currículo, cadastros e vagas acompanhadas entre seus dispositivos">
-            <svg aria-hidden="true"><use href="#i-cloud"/></svg><span>Entrar ou criar conta</span>
-          </button>
           <div id="accountInfo" class="account-info hidden">
             <div id="accountAvatar" class="avatar" aria-hidden="true"></div>
             <div class="account-text">
@@ -122,6 +559,9 @@
             </div>
             <button type="button" id="btnSignOut" class="btn btn-icon-only" title="Sair da conta" aria-label="Sair da conta"><svg aria-hidden="true"><use href="#i-logout"/></svg></button>
           </div>
+          <button type="button" id="btnEditProfile" class="btn btn-ghost btn-block hidden" title="Editar dados da sua carreira para personalizar vagas, eventos e currículo">
+            <svg aria-hidden="true"><use href="#i-users"/></svg><span>Perfil de carreira</span>
+          </button>
         </div>
         <button type="button" id="btnSyncPortfolio" class="btn btn-ghost btn-block" title="Busca os dados mais recentes do seu portfólio no GitHub">
           <svg aria-hidden="true"><use href="#i-refresh"/></svg><span>Sincronizar portfólio</span>
@@ -374,6 +814,89 @@
           </div>
         </section>
 
+        <!-- Freelas & Renda Extra (sem exigir formação) -->
+        <section id="tab-freelas" class="tab-pane">
+          <header class="page-header">
+            <div>
+              <h1>Freelas &amp; Renda Extra (Sem exigir formação)</h1>
+              <p>Oportunidades e plataformas reais que qualquer pessoa pode começar hoje, independente de diploma ou área — de tarefas digitais rápidas, testes de sites e avaliação de IA até design, tradução, atendimento e micro-serviços.</p>
+            </div>
+            <div class="page-actions">
+              <button type="button" id="btnToggleAddFreela" class="btn btn-primary">
+                <svg aria-hidden="true"><use href="#i-plus"/></svg><span>Registrar freela</span>
+              </button>
+            </div>
+          </header>
+
+          <!-- Resumo rápido do rastreador pessoal -->
+          <div id="freelaStatsBar" class="freela-stats"></div>
+
+          <!-- Formulário rápido para registrar seus próprios freelas/serviços -->
+          <div id="customFreelaCard" class="card hidden" style="margin-bottom:14px">
+            <div class="cv-versions-head" style="margin-bottom:10px">
+              <div>
+                <h2 class="card-title">Registrar freela ou serviço</h2>
+                <p class="card-sub">Acompanhe propostas enviadas, projetos em andamento e valores recebidos.</p>
+              </div>
+              <button type="button" id="btnCloseAddFreela" class="btn btn-ghost btn-sm">Fechar</button>
+            </div>
+            <form id="customFreelaForm">
+              <div class="grid-3">
+                <div class="form-group"><label for="frTitle">Serviço / Projeto *</label><input id="frTitle" type="text" required placeholder="Ex.: Edição de 5 vídeos, Landing Page, Transcrição"></div>
+                <div class="form-group"><label for="frClient">Cliente ou Plataforma</label><input id="frClient" type="text" placeholder="Ex.: Workana, 99Freelas, Cliente direto"></div>
+                <div class="form-group"><label for="frValue">Valor (R$ ou US$)</label><input id="frValue" type="text" placeholder="Ex.: R$ 350 ou US$ 80"></div>
+                <div class="form-group">
+                  <label for="frStatus">Status</label>
+                  <select id="frStatus">
+                    <option value="proposta">Proposta enviada</option>
+                    <option value="andamento">Em andamento</option>
+                    <option value="entregue">Entregue (aguardando pagamento)</option>
+                    <option value="pago">Pago</option>
+                  </select>
+                </div>
+                <div class="form-group"><label for="frDue">Prazo de entrega (opcional)</label><input id="frDue" type="date"></div>
+                <div class="form-group"><label for="frLink">Link da tarefa / plataforma (opcional)</label><input id="frLink" type="url" placeholder="https://"></div>
+              </div>
+              <div style="display:flex;justify-content:flex-end;margin-top:10px">
+                <button type="submit" class="btn btn-primary btn-sm">Salvar freela</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Meus freelas registrados -->
+          <div id="myFreelasSection" class="card hidden" style="margin-bottom:16px">
+            <div class="cv-versions-head" style="margin-bottom:10px">
+              <div>
+                <h2 class="card-title">Meus freelas em acompanhamento</h2>
+                <p class="card-sub">Atualize o status conforme avança da proposta até o pagamento.</p>
+              </div>
+            </div>
+            <div id="myFreelasList" class="freela-my-list"></div>
+          </div>
+
+          <!-- Filtros do catálogo de plataformas e oportunidades -->
+          <div class="jobs-toolbar">
+            <div class="search-field">
+              <svg aria-hidden="true"><use href="#i-search"/></svg>
+              <input type="search" id="freelaSearchQuery" aria-label="Buscar freelas por área, plataforma ou tarefa" placeholder="Buscar por tarefa, plataforma ou habilidade (ex.: Canva, tradução, IA, testes, Excel, dólar)" autocomplete="off">
+            </div>
+            <select id="freelaLangFilter" aria-label="Filtrar freelas por idioma">
+              <option value="all">Todos os idiomas</option>
+              <option value="pt">Português (BR)</option>
+              <option value="en">Inglês / Global (USD/EUR)</option>
+            </select>
+          </div>
+
+          <div id="freelaFacets" class="facets"></div>
+
+          <div class="results-bar">
+            <span id="freelasCount" aria-live="polite">Carregando oportunidades…</span>
+            <button type="button" id="btnClearFreelaFilters" class="link-btn hidden">Limpar filtros</button>
+          </div>
+
+          <div id="freelasList" class="freelas-grid"></div>
+        </section>
+
         <!-- Vagas -->
         <section id="tab-jobs" class="tab-pane">
           <header class="page-header">
@@ -433,10 +956,13 @@
             </div>
             <form id="customHackathonForm">
               <div class="grid-3">
-                <div class="form-group"><label for="hkTitle">Nome do Hackathon</label><input id="hkTitle" required placeholder="Ex.: Hackathon IA Minas Gerais 2026"></div>
+                <div class="form-group"><label for="hkTitle">Nome do Hackathon *</label><input id="hkTitle" required placeholder="Ex.: Hackathon IA Minas Gerais 2026"></div>
                 <div class="form-group"><label for="hkOrg">Organizador</label><input id="hkOrg" placeholder="Ex.: UFMG, FIEMG, Devpost"></div>
-                <div class="form-group"><label for="hkDeadline">Data limite de inscrição *</label><input id="hkDeadline" type="date" required></div>
-                <div class="form-group"><label for="hkStartDate">Data do evento (opcional)</label><input id="hkStartDate" type="date"></div>
+                <div class="form-group"><label for="hkPrice">Valor da inscrição</label><input id="hkPrice" placeholder="Ex.: Gratuito, R$ 50,00"></div>
+                <div class="form-group"><label for="hkRegStart">Início das inscrições</label><input id="hkRegStart" type="date"></div>
+                <div class="form-group"><label for="hkDeadline">Fim das inscrições *</label><input id="hkDeadline" type="date" required></div>
+                <div class="form-group"><label for="hkStartDate">Início do evento</label><input id="hkStartDate" type="date"></div>
+                <div class="form-group"><label for="hkEndDate">Fim do evento (opcional)</label><input id="hkEndDate" type="date"></div>
                 <div class="form-group">
                   <label for="hkMode">Modalidade</label>
                   <select id="hkMode">
@@ -449,7 +975,7 @@
               </div>
               <div class="grid-2" style="margin-top:8px">
                 <div class="form-group"><label for="hkUrl">Link de inscrição *</label><input id="hkUrl" type="url" required placeholder="https://"></div>
-                <div class="form-group"><label for="hkPrize">Premiação / observações</label><input id="hkPrize" placeholder="Ex.: Gratuito · Prêmio R$ 10k / Foco em IA e Cloud"></div>
+                <div class="form-group"><label for="hkPrize">Premiação / observações</label><input id="hkPrize" placeholder="Ex.: Prêmio R$ 10k · Foco em IA e Cloud"></div>
               </div>
               <div style="display:flex;justify-content:flex-end;margin-top:10px">
                 <button type="submit" class="btn btn-primary btn-sm">Salvar Hackathon</button>
@@ -862,6 +1388,7 @@
 
   <script src="i18n.js"></script>
   <script src="app.js"></script>
+  <script src="freelas.js"></script>
   <script src="learning-hub.js"></script>
   <script src="career-hub.js"></script>
   <script src="interview-studio.js"></script>
