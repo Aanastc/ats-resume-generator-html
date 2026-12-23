@@ -182,309 +182,322 @@
 
       <div class="onboarding-card">
         <div class="onboarding-intro">
-          <span class="onboarding-kicker">Perfil de Carreira</span>
+          <span class="onboarding-kicker">Perfil de Carreira · Qualquer Área</span>
           <h1 id="onboardingTitle">Personalize o Career Studio para a sua carreira</h1>
-          <p class="muted">Preencha seus objetivos, tecnologias e preferências. Usamos esses dados para trazer vagas com match real, eventos e hackathons relevantes, artigos e montar seu currículo base.</p>
+          <p class="muted">Funciona para <strong>qualquer profissão ou área</strong>. Em 5 passos rápidos você define seu perfil e a IA monta seu currículo ATS, carta de apresentação e textos prontos para sites de vagas.</p>
         </div>
 
+        <!-- Stepper visual dos 5 passos -->
+        <nav class="ob-stepper" id="obStepper" aria-label="Etapas do cadastro">
+          <button type="button" class="ob-step-pill active" data-ob-goto="1" aria-current="step"><span>1</span> Objetivo</button>
+          <button type="button" class="ob-step-pill" data-ob-goto="2"><span>2</span> Habilidades</button>
+          <button type="button" class="ob-step-pill" data-ob-goto="3"><span>3</span> Vagas &amp; Local</button>
+          <button type="button" class="ob-step-pill" data-ob-goto="4"><span>4</span> Experiências</button>
+          <button type="button" class="ob-step-pill" data-ob-goto="5"><span>5</span> IA &amp; Finalizar</button>
+        </nav>
+
         <form id="onboardingForm" novalidate>
-          <!-- Bloco 0: Upload opcional de currículo existente -->
-          <div class="onboarding-section ob-upload-section">
-            <div class="ob-upload-box" id="obCvDropzone">
-              <div class="ob-upload-info">
-                <div class="landing-feature-icon"><svg aria-hidden="true"><use href="#i-file"/></svg></div>
-                <div>
-                  <strong>Já tem um currículo pronto? Suba aqui para preencher tudo automaticamente (opcional)</strong>
-                  <p class="muted" style="font-size:12.5px;margin:2px 0 0">Aceita <strong>PDF, DOCX, TXT ou JSON</strong> (até 4 MB). Se você ainda não tem currículo, pule esta parte — a IA vai gerar seu currículo inicial a partir das perguntas abaixo.</p>
+          <!-- PASSO 1: Upload opcional + Objetivo profissional -->
+          <div class="ob-step-pane active" data-ob-step="1">
+            <div class="onboarding-section ob-upload-section">
+              <div class="ob-upload-box" id="obCvDropzone">
+                <div class="ob-upload-info">
+                  <div class="landing-feature-icon"><svg aria-hidden="true"><use href="#i-file"/></svg></div>
+                  <div>
+                    <strong>Já tem um currículo pronto? Suba aqui para preencher tudo automaticamente (opcional)</strong>
+                    <p class="muted" style="font-size:12.5px;margin:2px 0 0">Aceita <strong>PDF, DOCX, TXT ou JSON</strong> (até 4 MB). Se ainda não tem currículo, pule — a IA gera seu currículo inicial no final.</p>
+                  </div>
+                </div>
+                <div class="ob-upload-actions">
+                  <input type="file" id="obCvFileInput" accept=".pdf,.docx,.txt,.md,.json,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain,application/json" hidden>
+                  <button type="button" id="btnObUploadCv" class="btn btn-secondary btn-sm">
+                    <svg aria-hidden="true"><use href="#i-file"/></svg><span>Subir currículo</span>
+                  </button>
+                  <button type="button" id="btnObRemoveCv" class="btn btn-danger-ghost btn-sm hidden">Remover</button>
                 </div>
               </div>
-              <div class="ob-upload-actions">
-                <input type="file" id="obCvFileInput" accept=".pdf,.docx,.txt,.md,.json,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain,application/json" hidden>
-                <button type="button" id="btnObUploadCv" class="btn btn-secondary btn-sm">
-                  <svg aria-hidden="true"><use href="#i-file"/></svg><span>Subir currículo</span>
+              <div id="obCvUploadStatus" class="ob-upload-status hidden" aria-live="polite"></div>
+            </div>
+
+            <div class="onboarding-section">
+              <h2>1. Qual é o seu objetivo profissional?</h2>
+              <div class="grid-2">
+                <div class="form-group">
+                  <label for="obName">Nome completo *</label>
+                  <input id="obName" type="text" required placeholder="Seu nome completo">
+                </div>
+                <div class="form-group">
+                  <label for="obRole">Cargo-alvo ou profissão *</label>
+                  <input id="obRole" type="text" required placeholder="Ex.: Analista Financeiro, Enfermeira, Designer UX, Desenvolvedor">
+                </div>
+                <div class="form-group">
+                  <label for="obArea">Área de atuação *</label>
+                  <select id="obArea">
+                    <optgroup label="Negócios, Gestão &amp; Corporativo">
+                      <option value="Administração & Gestão">Administração &amp; Gestão</option>
+                      <option value="Finanças & Contabilidade">Finanças, Contabilidade &amp; Controladoria</option>
+                      <option value="RH & Recrutamento">Recursos Humanos &amp; Recrutamento (RH)</option>
+                      <option value="Comercial & Vendas">Comercial, Vendas &amp; Atendimento (CS)</option>
+                      <option value="Marketing & Comunicação">Marketing, Comunicação &amp; Social Media</option>
+                      <option value="Logística & Operações">Logística, Compras &amp; Supply Chain</option>
+                      <option value="Jurídico & Compliance">Jurídico &amp; Compliance</option>
+                    </optgroup>
+                    <optgroup label="Saúde, Educação &amp; Engenharia">
+                      <option value="Saúde">Saúde (Enfermagem, Medicina, Farmácia, Psicologia, Nutrição)</option>
+                      <option value="Educação">Educação, Ensino &amp; Treinamento</option>
+                      <option value="Engenharias & Arquitetura">Engenharias (Civil, Produção, Mecânica, Elétrica) &amp; Arquitetura</option>
+                      <option value="Design & Audiovisual">Design Gráfico, Vídeo &amp; Criativo</option>
+                    </optgroup>
+                    <optgroup label="Tecnologia, Produto &amp; Dados">
+                      <option value="Full Stack" selected>Tecnologia / Programação (Full Stack, Backend, Frontend)</option>
+                      <option value="Cloud & DevOps">Cloud, DevOps &amp; Infraestrutura</option>
+                      <option value="IA & Dados">Dados, BI &amp; Inteligência Artificial</option>
+                      <option value="Mobile">Mobile (Android / iOS / Flutter)</option>
+                      <option value="QA & Segurança">QA, Testes &amp; Segurança da Informação</option>
+                      <option value="Produto & Design">Produto, UX &amp; UI Design</option>
+                    </optgroup>
+                    <optgroup label="Geral">
+                      <option value="Outra">Outra área / Primeiro emprego / Transição de carreira</option>
+                    </optgroup>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="obSeniority">Nível / Senioridade</label>
+                  <select id="obSeniority">
+                    <option value="Estágio / Jovem Aprendiz">Estágio / Jovem Aprendiz</option>
+                    <option value="Júnior / Assistente">Júnior / Assistente</option>
+                    <option value="Pleno / Analista" selected>Pleno / Analista</option>
+                    <option value="Sênior / Especialista">Sênior / Especialista</option>
+                    <option value="Coordenação / Liderança">Coordenação / Liderança / Gerência</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="obYearsExp">Tempo de experiência na área</label>
+                  <select id="obYearsExp">
+                    <option value="Sem experiência formal ainda">Sem experiência formal ainda</option>
+                    <option value="Menos de 1 ano">Menos de 1 ano</option>
+                    <option value="1 a 2 anos">1 a 2 anos</option>
+                    <option value="3 a 5 anos" selected>3 a 5 anos</option>
+                    <option value="5 a 8 anos">5 a 8 anos</option>
+                    <option value="Mais de 8 anos">Mais de 8 anos</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="obAvailability">Momento atual / disponibilidade</label>
+                  <select id="obAvailability">
+                    <option value="Disponível para início imediato">Buscando ativamente (início imediato)</option>
+                    <option value="Empregado(a), aberto(a) a propostas (aviso 15–30 dias)">Empregado(a), aberto(a) a propostas (aviso 15–30 dias)</option>
+                    <option value="Em transição de carreira">Em transição de carreira</option>
+                    <option value="Buscando primeira oportunidade / estágio">Estudante / buscando primeira oportunidade</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PASSO 2: Habilidades, Formação & Idiomas -->
+          <div class="ob-step-pane" data-ob-step="2">
+            <div class="onboarding-section">
+              <h2>2. Suas principais habilidades, ferramentas e formação</h2>
+              <p class="onboarding-hint" id="obSkillsHint">Sugestões para a sua área selecionada — clique nas que você domina ou adicione outras abaixo.</p>
+              <div id="obSkillChips" class="ob-chips" role="group" aria-label="Habilidades e ferramentas principais"></div>
+              <div class="grid-2" style="margin-top:12px">
+                <div class="form-group">
+                  <label for="obSkillsExtra">Outras habilidades, sistemas ou ferramentas (separadas por vírgula)</label>
+                  <input id="obSkillsExtra" type="text" placeholder="Ex.: Excel, Power BI, Canva, SAP, Atendimento, Gestão de Equipes">
+                </div>
+                <div class="form-group">
+                  <label>Idiomas</label>
+                  <div class="ob-checks" id="obLanguages">
+                    <label class="ob-check"><input type="checkbox" value="Português" checked><span>Português</span></label>
+                    <label class="ob-check"><input type="checkbox" value="Inglês"><span>Inglês</span></label>
+                    <label class="ob-check"><input type="checkbox" value="Espanhol"><span>Espanhol</span></label>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="obEducation">Formação acadêmica ou curso principal</label>
+                  <input id="obEducation" type="text" placeholder="Ex.: Administração — UFMG (Concluído 2024) ou Ensino Médio Completo">
+                </div>
+                <div class="form-group">
+                  <label for="obCertifications">Certificações, registros (CRM/OAB/CREA/COREN) ou cursos</label>
+                  <input id="obCertifications" type="text" placeholder="Ex.: Excel Avançado, COREN ativo, AWS, Scrum, Inglês B2">
+                </div>
+              </div>
+              <div class="form-group" style="margin-top:8px">
+                <label for="obLearningGoals">O que você quer aprender ou desenvolver nos próximos 6 meses?</label>
+                <input id="obLearningGoals" type="text" placeholder="Ex.: Power BI, Liderança, Inglês para entrevistas, Inteligência Artificial no trabalho">
+              </div>
+            </div>
+          </div>
+
+          <!-- PASSO 3: Localização, Vagas, Remuneração e Interesses -->
+          <div class="ob-step-pane" data-ob-step="3">
+            <div class="onboarding-section">
+              <h2>3. Onde e como você quer trabalhar?</h2>
+              <div class="grid-2">
+                <div class="form-group">
+                  <label for="obCity">Cidade</label>
+                  <input id="obCity" type="text" placeholder="Ex.: Belo Horizonte, São Paulo, Recife">
+                </div>
+                <div class="form-group">
+                  <label for="obState">Estado (UF)</label>
+                  <input id="obState" type="text" maxlength="2" placeholder="Ex.: MG, SP, RJ">
+                </div>
+              </div>
+              <div class="grid-3" style="margin-top:10px">
+                <div class="form-group">
+                  <label for="obJobScope">Abrangência das vagas *</label>
+                  <select id="obJobScope">
+                    <option value="both" selected>Nacionais e Internacionais (ambas)</option>
+                    <option value="national">Somente Nacionais (Brasil)</option>
+                    <option value="international">Somente Internacionais (Global / USD-EUR)</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="obContractPref">Tipo de contratação (CLT / PJ) *</label>
+                  <select id="obContractPref">
+                    <option value="both" selected>CLT e PJ (ambos)</option>
+                    <option value="clt">Somente CLT</option>
+                    <option value="pj">Somente PJ</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label>Modalidade preferida</label>
+                  <div class="ob-checks" id="obModalities">
+                    <label class="ob-check"><input type="checkbox" value="Remoto" checked><span>Remoto</span></label>
+                    <label class="ob-check"><input type="checkbox" value="Híbrido"><span>Híbrido</span></label>
+                    <label class="ob-check"><input type="checkbox" value="Presencial"><span>Presencial</span></label>
+                    <label class="ob-check"><input type="checkbox" value="Freelance" id="obFreelance"><span>Aceito Freelance</span></label>
+                  </div>
+                </div>
+              </div>
+              <div class="grid-3" style="margin-top:10px">
+                <div class="form-group">
+                  <label for="obSalaryClt">Pretensão salarial CLT (opcional)</label>
+                  <input id="obSalaryClt" type="text" placeholder="Ex.: R$ 4.000 – R$ 7.000">
+                </div>
+                <div class="form-group">
+                  <label for="obSalaryPj">Pretensão PJ / Internacional (opcional)</label>
+                  <input id="obSalaryPj" type="text" placeholder="Ex.: R$ 8.000 PJ ou US$ 3.000/mês">
+                </div>
+                <div class="form-group">
+                  <label for="obCompanySize">Porte de empresa preferido</label>
+                  <select id="obCompanySize">
+                    <option value="Qualquer porte">Qualquer porte</option>
+                    <option value="Startups e Scale-ups">Startups / Pequenas empresas</option>
+                    <option value="Médias empresas">Médias empresas</option>
+                    <option value="Grandes empresas e Multinacionais">Grandes empresas / Multinacionais</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group" style="margin-top:10px">
+                <label>Setores / segmentos de interesse</label>
+                <div class="ob-chips" id="obSectors" role="group" aria-label="Setores de interesse">
+                  <button type="button" class="chip" data-ob-sector="Tech / SaaS">Tech / Startups</button>
+                  <button type="button" class="chip" data-ob-sector="FinTech / Bancos">Finanças / Bancos</button>
+                  <button type="button" class="chip" data-ob-sector="HealthTech / Saúde">Saúde / Hospitais</button>
+                  <button type="button" class="chip" data-ob-sector="EdTech / Educação">Educação / Ensino</button>
+                  <button type="button" class="chip" data-ob-sector="E-commerce / Varejo">Varejo / E-commerce</button>
+                  <button type="button" class="chip" data-ob-sector="Indústria / Agro / Logística">Indústria / Agro / Logística</button>
+                  <button type="button" class="chip" data-ob-sector="Consultoria / Serviços">Consultoria / Serviços</button>
+                  <button type="button" class="chip" data-ob-sector="Setor Público / ONGs">Setor Público / ONGs</button>
+                </div>
+              </div>
+              <div class="form-group" style="margin-top:10px">
+                <label>Temas de interesse (para Eventos e Conteúdos)</label>
+                <div class="ob-chips" id="obInterests" role="group" aria-label="Temas de interesse">
+                  <button type="button" class="chip" data-ob-interest="comunidade">Carreira &amp; Liderança</button>
+                  <button type="button" class="chip" data-ob-interest="ia">IA &amp; Produtividade</button>
+                  <button type="button" class="chip" data-ob-interest="saude">Saúde &amp; Gestão</button>
+                  <button type="button" class="chip" data-ob-interest="edtech">Educação &amp; EdTech</button>
+                  <button type="button" class="chip" data-ob-interest="fullstack">Tecnologia &amp; Web</button>
+                  <button type="button" class="chip" data-ob-interest="cloud">Cloud &amp; Infra</button>
+                  <button type="button" class="chip" data-ob-interest="arquitetura">Dados &amp; Estratégia</button>
+                  <button type="button" class="chip" data-ob-interest="hackathon">Hackathons &amp; Desafios</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PASSO 4: Experiências & Histórias com suas palavras -->
+          <div class="ob-step-pane" data-ob-step="4">
+            <div class="onboarding-section">
+              <div class="ob-section-head">
+                <div>
+                  <h2>4. Conte suas experiências com suas palavras</h2>
+                  <p class="onboarding-hint" style="margin:2px 0 0">Não precisa escrever formalmente. Conte do seu jeito o que você fazia e o que resolveu — no próximo passo a IA transforma tudo em texto profissional para currículo, carta e entrevistas.</p>
+                </div>
+                <button type="button" id="btnAddObExp" class="btn btn-secondary btn-sm">
+                  <svg aria-hidden="true"><use href="#i-plus"/></svg><span>Adicionar experiência</span>
                 </button>
-                <button type="button" id="btnObRemoveCv" class="btn btn-danger-ghost btn-sm hidden">Remover</button>
               </div>
-            </div>
-            <div id="obCvUploadStatus" class="ob-upload-status hidden" aria-live="polite"></div>
-          </div>
 
-          <!-- Bloco 1: Identificação e objetivo -->
-          <div class="onboarding-section">
-            <h2>1. Objetivo profissional</h2>
-            <div class="grid-2">
-              <div class="form-group">
-                <label for="obName">Nome completo *</label>
-                <input id="obName" type="text" required placeholder="Seu nome completo">
-              </div>
-              <div class="form-group">
-                <label for="obRole">Cargo-alvo / Título profissional *</label>
-                <input id="obRole" type="text" required placeholder="Ex.: Engenheira de Software Full Stack">
-              </div>
-              <div class="form-group">
-                <label for="obArea">Área principal</label>
-                <select id="obArea">
-                  <option value="Full Stack">Full Stack</option>
-                  <option value="Backend">Backend</option>
-                  <option value="Frontend">Frontend</option>
-                  <option value="Cloud & DevOps">Cloud &amp; DevOps</option>
-                  <option value="IA & Dados">IA &amp; Dados</option>
-                  <option value="Mobile">Mobile</option>
-                  <option value="QA & Segurança">QA &amp; Segurança</option>
-                  <option value="Produto & Design">Produto &amp; Design</option>
-                  <option value="Outra">Outra área tech</option>
-                </select>
-              </div>
-              <div class="form-group">
-                <label for="obSeniority">Senioridade</label>
-                <select id="obSeniority">
-                  <option value="Estágio">Estágio</option>
-                  <option value="Júnior">Júnior</option>
-                  <option value="Pleno" selected>Pleno</option>
-                  <option value="Sênior">Sênior</option>
-                  <option value="Staff / Lead">Staff / Tech Lead</option>
-                </select>
-              </div>
-              <div class="form-group">
-                <label for="obYearsExp">Tempo de experiência na área</label>
-                <select id="obYearsExp">
-                  <option value="Menos de 1 ano">Menos de 1 ano</option>
-                  <option value="1 a 2 anos">1 a 2 anos</option>
-                  <option value="3 a 5 anos" selected>3 a 5 anos</option>
-                  <option value="5 a 8 anos">5 a 8 anos</option>
-                  <option value="Mais de 8 anos">Mais de 8 anos</option>
-                </select>
-              </div>
-              <div class="form-group">
-                <label for="obAvailability">Momento atual / disponibilidade</label>
-                <select id="obAvailability">
-                  <option value="Disponível para início imediato">Buscando ativamente (início imediato)</option>
-                  <option value="Empregado(a), aberto(a) a propostas (aviso 15–30 dias)">Empregado(a), aberto(a) a propostas (aviso 15–30 dias)</option>
-                  <option value="Em transição de carreira">Em transição de carreira</option>
-                  <option value="Buscando primeira oportunidade / estágio">Estudante / buscando primeira oportunidade</option>
-                </select>
-              </div>
-            </div>
-          </div>
+              <div id="obExperiencesList" class="ob-exp-list"></div>
 
-          <!-- Bloco 2: Stack e idiomas -->
-          <div class="onboarding-section">
-            <h2>2. Principais tecnologias e idiomas</h2>
-            <p class="onboarding-hint">Selecione as tecnologias que você domina ou quer focar (usadas no match de vagas e no currículo).</p>
-            <div id="obSkillChips" class="ob-chips" role="group" aria-label="Tecnologias principais">
-              <button type="button" class="chip" data-ob-skill="React">React</button>
-              <button type="button" class="chip" data-ob-skill="TypeScript">TypeScript</button>
-              <button type="button" class="chip" data-ob-skill="JavaScript">JavaScript</button>
-              <button type="button" class="chip" data-ob-skill="Node.js">Node.js</button>
-              <button type="button" class="chip" data-ob-skill="Python">Python</button>
-              <button type="button" class="chip" data-ob-skill="Java">Java</button>
-              <button type="button" class="chip" data-ob-skill="PHP">PHP</button>
-              <button type="button" class="chip" data-ob-skill="C# / .NET">C# / .NET</button>
-              <button type="button" class="chip" data-ob-skill="Go">Go</button>
-              <button type="button" class="chip" data-ob-skill="PostgreSQL">PostgreSQL</button>
-              <button type="button" class="chip" data-ob-skill="AWS">AWS</button>
-              <button type="button" class="chip" data-ob-skill="Docker">Docker</button>
-              <button type="button" class="chip" data-ob-skill="Kubernetes">Kubernetes</button>
-              <button type="button" class="chip" data-ob-skill="IA / LLMs">IA / LLMs</button>
-              <button type="button" class="chip" data-ob-skill="React Native">React Native</button>
-              <button type="button" class="chip" data-ob-skill="SQL">SQL</button>
-            </div>
-            <div class="grid-2" style="margin-top:10px">
-              <div class="form-group">
-                <label for="obSkillsExtra">Outras tecnologias / ferramentas (separadas por vírgula)</label>
-                <input id="obSkillsExtra" type="text" placeholder="Ex.: Next.js, Redis, Terraform, Power BI, Figma">
-              </div>
-              <div class="form-group">
-                <label>Idiomas de trabalho</label>
-                <div class="ob-checks" id="obLanguages">
-                  <label class="ob-check"><input type="checkbox" value="Português" checked><span>Português</span></label>
-                  <label class="ob-check"><input type="checkbox" value="Inglês"><span>Inglês</span></label>
-                  <label class="ob-check"><input type="checkbox" value="Espanhol"><span>Espanhol</span></label>
+              <div class="grid-2" style="margin-top:12px">
+                <div class="form-group">
+                  <label for="obTopProject">Trabalho, projeto ou entrega de que você tem mais orgulho</label>
+                  <textarea id="obTopProject" rows="2" placeholder="Ex.: Organizei um processo que reduziu atrasos, liderei um atendimento difícil, criei uma planilha/sistema..."></textarea>
+                </div>
+                <div class="form-group">
+                  <label for="obBiggestChallenge">Maior desafio profissional que você já superou</label>
+                  <textarea id="obBiggestChallenge" rows="2" placeholder="Ex.: Assumi uma demanda urgente sem treinamento prévio e consegui entregar no prazo..."></textarea>
+                </div>
+                <div class="form-group">
+                  <label for="obWhyMoving">Por que está buscando uma nova oportunidade agora?</label>
+                  <textarea id="obWhyMoving" rows="2" placeholder="Ex.: Quero crescer na área, mudar para trabalho remoto ou atuar em uma empresa maior..."></textarea>
+                </div>
+                <div class="form-group">
+                  <label for="obHighlight">O que você mais quer destacar para recrutadores? (opcional)</label>
+                  <textarea id="obHighlight" rows="2" placeholder="Ex.: Facilidade com pessoas, resultados comprovados, transição de carreira, domínio de ferramentas…"></textarea>
                 </div>
               </div>
             </div>
           </div>
 
-          <!-- Bloco 3: Localização, modalidade e temas -->
-          <div class="onboarding-section">
-            <h2>3. Localização, modalidade e temas de interesse</h2>
-            <div class="grid-2">
-              <div class="form-group">
-                <label for="obCity">Cidade</label>
-                <input id="obCity" type="text" placeholder="Ex.: Belo Horizonte, São Paulo, Recife">
+          <!-- PASSO 5: Links, Melhoria com IA (PT/EN) e Finalizar -->
+          <div class="ob-step-pane" data-ob-step="5">
+            <div class="onboarding-section">
+              <h2>5. Links profissionais e Kit gerado pela IA (PT + EN)</h2>
+              <div class="grid-3">
+                <div class="form-group"><label for="obLinkedin">LinkedIn</label><input id="obLinkedin" type="url" placeholder="https://linkedin.com/in/..."></div>
+                <div class="form-group"><label for="obPortfolio">Portfólio / Site / Behance / Lattes</label><input id="obPortfolio" type="url" placeholder="https://..."></div>
+                <div class="form-group"><label for="obGithub">GitHub ou outro link (opcional)</label><input id="obGithub" type="url" placeholder="https://..."></div>
               </div>
-              <div class="form-group">
-                <label for="obState">Estado (UF)</label>
-                <input id="obState" type="text" maxlength="2" placeholder="Ex.: MG, SP, RJ">
+
+              <div class="ob-ai-bar" style="margin-top:16px">
+                <button type="button" id="btnGenerateCareerKit" class="btn btn-primary">
+                  <svg aria-hidden="true"><use href="#i-sparkles"/></svg><span>Melhorar tudo com IA (CV + Carta + Sites em PT e EN)</span>
+                </button>
+                <span id="obAiStatus" class="muted" style="font-size:12.5px"></span>
               </div>
-            </div>
-            <div class="grid-3" style="margin-top:8px">
-              <div class="form-group">
-                <label for="obJobScope">Abrangência das vagas *</label>
-                <select id="obJobScope">
-                  <option value="both" selected>Nacionais e Internacionais (ambas)</option>
-                  <option value="national">Somente Nacionais (Brasil)</option>
-                  <option value="international">Somente Internacionais (Global / USD-EUR)</option>
-                </select>
-              </div>
-              <div class="form-group">
-                <label for="obContractPref">Tipo de contratação (CLT / PJ) *</label>
-                <select id="obContractPref">
-                  <option value="both" selected>CLT e PJ (ambos)</option>
-                  <option value="clt">Somente CLT</option>
-                  <option value="pj">Somente PJ</option>
-                </select>
-              </div>
-              <div class="form-group">
-                <label>Modalidade preferida</label>
-                <div class="ob-checks" id="obModalities">
-                  <label class="ob-check"><input type="checkbox" value="Remoto" checked><span>Remoto</span></label>
-                  <label class="ob-check"><input type="checkbox" value="Híbrido"><span>Híbrido</span></label>
-                  <label class="ob-check"><input type="checkbox" value="Presencial"><span>Presencial</span></label>
-                  <label class="ob-check"><input type="checkbox" value="Freelance" id="obFreelance"><span>Aceito Freelance</span></label>
+
+              <div id="obAiKitPreview" class="ob-ai-preview hidden">
+                <div class="ob-ai-preview-head">
+                  <div>
+                    <strong>✨ Kit gerado pela IA (pronto para currículo, carta, entrevistas e sites de vagas)</strong>
+                    <p class="muted" style="font-size:12px;margin:2px 0 0">Copie o que precisar ou finalize abaixo para aplicar automaticamente no seu currículo base.</p>
+                  </div>
+                  <div class="segmented ob-lang-tabs" role="tablist">
+                    <button type="button" role="tab" data-ob-kit-lang="pt" class="active" aria-selected="true">🇧🇷 Português</button>
+                    <button type="button" role="tab" data-ob-kit-lang="en" aria-selected="false">🇺🇸 English</button>
+                  </div>
                 </div>
+                <div id="obAiKitContent" class="ob-ai-kit-grid"></div>
               </div>
-            </div>
-            <div class="grid-3" style="margin-top:8px">
-              <div class="form-group">
-                <label for="obSalaryClt">Pretensão salarial CLT (opcional)</label>
-                <input id="obSalaryClt" type="text" placeholder="Ex.: R$ 8.000 – R$ 12.000">
-              </div>
-              <div class="form-group">
-                <label for="obSalaryPj">Pretensão PJ / Internacional (opcional)</label>
-                <input id="obSalaryPj" type="text" placeholder="Ex.: R$ 13.000 PJ ou US$ 4.000/mês">
-              </div>
-              <div class="form-group">
-                <label for="obCompanySize">Porte de empresa preferido</label>
-                <select id="obCompanySize">
-                  <option value="Qualquer porte">Qualquer porte</option>
-                  <option value="Startups e Scale-ups">Startups / Scale-ups</option>
-                  <option value="Médias empresas">Médias empresas</option>
-                  <option value="Grandes empresas e Multinacionais">Grandes empresas / Multinacionais</option>
-                </select>
-              </div>
-            </div>
-            <div class="form-group" style="margin-top:8px">
-              <label>Setores / segmentos em que gostaria de atuar</label>
-              <div class="ob-chips" id="obSectors" role="group" aria-label="Setores de interesse">
-                <button type="button" class="chip" data-ob-sector="Tech / SaaS">Tech / SaaS</button>
-                <button type="button" class="chip" data-ob-sector="FinTech / Bancos">FinTech / Bancos</button>
-                <button type="button" class="chip" data-ob-sector="HealthTech / Saúde">HealthTech / Saúde</button>
-                <button type="button" class="chip" data-ob-sector="EdTech / Educação">EdTech / Educação</button>
-                <button type="button" class="chip" data-ob-sector="E-commerce / Varejo">E-commerce / Varejo</button>
-                <button type="button" class="chip" data-ob-sector="IA & Dados">IA &amp; Dados</button>
-                <button type="button" class="chip" data-ob-sector="Consultoria / Software House">Consultoria / Software House</button>
-                <button type="button" class="chip" data-ob-sector="Indústria / Agro / Logística">Indústria / Agro / Logística</button>
-              </div>
-            </div>
-            <div class="form-group" style="margin-top:8px">
-              <label>Temas de interesse (para destacar Eventos, Hackathons e Artigos)</label>
-              <div class="ob-chips" id="obInterests" role="group" aria-label="Temas de interesse">
-                <button type="button" class="chip" data-ob-interest="ia">IA &amp; Agentes</button>
-                <button type="button" class="chip" data-ob-interest="cloud">Cloud &amp; DevOps</button>
-                <button type="button" class="chip" data-ob-interest="fullstack">Full Stack &amp; Web</button>
-                <button type="button" class="chip" data-ob-interest="arquitetura">Arquitetura &amp; Dados</button>
-                <button type="button" class="chip" data-ob-interest="hackathon">Hackathons</button>
-                <button type="button" class="chip" data-ob-interest="saude">Saúde &amp; HealthTech</button>
-                <button type="button" class="chip" data-ob-interest="edtech">EdTech &amp; Educação</button>
-                <button type="button" class="chip" data-ob-interest="comunidade">Comunidade &amp; Carreira</button>
-              </div>
-            </div>
-          </div>
 
-          <!-- Bloco 4: Formação, Certificações e Metas de Estudo -->
-          <div class="onboarding-section">
-            <h2>4. Formação, certificações e o que quer aprender</h2>
-            <div class="grid-2">
-              <div class="form-group">
-                <label for="obEducation">Formação acadêmica (curso, instituição e status/ano)</label>
-                <input id="obEducation" type="text" placeholder="Ex.: Engenharia de Software — PUC Minas (Concluído 2025)">
-              </div>
-              <div class="form-group">
-                <label for="obCertifications">Certificações ou cursos de destaque (opcional)</label>
-                <input id="obCertifications" type="text" placeholder="Ex.: AWS Cloud Practitioner, Kubernetes, Inglês C1">
-              </div>
-            </div>
-            <div class="form-group" style="margin-top:8px">
-              <label for="obLearningGoals">O que você quer aprender ou evoluir nos próximos 6 meses? (usado no Learning Hub e Artigos)</label>
-              <input id="obLearningGoals" type="text" placeholder="Ex.: System Design, Kubernetes, Agentes de IA / RAG, Inglês para entrevistas">
-            </div>
-          </div>
-
-          <!-- Bloco 5: Experiências com suas palavras (IA melhora para CV, Carta e Sites PT/EN) -->
-          <div class="onboarding-section">
-            <div class="ob-section-head">
-              <div>
-                <h2>5. Conte suas experiências e histórias com suas palavras (a IA aprimora em PT e EN)</h2>
-                <p class="onboarding-hint" style="margin:2px 0 0">Não precisa escrever formalmente. Escreva do seu jeito o que fez, projetos e desafios — a IA gera bullets para currículo ATS, carta de apresentação, textos para Gupy/LinkedIn/Greenhouse/Workday e respostas prontas para entrevista em Português e Inglês (sem inventar nada).</p>
-              </div>
-              <button type="button" id="btnAddObExp" class="btn btn-secondary btn-sm">
-                <svg aria-hidden="true"><use href="#i-plus"/></svg><span>Adicionar experiência</span>
-              </button>
-            </div>
-
-            <div id="obExperiencesList" class="ob-exp-list"></div>
-
-            <div class="grid-2" style="margin-top:12px">
-              <div class="form-group">
-                <label for="obTopProject">Projeto que você tem mais orgulho (pessoal, acadêmico ou empresa)</label>
-                <textarea id="obTopProject" rows="2" placeholder="Ex.: Criei um sistema de agendamentos em React + Node que reduziu erros de cadastro..."></textarea>
-              </div>
-              <div class="form-group">
-                <label for="obBiggestChallenge">Maior desafio técnico ou profissional que você superou</label>
-                <textarea id="obBiggestChallenge" rows="2" placeholder="Ex.: Peguei um sistema legado sem testes e consegui estabilizar as integrações..."></textarea>
-              </div>
-              <div class="form-group">
-                <label for="obWhyMoving">Por que está buscando uma nova oportunidade agora?</label>
-                <textarea id="obWhyMoving" rows="2" placeholder="Ex.: Busco projetos com maior escala técnica, ambiente de produto ou atuação internacional..."></textarea>
-              </div>
-              <div class="form-group">
-                <label for="obHighlight">O que você mais quer destacar para recrutadores? (opcional)</label>
-                <textarea id="obHighlight" rows="2" placeholder="Ex.: Experiência com sistemas em produção, projetos próprios no portfólio, transição de carreira, facilidade com IA…"></textarea>
-              </div>
-            </div>
-
-            <div class="ob-ai-bar">
-              <button type="button" id="btnGenerateCareerKit" class="btn btn-primary">
-                <svg aria-hidden="true"><use href="#i-sparkles"/></svg><span>Melhorar com IA (CV + Carta + Sites em PT e EN)</span>
-              </button>
-              <span id="obAiStatus" class="muted" style="font-size:12.5px"></span>
-            </div>
-
-            <div id="obAiKitPreview" class="ob-ai-preview hidden">
-              <div class="ob-ai-preview-head">
-                <div>
-                  <strong>✨ Kit gerado pela IA (pronto para currículo, carta e sites de vagas)</strong>
-                  <p class="muted" style="font-size:12px;margin:2px 0 0">Revise, copie o que precisar ou salve o perfil para aplicar automaticamente no seu currículo base e no kit Gupy/LinkedIn.</p>
+              <div id="obResumeChoiceGroup" class="form-group" style="margin-top:16px">
+                <label>Como deseja iniciar seu currículo base?</label>
+                <div class="ob-radio-grid">
+                  <label class="ob-radio-card">
+                    <input type="radio" name="obResumeStart" value="profile" checked>
+                    <span><strong id="obResumeChoiceProfileTitle">Gerar currículo inicial com IA a partir das minhas respostas</strong><small id="obResumeChoiceProfileSub">Se você subiu um CV no passo 1, usamos ele como base; caso contrário, a IA cria seu currículo ATS completo.</small></span>
+                  </label>
+                  <label class="ob-radio-card">
+                    <input type="radio" name="obResumeStart" value="template">
+                    <span><strong>Usar currículo modelo pronto</strong><small>Mantém o currículo de exemplo completo para você adaptar depois.</small></span>
+                  </label>
                 </div>
-                <div class="segmented ob-lang-tabs" role="tablist">
-                  <button type="button" role="tab" data-ob-kit-lang="pt" class="active" aria-selected="true">🇧🇷 Português</button>
-                  <button type="button" role="tab" data-ob-kit-lang="en" aria-selected="false">🇺🇸 English</button>
-                </div>
-              </div>
-              <div id="obAiKitContent" class="ob-ai-kit-grid"></div>
-            </div>
-          </div>
-
-          <!-- Bloco 6: Links e currículo inicial -->
-          <div class="onboarding-section">
-            <h2>6. Links profissionais (opcionais)</h2>
-            <div class="grid-3">
-              <div class="form-group"><label for="obLinkedin">LinkedIn</label><input id="obLinkedin" type="url" placeholder="https://linkedin.com/in/..."></div>
-              <div class="form-group"><label for="obGithub">GitHub</label><input id="obGithub" type="url" placeholder="https://github.com/..."></div>
-              <div class="form-group"><label for="obPortfolio">Portfólio / Site</label><input id="obPortfolio" type="url" placeholder="https://..."></div>
-            </div>
-            <div id="obResumeChoiceGroup" class="form-group" style="margin-top:12px">
-              <label>Como deseja iniciar seu currículo base?</label>
-              <div class="ob-radio-grid">
-                <label class="ob-radio-card">
-                  <input type="radio" name="obResumeStart" value="profile" checked>
-                  <span><strong id="obResumeChoiceProfileTitle">Gerar currículo inicial com IA a partir das minhas respostas</strong><small id="obResumeChoiceProfileSub">Se você subiu um CV acima, usamos ele como base; caso contrário, a IA cria seu currículo ATS completo a partir do seu cadastro.</small></span>
-                </label>
-                <label class="ob-radio-card">
-                  <input type="radio" name="obResumeStart" value="template">
-                  <span><strong>Usar currículo modelo pronto</strong><small>Mantém o currículo de exemplo completo para você adaptar depois.</small></span>
-                </label>
               </div>
             </div>
           </div>
@@ -492,8 +505,11 @@
           <p id="onboardingError" class="form-error" role="alert" hidden></p>
 
           <div class="onboarding-actions">
-            <button type="button" id="btnCancelOnboarding" class="btn btn-secondary hidden">Cancelar</button>
-            <button type="submit" id="btnSaveOnboarding" class="btn btn-primary btn-lg">
+            <button type="button" id="btnCancelOnboarding" class="btn btn-ghost hidden">Cancelar</button>
+            <button type="button" id="btnObPrev" class="btn btn-secondary hidden">← Voltar</button>
+            <span class="spacer" style="flex:1"></span>
+            <button type="button" id="btnObNext" class="btn btn-primary btn-lg">Próximo passo →</button>
+            <button type="submit" id="btnSaveOnboarding" class="btn btn-primary btn-lg hidden">
               <svg aria-hidden="true"><use href="#i-check"/></svg><span>Salvar perfil e começar</span>
             </button>
           </div>

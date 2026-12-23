@@ -2815,6 +2815,74 @@ let onboardingContext = { isEdit: false, hasExistingResume: false };
 let onboardingAiKit = null;
 let onboardingKitLang = "pt";
 let onboardingUploadedResume = null;
+let onboardingStep = 1;
+const OB_TOTAL_STEPS = 5;
+
+const AREA_SKILL_PRESETS = {
+	"Administração & Gestão": ["Excel Avançado", "Power BI", "Gestão de Projetos", "SAP / ERP", "Indicadores (KPIs)", "Planejamento Estratégico", "Processos / BPM", "Atendimento ao Cliente", "Liderança", "Pacote Office"],
+	"Finanças & Contabilidade": ["Excel Avançado / VBA", "Power BI", "Fluxo de Caixa", "DRE / Balanço", "Contas a Pagar/Receber", "Conciliação Bancária", "SAP / TOTVS", "Fiscal / Tributário", "Controladoria", "Auditoria"],
+	"RH & Recrutamento": ["Recrutamento & Seleção", "LinkedIn Recruiter", "Gupy / ATS", "Departamento Pessoal", "Treinamento & Desenvolvimento", "Onboarding", "Clima & Cultura", "People Analytics", "Folha de Pagamento", "Comunicação Interna"],
+	"Comercial & Vendas": ["Prospecção B2B / SDR", "Negociação & Fechamento", "CRM (HubSpot / Pipedrive / Salesforce)", "Inside Sales", "Customer Success", "Pós-venda", "Metas & KPIs", "Atendimento Consultivo", "Funil de Vendas", "Excel"],
+	"Marketing & Comunicação": ["Meta Ads / Google Ads", "Social Media / Reels", "Copywriting", "SEO", "Canva", "Google Analytics (GA4)", "RD Station / HubSpot", "Email Marketing", "Branding", "Gestão de Tráfego"],
+	"Logística & Operações": ["Gestão de Estoque", "Compras / Suprimentos", "WMS / SAP / TOTVS", "Roteirização / Frota", "Excel / Power BI", "Lean / 5S", "Negociação com Fornecedores", "KPIs Logísticos", "Expedição", "Comércio Exterior"],
+	"Jurídico & Compliance": ["Contratos", "Direito Trabalhista", "Direito Civil / Empresarial", "LGPD / Proteção de Dados", "Compliance", "PJe / Gestão de Processos", "Consultivo / Preventivo", "Audiências", "Pesquisa Jurídica", "Redação Jurídica"],
+	"Saúde": ["Assistência / Triagem", "Prontuário Eletrônico (Tasy / MV)", "Atendimento Humanizado", "Gestão Hospitalar", "Protocolos Clínicos", "Faturamento SUS / TISS", "Qualidade / Segurança do Paciente", "LGPD em Saúde", "Educação em Saúde", "Trabalho Multidisciplinar"],
+	"Educação": ["Planejamento Pedagógico", "Didática & Avaliação", "Ensino EAD / Moodle / Classroom", "Produção de Material Didático", "Mentoria / Tutoria", "Gestão de Sala de Aula", "Inclusão / Acessibilidade", "Oratória", "Coordenação Pedagógica", "Canva / Apresentações"],
+	"Engenharias & Arquitetura": ["AutoCAD", "Revit / BIM", "SolidWorks", "MS Project", "Orçamento de Obras", "Lean / Six Sigma", "Normas ABNT / NRs", "Gestão de Obras", "Manutenção Industrial", "Excel / Power BI"],
+	"Design & Audiovisual": ["Figma", "Canva", "Photoshop", "Illustrator", "Premiere / CapCut", "After Effects", "Identidade Visual", "Social Media Design", "Edição de Vídeo", "Direção de Arte"],
+	"Full Stack": ["React", "TypeScript", "JavaScript", "Node.js", "Python", "Java", "PHP", "C# / .NET", "SQL / PostgreSQL", "AWS", "Docker", "Git / CI-CD", "APIs REST", "IA / LLMs"],
+	"Cloud & DevOps": ["AWS", "Azure / GCP", "Docker", "Kubernetes", "Terraform", "CI/CD (GitHub Actions)", "Linux", "Observabilidade", "Segurança Cloud", "Redes / DNS", "Python / Bash", "GitOps"],
+	"IA & Dados": ["Python", "SQL", "Power BI", "Looker / Tableau", "Machine Learning", "LLMs / RAG / Agentes", "ETL / Pipelines", "Spark / Airflow", "Estatística", "Excel Avançado", "BigQuery / Snowflake"],
+	"Mobile": ["React Native", "Flutter", "Swift / iOS", "Kotlin / Android", "TypeScript", "Firebase", "APIs REST", "Publicação App Store / Play Store", "Testes Mobile", "UI/UX Mobile"],
+	"QA & Segurança": ["Testes Automatizados", "Playwright / Cypress", "Selenium", "Testes de API (Postman)", "AppSec / OWASP", "Pentest", "LGPD / ISO 27001", "CI/CD", "Jira / Gestão de Bugs", "SQL"],
+	"Produto & Design": ["Figma", "UX Research", "Design Systems", "Prototipação", "Product Discovery", "OKRs & Métricas", "Jira / Scrum / Kanban", "Acessibilidade (WCAG)", "Testes de Usabilidade", "SQL / Analytics"],
+	"Outra": ["Pacote Office / Excel", "Comunicação", "Atendimento ao Cliente", "Organização & Gestão de Tempo", "Resolução de Problemas", "Trabalho em Equipe", "Canva", "Vendas / Negociação", "Gestão de Projetos", "Inglês"],
+};
+
+function renderObSkillChipsForArea(area, selectedSkills = []) {
+	const box = document.getElementById("obSkillChips");
+	if (!box) return;
+	const presets = AREA_SKILL_PRESETS[area] || AREA_SKILL_PRESETS["Outra"];
+	const selectedLower = new Set((selectedSkills || []).map((s) => String(s).toLowerCase()));
+	const hint = document.getElementById("obSkillsHint");
+	if (hint) {
+		hint.textContent = `Sugestões para ${area || "sua área"} — clique nas que você domina ou adicione outras abaixo.`;
+	}
+	box.innerHTML = presets
+		.map((skill) => {
+			const active = selectedLower.has(skill.toLowerCase());
+			return `<button type="button" class="chip ${active ? "active" : ""}" aria-pressed="${active}" data-ob-skill="${escapeHtml(skill)}">${escapeHtml(skill)}</button>`;
+		})
+		.join("");
+
+	box.querySelectorAll("[data-ob-skill]").forEach((btn) => {
+		btn.addEventListener("click", () => {
+			const next = !btn.classList.contains("active");
+			btn.classList.toggle("active", next);
+			btn.setAttribute("aria-pressed", String(next));
+		});
+	});
+}
+
+function setObStep(step) {
+	onboardingStep = Math.max(1, Math.min(OB_TOTAL_STEPS, Number(step) || 1));
+	document.querySelectorAll("#onboardingView .ob-step-pane").forEach((pane) => {
+		pane.classList.toggle("active", Number(pane.dataset.obStep) === onboardingStep);
+	});
+	document.querySelectorAll("#obStepper [data-ob-goto]").forEach((pill) => {
+		const n = Number(pill.dataset.obGoto);
+		pill.classList.toggle("active", n === onboardingStep);
+		pill.classList.toggle("done", n < onboardingStep);
+		if (n === onboardingStep) pill.setAttribute("aria-current", "step");
+		else pill.removeAttribute("aria-current");
+	});
+	document.getElementById("btnObPrev")?.classList.toggle("hidden", onboardingStep === 1);
+	document.getElementById("btnObNext")?.classList.toggle("hidden", onboardingStep === OB_TOTAL_STEPS);
+	document.getElementById("btnSaveOnboarding")?.classList.toggle("hidden", onboardingStep !== OB_TOTAL_STEPS);
+	const errEl = document.getElementById("onboardingError");
+	if (errEl) errEl.hidden = true;
+}
+
 const CAREER_PROFILE_LOCAL_PREFIX = "cs_career_profile_v1_";
 
 function setAppAuthState(state) {
@@ -3268,13 +3336,9 @@ function openOnboarding({ isEdit = false, hasExistingResume = false } = {}) {
 	if (ghEl) ghEl.value = src.github || "";
 	if (pfEl) pfEl.value = src.portfolio || "";
 
-	const presetSkills = new Set();
-	document.querySelectorAll("#obSkillChips [data-ob-skill]").forEach((btn) => {
-		presetSkills.add(btn.dataset.obSkill.toLowerCase());
-		const active = (src.skills || []).some((s) => s.toLowerCase() === btn.dataset.obSkill.toLowerCase());
-		btn.classList.toggle("active", active);
-		btn.setAttribute("aria-pressed", String(active));
-	});
+	const activeArea = src.area || document.getElementById("obArea")?.value || "Full Stack";
+	renderObSkillChipsForArea(activeArea, src.skills || []);
+	const presetSkills = new Set((AREA_SKILL_PRESETS[activeArea] || AREA_SKILL_PRESETS["Outra"]).map((s) => s.toLowerCase()));
 	if (extraEl) {
 		extraEl.value = (src.skills || []).filter((s) => !presetSkills.has(s.toLowerCase())).join(", ");
 	}
@@ -3344,6 +3408,7 @@ function openOnboarding({ isEdit = false, hasExistingResume = false } = {}) {
 		saveBtn.querySelector("span").textContent = isEdit ? "Salvar alterações" : "Salvar perfil e começar";
 	}
 
+	setObStep(1);
 	setAppAuthState("onboarding");
 	window.scrollTo({ top: 0, behavior: "instant" });
 }
@@ -3379,16 +3444,10 @@ function applyParsedResumeToOnboarding(parsed, fileName = "") {
 	const extractedSkills = Array.isArray(p.skills) && p.skills.length
 		? p.skills
 		: (r.skills || []).flatMap((g) => (g.items || []).flatMap((i) => String(i).split(/[,;]+/).map((s) => s.trim()).filter(Boolean)));
+	const detectedArea = document.getElementById("obArea")?.value || "Full Stack";
+	renderObSkillChipsForArea(detectedArea, extractedSkills);
 	if (extractedSkills.length) {
-		const preset = new Set();
-		document.querySelectorAll("#obSkillChips [data-ob-skill]").forEach((btn) => {
-			preset.add(btn.dataset.obSkill.toLowerCase());
-			const match = extractedSkills.some((s) => s.toLowerCase() === btn.dataset.obSkill.toLowerCase());
-			if (match) {
-				btn.classList.add("active");
-				btn.setAttribute("aria-pressed", "true");
-			}
-		});
+		const preset = new Set((AREA_SKILL_PRESETS[detectedArea] || AREA_SKILL_PRESETS["Outra"]).map((s) => s.toLowerCase()));
 		const extras = [...new Set(extractedSkills.filter((s) => !preset.has(s.toLowerCase())))].slice(0, 15);
 		const extraEl = document.getElementById("obSkillsExtra");
 		if (extraEl && extras.length) extraEl.value = extras.join(", ");
@@ -3518,12 +3577,45 @@ function setupOnboarding() {
 			if (f) handleOnboardingCvFile(f);
 		});
 	}
-	document.querySelectorAll("#obSkillChips [data-ob-skill]").forEach((btn) => {
-		btn.addEventListener("click", () => {
-			const next = !btn.classList.contains("active");
-			btn.classList.toggle("active", next);
-			btn.setAttribute("aria-pressed", String(next));
+	document.getElementById("obArea")?.addEventListener("change", (e) => {
+		const currentlySelected = [...document.querySelectorAll("#obSkillChips [data-ob-skill].active")].map((b) => b.dataset.obSkill);
+		renderObSkillChipsForArea(e.target.value, currentlySelected);
+	});
+	document.querySelectorAll("#obStepper [data-ob-goto]").forEach((pill) => {
+		pill.addEventListener("click", () => {
+			const target = Number(pill.dataset.obGoto);
+			if (target > 1) {
+				const name = document.getElementById("obName")?.value.trim();
+				const role = document.getElementById("obRole")?.value.trim();
+				if (!name || !role) {
+					const errEl = document.getElementById("onboardingError");
+					if (errEl) {
+						errEl.textContent = "Preencha seu nome e cargo/profissão no Passo 1 para avançar.";
+						errEl.hidden = false;
+					}
+					setObStep(1);
+					return;
+				}
+			}
+			setObStep(target);
 		});
+	});
+	document.getElementById("btnObPrev")?.addEventListener("click", () => setObStep(onboardingStep - 1));
+	document.getElementById("btnObNext")?.addEventListener("click", () => {
+		if (onboardingStep === 1) {
+			const name = document.getElementById("obName")?.value.trim();
+			const role = document.getElementById("obRole")?.value.trim();
+			if (!name || !role) {
+				const errEl = document.getElementById("onboardingError");
+				if (errEl) {
+					errEl.textContent = "Informe seu nome completo e o cargo/profissão antes de avançar.";
+					errEl.hidden = false;
+				}
+				return;
+			}
+		}
+		setObStep(onboardingStep + 1);
+		window.scrollTo({ top: 0, behavior: "smooth" });
 	});
 	document.querySelectorAll("#obInterests [data-ob-interest]").forEach((btn) => {
 		btn.addEventListener("click", () => {

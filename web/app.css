@@ -5082,6 +5082,82 @@ body.auth-ready #authGateLoading {
   line-height: 1.55;
 }
 
+.ob-stepper {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.ob-step-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 10px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--muted);
+  font: inherit;
+  font-size: 12.5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s, color 0.15s;
+}
+
+.ob-step-pill span {
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  background: var(--surface);
+  color: var(--text-2);
+  border: 1px solid var(--border-strong);
+}
+
+.ob-step-pill.done {
+  color: var(--text);
+  border-color: var(--ok-border);
+  background: var(--ok-soft);
+}
+
+.ob-step-pill.done span {
+  background: var(--ok);
+  color: #fff;
+  border-color: var(--ok);
+}
+
+.ob-step-pill.active {
+  color: var(--accent-on);
+  background: var(--accent);
+  border-color: var(--accent);
+  font-weight: 600;
+}
+
+.ob-step-pill.active span {
+  background: rgba(255, 255, 255, 0.22);
+  color: var(--accent-on);
+  border-color: transparent;
+}
+
+.ob-step-pane {
+  display: none;
+}
+
+.ob-step-pane.active {
+  display: block;
+}
+
+@media (max-width: 720px) {
+  .ob-stepper {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 .onboarding-section {
   padding: 18px 0;
   border-bottom: 1px solid var(--border);
