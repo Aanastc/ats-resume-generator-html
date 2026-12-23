@@ -6,6 +6,11 @@ on:
     # Minuto "quebrado" de propósito: o GitHub atrasa muito os agendamentos em hora cheia (alta demanda).
     - cron: '50 9 * * *'
   workflow_dispatch: # Permite disparar manualmente pelo painel do GitHub
+    inputs:
+      focus_note:
+        description: "Observação opcional (a coleta diária já cobre todas as áreas: Full Stack, Backend, Frontend, Cloud/DevOps, IA & Dados, Mobile, QA/Segurança e Produto/Design)"
+        required: false
+        default: "multi-area"
 
 concurrency:
   group: daily-jobs-sync

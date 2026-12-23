@@ -326,10 +326,91 @@
       "id": "upwork",
       "name": "Upwork",
       "category": "freelance",
+      "areas": ["all"],
       "url": "https://www.upwork.com/",
       "signup_url": "https://www.upwork.com/",
       "why": "Maior marketplace freelance global, em USD.",
-      "tip": "Nicho claro no título (ex.: 'Moodle & React developer')."
+      "tip": "Nicho claro no título e 2 linhas personalizadas na proposta."
+    },
+    {
+      "id": "dribbble-jobs",
+      "name": "Dribbble Jobs",
+      "category": "internacional",
+      "areas": ["Produto & Design", "Frontend"],
+      "url": "https://dribbble.com/jobs",
+      "signup_url": "https://dribbble.com/signup/new",
+      "why": "Principal vitrine global de Product Designers, UI/UX e Design Systems.",
+      "tip": "Publique 4–6 cases visuais com antes/depois, protótipos e métricas de conversão."
+    },
+    {
+      "id": "behance-jobs",
+      "name": "Behance Jobs",
+      "category": "vitrine",
+      "areas": ["Produto & Design"],
+      "url": "https://www.behance.net/joblist",
+      "signup_url": "https://www.behance.net/",
+      "why": "Portfólio visual muito consultado por agências, startups e empresas no Brasil e exterior.",
+      "tip": "Estruture cada case mostrando problema, processo de pesquisa, wireframes e solução final."
+    },
+    {
+      "id": "contra-network",
+      "name": "Contra",
+      "category": "freelance",
+      "areas": ["Produto & Design", "Frontend", "Full Stack", "IA & Dados"],
+      "url": "https://contra.com/",
+      "signup_url": "https://contra.com/",
+      "why": "Rede moderna de freelancers e contratos remotos sem comissão sobre o valor do projeto.",
+      "tip": "Adicione seus melhores projetos com links clicáveis e serviços com preço fechado."
+    },
+    {
+      "id": "data-hackers",
+      "name": "Data Hackers (Comunidade & Vagas)",
+      "category": "vitrine",
+      "areas": ["IA & Dados"],
+      "url": "https://www.datahackers.com.br/",
+      "signup_url": "https://www.datahackers.com.br/",
+      "why": "Maior comunidade brasileira de Ciência de Dados, Engenharia de Dados, Analytics e IA.",
+      "tip": "Participe da comunidade e mantenha projetos de SQL/Python/Dashboards no GitHub."
+    },
+    {
+      "id": "huggingface-jobs",
+      "name": "Hugging Face / Wellfound AI",
+      "category": "internacional",
+      "areas": ["IA & Dados", "Backend"],
+      "url": "https://wellfound.com/jobs",
+      "signup_url": "https://wellfound.com/join",
+      "why": "Startups de IA, LLMs e dados contratando engenheiros e cientistas remotamente.",
+      "tip": "Destaque projetos com Python, RAG, agentes, avaliação de modelos e pipelines em produção."
+    },
+    {
+      "id": "utest-qa",
+      "name": "uTest / QA Brasil",
+      "category": "vitrine",
+      "areas": ["QA & Segurança"],
+      "url": "https://www.utest.com/",
+      "signup_url": "https://www.utest.com/",
+      "why": "Comunidade global de QA com testes pagos de apps reais e certificação prática gratuita.",
+      "tip": "Complete a uTest Academy e documente seus testes automatizados (Playwright/Cypress) no GitHub."
+    },
+    {
+      "id": "hackerone-sec",
+      "name": "HackerOne / Bugcrowd",
+      "category": "internacional",
+      "areas": ["QA & Segurança", "Cloud & DevOps"],
+      "url": "https://www.hackerone.com/",
+      "signup_url": "https://www.hackerone.com/hackers",
+      "why": "Plataformas líderes de AppSec, Bug Bounty e Segurança Ofensiva reconhecidas por recrutadores.",
+      "tip": "Relatórios bem escritos de vulnerabilidades (OWASP) servem como portfólio real para vagas de Segurança."
+    },
+    {
+      "id": "mobile-br",
+      "name": "AndroidDevBR / FlutterBR / CocoaHeads",
+      "category": "vitrine",
+      "areas": ["Mobile"],
+      "url": "https://github.com/androiddevbr/vagas",
+      "signup_url": "https://github.com/flutterbr/vagas",
+      "why": "Comunidades brasileiras focadas em vagas mobile (Android, iOS, Flutter e React Native).",
+      "tip": "Publique pelo menos 1 app funcional na loja ou com vídeo de demonstração no README."
     }
   ]
 }

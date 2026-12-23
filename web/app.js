@@ -2675,6 +2675,26 @@ const formatDateBR = (iso) => {
 	return Number.isNaN(d.getTime()) ? "—" : d.toLocaleDateString("pt-BR");
 };
 
+let talentFilterByArea = true;
+
+function platformMatchesCareerProfile(p) {
+	if (!careerProfile) return true;
+	const userArea = careerProfile.area || "";
+	const userScope = careerProfile.job_scope || "both";
+	if (userScope === "national" && p.category === "internacional") return false;
+	if (userScope === "international" && p.category === "brasil") return false;
+
+	const areas = Array.isArray(p.areas) ? p.areas : null;
+	if (areas) {
+		if (areas.includes("all")) return true;
+		return !userArea || areas.includes(userArea);
+	}
+	// Plataformas legadas sem tag explícita: vitrines dev são para áreas de engenharia; bancos gerais servem para todas
+	if (p.category === "brasil" || p.category === "freelance" || p.id === "linkedin") return true;
+	if (userArea === "Produto & Design") return false;
+	return true;
+}
+
 function renderTalentTracker() {
 	const { platforms, categories, status, portfolio } = talentState;
 	const registered = platforms.filter((p) => status[p.id]?.registered);
@@ -2692,12 +2712,24 @@ function renderTalentTracker() {
       <span class="stat-label">${portfolio?.url ? `<a href="${escapeHtml(portfolio.url)}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(portfolio.message || "")}">última alteração do portfólio</a>` : "portfólio indisponível agora"}</span></div>
     <div class="stat"><span class="stat-value small">${cloudUser ? "Sua conta (nuvem)" : talentState.persist ? "Arquivo no git" : "Este navegador"}</span><span class="stat-label">${cloudUser ? "sincronizado em todos os dispositivos" : "onde o progresso fica salvo — entre para sincronizar"}</span></div>`;
 
+	const visiblePlatforms =
+		careerProfile && talentFilterByArea
+			? platforms.filter((p) => platformMatchesCareerProfile(p))
+			: platforms;
+
+	const filterBarHtml = careerProfile
+		? `<div class="profile-banner" style="margin-bottom:14px">
+				<div><strong>🎯 Sites filtrados para sua área:</strong> ${escapeHtml(careerProfile.area || "Geral")}${careerProfile.job_scope === "national" ? " · Somente Nacionais" : careerProfile.job_scope === "international" ? " · Somente Internacionais" : " · Nacionais e Internacionais"} (${visiblePlatforms.length} de ${platforms.length})</div>
+				<button type="button" class="btn btn-secondary btn-sm" id="btnToggleTalentArea">${talentFilterByArea ? "Mostrar todos os sites" : `Filtrar para ${escapeHtml(careerProfile.area || "minha área")}`}</button>
+			</div>`
+		: "";
+
 	const byCat = {};
-	platforms.forEach((p) =>
+	visiblePlatforms.forEach((p) =>
 		(byCat[p.category] = byCat[p.category] || []).push(p),
 	);
 
-	document.getElementById("talentList").innerHTML = Object.entries(byCat)
+	document.getElementById("talentList").innerHTML = filterBarHtml + Object.entries(byCat)
 		.map(([cat, items]) => {
 			const done = items.filter((p) => status[p.id]?.registered).length;
 			return `<section class="card card-flush">
@@ -2736,6 +2768,10 @@ function renderTalentTracker() {
 		})
 		.join("");
 
+	document.getElementById("btnToggleTalentArea")?.addEventListener("click", () => {
+		talentFilterByArea = !talentFilterByArea;
+		renderTalentTracker();
+	});
 	document.querySelectorAll("[data-talent-check]").forEach((cb) => {
 		cb.addEventListener("change", () =>
 			updateTalentEntry(cb.dataset.talentCheck, { registered: cb.checked }),
@@ -3796,6 +3832,7 @@ function applyCareerProfileToUI() {
 
 	if (allJobs.length) applyJobFilters();
 	if (allEvents.length) renderEvents();
+	if (talentState.platforms.length) renderTalentTracker();
 	if (typeof allArticles !== "undefined" && allArticles.length) renderArticles();
 }
 
