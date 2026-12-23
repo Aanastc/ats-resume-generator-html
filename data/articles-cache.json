@@ -1,13 +1,145 @@
 {
-  "updated_at": "2026-12-22T17:16:20.145Z",
-  "formatted_date": "22/12/2026, 14:16:20",
+  "updated_at": "2026-12-23T16:53:42.876Z",
+  "formatted_date": "23/12/2026, 13:53:42",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
-  "total_articles": 75,
+  "total_articles": 71,
   "counts": {
-    "pt": 11,
-    "en": 64
+    "pt": 9,
+    "en": 62
   },
   "articles": [
+    {
+      "id": "devto-5345541",
+      "title": "React ref is null but the element is in the DOM?",
+      "url": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p",
+      "author": "Shubhra Pokhariya",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-23T14:36:36Z",
+      "reading_time": 9,
+      "description": "I put an <input> inside <Activity mode=\"hidden\"> and opened DevTools. The input was right...",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "react",
+        "javascript",
+        "webdev",
+        "typescript"
+      ],
+      "relevance": 72
+    },
+    {
+      "id": "hn-51022963",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "author": "erfanzar",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-23T13:43:24Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (158 pontos · 36 comentários técnicos).",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 81
+    },
+    {
+      "id": "hn-51022703",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "author": "cromka",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-23T13:19:20Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (277 pontos · 94 comentários técnicos).",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 82
+    },
+    {
+      "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
+      "title": "How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/",
+      "author": "Ameet Deshpande",
+      "source": "AWS Architecture Blog",
+      "lang": "en",
+      "published_at": "2026-12-22T21:07:23.000Z",
+      "reading_time": null,
+      "description": "QyrusAI built AI Session on Amazon Bedrock AgentCore and AWS Device Farm and estimates it lowers mobile testing costs by 79%, with reviewable evidence from real Android and iOS devices. See how QyrusAI turns a natural-language test objective into a managed, auditable agent run on AWS.",
+      "topics": [
+        "arquitetura",
+        "cloud",
+        "qualidade"
+      ],
+      "tags": [
+        "AWS",
+        "Architecture",
+        "Advanced (300)",
+        "Amazon Bedrock AgentCore",
+        "Customer Solutions"
+      ],
+      "relevance": 100
+    },
+    {
+      "id": "cloudflareblog-aHR0cHM6Ly9ibG",
+      "title": "Introducing Autonomous WAF: The attack is in the pattern",
+      "url": "https://blog.cloudflare.com/autonomous-waf/",
+      "author": "Juan Miguel Cejuela (Juanmi)",
+      "source": "Cloudflare Blog",
+      "lang": "en",
+      "published_at": "2026-12-22T20:50:57.000Z",
+      "reading_time": null,
+      "description": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.",
+      "topics": [
+        "ia",
+        "cloud",
+        "qualidade"
+      ],
+      "tags": [
+        "Cloud",
+        "Systems",
+        "AI",
+        "Security",
+        "Threat Intelligence",
+        "WAF"
+      ],
+      "relevance": 100
+    },
+    {
+      "id": "cloudflareblog-aHR0cHM6Ly9ibG",
+      "title": "How we built UDP flood protection for Cloudflare Realtime",
+      "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+      "author": "Tristan-Mihai Radulescu",
+      "source": "Cloudflare Blog",
+      "lang": "en",
+      "published_at": "2026-12-22T18:28:16.000Z",
+      "reading_time": null,
+      "description": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+      "topics": [
+        "cloud",
+        "qualidade"
+      ],
+      "tags": [
+        "Cloud",
+        "Systems",
+        "Cloudflare Realtime",
+        "DDoS",
+        "eBPF",
+        "Internship Experience"
+      ],
+      "relevance": 94
+    },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
       "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
@@ -52,26 +184,51 @@
         "iot",
         "architecture"
       ],
-      "relevance": 79
+      "relevance": 81
     },
     {
-      "id": "hn-51006486",
-      "title": "Linux on Apple Silicon M1-M6",
-      "url": "https://aurorasilicon.org/",
-      "author": "jgoyvaerts",
-      "source": "Hacker News",
+      "id": "devto-5323314",
+      "title": "Your agent is at-least-once by default — exactly-once is a receipt you have to write",
+      "url": "https://dev.to/tokenlat/your-agent-is-at-least-once-by-default-exactly-once-is-a-receipt-you-have-to-write-3dn3",
+      "author": "TokenLat",
+      "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-12-22T13:38:26Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (434 pontos · 318 comentários técnicos).",
+      "published_at": "2026-12-22T13:00:00Z",
+      "reading_time": 4,
+      "description": "Your agent retries a step, and the customer gets the same message twice. The receipt is the part you...",
+      "topics": [
+        "ia",
+        "arquitetura",
+        "cloud"
+      ],
+      "tags": [
+        "ai",
+        "agents",
+        "devops",
+        "architecture"
+      ],
+      "relevance": 95
+    },
+    {
+      "id": "devto-5335081",
+      "title": "Timing Git's new way to fold commits against the old one",
+      "url": "https://dev.to/alexgeorgiev17/timing-gits-new-way-to-fold-commits-against-the-old-one-2848",
+      "author": "Alex Georgiev",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-22T11:00:00Z",
+      "reading_time": 6,
+      "description": "I squashed commit ranges with Git 2.98's new git history squash and timed it against a scripted interactive rebase: 7 to 13 times faster at folding and replaying, but it refuses outright on a diverging branch or an orphaned squash! marker.",
       "topics": [
         "cloud"
       ],
       "tags": [
-        "Engenharia",
-        "Trending"
+        "git",
+        "programming",
+        "devops",
+        "opensource"
       ],
-      "relevance": 82
+      "relevance": 76
     },
     {
       "id": "tabnews-d623ba3b-e42b-4430-8ecd-0e32061212ab",
@@ -83,63 +240,6 @@
       "published_at": "2026-12-22T09:32:08.103Z",
       "reading_time": null,
       "description": "Discussão técnica na comunidade TabNews (2 tabcoins).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 77
-    },
-    {
-      "id": "hn-51002442",
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "author": "hoodied",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-22T06:05:14Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (1405 pontos · 431 comentários técnicos).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 82
-    },
-    {
-      "id": "hn-50999634",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "author": "acossta",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-22T00:09:39Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (659 pontos · 99 comentários técnicos).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 82
-    },
-    {
-      "id": "tabnews-fbf05416-586c-4fee-9c8e-fc16560bc20d",
-      "title": "Como conferir uma skill de agente (SKILL.md) antes de instalar no Claude Code ou Cursor",
-      "url": "https://www.tabnews.com.br/plugandship/como-conferir-uma-skill-de-agente-skill-md-antes-de-instalar-no-claude-code-ou-cursor",
-      "author": "plugandship",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-12-21T22:14:03.106Z",
-      "reading_time": null,
-      "description": "Artigo em destaque na comunidade TabNews (2 tabcoins).",
       "topics": [
         "ia"
       ],
@@ -169,25 +269,6 @@
       "relevance": 88
     },
     {
-      "id": "hn-50996047",
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "url": "https://commontraces.org/",
-      "author": "MonLiH",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-21T19:52:37Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (902 pontos · 260 comentários técnicos).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 82
-    },
-    {
       "id": "tabnews-d719d75d-7853-4e77-b697-c1bdfa5eb565",
       "title": "Pitch: Fiz um joguinho para estudar System Design de forma visual",
       "url": "https://www.tabnews.com.br/gstv/fiz-um-joguinho-para-estudar-system-design-de-forma-visual",
@@ -196,7 +277,7 @@
       "lang": "pt",
       "published_at": "2026-12-21T17:43:43.662Z",
       "reading_time": null,
-      "description": "Artigo em destaque na comunidade TabNews (9 tabcoins).",
+      "description": "Artigo em destaque na comunidade TabNews (14 tabcoins).",
       "topics": [
         "arquitetura"
       ],
@@ -204,7 +285,7 @@
         "Brasil",
         "Comunidade"
       ],
-      "relevance": 80
+      "relevance": 81
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
@@ -272,6 +353,28 @@
         "networking"
       ],
       "relevance": 76
+    },
+    {
+      "id": "devto-5315522",
+      "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
+      "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
+      "author": "Randal L. Schwartz",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-20T00:19:07Z",
+      "reading_time": 6,
+      "description": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sourdough Starter Kit gives Antigravity, Claude Code, Codex, Cursor, and Gemini CLI a declarative Makefile DAG, an onboarding interview, and your own domain scars.",
+      "topics": [
+        "ia",
+        "carreira"
+      ],
+      "tags": [
+        "ai",
+        "programming",
+        "productivity",
+        "softwareengineering"
+      ],
+      "relevance": 79
     },
     {
       "id": "tabnews-ac9438f6-9cbf-49e9-a15c-7dab3597cebe",
@@ -396,27 +499,6 @@
         "RPKI"
       ],
       "relevance": 94
-    },
-    {
-      "id": "devto-4991439",
-      "title": "You Can't `git revert` a Stripe Charge: Undo Patterns for Agent Actions",
-      "url": "https://dev.to/debashish_ghosal/you-cant-git-revert-a-stripe-charge-undo-patterns-for-agent-actions-4ii9",
-      "author": "Debashish Ghosal",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-18T16:00:00Z",
-      "reading_time": 4,
-      "description": "You Can't git revert a Stripe Charge: Undo Patterns for Agent Actions git revert works...",
-      "topics": [
-        "arquitetura"
-      ],
-      "tags": [
-        "discuss",
-        "ai",
-        "architecture",
-        "softwareengineering"
-      ],
-      "relevance": 77
     },
     {
       "id": "devto-5301674",
@@ -596,28 +678,6 @@
         "architecture"
       ],
       "relevance": 86
-    },
-    {
-      "id": "devto-5296922",
-      "title": "How SynthID hides a watermark in AI text (and why it skips code)",
-      "url": "https://dev.to/googleai/how-synthid-hides-a-watermark-in-ai-text-and-why-it-skips-code-475d",
-      "author": "Tilde A. Thurium",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-17T21:24:34Z",
-      "reading_time": 7,
-      "description": "A couple of years ago you could catch AI images by counting fingers. Models got better, and people...",
-      "topics": [
-        "ia",
-        "fullstack"
-      ],
-      "tags": [
-        "ai",
-        "gemini",
-        "machinelearning",
-        "python"
-      ],
-      "relevance": 84
     },
     {
       "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
@@ -957,47 +1017,6 @@
       "relevance": 79
     },
     {
-      "id": "devto-5178772",
-      "title": "No Flights Found, or Did One Search Source Never Answer?",
-      "url": "https://dev.to/gde/no-flights-found-or-did-one-search-source-never-answer-3ne2",
-      "author": "Raju Dandigam",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-16T14:54:00Z",
-      "reading_time": 3,
-      "description": "Two flight searches produced the same empty array. In one, both catalogs had answered and found...",
-      "topics": [
-        "fullstack",
-        "qualidade"
-      ],
-      "tags": [
-        "testing",
-        "ai",
-        "typescript",
-        "webdev"
-      ],
-      "relevance": 79
-    },
-    {
-      "id": "tabnews-c8448334-f022-4aae-bccf-eb1ce9b5c38d",
-      "title": "Pitch: WhatsApp por REST + webhook, com exemplo Node.js sem dependências",
-      "url": "https://www.tabnews.com.br/iagovelasco/pitch-whatsapp-por-rest-webhook-com-exemplo-node-js-sem-dependencias",
-      "author": "iagovelasco",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-12-16T14:05:56.117Z",
-      "reading_time": null,
-      "description": "Artigo em destaque na comunidade TabNews (7 tabcoins).",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 74
-    },
-    {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
       "title": "A year in milliseconds: 2026 Radar Year in Review",
       "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
@@ -1089,90 +1108,6 @@
       "relevance": 88
     },
     {
-      "id": "devto-5256371",
-      "title": "is-kit Joins Standard Schema!!! 🎉🐈🚪",
-      "url": "https://dev.to/necoz/is-kit-joins-standard-schema-5o4",
-      "author": "nyaomaru",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-16T13:56:07Z",
-      "reading_time": 5,
-      "description": "Hoi hoi! 😸 YAY!!! 🎉🎉🎉 is-kit is now listed on the official Standard Schema website!!! ...",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "typescript",
-        "opensource",
-        "webdev",
-        "necoz"
-      ],
-      "relevance": 75
-    },
-    {
-      "id": "devto-5276404",
-      "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
-      "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
-      "author": "Sylwia Laskowska",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-16T08:37:07Z",
-      "reading_time": 9,
-      "description": "Will nobody use browsers anymore, with pieces of websites popping up inside our conversations with...",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "ai",
-        "mcp",
-        "agents",
-        "webdev"
-      ],
-      "relevance": 81
-    },
-    {
-      "id": "devto-5280399",
-      "title": "Nobody Orders the Documentation ☕",
-      "url": "https://dev.to/thethirdcup/nobody-orders-the-documentation-1m1o",
-      "author": "Nnamdi Felix Ibe",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-16T07:31:42Z",
-      "reading_time": 4,
-      "description": "First time in here. I have been reading from the window for a few weeks, and today I finally came in...",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "discuss",
-        "ai",
-        "devops",
-        "documentation"
-      ],
-      "relevance": 79
-    },
-    {
-      "id": "devto-5274406",
-      "title": "I ask this question 1 year ago and still no one is able to answer it: \"We Automated Writing Code. But WHO Is Going to Understand the System?\"",
-      "url": "https://dev.to/marcosomma/i-ask-this-question-1-year-ago-and-still-no-one-is-able-to-answer-it-we-automated-writing-code-4cgb",
-      "author": "marcosomma",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-15T16:50:31Z",
-      "reading_time": 9,
-      "description": "Some considerations after spending a few months keeping my mouth shut and observing the evolution of...",
-      "topics": [
-        "arquitetura"
-      ],
-      "tags": [
-        "ai",
-        "architecture",
-        "discuss",
-        "softwareengineering"
-      ],
-      "relevance": 78
-    },
-    {
       "id": "martinfowler-aHR0cHM6Ly9tYX",
       "title": "Fragments: December 15",
       "url": "https://martinfowler.com/fragments/2026-12-15.html",
@@ -1235,53 +1170,6 @@
         "eBPF",
         "Magic Transit",
         "UDP"
-      ],
-      "relevance": 88
-    },
-    {
-      "id": "cloudflareblog-aHR0cHM6Ly9ibG",
-      "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
-      "url": "https://blog.cloudflare.com/pq-your-domain/",
-      "author": "Sharon Goldberg",
-      "source": "Cloudflare Blog",
-      "lang": "en",
-      "published_at": "2026-12-11T15:59:41.000Z",
-      "reading_time": null,
-      "description": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
-      "topics": [
-        "cloud",
-        "qualidade"
-      ],
-      "tags": [
-        "Cloud",
-        "Systems",
-        "CDN",
-        "Cloudflare Tunnel",
-        "Cryptography",
-        "Post-Quantum"
-      ],
-      "relevance": 94
-    },
-    {
-      "id": "cloudflareblog-aHR0cHM6Ly9ibG",
-      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
-      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
-      "author": "Sven Sauleau",
-      "source": "Cloudflare Blog",
-      "lang": "en",
-      "published_at": "2026-12-11T14:00:00.000Z",
-      "reading_time": null,
-      "description": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "Cloud",
-        "Systems",
-        "AI",
-        "Developers",
-        "Engineering",
-        "Open Source"
       ],
       "relevance": 88
     },
@@ -1578,29 +1466,6 @@
       "relevance": 88
     },
     {
-      "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
-      "title": "How Rakbank built centralized observability at scale with Amazon OpenSearch Service",
-      "url": "https://aws.amazon.com/blogs/architecture/how-rakbank-built-centralized-observability-at-scale-with-amazon-opensearch-service/",
-      "author": "Georges Hamieh",
-      "source": "AWS Architecture Blog",
-      "lang": "en",
-      "published_at": "2026-11-17T16:03:22.000Z",
-      "reading_time": null,
-      "description": "Rakbank re-platformed logging for its retail digital banking workloads on a cross-account, Multi-AZ Amazon OpenSearch Service design that ingests ~150 GB/day through Fluent Bit, using hot/UltraWarm/cold tiering and Amazon S3 archival for 7-year compliance retention and ~55% cost savings over an all-hot cluster.",
-      "topics": [
-        "arquitetura",
-        "cloud"
-      ],
-      "tags": [
-        "AWS",
-        "Architecture",
-        "Advanced (300)",
-        "Amazon OpenSearch Service",
-        "Customer Solutions"
-      ],
-      "relevance": 98
-    },
-    {
       "id": "martinfowler-aHR0cHM6Ly9tYX",
       "title": "Deterministic Simulation Testing",
       "url": "https://martinfowler.com/articles/deterministic-simulation-testing.html",
@@ -1619,6 +1484,66 @@
         "Software Engineering"
       ],
       "relevance": 94
+    },
+    {
+      "id": "martinfowler-aHR0cHM6Ly9tYX",
+      "title": "Bliki: Generated Glossary",
+      "url": "https://martinfowler.com/bliki/GeneratedGlossary.html",
+      "author": "Martin Fowler /",
+      "source": "Martin Fowler",
+      "lang": "en",
+      "published_at": "2026-11-12T14:15:00.000Z",
+      "reading_time": null,
+      "description": "When we use LLMs in a specialized domain, such as the operations of any reasonably-large organization, there is a lot of specialized vocabulary. Such words and specialized meanings will be foreign to an LLM because they aren't in its training set, making it harder for the LLM to be effective when doing tasks in that do",
+      "topics": [
+        "ia",
+        "arquitetura"
+      ],
+      "tags": [
+        "Architecture",
+        "Software Engineering"
+      ],
+      "relevance": 98
+    },
+    {
+      "id": "martinfowler-aHR0cHM6Ly9tYX",
+      "title": "Tests as data: ensuring AI-generated code does what we want",
+      "url": "https://martinfowler.com/articles/tests-as-data.html",
+      "author": "Martin Fowler martin@martinfowler.com https://martinfowler.c",
+      "source": "Martin Fowler",
+      "lang": "en",
+      "published_at": "2026-11-11T15:17:00.000Z",
+      "reading_time": null,
+      "description": "Automated testing in the age of AI coding assistants is problematic: when AI agents write both production and test code, developers risk losing the assurance that au",
+      "topics": [
+        "ia",
+        "arquitetura",
+        "qualidade"
+      ],
+      "tags": [
+        "Architecture",
+        "Software Engineering"
+      ],
+      "relevance": 100
+    },
+    {
+      "id": "martinfowler-aHR0cHM6Ly9tYX",
+      "title": "Fragments: November 10",
+      "url": "https://martinfowler.com/fragments/2026-11-10.html",
+      "author": "Martin Fowler martin@martinfowler.com https://martinfowler.c",
+      "source": "Martin Fowler",
+      "lang": "en",
+      "published_at": "2026-11-10T14:30:00.000Z",
+      "reading_time": null,
+      "description": "It’s that time of the year when the November Thoughtworks Technology Radar appears. Again my colleagues have taken a sweep of the technologies that our teams have used in the field, and pulled together a summary of what’s popped up in the last six months. It’s been a busy half-year, one that again has been",
+      "topics": [
+        "arquitetura"
+      ],
+      "tags": [
+        "Architecture",
+        "Software Engineering"
+      ],
+      "relevance": 88
     }
   ]
 }
