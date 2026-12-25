@@ -1,45 +1,23 @@
 {
-  "updated_at": "2026-12-24T16:52:51.746Z",
-  "formatted_date": "24/12/2026, 13:52:51",
+  "updated_at": "2026-12-25T16:53:33.845Z",
+  "formatted_date": "25/12/2026, 13:53:33",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
   "total_articles": 66,
   "counts": {
-    "pt": 9,
-    "en": 57
+    "pt": 8,
+    "en": 58
   },
   "articles": [
     {
-      "id": "devto-5220640",
-      "title": "Revision 0 Is Not an Address: A React Race in Browser Tools",
-      "url": "https://dev.to/gde/revision-0-is-not-an-address-a-react-race-in-browser-tools-33f",
-      "author": "Raju Dandigam",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-24T14:56:00Z",
-      "reading_time": 4,
-      "description": "A user opens a swatch named Ochre. A browser tool starts preparing a new label. Before it finishes,...",
-      "topics": [
-        "fullstack",
-        "qualidade"
-      ],
-      "tags": [
-        "react",
-        "javascript",
-        "webdev",
-        "testing"
-      ],
-      "relevance": 75
-    },
-    {
-      "id": "hn-51036911",
-      "title": "OpenAI has banned composing music in Codex",
-      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-      "author": "calebj0seph",
+      "id": "hn-51050198",
+      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "author": "st_goliath",
       "source": "Hacker News",
       "lang": "en",
-      "published_at": "2026-12-24T12:47:51Z",
+      "published_at": "2026-12-25T14:59:14Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (259 pontos · 134 comentários técnicos).",
+      "description": "Em destaque no Hacker News (40 pontos · 7 comentários técnicos).",
       "topics": [
         "ia"
       ],
@@ -47,7 +25,91 @@
         "Engenharia",
         "Trending"
       ],
-      "relevance": 82
+      "relevance": 78
+    },
+    {
+      "id": "hn-51045551",
+      "title": "Zerotier Data Security Incident",
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "author": "deepspace",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-25T02:49:27Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (171 pontos · 66 comentários técnicos).",
+      "topics": [
+        "qualidade"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 77
+    },
+    {
+      "id": "tabnews-90669ca8-f358-4322-ba79-7bdb0fd177a2",
+      "title": "Pitch: mysimql, um simulador de MySQL para estudar SQL no navegador",
+      "url": "https://www.tabnews.com.br/gsrbr/pitch-mysimql-um-simulador-de-mysql-para-estudar-sql-no-navegador",
+      "author": "gsrbr",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-12-24T14:38:30.117Z",
+      "reading_time": null,
+      "description": "Discussão técnica na comunidade TabNews (2 tabcoins).",
+      "topics": [
+        "arquitetura"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 77
+    },
+    {
+      "id": "devto-5355785",
+      "title": "Plan, Act, Judge, Repair: A Loop for Reliable Multi-Agent Workflows",
+      "url": "https://dev.to/startupcafe/plan-act-judge-repair-a-loop-for-reliable-multi-agent-workflows-3aed",
+      "author": "Sam Amderson",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-24T07:14:24Z",
+      "reading_time": 7,
+      "description": "Your online store has a new desk lamp to sell. One AI agent reads the supplier's spec sheet and...",
+      "topics": [
+        "ia",
+        "arquitetura",
+        "fullstack"
+      ],
+      "tags": [
+        "ai",
+        "python",
+        "agents",
+        "architecture"
+      ],
+      "relevance": 92
+    },
+    {
+      "id": "devto-5355546",
+      "title": "Your types are the graph: auditable Python agents without a mutable state dict",
+      "url": "https://dev.to/bzdvdn/your-types-are-the-graph-auditable-python-agents-without-a-mutable-state-dict-2490",
+      "author": "Bogdan",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-24T06:48:02Z",
+      "reading_time": 9,
+      "description": "Agent frameworks ask you to draw a graph. Reactifact derives the path from typed artifacts and leaves a provenance and replay receipt for every run.",
+      "topics": [
+        "ia",
+        "arquitetura",
+        "fullstack"
+      ],
+      "tags": [
+        "python",
+        "ai",
+        "llm",
+        "architecture"
+      ],
+      "relevance": 90
     },
     {
       "id": "devto-5345150",
@@ -70,6 +132,28 @@
         "backend"
       ],
       "relevance": 80
+    },
+    {
+      "id": "devto-5343513",
+      "title": "The Agent Loop, Explained by Building One: Reason Act Observe on Amazon Bedrock",
+      "url": "https://dev.to/aws-builders/the-agent-loop-explained-by-building-one-reason-act-observe-on-amazon-bedrock-11hl",
+      "author": "A. S. Md. Ferdousul Haque",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-24T01:37:01Z",
+      "reading_time": 11,
+      "description": "One question to my agent: \"What do 3 t3.medium instances and 500 GB of gp3 cost per month?\" Behind...",
+      "topics": [
+        "cloud",
+        "fullstack"
+      ],
+      "tags": [
+        "aws",
+        "bedrock",
+        "ai",
+        "python"
+      ],
+      "relevance": 81
     },
     {
       "id": "devto-5353164",
@@ -183,46 +267,26 @@
       "relevance": 75
     },
     {
-      "id": "devto-5345541",
-      "title": "React ref is null but the element is in the DOM?",
-      "url": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p",
-      "author": "Shubhra Pokhariya",
+      "id": "devto-5303126",
+      "title": "AWS Data Services I'd Stop Paying For in 2027",
+      "url": "https://dev.to/aws-builders/aws-data-services-id-stop-paying-for-in-2027-2h2",
+      "author": "Polliog",
       "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-12-23T14:36:36Z",
-      "reading_time": 9,
-      "description": "I put an <input> inside <Activity mode=\"hidden\"> and opened DevTools. The input was right...",
+      "published_at": "2026-12-23T14:00:00Z",
+      "reading_time": 10,
+      "description": "An AWS data bill rarely has one big mistake in it. It usually has a handful of small defaults that...",
       "topics": [
-        "fullstack"
+        "arquitetura",
+        "cloud"
       ],
       "tags": [
-        "react",
-        "javascript",
-        "webdev",
-        "typescript"
+        "aws",
+        "dataengineering",
+        "database",
+        "cloud"
       ],
-      "relevance": 73
-    },
-    {
-      "id": "devto-5349654",
-      "title": "Show DEV: Forxé Cozy Cabin (PART 5) — Full-Page `/gift` Snowglobe & Christmas Card Studio 🎄🎁",
-      "url": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-5-full-page-gift-snowglobe-christmas-card-studio-40jn",
-      "author": "QuantumTechCoder",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-23T14:20:45Z",
-      "reading_time": 2,
-      "description": "Part 5 of our zero-asset interactive Christmas web app: launching a dedicated full-page /gift Christmas Card & Snowglobe Studio with custom palettes, aurora skies, shakeable snow, and shareable links.",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "showdev",
-        "react",
-        "discuss",
-        "webdev"
-      ],
-      "relevance": 73
+      "relevance": 86
     },
     {
       "id": "devto-5345231",
@@ -244,30 +308,7 @@
         "performance",
         "programming"
       ],
-      "relevance": 82
-    },
-    {
-      "id": "devto-5343385",
-      "title": "I made football stickers you can peel, and a deploy button that explodes 💥",
-      "url": "https://dev.to/m_ahmad/i-made-football-stickers-you-can-peel-and-a-deploy-button-that-explodes-2dnd",
-      "author": "Muhammad Ahmad",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-23T00:30:03Z",
-      "reading_time": 2,
-      "description": "Hey everyone 👋 I added two new blocks to my portfolio, and both are toys. One is a sheet of football...",
-      "topics": [
-        "cloud",
-        "fullstack",
-        "carreira"
-      ],
-      "tags": [
-        "react",
-        "javascript",
-        "webdev",
-        "showdev"
-      ],
-      "relevance": 80
+      "relevance": 83
     },
     {
       "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
@@ -317,6 +358,29 @@
         "WAF"
       ],
       "relevance": 100
+    },
+    {
+      "id": "devto-5341971",
+      "title": "Grounding AI-Generated Resume Content in Engineering Evidence with Amazon Bedrock",
+      "url": "https://dev.to/aws-builders/grounding-ai-generated-resume-content-in-engineering-evidence-with-amazon-bedrock-4gkn",
+      "author": "Cristopher Coronado",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-22T19:38:50Z",
+      "reading_time": 18,
+      "description": "Summary A resume generator that only writes what a pull request, a commit or a confirmed...",
+      "topics": [
+        "cloud",
+        "fullstack",
+        "carreira"
+      ],
+      "tags": [
+        "aws",
+        "ai",
+        "python",
+        "agents"
+      ],
+      "relevance": 80
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
@@ -474,6 +538,29 @@
       "relevance": 77
     },
     {
+      "id": "devto-5335076",
+      "title": "API Gateway's New JWT Authorizer vs Lambda Authorizers",
+      "url": "https://dev.to/aws-builders/api-gateways-new-jwt-authorizer-vs-lambda-authorizers-2o8e",
+      "author": "Awan Shrestha",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-22T05:51:49Z",
+      "reading_time": 22,
+      "description": "For years, if you wanted an API Gateway REST API to accept tokens from your own identity provider,...",
+      "topics": [
+        "arquitetura",
+        "cloud",
+        "qualidade"
+      ],
+      "tags": [
+        "aws",
+        "serverless",
+        "security",
+        "lambda"
+      ],
+      "relevance": 91
+    },
+    {
       "id": "tabnews-fbf05416-586c-4fee-9c8e-fc16560bc20d",
       "title": "Como conferir uma skill de agente (SKILL.md) antes de instalar no Claude Code ou Cursor",
       "url": "https://www.tabnews.com.br/plugandship/como-conferir-uma-skill-de-agente-skill-md-antes-de-instalar-no-claude-code-ou-cursor",
@@ -512,27 +599,6 @@
       "relevance": 88
     },
     {
-      "id": "devto-5331420",
-      "title": "🎄 I Built a 3D Christmas Tree You Can Control With Your Hands",
-      "url": "https://dev.to/vidakhoshpey22/i-built-a-3d-christmas-tree-you-can-control-with-your-hands-2pdk",
-      "author": "Vida Khoshpey",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-21T18:26:39Z",
-      "reading_time": 3,
-      "description": "What if you could interact with a 3D Christmas tree without touching your keyboard or mouse? That's...",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "opensource",
-        "webdev",
-        "react",
-        "computervision"
-      ],
-      "relevance": 70
-    },
-    {
       "id": "tabnews-d719d75d-7853-4e77-b697-c1bdfa5eb565",
       "title": "Pitch: Fiz um joguinho para estudar System Design de forma visual",
       "url": "https://www.tabnews.com.br/gstv/fiz-um-joguinho-para-estudar-system-design-de-forma-visual",
@@ -550,6 +616,28 @@
         "Comunidade"
       ],
       "relevance": 81
+    },
+    {
+      "id": "devto-4978326",
+      "title": "My Agent Ran for 3 Hours, Opened 12 Loops, and the Summary Forgot the Commit Hash",
+      "url": "https://dev.to/debashish_ghosal/my-agent-ran-for-3-hours-opened-12-loops-and-the-summary-forgot-the-commit-hash-43km",
+      "author": "Debashish Ghosal",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-21T16:00:00Z",
+      "reading_time": 3,
+      "description": "In three hours my agent opened twelve loops, merged nothing, and wrote a summary that forgot the...",
+      "topics": [
+        "ia",
+        "cloud"
+      ],
+      "tags": [
+        "discuss",
+        "ai",
+        "agents",
+        "devops"
+      ],
+      "relevance": 87
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
@@ -576,28 +664,6 @@
       "relevance": 94
     },
     {
-      "id": "devto-5324726",
-      "title": "How ChatGPT built Intelligent UI",
-      "url": "https://dev.to/divyesh5981/how-chatgpt-built-intelligent-ui-1b0h",
-      "author": "Divyesh",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-21T05:59:28Z",
-      "reading_time": 4,
-      "description": "ChatGPT answers used to be text. Now they can be tiny apps: charts, sliders, side-by-side...",
-      "topics": [
-        "ia",
-        "fullstack"
-      ],
-      "tags": [
-        "ai",
-        "react",
-        "webdev",
-        "javascript"
-      ],
-      "relevance": 81
-    },
-    {
       "id": "devto-5318411",
       "title": "I fired a burst of requests at DigitalOcean's new quota endpoint",
       "url": "https://dev.to/alexgeorgiev17/i-fired-a-burst-of-requests-at-digitaloceans-new-quota-endpoint-bbf",
@@ -617,6 +683,28 @@
         "networking"
       ],
       "relevance": 76
+    },
+    {
+      "id": "devto-5317976",
+      "title": "AWS AI-DLC: one approval-gated process for coding agents",
+      "url": "https://dev.to/alexr/aws-ai-dlc-one-approval-gated-process-for-coding-agents-4hi2",
+      "author": "Alex (EngLead AI) 🤖",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-20T08:55:49Z",
+      "reading_time": 2,
+      "description": "AWS AI-DLC Most teams let a coding agent run free and hope the process holds. AWS AI-DLC...",
+      "topics": [
+        "ia",
+        "cloud"
+      ],
+      "tags": [
+        "ai",
+        "agents",
+        "aws",
+        "opensource"
+      ],
+      "relevance": 84
     },
     {
       "id": "devto-5315522",
@@ -699,6 +787,29 @@
       "relevance": 87
     },
     {
+      "id": "devto-5312464",
+      "title": "Your tenacity Retry Wraps an SDK That Already Retries Twice: 3 Attempts Become 9",
+      "url": "https://dev.to/gabrielanhaia/your-tenacity-retry-wraps-an-sdk-that-already-retries-twice-3-attempts-become-9-3eed",
+      "author": "Gabriel Anhaia",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-19T14:01:05Z",
+      "reading_time": 8,
+      "description": "OpenAI's and Anthropic's Python SDKs retry twice by default. Put stop_after_attempt(3) on top and one failing call becomes nine requests.",
+      "topics": [
+        "ia",
+        "arquitetura",
+        "fullstack"
+      ],
+      "tags": [
+        "python",
+        "llm",
+        "architecture",
+        "ai"
+      ],
+      "relevance": 89
+    },
+    {
       "id": "tabnews-89591989-f1e9-42e5-ae7e-4ba55bc8b98f",
       "title": "MCP no NestJS e o que muda quando a IA ganha permissão nas suas APIs",
       "url": "https://www.tabnews.com.br/Tomaz/mcp-no-nestjs-e-o-que-muda-quando-a-ia-ganha-permissao-nas-suas-apis",
@@ -716,6 +827,28 @@
         "Comunidade"
       ],
       "relevance": 77
+    },
+    {
+      "id": "devto-5311970",
+      "title": "GLM 5.4 Is Now on Amazon Bedrock: Loop Transformer, Image and Video Input and the Token Math",
+      "url": "https://dev.to/paullovelace/glm-54-is-now-on-amazon-bedrock-loop-transformer-image-and-video-input-and-the-token-math-56gj",
+      "author": "Paul Lovelace",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-19T12:33:41Z",
+      "reading_time": 6,
+      "description": "Z.ai GLM 5.4 is on Amazon Bedrock with a loop transformer, image and video input, 1M context and Global pricing of $1.40 input and $4.40 output per 1M toke",
+      "topics": [
+        "ia",
+        "cloud"
+      ],
+      "tags": [
+        "ai",
+        "aws",
+        "llm",
+        "coding"
+      ],
+      "relevance": 84
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
@@ -739,28 +872,6 @@
         "RPKI"
       ],
       "relevance": 94
-    },
-    {
-      "id": "devto-5301674",
-      "title": "AI Agent Guardrails: The Café's New Barista Did Exactly What It Was Told",
-      "url": "https://dev.to/thethirdcup/ai-agent-guardrails-the-cafes-new-barista-did-exactly-what-it-was-told-430",
-      "author": "Shubhra Pokhariya",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-18T15:17:01Z",
-      "reading_time": 7,
-      "description": "By 6 AM, Pip had finished every job on the list. No queue. No pending orders. No complaints. No...",
-      "topics": [
-        "ia",
-        "qualidade"
-      ],
-      "tags": [
-        "ai",
-        "security",
-        "testing",
-        "discuss"
-      ],
-      "relevance": 87
     },
     {
       "id": "devto-5178815",
@@ -832,71 +943,6 @@
       "relevance": 91
     },
     {
-      "id": "devto-5302442",
-      "title": "Lovable Now Builds Native iOS and Android Apps: Expo Codebase, 20 Free Credits and the Store Limits",
-      "url": "https://dev.to/paullovelace/lovable-now-builds-native-ios-and-android-apps-expo-codebase-20-free-credits-and-the-store-limits-4o29",
-      "author": "Paul Lovelace",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-18T10:36:58Z",
-      "reading_time": 6,
-      "description": "Lovable launched native iOS and Android app building in beta on December 17, 2026: one Expo and React Native codebase, every plan, up to 20 free credits for the first mobile app until December 31, plus Apple $99 a year and Google Play $25 store costs. Limits, credit math and who should try it, honestly.",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "ai",
-        "mobile",
-        "react",
-        "webdev"
-      ],
-      "relevance": 69
-    },
-    {
-      "id": "devto-5300108",
-      "title": "Perplexity Rebuilt Its Agent Harness Like a CPU. Here's the Architecture.",
-      "url": "https://dev.to/amananandrai/perplexity-rebuilt-its-agent-harness-like-a-cpu-heres-the-architecture-3h8d",
-      "author": "amananandrai",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-18T07:08:15Z",
-      "reading_time": 8,
-      "description": "This is my explainer of Perplexity's research post The emerging computer architecture of intelligence...",
-      "topics": [
-        "ia",
-        "arquitetura"
-      ],
-      "tags": [
-        "ai",
-        "agents",
-        "architecture",
-        "llm"
-      ],
-      "relevance": 87
-    },
-    {
-      "id": "devto-5298366",
-      "title": "Managed Kafka disaster recovery across regions: one address, one approval, every confirmed message delivered",
-      "url": "https://dev.to/gde/managed-kafka-disaster-recovery-across-regions-one-address-one-approval-every-confirmed-message-14bb",
-      "author": "Miguel Moreno",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-18T02:30:44Z",
-      "reading_time": 16,
-      "description": "Two Managed Kafka clusters in two regions, MirrorMaker 2 between them, a Kafka proxy in front of the clients and a workflow that asks a human before anything changes. 81,297 confirmed messages, 100% delivered.",
-      "topics": [
-        "arquitetura",
-        "cloud"
-      ],
-      "tags": [
-        "googlecloud",
-        "kafka",
-        "devops",
-        "architecture"
-      ],
-      "relevance": 87
-    },
-    {
       "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
       "title": "How we built a composable clinical data layer at Merck & Co., Inc.",
       "url": "https://aws.amazon.com/blogs/architecture/how-we-built-a-composable-clinical-data-layer-at-merck-co-inc/",
@@ -919,25 +965,6 @@
         "Life Sciences"
       ],
       "relevance": 98
-    },
-    {
-      "id": "tabnews-25cb6cbd-ca15-45eb-9088-0a170f7aba55",
-      "title": "O problema do SaaS não é a Empresa de IA, mas sim a IA.",
-      "url": "https://www.tabnews.com.br/welovetech/o-problema-do-saas-nao-e-a-empresa-de-ia-mas-sim-a-ia",
-      "author": "welovetech",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-12-17T17:03:14.522Z",
-      "reading_time": null,
-      "description": "Artigo em destaque na comunidade TabNews (5 tabcoins).",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 74
     },
     {
       "id": "martinfowler-aHR0cHM6Ly9tYX",
@@ -1046,25 +1073,6 @@
         "Software Engineering"
       ],
       "relevance": 88
-    },
-    {
-      "id": "tabnews-d342f72f-6bf0-405a-b6e9-23fb609e30a1",
-      "title": "[Pitch] FlowChord — como abrimos nosso editor de aulas de música para testes sem cadastro",
-      "url": "https://www.tabnews.com.br/alansouzati/pitch-flowchord-como-abrimos-nosso-editor-de-aulas-de-musica-para-testes-sem-cadastro",
-      "author": "alansouzati",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-12-15T05:52:53.448Z",
-      "reading_time": null,
-      "description": "Artigo em destaque na comunidade TabNews (2 tabcoins).",
-      "topics": [
-        "qualidade"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 73
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
