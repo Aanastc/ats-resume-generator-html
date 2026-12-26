@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-25T16:53:33.845Z",
-  "formatted_date": "25/12/2026, 13:53:33",
+  "updated_at": "2026-12-26T15:56:21.041Z",
+  "formatted_date": "26/12/2026, 12:56:21",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
-  "total_articles": 66,
+  "total_articles": 70,
   "counts": {
-    "pt": 8,
-    "en": 58
+    "pt": 9,
+    "en": 61
   },
   "articles": [
     {
-      "id": "hn-51050198",
-      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-      "author": "st_goliath",
+      "id": "hn-51058031",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "author": "surprisetalk",
       "source": "Hacker News",
       "lang": "en",
-      "published_at": "2026-12-25T14:59:14Z",
+      "published_at": "2026-12-26T06:21:09Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (40 pontos · 7 comentários técnicos).",
+      "description": "Em destaque no Hacker News (127 pontos · 142 comentários técnicos).",
       "topics": [
         "ia"
       ],
@@ -25,20 +25,41 @@
         "Engenharia",
         "Trending"
       ],
-      "relevance": 78
+      "relevance": 81
     },
     {
-      "id": "hn-51045551",
-      "title": "Zerotier Data Security Incident",
-      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-      "author": "deepspace",
+      "id": "devto-5371014",
+      "title": "Building Cross-Platform Agents From YAML: A Four-Agent Strands Loop on Bedrock AgentCore",
+      "url": "https://dev.to/aws-builders/building-cross-platform-agents-from-yaml-a-four-agent-strands-loop-on-bedrock-agentcore-3b06",
+      "author": "xbill",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-25T19:47:06Z",
+      "reading_time": 8,
+      "description": "The YAML specs behind a four-agent ADK loop generate a Strands Agents build for Amazon Bedrock AgentCore Runtime. A 19-line file maps the model and the search tool to Amazon Nova 2 Lite and web grounding, and the specs stay unchanged.",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "aws",
+        "strands",
+        "agents",
+        "a2a"
+      ],
+      "relevance": 74
+    },
+    {
+      "id": "hn-51046184",
+      "title": "A proposal for a new KDE design system",
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "author": "luyu_wu",
       "source": "Hacker News",
       "lang": "en",
-      "published_at": "2026-12-25T02:49:27Z",
+      "published_at": "2026-12-25T04:38:21Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (171 pontos · 66 comentários técnicos).",
+      "description": "Em destaque no Hacker News (313 pontos · 153 comentários técnicos).",
       "topics": [
-        "qualidade"
+        "fullstack"
       ],
       "tags": [
         "Engenharia",
@@ -64,6 +85,27 @@
         "Comunidade"
       ],
       "relevance": 77
+    },
+    {
+      "id": "devto-5357313",
+      "title": "My agent applied for two internships that didn't exist. Every step was green.",
+      "url": "https://dev.to/ronaksarda/my-agent-applied-for-two-internships-that-didnt-exist-every-step-was-green-2da7",
+      "author": "Ronak sarda",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-24T10:22:34Z",
+      "reading_time": 7,
+      "description": "This is a submission for the Sentry Agent Tracing Challenge \"One may smile, and smile, and be a...",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "devchallenge",
+        "sentrychallenge",
+        "ai",
+        "typescript"
+      ],
+      "relevance": 70
     },
     {
       "id": "devto-5355785",
@@ -96,7 +138,7 @@
       "source": "DEV.to",
       "lang": "en",
       "published_at": "2026-12-24T06:48:02Z",
-      "reading_time": 9,
+      "reading_time": 10,
       "description": "Agent frameworks ask you to draw a graph. Reactifact derives the path from typed artifacts and leaves a provenance and replay receipt for every run.",
       "topics": [
         "ia",
@@ -267,6 +309,48 @@
       "relevance": 75
     },
     {
+      "id": "devto-5337664",
+      "title": "is-kit Reached 300 Stars ⭐🎉 100+ Stars in Just One Month?!",
+      "url": "https://dev.to/necoz/is-kit-reached-300-stars-100-stars-in-just-one-month-31oe",
+      "author": "nyaomaru",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-23T17:20:29Z",
+      "reading_time": 7,
+      "description": "Hoi hoi! 👋 Merry Christmas in advance! 🎄🎅 YAY!!! 😸🎉🎉🎉 is-kit has reached 300 GitHub stars!!!...",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "typescript",
+        "opensource",
+        "webdev",
+        "frontend"
+      ],
+      "relevance": 75
+    },
+    {
+      "id": "devto-5345541",
+      "title": "React ref is null but the element is in the DOM?",
+      "url": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p",
+      "author": "Shubhra Pokhariya",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-23T14:36:36Z",
+      "reading_time": 9,
+      "description": "I put an <input> inside <Activity mode=\"hidden\"> and opened DevTools. The input was right...",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "react",
+        "javascript",
+        "webdev",
+        "typescript"
+      ],
+      "relevance": 74
+    },
+    {
       "id": "devto-5303126",
       "title": "AWS Data Services I'd Stop Paying For in 2027",
       "url": "https://dev.to/aws-builders/aws-data-services-id-stop-paying-for-in-2027-2h2",
@@ -309,6 +393,48 @@
         "programming"
       ],
       "relevance": 83
+    },
+    {
+      "id": "devto-5347343",
+      "title": "Async/Await in JavaScript: The Complete Guide",
+      "url": "https://dev.to/parsajiravand/asyncawait-in-javascript-the-complete-guide-eeg",
+      "author": "Parsa J",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-23T09:36:56Z",
+      "reading_time": 11,
+      "description": "Async/await in JavaScript explained end to end: sequencing, error handling, the forEach trap, and concurrency pitfalls — plus a copy-paste cheat sheet.",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "javascript",
+        "typescript",
+        "node",
+        "tutorial"
+      ],
+      "relevance": 69
+    },
+    {
+      "id": "devto-5343518",
+      "title": "Measuring the network between DigitalOcean regions",
+      "url": "https://dev.to/remdore/measuring-the-network-between-digitalocean-regions-2l5",
+      "author": "Remdore",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-23T00:57:51Z",
+      "reading_time": 7,
+      "description": "Most of my projects live in one region, and I pick it by looking at a map. That works until something...",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "digitalocean",
+        "networking",
+        "devops",
+        "linux"
+      ],
+      "relevance": 75
     },
     {
       "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
@@ -472,7 +598,7 @@
         "ai",
         "discuss"
       ],
-      "relevance": 89
+      "relevance": 90
     },
     {
       "id": "devto-5323314",
@@ -664,6 +790,49 @@
       "relevance": 94
     },
     {
+      "id": "devto-5325067",
+      "title": "What nginx does when the DNS record behind proxy_pass changes",
+      "url": "https://dev.to/remdore/what-nginx-does-when-the-dns-record-behind-proxypass-changes-480a",
+      "author": "Remdore",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-21T06:40:57Z",
+      "reading_time": 6,
+      "description": "Here is a line that shows up in a lot of nginx configs: proxy_pass...",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "nginx",
+        "devops",
+        "digitalocean",
+        "networking"
+      ],
+      "relevance": 76
+    },
+    {
+      "id": "devto-5321408",
+      "title": "What If npm install Gave You a Receipt?",
+      "url": "https://dev.to/sachinsingh018/what-if-npm-install-gave-you-a-receipt-1nai",
+      "author": "Sachin Singh",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-20T19:18:05Z",
+      "reading_time": 2,
+      "description": "Update: Thanks to the incredible feedback from this community, I've since added version comparisons,...",
+      "topics": [
+        "ia",
+        "fullstack"
+      ],
+      "tags": [
+        "showdev",
+        "mcp",
+        "typescript",
+        "discuss"
+      ],
+      "relevance": 85
+    },
+    {
       "id": "devto-5318411",
       "title": "I fired a burst of requests at DigitalOcean's new quota endpoint",
       "url": "https://dev.to/alexgeorgiev17/i-fired-a-burst-of-requests-at-digitaloceans-new-quota-endpoint-bbf",
@@ -767,6 +936,29 @@
       "relevance": 77
     },
     {
+      "id": "devto-5313463",
+      "title": "AURA v0.3.0: Shipping a Deterministic Guard for AI Agents as an npm Package",
+      "url": "https://dev.to/kate8382/aura-v030-shipping-a-deterministic-guard-for-ai-agents-as-an-npm-package-o2d",
+      "author": "Ecaterina Sevciuc",
+      "source": "DEV.to",
+      "lang": "pt",
+      "published_at": "2026-12-19T16:39:26Z",
+      "reading_time": 5,
+      "description": "Install: npm i @kate8382/aura-engine Repo: github.com/kate8382/AURA Most agent safety wrappers take...",
+      "topics": [
+        "ia",
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "ai",
+        "security",
+        "opensource",
+        "typescript"
+      ],
+      "relevance": 85
+    },
+    {
       "id": "tabnews-9b646c15-a182-48f6-9b08-62dd5f3b99e9",
       "title": "Não rode um LLM Coder 7B local: como 124 MB de containers MCP determinísticos cortaram de 60% a 98% de tokens",
       "url": "https://www.tabnews.com.br/andradee/nao-rode-um-llm-coder-7b-local-como-124-mb-de-containers-mcp-deterministicos-cortaram-de-60-por-cento-a-98-por-cento-de-tokens",
@@ -785,70 +977,6 @@
         "Comunidade"
       ],
       "relevance": 87
-    },
-    {
-      "id": "devto-5312464",
-      "title": "Your tenacity Retry Wraps an SDK That Already Retries Twice: 3 Attempts Become 9",
-      "url": "https://dev.to/gabrielanhaia/your-tenacity-retry-wraps-an-sdk-that-already-retries-twice-3-attempts-become-9-3eed",
-      "author": "Gabriel Anhaia",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-19T14:01:05Z",
-      "reading_time": 8,
-      "description": "OpenAI's and Anthropic's Python SDKs retry twice by default. Put stop_after_attempt(3) on top and one failing call becomes nine requests.",
-      "topics": [
-        "ia",
-        "arquitetura",
-        "fullstack"
-      ],
-      "tags": [
-        "python",
-        "llm",
-        "architecture",
-        "ai"
-      ],
-      "relevance": 89
-    },
-    {
-      "id": "tabnews-89591989-f1e9-42e5-ae7e-4ba55bc8b98f",
-      "title": "MCP no NestJS e o que muda quando a IA ganha permissão nas suas APIs",
-      "url": "https://www.tabnews.com.br/Tomaz/mcp-no-nestjs-e-o-que-muda-quando-a-ia-ganha-permissao-nas-suas-apis",
-      "author": "Tomaz",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-12-19T13:04:57.084Z",
-      "reading_time": null,
-      "description": "Artigo em destaque na comunidade TabNews (3 tabcoins).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 77
-    },
-    {
-      "id": "devto-5311970",
-      "title": "GLM 5.4 Is Now on Amazon Bedrock: Loop Transformer, Image and Video Input and the Token Math",
-      "url": "https://dev.to/paullovelace/glm-54-is-now-on-amazon-bedrock-loop-transformer-image-and-video-input-and-the-token-math-56gj",
-      "author": "Paul Lovelace",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-19T12:33:41Z",
-      "reading_time": 6,
-      "description": "Z.ai GLM 5.4 is on Amazon Bedrock with a loop transformer, image and video input, 1M context and Global pricing of $1.40 input and $4.40 output per 1M toke",
-      "topics": [
-        "ia",
-        "cloud"
-      ],
-      "tags": [
-        "ai",
-        "aws",
-        "llm",
-        "coding"
-      ],
-      "relevance": 84
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
@@ -872,75 +1000,6 @@
         "RPKI"
       ],
       "relevance": 94
-    },
-    {
-      "id": "devto-5178815",
-      "title": "Postgres Is Healthy. Can My Agent Use Its Database Yet?",
-      "url": "https://dev.to/gde/postgres-is-healthy-can-my-agent-use-its-database-yet-3133",
-      "author": "Raju Dandigam",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-18T14:55:00Z",
-      "reading_time": 3,
-      "description": "PostgreSQL said it was accepting connections. My first query immediately failed with relation...",
-      "topics": [
-        "arquitetura",
-        "cloud",
-        "qualidade"
-      ],
-      "tags": [
-        "testing",
-        "docker",
-        "postgres",
-        "devops"
-      ],
-      "relevance": 93
-    },
-    {
-      "id": "devto-5303598",
-      "title": "The Dashboard Was Green. The Data Was 47 Minutes Old.",
-      "url": "https://dev.to/le_beltagy/the-dashboard-was-green-the-data-was-47-minutes-old-30ej",
-      "author": "Le Beltagy",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-18T13:18:36Z",
-      "reading_time": 5,
-      "description": "At 06:47, the pump dashboard turned green. The field link had just come back. The first vibration...",
-      "topics": [
-        "cloud",
-        "fullstack",
-        "qualidade"
-      ],
-      "tags": [
-        "iot",
-        "devops",
-        "python",
-        "testing"
-      ],
-      "relevance": 88
-    },
-    {
-      "id": "devto-5299695",
-      "title": "I measured what patching Keycloak's new broker bug actually costs",
-      "url": "https://dev.to/alexgeorgiev17/i-measured-what-patching-keycloaks-new-broker-bug-actually-costs-3m5g",
-      "author": "Alex Georgiev",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-18T11:00:00Z",
-      "reading_time": 8,
-      "description": "Keycloak 26.8.3 fixed a critical identity-broker flaw this week. I upgraded a real broker setup to find out what that costs: a database-compatible patch with no new migrations, and the one obvious workaround that leaves broker-only users unable to log in at all.",
-      "topics": [
-        "arquitetura",
-        "cloud",
-        "qualidade"
-      ],
-      "tags": [
-        "keycloak",
-        "security",
-        "devops",
-        "docker"
-      ],
-      "relevance": 91
     },
     {
       "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
@@ -1446,6 +1505,25 @@
         "Software Engineering"
       ],
       "relevance": 88
+    },
+    {
+      "id": "tabnews-e70da2af-d08c-4ef1-b744-3c1a3aee9fe5",
+      "title": "Como conseguir 12 testadores para o teste fechado do Google Play em 2026",
+      "url": "https://www.tabnews.com.br/robisonfs/como-conseguir-12-testadores-para-o-teste-fechado-do-google-play-em-2026",
+      "author": "robisonfs",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-02-28T22:42:27.048Z",
+      "reading_time": null,
+      "description": "Artigo em destaque na comunidade TabNews (2 tabcoins).",
+      "topics": [
+        "qualidade"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 73
     }
   ]
 }

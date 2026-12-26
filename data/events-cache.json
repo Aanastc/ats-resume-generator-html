@@ -1,258 +1,38 @@
 {
-  "updated_at": "2026-12-25T16:53:30.365Z",
-  "formatted_date": "25/12/2026, 13:53:30",
+  "updated_at": "2026-12-26T15:56:20.458Z",
+  "formatted_date": "26/12/2026, 12:56:20",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
-  "total_events": 76,
+  "total_events": 80,
   "counts": {
     "bh": 1,
     "online_br": 2,
-    "online_global": 73,
+    "online_global": 77,
     "hackathons": 25
   },
   "events": [
     {
-      "id": "devpost-28603",
-      "event_type": "hackathon",
-      "title": "MCA 2026 projects",
-      "organizer": "Mizzou Computing Association",
-      "url": "https://mca-2026-projects.devpost.com/",
-      "registration_start": "2026-02-27T12:00:00Z",
-      "registration_deadline": "2026-12-25T23:59:00Z",
-      "start_date": "2026-02-27T12:00:00Z",
-      "end_date": "2026-12-25T23:59:00Z",
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "MC11: Introduction to Agents: From LLMs to Tool-Using Systems",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/mc-11-introduction-to-agents-from-ll-ms-to-tool-using-systems-317958211",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2026-12-26T12:00:00Z",
+      "end_date": null,
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Temas: Beginner Friendly",
+      "description": "MC11: Introduction to Agents: From LLMs to Tool-Using Systems is happening on December 26, 2026, Online. More information: https://dev.events/conferences/mc-11-introduction-to-agents-from-ll-ms-to-tool-using-systems-317958211",
       "topics": [
-        "hackathon"
+        "comunidade"
       ],
       "tags": [
-        "Hackathon",
-        "Beginner Friendly"
+        "Tech",
+        "meetup"
       ],
-      "price": "Gratuito",
-      "prize": "$ 0",
-      "source": "Devpost"
-    },
-    {
-      "id": "devpost-32133",
-      "event_type": "hackathon",
-      "title": "Creators AI Winter Challenge",
-      "organizer": "Creators AI",
-      "url": "https://creators-ai-winter-challenge.devpost.com/",
-      "registration_start": "2026-11-19T12:00:00Z",
-      "registration_deadline": "2026-12-25T23:59:00Z",
-      "start_date": "2026-11-19T12:00:00Z",
-      "end_date": "2026-12-25T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Temas: Enterprise, Fintech, Productivity",
-      "topics": [
-        "ia",
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Enterprise",
-        "Fintech",
-        "Productivity"
-      ],
-      "price": "Gratuito",
-      "prize": "$ 0",
-      "source": "Devpost"
-    },
-    {
-      "id": "devpost-32134",
-      "event_type": "hackathon",
-      "title": "Dev Winter of Creativity",
-      "organizer": "Hackspire AI",
-      "url": "https://devwoc.devpost.com/",
-      "registration_start": "2026-12-02T12:00:00Z",
-      "registration_deadline": "2026-12-25T23:59:00Z",
-      "start_date": "2026-12-02T12:00:00Z",
-      "end_date": "2026-12-25T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Temas: Enterprise, Low/No Code, Productivity",
-      "topics": [
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Enterprise",
-        "Low/No Code",
-        "Productivity"
-      ],
-      "price": "Gratuito",
-      "prize": "$ 0",
-      "source": "Devpost"
-    },
-    {
-      "id": "devpost-31972",
-      "event_type": "hackathon",
-      "title": "SLAY HACKS",
-      "organizer": "cite & slayy",
-      "url": "https://slayy-hacks.devpost.com/",
-      "registration_start": "2026-11-07T12:00:00Z",
-      "registration_deadline": "2026-12-25T23:59:00Z",
-      "start_date": "2026-11-07T12:00:00Z",
-      "end_date": "2026-12-25T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Temas: Beginner Friendly, Open Ended, Machine Learning/AI",
-      "topics": [
-        "ia",
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Beginner Friendly",
-        "Open Ended",
-        "Machine Learning/AI"
-      ],
-      "price": "Gratuito",
-      "prize": "$ 4,500",
-      "source": "Devpost"
-    },
-    {
-      "id": "devpost-32218",
-      "event_type": "hackathon",
-      "title": "Global Perceive Drawing Challenge",
-      "organizer": "Perceive",
-      "url": "https://perceive-drawing-challenge.devpost.com/",
-      "registration_start": "2026-11-23T12:00:00Z",
-      "registration_deadline": "2026-12-26T23:59:00Z",
-      "start_date": "2026-11-23T12:00:00Z",
-      "end_date": "2026-12-26T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Temas: Beginner Friendly, Design, Music/Art",
-      "topics": [
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Beginner Friendly",
-        "Design",
-        "Music/Art"
-      ],
-      "price": "Gratuito",
-      "prize": "$ 50",
-      "source": "Devpost"
-    },
-    {
-      "id": "devpost-32369",
-      "event_type": "hackathon",
-      "title": "Computational Science Challenge",
-      "organizer": "GlobalInnovationLeague",
-      "url": "https://computational-science.devpost.com/",
-      "registration_start": "2026-12-10T12:00:00Z",
-      "registration_deadline": "2026-12-26T23:59:00Z",
-      "start_date": "2026-12-10T12:00:00Z",
-      "end_date": "2026-12-26T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Temas: Beginner Friendly, Education, Machine Learning/AI",
-      "topics": [
-        "ia",
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Beginner Friendly",
-        "Education",
-        "Machine Learning/AI"
-      ],
-      "price": "Gratuito",
-      "prize": "$ 0",
-      "source": "Devpost"
-    },
-    {
-      "id": "devpost-32370",
-      "event_type": "hackathon",
-      "title": "Future Materials",
-      "organizer": "GlobalInnovationLeague",
-      "url": "https://future-materials.devpost.com/",
-      "registration_start": "2026-12-10T12:00:00Z",
-      "registration_deadline": "2026-12-26T23:59:00Z",
-      "start_date": "2026-12-10T12:00:00Z",
-      "end_date": "2026-12-26T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Temas: Beginner Friendly, Design, Education",
-      "topics": [
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Beginner Friendly",
-        "Design",
-        "Education"
-      ],
-      "price": "Gratuito",
-      "prize": "$ 0",
-      "source": "Devpost"
-    },
-    {
-      "id": "devpost-32372",
-      "event_type": "hackathon",
-      "title": "Smart Infrastructure",
-      "organizer": "GlobalInnovationLeague",
-      "url": "https://smart-infrastructure.devpost.com/",
-      "registration_start": "2026-12-10T12:00:00Z",
-      "registration_deadline": "2026-12-26T23:59:00Z",
-      "start_date": "2026-12-10T12:00:00Z",
-      "end_date": "2026-12-26T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Temas: Beginner Friendly, IoT, Social Good",
-      "topics": [
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Beginner Friendly",
-        "IoT",
-        "Social Good"
-      ],
-      "price": "Gratuito",
-      "prize": "$ 0",
-      "source": "Devpost"
-    },
-    {
-      "id": "devpost-32337",
-      "event_type": "hackathon",
-      "title": "GenomeX: Decoding the Blueprint of Life",
-      "organizer": "GlobalInnovationLeague",
-      "url": "https://genomex.devpost.com/",
-      "registration_start": "2026-12-05T12:00:00Z",
-      "registration_deadline": "2026-12-26T23:59:00Z",
-      "start_date": "2026-12-05T12:00:00Z",
-      "end_date": "2026-12-26T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Temas: Beginner Friendly, Education, Health",
-      "topics": [
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Beginner Friendly",
-        "Education",
-        "Health"
-      ],
-      "price": "Gratuito",
-      "prize": "$ 0",
-      "source": "Devpost"
+      "price": "",
+      "source": "Dev.events"
     },
     {
       "id": "devpost-32334",
@@ -276,34 +56,6 @@
         "Beginner Friendly",
         "Education",
         "Health"
-      ],
-      "price": "Gratuito",
-      "prize": "$ 0",
-      "source": "Devpost"
-    },
-    {
-      "id": "devpost-32335",
-      "event_type": "hackathon",
-      "title": "NeuroQuest - Exploring the Science of the Mind",
-      "organizer": "GlobalInnovationLeague",
-      "url": "https://neuro-quest.devpost.com/",
-      "registration_start": "2026-12-05T12:00:00Z",
-      "registration_deadline": "2026-12-26T23:59:00Z",
-      "start_date": "2026-12-05T12:00:00Z",
-      "end_date": "2026-12-26T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Temas: Beginner Friendly, Health, Machine Learning/AI",
-      "topics": [
-        "ia",
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Beginner Friendly",
-        "Health",
-        "Machine Learning/AI"
       ],
       "price": "Gratuito",
       "prize": "$ 0",
@@ -362,6 +114,33 @@
       ],
       "price": "Gratuito",
       "prize": "$CAD 1,050",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-32134",
+      "event_type": "hackathon",
+      "title": "Dev Winter of Creativity",
+      "organizer": "Hackspire AI",
+      "url": "https://devwoc.devpost.com/",
+      "registration_start": "2026-12-02T12:00:00Z",
+      "registration_deadline": "2026-12-26T23:59:00Z",
+      "start_date": "2026-12-02T12:00:00Z",
+      "end_date": "2026-12-26T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Temas: Enterprise, Low/No Code, Productivity",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Enterprise",
+        "Low/No Code",
+        "Productivity"
+      ],
+      "price": "Gratuito",
+      "prize": "$ 0",
       "source": "Devpost"
     },
     {
@@ -558,6 +337,31 @@
       "source": "Devpost"
     },
     {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "AWS RE:CAP 2026: BEYOND RE:INVENT",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/aws-re-cap-2026-beyond-re-invent-317959232",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2026-12-28T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "AWS RE:CAP 2026: BEYOND RE:INVENT is happening on December 28, 2026, Online. More information: https://dev.events/conferences/aws-re-cap-2026-beyond-re-invent-317959232",
+      "topics": [
+        "cloud",
+        "comunidade"
+      ],
+      "tags": [
+        "AWS",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
       "id": "devpost-32282",
       "event_type": "hackathon",
       "title": "UrbanForge: Engineering Tomorrow's Cities",
@@ -583,6 +387,33 @@
       ],
       "price": "Gratuito",
       "prize": "$ 0",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-32060",
+      "event_type": "hackathon",
+      "title": "Silicon Valley Buildathon",
+      "organizer": "Silicon Hacks Team",
+      "url": "https://silicon-valley-buildathon.devpost.com/",
+      "registration_start": "2026-11-08T12:00:00Z",
+      "registration_deadline": "2026-12-28T23:59:00Z",
+      "start_date": "2026-11-08T12:00:00Z",
+      "end_date": "2026-12-28T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Temas: Open Ended, Beginner Friendly, Low/No Code",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Open Ended",
+        "Beginner Friendly",
+        "Low/No Code"
+      ],
+      "price": "Gratuito",
+      "prize": "$ 500",
       "source": "Devpost"
     },
     {
@@ -711,6 +542,34 @@
       "source": "Dev.events"
     },
     {
+      "id": "devpost-32335",
+      "event_type": "hackathon",
+      "title": "NeuroQuest - Exploring the Science of the Mind",
+      "organizer": "GlobalInnovationLeague",
+      "url": "https://neuro-quest.devpost.com/",
+      "registration_start": "2026-12-05T12:00:00Z",
+      "registration_deadline": "2026-12-30T23:59:00Z",
+      "start_date": "2026-12-05T12:00:00Z",
+      "end_date": "2026-12-30T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Temas: Beginner Friendly, Health, Machine Learning/AI",
+      "topics": [
+        "ia",
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Health",
+        "Machine Learning/AI"
+      ],
+      "price": "Gratuito",
+      "prize": "$ 0",
+      "source": "Devpost"
+    },
+    {
       "id": "devpost-30359",
       "event_type": "hackathon",
       "title": "CrackleHacks",
@@ -788,6 +647,110 @@
         "Hackathon",
         "Beginner Friendly",
         "Low/No Code",
+        "Open Ended"
+      ],
+      "price": "Gratuito",
+      "prize": "$ 0",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-32350",
+      "event_type": "hackathon",
+      "title": "CSAI RESEARCH | WINTER 26",
+      "organizer": "Cal Poly San Luis Obispo",
+      "url": "https://csai-research-winter-26.devpost.com/",
+      "registration_start": "2026-12-08T12:00:00Z",
+      "registration_deadline": "2026-12-31T23:59:00Z",
+      "start_date": "2026-12-08T12:00:00Z",
+      "end_date": "2026-12-31T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Temas: Machine Learning/AI",
+      "topics": [
+        "ia",
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Machine Learning/AI"
+      ],
+      "price": "Gratuito",
+      "prize": "$ 1,000",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-31734",
+      "event_type": "hackathon",
+      "title": "305 CodeFest Edition December 2026 — 305Hackathons.vercel.app",
+      "organizer": "COLORSTACKatFIU",
+      "url": "https://305codefestdec2026.devpost.com/",
+      "registration_start": "2026-12-01T12:00:00Z",
+      "registration_deadline": "2026-12-31T23:59:00Z",
+      "start_date": "2026-12-01T12:00:00Z",
+      "end_date": "2026-12-31T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Temas: Beginner Friendly, Cybersecurity, Education",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Cybersecurity",
+        "Education"
+      ],
+      "price": "Gratuito",
+      "prize": "$ 0",
+      "source": "Devpost"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "Seabug Study Hall on Discord",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/seabug-study-hall-on-discord-317797723",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2027-01-01T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Seabug Study Hall on Discord is happening on January 1, 2027, Online. More information: https://dev.events/conferences/seabug-study-hall-on-discord-317797723",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "Tech",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devpost-31108",
+      "event_type": "hackathon",
+      "title": "InnovArt 2027: Art and Technology Hack Day",
+      "organizer": "Binnovative",
+      "url": "https://innovart2027.devpost.com/",
+      "registration_start": "2026-08-23T12:00:00Z",
+      "registration_deadline": "2027-01-02T23:59:00Z",
+      "start_date": "2026-08-23T12:00:00Z",
+      "end_date": "2027-01-02T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Temas: Music/Art, Beginner Friendly, Open Ended",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Music/Art",
+        "Beginner Friendly",
         "Open Ended"
       ],
       "price": "Gratuito",
@@ -893,6 +856,34 @@
       "source": "Dev.events"
     },
     {
+      "id": "devpost-32430",
+      "event_type": "hackathon",
+      "title": "AQX Sports Analytics Data Bowl 5.0",
+      "organizer": "Devpost",
+      "url": "https://aqxanalyticsfive.devpost.com/",
+      "registration_start": "2026-12-20T12:00:00Z",
+      "registration_deadline": "2027-01-05T23:59:00Z",
+      "start_date": "2026-12-20T12:00:00Z",
+      "end_date": "2027-01-05T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Temas: Beginner Friendly, Databases, Gaming",
+      "topics": [
+        "arquitetura",
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Databases",
+        "Gaming"
+      ],
+      "price": "Gratuito",
+      "prize": "$ 0",
+      "source": "Devpost"
+    },
+    {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
       "title": "regular NixOS Meetup @internet",
@@ -917,6 +908,33 @@
       "source": "Dev.events"
     },
     {
+      "id": "devpost-32062",
+      "event_type": "hackathon",
+      "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
+      "organizer": "CodeTheCure",
+      "url": "https://codethecure-winter-hackathon.devpost.com/",
+      "registration_start": "2026-12-19T12:00:00Z",
+      "registration_deadline": "2027-01-06T23:59:00Z",
+      "start_date": "2026-12-19T12:00:00Z",
+      "end_date": "2027-01-06T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Temas: Education, Health, Beginner Friendly",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Education",
+        "Health",
+        "Beginner Friendly"
+      ],
+      "price": "Gratuito",
+      "prize": "$ 0",
+      "source": "Devpost"
+    },
+    {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
       "title": "GitLab Community Office Hours",
@@ -935,6 +953,30 @@
       ],
       "tags": [
         "Tech",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "Game Dev Happy Hour: Quaranstream",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/game-dev-happy-hour-quaranstream-317881370",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2027-01-08T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Game Dev Happy Hour: Quaranstream is happening on January 8, 2027, Online. More information: https://dev.events/conferences/game-dev-happy-hour-quaranstream-317881370",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "Game dev",
         "meetup"
       ],
       "price": "",
@@ -965,6 +1007,63 @@
       "source": "Dev.events"
     },
     {
+      "id": "devpost-32343",
+      "event_type": "hackathon",
+      "title": "AI in Finance: Investing & Financial Decisions",
+      "organizer": "Open Health AI Collective",
+      "url": "https://ai-in-finance-investing.devpost.com/",
+      "registration_start": "2026-12-10T12:00:00Z",
+      "registration_deadline": "2027-01-10T23:59:00Z",
+      "start_date": "2026-12-10T12:00:00Z",
+      "end_date": "2027-01-10T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Temas: Beginner Friendly, Fintech, Machine Learning/AI",
+      "topics": [
+        "ia",
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Fintech",
+        "Machine Learning/AI"
+      ],
+      "price": "Gratuito",
+      "prize": "$ 0",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-32026",
+      "event_type": "hackathon",
+      "title": "Open Agentic Web Challenge",
+      "organizer": "Cognizant",
+      "url": "https://cognizant-agenticweb.devpost.com/",
+      "registration_start": "2026-11-11T12:00:00Z",
+      "registration_deadline": "2027-01-11T23:59:00Z",
+      "start_date": "2026-11-11T12:00:00Z",
+      "end_date": "2027-01-11T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Temas: Machine Learning/AI, Web, Social Good",
+      "topics": [
+        "ia",
+        "fullstack",
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Machine Learning/AI",
+        "Web",
+        "Social Good"
+      ],
+      "price": "Gratuito",
+      "prize": "$ 10,000",
+      "source": "Devpost"
+    },
+    {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
       "title": "UX Life & Careers, weekly co-working: Birds of a Feather (BOF)",
@@ -984,30 +1083,6 @@
       "tags": [
         "UI / UX",
         "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "Open Agent Conference 2027",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/open-agent-conference-2027-hhsaymoa",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-01-14T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Open Agent Conference 2027 is happening on January 14, 2027, Online. More information: https://dev.events/conferences/open-agent-conference-2027-hhsaymoa",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Artificial Intelligence (AI)",
-        "conference"
       ],
       "price": "",
       "source": "Dev.events"
@@ -1235,6 +1310,54 @@
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
+      "title": "Friday's open meetup",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/friday-s-open-meetup-ktgxbtykccbdc",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2027-01-22T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Friday's open meetup is happening on January 22, 2027, Online. More information: https://dev.events/conferences/friday-s-open-meetup-ktgxbtykccbdc",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "Tech",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "PNW CoffeeOps",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/pnw-coffee-ops-pzprgtykccbdc",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2027-01-22T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "PNW CoffeeOps is happening on January 22, 2027, Online. More information: https://dev.events/conferences/pnw-coffee-ops-pzprgtykccbdc",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "Tech",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
       "title": "How AI is Reshaping Agile Methodologies | Emerging Agility",
       "organizer": "Dev.events",
       "url": "https://dev.events/conferences/how-ai-is-reshaping-agile-methodologies-emerging-agility-317943041",
@@ -1429,30 +1552,6 @@
       ],
       "price": "",
       "source": "Confs.tech"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "JaSST'27 Tokyo",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/ja-sst-27-tokyo-ewbyfcnb",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-03-18T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "JaSST'27 Tokyo is happening on March 18, 2027 in Tokyo, Japan, Asia and Online. More information: https://dev.events/conferences/ja-sst-27-tokyo-ewbyfcnb",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "Testing / QA",
-        "conference"
-      ],
-      "price": "",
-      "source": "Dev.events"
     },
     {
       "id": "confstech-2027-03-20-PyCascades",
