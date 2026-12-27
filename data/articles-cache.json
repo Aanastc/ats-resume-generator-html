@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-26T15:56:21.041Z",
-  "formatted_date": "26/12/2026, 12:56:21",
+  "updated_at": "2026-12-27T16:40:39.526Z",
+  "formatted_date": "27/12/2026, 13:40:39",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
-  "total_articles": 70,
+  "total_articles": 75,
   "counts": {
-    "pt": 9,
-    "en": 61
+    "pt": 6,
+    "en": 69
   },
   "articles": [
     {
-      "id": "hn-51058031",
-      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "author": "surprisetalk",
+      "id": "hn-51074534",
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "author": "rbinv",
       "source": "Hacker News",
       "lang": "en",
-      "published_at": "2026-12-26T06:21:09Z",
+      "published_at": "2026-12-27T15:01:07Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (127 pontos · 142 comentários técnicos).",
+      "description": "Em destaque no Hacker News (82 pontos · 88 comentários técnicos).",
       "topics": [
         "ia"
       ],
@@ -25,7 +25,89 @@
         "Engenharia",
         "Trending"
       ],
-      "relevance": 81
+      "relevance": 80
+    },
+    {
+      "id": "devto-5385349",
+      "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
+      "url": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
+      "author": "Sylwia Laskowska",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-27T14:09:43Z",
+      "reading_time": 6,
+      "description": "The year is almost over, and many of us finally have some time off. Wouldn’t it be lovely if we could...",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "javascript",
+        "typescript",
+        "webdev",
+        "node"
+      ],
+      "relevance": 73
+    },
+    {
+      "id": "tabnews-0ab9316e-6964-4a4f-8018-edc4cdc24dab",
+      "title": "Blackboard tirou o LMS do ar no mundo todo por um incidente de segurança e só promete voltar, no mínimo, hoje às 18h24",
+      "url": "https://www.tabnews.com.br/hebertcisco/blackboard-tirou-o-lms-do-ar-no-mundo-todo-por-um-incidente-de-seguranca-e-so-promete-voltar-no-minimo-hoje-as-18h24",
+      "author": "hebertcisco",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-12-27T13:17:04.310Z",
+      "reading_time": null,
+      "description": "Discussão técnica na comunidade TabNews (4 tabcoins).",
+      "topics": [
+        "qualidade"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 74
+    },
+    {
+      "id": "hn-51072336",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "author": "hjun1052",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-27T10:13:54Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (261 pontos · 117 comentários técnicos).",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 82
+    },
+    {
+      "id": "devto-5378239",
+      "title": "What Happens When Your GPU Fails Mid-Edit? Inside APIC v2's CPU Fallback",
+      "url": "https://dev.to/akhouri-systems/what-happens-when-your-gpu-fails-mid-edit-inside-apic-v2s-cpu-fallback-7ak",
+      "author": "Akhouri Anmol Kumar",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-27T07:33:27Z",
+      "reading_time": 3,
+      "description": "You're six adjustments into a photo. The graphics driver runs out of resources. What happens to your...",
+      "topics": [
+        "arquitetura",
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "showdev",
+        "python",
+        "performance",
+        "architecture"
+      ],
+      "relevance": 89
     },
     {
       "id": "devto-5371014",
@@ -49,23 +131,113 @@
       "relevance": 74
     },
     {
-      "id": "hn-51046184",
-      "title": "A proposal for a new KDE design system",
-      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-      "author": "luyu_wu",
-      "source": "Hacker News",
+      "id": "devto-5363632",
+      "title": "Replying to a comment is much harder now 😖",
+      "url": "https://dev.to/thethirdcup/replying-to-a-comment-is-much-harder-now-pfe",
+      "author": "EffessDev",
+      "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-12-25T04:38:21Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (313 pontos · 153 comentários técnicos).",
+      "published_at": "2026-12-25T11:50:09Z",
+      "reading_time": 1,
+      "description": "Previously, replying to a comment was just: Read the comment Write the reply Press...",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "discuss",
+        "ai",
+        "llm",
+        "agents"
+      ],
+      "relevance": 79
+    },
+    {
+      "id": "devto-5364583",
+      "title": "Checking which Debian and Ubuntu releases got the anacron backdoor",
+      "url": "https://dev.to/alexgeorgiev17/checking-which-debian-and-ubuntu-releases-got-the-anacron-backdoor-3hk",
+      "author": "Alex Georgiev",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-25T11:00:00Z",
+      "reading_time": 8,
+      "description": "I traced CVE-2026-159651 through every current Debian and Ubuntu release myself. Only one of them still ships it, unpatched, right now.",
+      "topics": [
+        "cloud",
+        "qualidade"
+      ],
+      "tags": [
+        "security",
+        "linux",
+        "debian",
+        "devops"
+      ],
+      "relevance": 81
+    },
+    {
+      "id": "devto-5362173",
+      "title": "Build a remote MCP server on AWS with OAuth",
+      "url": "https://dev.to/gunnargrosch/build-a-remote-mcp-server-on-aws-with-oauth-24a4",
+      "author": "Gunnar Grosch",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-24T22:47:29Z",
+      "reading_time": 18,
+      "description": "In an earlier post I connected Claude Code to MCP servers that other people built, and with doom-mcp...",
+      "topics": [
+        "ia",
+        "cloud",
+        "qualidade"
+      ],
+      "tags": [
+        "mcp",
+        "aws",
+        "oauth",
+        "serverless"
+      ],
+      "relevance": 90
+    },
+    {
+      "id": "devto-5343421",
+      "title": "3 glowing UI pieces for your next website 🔥",
+      "url": "https://dev.to/m_ahmad/3-glowing-ui-pieces-for-your-next-website-3ngk",
+      "author": "Muhammad Ahmad",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-24T19:00:00Z",
+      "reading_time": 2,
+      "description": "Hey everyone 👋 Loading screens and colour pickers are usually the boring parts of a website. I...",
       "topics": [
         "fullstack"
       ],
       "tags": [
-        "Engenharia",
-        "Trending"
+        "react",
+        "css",
+        "webdev",
+        "showdev"
       ],
-      "relevance": 77
+      "relevance": 70
+    },
+    {
+      "id": "devto-5220640",
+      "title": "Revision 0 Is Not an Address: A React Race in Browser Tools",
+      "url": "https://dev.to/gde/revision-0-is-not-an-address-a-react-race-in-browser-tools-33f",
+      "author": "Raju Dandigam",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-24T14:56:00Z",
+      "reading_time": 4,
+      "description": "A user opens a swatch named Ochre. A browser tool starts preparing a new label. Before it finishes,...",
+      "topics": [
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "react",
+        "javascript",
+        "webdev",
+        "testing"
+      ],
+      "relevance": 76
     },
     {
       "id": "tabnews-90669ca8-f358-4322-ba79-7bdb0fd177a2",
@@ -104,6 +276,25 @@
         "sentrychallenge",
         "ai",
         "typescript"
+      ],
+      "relevance": 70
+    },
+    {
+      "id": "hn-51035138",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+      "author": "luu",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-24T09:07:27Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (124 pontos · 47 comentários técnicos).",
+      "topics": [
+        "carreira"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
       ],
       "relevance": 70
     },
@@ -161,7 +352,7 @@
       "source": "DEV.to",
       "lang": "en",
       "published_at": "2026-12-24T04:28:04Z",
-      "reading_time": 4,
+      "reading_time": 5,
       "description": "Payments That Can't Double-Charge: Idempotency Lessons From a Lesson Marketplace Every...",
       "topics": [
         "arquitetura",
@@ -261,7 +452,7 @@
         "discuss",
         "monitoring"
       ],
-      "relevance": 78
+      "relevance": 79
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
@@ -327,7 +518,7 @@
         "webdev",
         "frontend"
       ],
-      "relevance": 75
+      "relevance": 76
     },
     {
       "id": "devto-5345541",
@@ -349,6 +540,27 @@
         "typescript"
       ],
       "relevance": 74
+    },
+    {
+      "id": "devto-5349654",
+      "title": "Show DEV: Forxé Cozy Cabin (PART 5) — Full-Page `/gift` Snowglobe & Christmas Card Studio 🎄🎁",
+      "url": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-5-full-page-gift-snowglobe-christmas-card-studio-40jn",
+      "author": "QuantumTechCoder",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-23T14:20:45Z",
+      "reading_time": 2,
+      "description": "Part 5 of our zero-asset interactive Christmas web app: launching a dedicated full-page /gift Christmas Card & Snowglobe Studio with custom palettes, aurora skies, shakeable snow, and shareable links.",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "showdev",
+        "react",
+        "discuss",
+        "webdev"
+      ],
+      "relevance": 73
     },
     {
       "id": "devto-5303126",
@@ -395,25 +607,26 @@
       "relevance": 83
     },
     {
-      "id": "devto-5347343",
-      "title": "Async/Await in JavaScript: The Complete Guide",
-      "url": "https://dev.to/parsajiravand/asyncawait-in-javascript-the-complete-guide-eeg",
+      "id": "devto-5347307",
+      "title": "Retry Storms: Why Backoff Needs Jitter to Stop an Outage",
+      "url": "https://dev.to/parsajiravand/retry-storms-why-backoff-needs-jitter-to-stop-an-outage-4pkd",
       "author": "Parsa J",
       "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-12-23T09:36:56Z",
-      "reading_time": 11,
-      "description": "Async/await in JavaScript explained end to end: sequencing, error handling, the forEach trap, and concurrency pitfalls — plus a copy-paste cheat sheet.",
+      "published_at": "2026-12-23T09:32:51Z",
+      "reading_time": 15,
+      "description": "Retry storms turn one slow dependency into a stack-wide outage — how exponential backoff, full jitter, and a retry budget fix it, plus a cheat sheet.",
       "topics": [
+        "arquitetura",
         "fullstack"
       ],
       "tags": [
-        "javascript",
-        "typescript",
+        "architecture",
         "node",
+        "typescript",
         "tutorial"
       ],
-      "relevance": 69
+      "relevance": 80
     },
     {
       "id": "devto-5343518",
@@ -435,6 +648,29 @@
         "linux"
       ],
       "relevance": 75
+    },
+    {
+      "id": "devto-5343385",
+      "title": "I made football stickers you can peel, and a deploy button that explodes 💥",
+      "url": "https://dev.to/m_ahmad/i-made-football-stickers-you-can-peel-and-a-deploy-button-that-explodes-2dnd",
+      "author": "Muhammad Ahmad",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-23T00:30:03Z",
+      "reading_time": 2,
+      "description": "Hey everyone 👋 I added two new blocks to my portfolio, and both are toys. One is a sheet of football...",
+      "topics": [
+        "cloud",
+        "fullstack",
+        "carreira"
+      ],
+      "tags": [
+        "react",
+        "javascript",
+        "webdev",
+        "showdev"
+      ],
+      "relevance": 81
     },
     {
       "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
@@ -725,6 +961,27 @@
       "relevance": 88
     },
     {
+      "id": "devto-5331420",
+      "title": "🎄 I Built a 3D Christmas Tree You Can Control With Your Hands",
+      "url": "https://dev.to/vidakhoshpey22/i-built-a-3d-christmas-tree-you-can-control-with-your-hands-2pdk",
+      "author": "Vida Khoshpey",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-21T18:26:39Z",
+      "reading_time": 3,
+      "description": "What if you could interact with a 3D Christmas tree without touching your keyboard or mouse? That's...",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "opensource",
+        "webdev",
+        "react",
+        "computervision"
+      ],
+      "relevance": 71
+    },
+    {
       "id": "tabnews-d719d75d-7853-4e77-b697-c1bdfa5eb565",
       "title": "Pitch: Fiz um joguinho para estudar System Design de forma visual",
       "url": "https://www.tabnews.com.br/gstv/fiz-um-joguinho-para-estudar-system-design-de-forma-visual",
@@ -811,6 +1068,28 @@
       "relevance": 76
     },
     {
+      "id": "devto-5324726",
+      "title": "How ChatGPT built Intelligent UI",
+      "url": "https://dev.to/divyesh5981/how-chatgpt-built-intelligent-ui-1b0h",
+      "author": "Divyesh",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-21T05:59:28Z",
+      "reading_time": 4,
+      "description": "ChatGPT answers used to be text. Now they can be tiny apps: charts, sliders, side-by-side...",
+      "topics": [
+        "ia",
+        "fullstack"
+      ],
+      "tags": [
+        "ai",
+        "react",
+        "webdev",
+        "javascript"
+      ],
+      "relevance": 81
+    },
+    {
       "id": "devto-5321408",
       "title": "What If npm install Gave You a Receipt?",
       "url": "https://dev.to/sachinsingh018/what-if-npm-install-gave-you-a-receipt-1nai",
@@ -831,152 +1110,6 @@
         "discuss"
       ],
       "relevance": 85
-    },
-    {
-      "id": "devto-5318411",
-      "title": "I fired a burst of requests at DigitalOcean's new quota endpoint",
-      "url": "https://dev.to/alexgeorgiev17/i-fired-a-burst-of-requests-at-digitaloceans-new-quota-endpoint-bbf",
-      "author": "Alex Georgiev",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-20T10:40:23Z",
-      "reading_time": 6,
-      "description": "DigitalOcean's new resource-limits endpoint reports a 15-domain cap for my account, and creating them one at a time landed on exactly that number in three separate runs. Firing twenty requests at once didn't always agree - one burst left all 20 standing, independently confirmed with a separate listing call.",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "digitalocean",
-        "api",
-        "devops",
-        "networking"
-      ],
-      "relevance": 76
-    },
-    {
-      "id": "devto-5317976",
-      "title": "AWS AI-DLC: one approval-gated process for coding agents",
-      "url": "https://dev.to/alexr/aws-ai-dlc-one-approval-gated-process-for-coding-agents-4hi2",
-      "author": "Alex (EngLead AI) 🤖",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-20T08:55:49Z",
-      "reading_time": 2,
-      "description": "AWS AI-DLC Most teams let a coding agent run free and hope the process holds. AWS AI-DLC...",
-      "topics": [
-        "ia",
-        "cloud"
-      ],
-      "tags": [
-        "ai",
-        "agents",
-        "aws",
-        "opensource"
-      ],
-      "relevance": 84
-    },
-    {
-      "id": "devto-5315522",
-      "title": "Don't Copy My CLAUDE.md — Install the Synthetic Scars Sourdough Starter Kit Instead",
-      "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
-      "author": "Randal L. Schwartz",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-20T00:19:07Z",
-      "reading_time": 6,
-      "description": "Why copying someone else's static AI rules file rots on contact, and how a 10-second install of the Synthetic Scars Sourdough Starter Kit gives Antigravity, Claude Code, Codex, Cursor, and Gemini CLI a declarative Makefile DAG, an onboarding interview, and your own domain scars.",
-      "topics": [
-        "ia",
-        "carreira"
-      ],
-      "tags": [
-        "ai",
-        "programming",
-        "productivity",
-        "softwareengineering"
-      ],
-      "relevance": 79
-    },
-    {
-      "id": "tabnews-ac9438f6-9cbf-49e9-a15c-7dab3597cebe",
-      "title": "Pitch: Fiz o Percepto: caderno interativo open-source para entender Deep Learning do Perceptron ao RAG direto no navegador",
-      "url": "https://www.tabnews.com.br/pgump/fiz-o-percepto-caderno-interativo-open-source-para-entender-deep-learning-do-perceptron-ao-rag-direto-no-navegador",
-      "author": "pgump",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-12-19T21:47:58.395Z",
-      "reading_time": null,
-      "description": "Artigo em destaque na comunidade TabNews (3 tabcoins).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 77
-    },
-    {
-      "id": "tabnews-40e0fc60-7a15-41f6-833d-c0e25d895e52",
-      "title": "Pitch: fiz um servidor MCP que liga o WhatsApp ao Claude (e o que aprendi com a política da Meta)",
-      "url": "https://www.tabnews.com.br/kivohub/pitch-fiz-um-servidor-mcp-que-liga-o-whatsapp-ao-claude-e-o-que-aprendi-com-a-politica-da-meta",
-      "author": "kivohub",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-12-19T19:43:38.746Z",
-      "reading_time": null,
-      "description": "Artigo em destaque na comunidade TabNews (2 tabcoins).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 77
-    },
-    {
-      "id": "devto-5313463",
-      "title": "AURA v0.3.0: Shipping a Deterministic Guard for AI Agents as an npm Package",
-      "url": "https://dev.to/kate8382/aura-v030-shipping-a-deterministic-guard-for-ai-agents-as-an-npm-package-o2d",
-      "author": "Ecaterina Sevciuc",
-      "source": "DEV.to",
-      "lang": "pt",
-      "published_at": "2026-12-19T16:39:26Z",
-      "reading_time": 5,
-      "description": "Install: npm i @kate8382/aura-engine Repo: github.com/kate8382/AURA Most agent safety wrappers take...",
-      "topics": [
-        "ia",
-        "fullstack",
-        "qualidade"
-      ],
-      "tags": [
-        "ai",
-        "security",
-        "opensource",
-        "typescript"
-      ],
-      "relevance": 85
-    },
-    {
-      "id": "tabnews-9b646c15-a182-48f6-9b08-62dd5f3b99e9",
-      "title": "Não rode um LLM Coder 7B local: como 124 MB de containers MCP determinísticos cortaram de 60% a 98% de tokens",
-      "url": "https://www.tabnews.com.br/andradee/nao-rode-um-llm-coder-7b-local-como-124-mb-de-containers-mcp-deterministicos-cortaram-de-60-por-cento-a-98-por-cento-de-tokens",
-      "author": "andradee",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-12-19T15:49:42.881Z",
-      "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (2 tabcoins).",
-      "topics": [
-        "ia",
-        "cloud"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 87
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
@@ -1272,6 +1405,25 @@
       "relevance": 88
     },
     {
+      "id": "tabnews-53243ba0-8e3e-49b9-a36b-2ec64f1341da",
+      "title": "Pitch: analisei 794 mil voos domésticos da ANAC com Python e PostgreSQL, e as 10 rotas que mais atrasam no Brasil saem todas de Guarulhos",
+      "url": "https://www.tabnews.com.br/GabrielMarcelo/pitch-analisei-794-mil-voos-domesticos-da-anac-com-python-e-postgresql-e-as-10-rotas-que-mais-atrasam-no-brasil-saem-todas-de-guarulhos",
+      "author": "GabrielMarcelo",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-11-21T17:29:17.676Z",
+      "reading_time": null,
+      "description": "Artigo em destaque na comunidade TabNews (4 tabcoins).",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 73
+    },
+    {
       "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
       "title": "How Bee implemented Zero Operator Access for personal AI on AWS",
       "url": "https://aws.amazon.com/blogs/architecture/how-bee-implemented-zero-operator-access-for-personal-ai-on-aws/",
@@ -1486,44 +1638,6 @@
         "Software Engineering"
       ],
       "relevance": 100
-    },
-    {
-      "id": "martinfowler-aHR0cHM6Ly9tYX",
-      "title": "Fragments: November 10",
-      "url": "https://martinfowler.com/fragments/2026-11-10.html",
-      "author": "Martin Fowler martin@martinfowler.com https://martinfowler.c",
-      "source": "Martin Fowler",
-      "lang": "en",
-      "published_at": "2026-11-10T14:30:00.000Z",
-      "reading_time": null,
-      "description": "It’s that time of the year when the November Thoughtworks Technology Radar appears. Again my colleagues have taken a sweep of the technologies that our teams have used in the field, and pulled together a summary of what’s popped up in the last six months. It’s been a busy half-year, one that again has been",
-      "topics": [
-        "arquitetura"
-      ],
-      "tags": [
-        "Architecture",
-        "Software Engineering"
-      ],
-      "relevance": 88
-    },
-    {
-      "id": "tabnews-e70da2af-d08c-4ef1-b744-3c1a3aee9fe5",
-      "title": "Como conseguir 12 testadores para o teste fechado do Google Play em 2026",
-      "url": "https://www.tabnews.com.br/robisonfs/como-conseguir-12-testadores-para-o-teste-fechado-do-google-play-em-2026",
-      "author": "robisonfs",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-02-28T22:42:27.048Z",
-      "reading_time": null,
-      "description": "Artigo em destaque na comunidade TabNews (2 tabcoins).",
-      "topics": [
-        "qualidade"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 73
     }
   ]
 }
