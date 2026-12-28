@@ -1,23 +1,103 @@
 {
-  "updated_at": "2026-12-27T16:40:39.526Z",
-  "formatted_date": "27/12/2026, 13:40:39",
+  "updated_at": "2026-12-28T20:23:14.125Z",
+  "formatted_date": "28/12/2026, 17:23:14",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
-  "total_articles": 75,
+  "total_articles": 54,
   "counts": {
-    "pt": 6,
-    "en": 69
+    "pt": 7,
+    "en": 47
   },
   "articles": [
     {
-      "id": "hn-51074534",
-      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "author": "rbinv",
+      "id": "hn-51086720",
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "author": "tiangolo",
       "source": "Hacker News",
       "lang": "en",
-      "published_at": "2026-12-27T15:01:07Z",
+      "published_at": "2026-12-28T12:43:26Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (82 pontos · 88 comentários técnicos).",
+      "description": "Em destaque no Hacker News (154 pontos · 40 comentários técnicos).",
+      "topics": [
+        "ia",
+        "fullstack"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 86
+    },
+    {
+      "id": "devto-5390977",
+      "title": "What happens when you resize a running DigitalOcean Droplet",
+      "url": "https://dev.to/alexgeorgiev17/what-happens-when-you-resize-a-running-digitalocean-droplet-1jon",
+      "author": "Alex Georgiev",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-28T09:51:22Z",
+      "reading_time": 6,
+      "description": "I resized a DigitalOcean Droplet while it was still switched on. DigitalOcean powered it off itself, resized it in under three minutes, and left it off, with no manual shutdown step needed.",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "digitalocean",
+        "api",
+        "devops",
+        "cloud"
+      ],
+      "relevance": 75
+    },
+    {
+      "id": "tabnews-1e2387a4-50ae-4202-b67b-866886735933",
+      "title": "Pitch: Lancei o Atalaia v0.1.0: watchdog open source (MIT) para agentes de IA em produção com alertas grátis e LGPD-by-design",
+      "url": "https://www.tabnews.com.br/brunomachadonoronhacreator/lancei-o-atalaia-v0-1-0-watchdog-open-source-mit-para-agentes-de-ia-em-producao-com-alertas-gratis-e-lgpd-by-design",
+      "author": "brunomachadonoronhacreator",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-12-28T05:36:30.300Z",
+      "reading_time": null,
+      "description": "Discussão técnica na comunidade TabNews (2 tabcoins).",
+      "topics": [
+        "ia",
+        "qualidade"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 83
+    },
+    {
+      "id": "tabnews-4de7adad-80a2-4a4e-bcad-3e3ec90310ad",
+      "title": "Pitch: fiz um app que sabe o que você fez no Mac e vira memória para os seus agentes de IA",
+      "url": "https://www.tabnews.com.br/danielsun/pitch-fiz-um-app-que-sabe-o-que-voce-fez-no-mac-e-vira-memoria-para-os-seus-agentes-de-ia",
+      "author": "danielsun",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-12-28T02:41:08.821Z",
+      "reading_time": null,
+      "description": "Discussão técnica na comunidade TabNews (2 tabcoins).",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 77
+    },
+    {
+      "id": "hn-51080837",
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "author": "stefan_",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-28T02:32:15Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (2525 pontos · 692 comentários técnicos).",
       "topics": [
         "ia"
       ],
@@ -25,28 +105,7 @@
         "Engenharia",
         "Trending"
       ],
-      "relevance": 80
-    },
-    {
-      "id": "devto-5385349",
-      "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
-      "url": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
-      "author": "Sylwia Laskowska",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-27T14:09:43Z",
-      "reading_time": 6,
-      "description": "The year is almost over, and many of us finally have some time off. Wouldn’t it be lovely if we could...",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "javascript",
-        "typescript",
-        "webdev",
-        "node"
-      ],
-      "relevance": 73
+      "relevance": 82
     },
     {
       "id": "tabnews-0ab9316e-6964-4a4f-8018-edc4cdc24dab",
@@ -68,88 +127,26 @@
       "relevance": 74
     },
     {
-      "id": "hn-51072336",
-      "title": "Asahi Linux Progress Linux 7.4",
-      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "author": "hjun1052",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-27T10:13:54Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (261 pontos · 117 comentários técnicos).",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 82
-    },
-    {
-      "id": "devto-5378239",
-      "title": "What Happens When Your GPU Fails Mid-Edit? Inside APIC v2's CPU Fallback",
-      "url": "https://dev.to/akhouri-systems/what-happens-when-your-gpu-fails-mid-edit-inside-apic-v2s-cpu-fallback-7ak",
-      "author": "Akhouri Anmol Kumar",
+      "id": "devto-5371590",
+      "title": "When Do Multi-Agent Systems Suffer From Communication Overhead and Coordination Failure?",
+      "url": "https://dev.to/kami_butt_69b922ade8de012/when-do-multi-agent-systems-suffer-from-communication-overhead-and-coordination-failure-dkd",
+      "author": "Agentic Affairs",
       "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-12-27T07:33:27Z",
+      "published_at": "2026-12-25T21:56:34Z",
       "reading_time": 3,
-      "description": "You're six adjustments into a photo. The graphics driver runs out of resources. What happens to your...",
+      "description": "Adding agents is the easiest way to look sophisticated while making your system slower, pricier, and...",
       "topics": [
-        "arquitetura",
-        "fullstack",
-        "qualidade"
-      ],
-      "tags": [
-        "showdev",
-        "python",
-        "performance",
-        "architecture"
-      ],
-      "relevance": 89
-    },
-    {
-      "id": "devto-5371014",
-      "title": "Building Cross-Platform Agents From YAML: A Four-Agent Strands Loop on Bedrock AgentCore",
-      "url": "https://dev.to/aws-builders/building-cross-platform-agents-from-yaml-a-four-agent-strands-loop-on-bedrock-agentcore-3b06",
-      "author": "xbill",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-25T19:47:06Z",
-      "reading_time": 8,
-      "description": "The YAML specs behind a four-agent ADK loop generate a Strands Agents build for Amazon Bedrock AgentCore Runtime. A 19-line file maps the model and the search tool to Amazon Nova 2 Lite and web grounding, and the specs stay unchanged.",
-      "topics": [
+        "ia",
         "cloud"
       ],
       "tags": [
-        "aws",
-        "strands",
-        "agents",
-        "a2a"
-      ],
-      "relevance": 74
-    },
-    {
-      "id": "devto-5363632",
-      "title": "Replying to a comment is much harder now 😖",
-      "url": "https://dev.to/thethirdcup/replying-to-a-comment-is-much-harder-now-pfe",
-      "author": "EffessDev",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-25T11:50:09Z",
-      "reading_time": 1,
-      "description": "Previously, replying to a comment was just: Read the comment Write the reply Press...",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "discuss",
         "ai",
-        "llm",
-        "agents"
+        "agents",
+        "programming",
+        "devops"
       ],
-      "relevance": 79
+      "relevance": 86
     },
     {
       "id": "devto-5364583",
@@ -174,72 +171,6 @@
       "relevance": 81
     },
     {
-      "id": "devto-5362173",
-      "title": "Build a remote MCP server on AWS with OAuth",
-      "url": "https://dev.to/gunnargrosch/build-a-remote-mcp-server-on-aws-with-oauth-24a4",
-      "author": "Gunnar Grosch",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-24T22:47:29Z",
-      "reading_time": 18,
-      "description": "In an earlier post I connected Claude Code to MCP servers that other people built, and with doom-mcp...",
-      "topics": [
-        "ia",
-        "cloud",
-        "qualidade"
-      ],
-      "tags": [
-        "mcp",
-        "aws",
-        "oauth",
-        "serverless"
-      ],
-      "relevance": 90
-    },
-    {
-      "id": "devto-5343421",
-      "title": "3 glowing UI pieces for your next website 🔥",
-      "url": "https://dev.to/m_ahmad/3-glowing-ui-pieces-for-your-next-website-3ngk",
-      "author": "Muhammad Ahmad",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-24T19:00:00Z",
-      "reading_time": 2,
-      "description": "Hey everyone 👋 Loading screens and colour pickers are usually the boring parts of a website. I...",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "react",
-        "css",
-        "webdev",
-        "showdev"
-      ],
-      "relevance": 70
-    },
-    {
-      "id": "devto-5220640",
-      "title": "Revision 0 Is Not an Address: A React Race in Browser Tools",
-      "url": "https://dev.to/gde/revision-0-is-not-an-address-a-react-race-in-browser-tools-33f",
-      "author": "Raju Dandigam",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-24T14:56:00Z",
-      "reading_time": 4,
-      "description": "A user opens a swatch named Ochre. A browser tool starts preparing a new label. Before it finishes,...",
-      "topics": [
-        "fullstack",
-        "qualidade"
-      ],
-      "tags": [
-        "react",
-        "javascript",
-        "webdev",
-        "testing"
-      ],
-      "relevance": 76
-    },
-    {
       "id": "tabnews-90669ca8-f358-4322-ba79-7bdb0fd177a2",
       "title": "Pitch: mysimql, um simulador de MySQL para estudar SQL no navegador",
       "url": "https://www.tabnews.com.br/gsrbr/pitch-mysimql-um-simulador-de-mysql-para-estudar-sql-no-navegador",
@@ -257,46 +188,6 @@
         "Comunidade"
       ],
       "relevance": 77
-    },
-    {
-      "id": "devto-5357313",
-      "title": "My agent applied for two internships that didn't exist. Every step was green.",
-      "url": "https://dev.to/ronaksarda/my-agent-applied-for-two-internships-that-didnt-exist-every-step-was-green-2da7",
-      "author": "Ronak sarda",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-24T10:22:34Z",
-      "reading_time": 7,
-      "description": "This is a submission for the Sentry Agent Tracing Challenge \"One may smile, and smile, and be a...",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "devchallenge",
-        "sentrychallenge",
-        "ai",
-        "typescript"
-      ],
-      "relevance": 70
-    },
-    {
-      "id": "hn-51035138",
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
-      "author": "luu",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-24T09:07:27Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (124 pontos · 47 comentários técnicos).",
-      "topics": [
-        "carreira"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 70
     },
     {
       "id": "devto-5355785",
@@ -342,7 +233,7 @@
         "llm",
         "architecture"
       ],
-      "relevance": 90
+      "relevance": 91
     },
     {
       "id": "devto-5345150",
@@ -365,49 +256,6 @@
         "backend"
       ],
       "relevance": 80
-    },
-    {
-      "id": "devto-5343513",
-      "title": "The Agent Loop, Explained by Building One: Reason Act Observe on Amazon Bedrock",
-      "url": "https://dev.to/aws-builders/the-agent-loop-explained-by-building-one-reason-act-observe-on-amazon-bedrock-11hl",
-      "author": "A. S. Md. Ferdousul Haque",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-24T01:37:01Z",
-      "reading_time": 11,
-      "description": "One question to my agent: \"What do 3 t3.medium instances and 500 GB of gp3 cost per month?\" Behind...",
-      "topics": [
-        "cloud",
-        "fullstack"
-      ],
-      "tags": [
-        "aws",
-        "bedrock",
-        "ai",
-        "python"
-      ],
-      "relevance": 81
-    },
-    {
-      "id": "devto-5353164",
-      "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
-      "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
-      "author": "Earl Grey",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-24T00:32:37Z",
-      "reading_time": 10,
-      "description": "Built with GitHub Copilot Fusion. The third ghost reads your TODOs. TL;DR: I built A Gitmas Carol...",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "ai",
-        "showdev",
-        "githubcopilot",
-        "buildinpublic"
-      ],
-      "relevance": 79
     },
     {
       "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
@@ -500,91 +348,6 @@
       "relevance": 75
     },
     {
-      "id": "devto-5337664",
-      "title": "is-kit Reached 300 Stars ⭐🎉 100+ Stars in Just One Month?!",
-      "url": "https://dev.to/necoz/is-kit-reached-300-stars-100-stars-in-just-one-month-31oe",
-      "author": "nyaomaru",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-23T17:20:29Z",
-      "reading_time": 7,
-      "description": "Hoi hoi! 👋 Merry Christmas in advance! 🎄🎅 YAY!!! 😸🎉🎉🎉 is-kit has reached 300 GitHub stars!!!...",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "typescript",
-        "opensource",
-        "webdev",
-        "frontend"
-      ],
-      "relevance": 76
-    },
-    {
-      "id": "devto-5345541",
-      "title": "React ref is null but the element is in the DOM?",
-      "url": "https://dev.to/shubhradev/react-ref-is-null-but-the-element-is-in-the-dom-110p",
-      "author": "Shubhra Pokhariya",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-23T14:36:36Z",
-      "reading_time": 9,
-      "description": "I put an <input> inside <Activity mode=\"hidden\"> and opened DevTools. The input was right...",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "react",
-        "javascript",
-        "webdev",
-        "typescript"
-      ],
-      "relevance": 74
-    },
-    {
-      "id": "devto-5349654",
-      "title": "Show DEV: Forxé Cozy Cabin (PART 5) — Full-Page `/gift` Snowglobe & Christmas Card Studio 🎄🎁",
-      "url": "https://dev.to/necoz/show-dev-forxe-cozy-cabin-part-5-full-page-gift-snowglobe-christmas-card-studio-40jn",
-      "author": "QuantumTechCoder",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-23T14:20:45Z",
-      "reading_time": 2,
-      "description": "Part 5 of our zero-asset interactive Christmas web app: launching a dedicated full-page /gift Christmas Card & Snowglobe Studio with custom palettes, aurora skies, shakeable snow, and shareable links.",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "showdev",
-        "react",
-        "discuss",
-        "webdev"
-      ],
-      "relevance": 73
-    },
-    {
-      "id": "devto-5303126",
-      "title": "AWS Data Services I'd Stop Paying For in 2027",
-      "url": "https://dev.to/aws-builders/aws-data-services-id-stop-paying-for-in-2027-2h2",
-      "author": "Polliog",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-23T14:00:00Z",
-      "reading_time": 10,
-      "description": "An AWS data bill rarely has one big mistake in it. It usually has a handful of small defaults that...",
-      "topics": [
-        "arquitetura",
-        "cloud"
-      ],
-      "tags": [
-        "aws",
-        "dataengineering",
-        "database",
-        "cloud"
-      ],
-      "relevance": 86
-    },
-    {
       "id": "devto-5345231",
       "title": "The 30 seconds Compose made me wait for an already-fine container",
       "url": "https://dev.to/alexgeorgiev17/the-30-seconds-compose-made-me-wait-for-an-already-fine-container-42e3",
@@ -607,28 +370,6 @@
       "relevance": 83
     },
     {
-      "id": "devto-5347307",
-      "title": "Retry Storms: Why Backoff Needs Jitter to Stop an Outage",
-      "url": "https://dev.to/parsajiravand/retry-storms-why-backoff-needs-jitter-to-stop-an-outage-4pkd",
-      "author": "Parsa J",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-23T09:32:51Z",
-      "reading_time": 15,
-      "description": "Retry storms turn one slow dependency into a stack-wide outage — how exponential backoff, full jitter, and a retry budget fix it, plus a cheat sheet.",
-      "topics": [
-        "arquitetura",
-        "fullstack"
-      ],
-      "tags": [
-        "architecture",
-        "node",
-        "typescript",
-        "tutorial"
-      ],
-      "relevance": 80
-    },
-    {
       "id": "devto-5343518",
       "title": "Measuring the network between DigitalOcean regions",
       "url": "https://dev.to/remdore/measuring-the-network-between-digitalocean-regions-2l5",
@@ -648,29 +389,6 @@
         "linux"
       ],
       "relevance": 75
-    },
-    {
-      "id": "devto-5343385",
-      "title": "I made football stickers you can peel, and a deploy button that explodes 💥",
-      "url": "https://dev.to/m_ahmad/i-made-football-stickers-you-can-peel-and-a-deploy-button-that-explodes-2dnd",
-      "author": "Muhammad Ahmad",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-23T00:30:03Z",
-      "reading_time": 2,
-      "description": "Hey everyone 👋 I added two new blocks to my portfolio, and both are toys. One is a sheet of football...",
-      "topics": [
-        "cloud",
-        "fullstack",
-        "carreira"
-      ],
-      "tags": [
-        "react",
-        "javascript",
-        "webdev",
-        "showdev"
-      ],
-      "relevance": 81
     },
     {
       "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
@@ -720,29 +438,6 @@
         "WAF"
       ],
       "relevance": 100
-    },
-    {
-      "id": "devto-5341971",
-      "title": "Grounding AI-Generated Resume Content in Engineering Evidence with Amazon Bedrock",
-      "url": "https://dev.to/aws-builders/grounding-ai-generated-resume-content-in-engineering-evidence-with-amazon-bedrock-4gkn",
-      "author": "Cristopher Coronado",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-22T19:38:50Z",
-      "reading_time": 18,
-      "description": "Summary A resume generator that only writes what a pull request, a commit or a confirmed...",
-      "topics": [
-        "cloud",
-        "fullstack",
-        "carreira"
-      ],
-      "tags": [
-        "aws",
-        "ai",
-        "python",
-        "agents"
-      ],
-      "relevance": 80
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
@@ -815,28 +510,6 @@
       "relevance": 81
     },
     {
-      "id": "devto-5325484",
-      "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
-      "url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
-      "author": "Sarvar Nadaf",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-22T13:28:59Z",
-      "reading_time": 11,
-      "description": "An AWS cleanup agent on Amazon Nova Pro and Strands, traced with Sentry from model call to EC2 API and checked against CloudTrail.",
-      "topics": [
-        "ia",
-        "cloud"
-      ],
-      "tags": [
-        "devchallenge",
-        "sentrychallenge",
-        "ai",
-        "discuss"
-      ],
-      "relevance": 90
-    },
-    {
       "id": "devto-5323314",
       "title": "Your agent is at-least-once by default — exactly-once is a receipt you have to write",
       "url": "https://dev.to/tokenlat/your-agent-is-at-least-once-by-default-exactly-once-is-a-receipt-you-have-to-write-3dn3",
@@ -900,29 +573,6 @@
       "relevance": 77
     },
     {
-      "id": "devto-5335076",
-      "title": "API Gateway's New JWT Authorizer vs Lambda Authorizers",
-      "url": "https://dev.to/aws-builders/api-gateways-new-jwt-authorizer-vs-lambda-authorizers-2o8e",
-      "author": "Awan Shrestha",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-22T05:51:49Z",
-      "reading_time": 22,
-      "description": "For years, if you wanted an API Gateway REST API to accept tokens from your own identity provider,...",
-      "topics": [
-        "arquitetura",
-        "cloud",
-        "qualidade"
-      ],
-      "tags": [
-        "aws",
-        "serverless",
-        "security",
-        "lambda"
-      ],
-      "relevance": 91
-    },
-    {
       "id": "tabnews-fbf05416-586c-4fee-9c8e-fc16560bc20d",
       "title": "Como conferir uma skill de agente (SKILL.md) antes de instalar no Claude Code ou Cursor",
       "url": "https://www.tabnews.com.br/plugandship/como-conferir-uma-skill-de-agente-skill-md-antes-de-instalar-no-claude-code-ou-cursor",
@@ -961,68 +611,6 @@
       "relevance": 88
     },
     {
-      "id": "devto-5331420",
-      "title": "🎄 I Built a 3D Christmas Tree You Can Control With Your Hands",
-      "url": "https://dev.to/vidakhoshpey22/i-built-a-3d-christmas-tree-you-can-control-with-your-hands-2pdk",
-      "author": "Vida Khoshpey",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-21T18:26:39Z",
-      "reading_time": 3,
-      "description": "What if you could interact with a 3D Christmas tree without touching your keyboard or mouse? That's...",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "opensource",
-        "webdev",
-        "react",
-        "computervision"
-      ],
-      "relevance": 71
-    },
-    {
-      "id": "tabnews-d719d75d-7853-4e77-b697-c1bdfa5eb565",
-      "title": "Pitch: Fiz um joguinho para estudar System Design de forma visual",
-      "url": "https://www.tabnews.com.br/gstv/fiz-um-joguinho-para-estudar-system-design-de-forma-visual",
-      "author": "gstv",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-12-21T17:43:43.662Z",
-      "reading_time": null,
-      "description": "Artigo em destaque na comunidade TabNews (14 tabcoins).",
-      "topics": [
-        "arquitetura"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 81
-    },
-    {
-      "id": "devto-4978326",
-      "title": "My Agent Ran for 3 Hours, Opened 12 Loops, and the Summary Forgot the Commit Hash",
-      "url": "https://dev.to/debashish_ghosal/my-agent-ran-for-3-hours-opened-12-loops-and-the-summary-forgot-the-commit-hash-43km",
-      "author": "Debashish Ghosal",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-21T16:00:00Z",
-      "reading_time": 3,
-      "description": "In three hours my agent opened twelve loops, merged nothing, and wrote a summary that forgot the...",
-      "topics": [
-        "ia",
-        "cloud"
-      ],
-      "tags": [
-        "discuss",
-        "ai",
-        "agents",
-        "devops"
-      ],
-      "relevance": 87
-    },
-    {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
       "title": "Introducing global rate limiting",
       "url": "https://blog.cloudflare.com/global-rate-limiting/",
@@ -1045,71 +633,6 @@
         "Security"
       ],
       "relevance": 94
-    },
-    {
-      "id": "devto-5325067",
-      "title": "What nginx does when the DNS record behind proxy_pass changes",
-      "url": "https://dev.to/remdore/what-nginx-does-when-the-dns-record-behind-proxypass-changes-480a",
-      "author": "Remdore",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-21T06:40:57Z",
-      "reading_time": 6,
-      "description": "Here is a line that shows up in a lot of nginx configs: proxy_pass...",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "nginx",
-        "devops",
-        "digitalocean",
-        "networking"
-      ],
-      "relevance": 76
-    },
-    {
-      "id": "devto-5324726",
-      "title": "How ChatGPT built Intelligent UI",
-      "url": "https://dev.to/divyesh5981/how-chatgpt-built-intelligent-ui-1b0h",
-      "author": "Divyesh",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-21T05:59:28Z",
-      "reading_time": 4,
-      "description": "ChatGPT answers used to be text. Now they can be tiny apps: charts, sliders, side-by-side...",
-      "topics": [
-        "ia",
-        "fullstack"
-      ],
-      "tags": [
-        "ai",
-        "react",
-        "webdev",
-        "javascript"
-      ],
-      "relevance": 81
-    },
-    {
-      "id": "devto-5321408",
-      "title": "What If npm install Gave You a Receipt?",
-      "url": "https://dev.to/sachinsingh018/what-if-npm-install-gave-you-a-receipt-1nai",
-      "author": "Sachin Singh",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-20T19:18:05Z",
-      "reading_time": 2,
-      "description": "Update: Thanks to the incredible feedback from this community, I've since added version comparisons,...",
-      "topics": [
-        "ia",
-        "fullstack"
-      ],
-      "tags": [
-        "showdev",
-        "mcp",
-        "typescript",
-        "discuss"
-      ],
-      "relevance": 85
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
@@ -1405,25 +928,6 @@
       "relevance": 88
     },
     {
-      "id": "tabnews-53243ba0-8e3e-49b9-a36b-2ec64f1341da",
-      "title": "Pitch: analisei 794 mil voos domésticos da ANAC com Python e PostgreSQL, e as 10 rotas que mais atrasam no Brasil saem todas de Guarulhos",
-      "url": "https://www.tabnews.com.br/GabrielMarcelo/pitch-analisei-794-mil-voos-domesticos-da-anac-com-python-e-postgresql-e-as-10-rotas-que-mais-atrasam-no-brasil-saem-todas-de-guarulhos",
-      "author": "GabrielMarcelo",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-11-21T17:29:17.676Z",
-      "reading_time": null,
-      "description": "Artigo em destaque na comunidade TabNews (4 tabcoins).",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 73
-    },
-    {
       "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
       "title": "How Bee implemented Zero Operator Access for personal AI on AWS",
       "url": "https://aws.amazon.com/blogs/architecture/how-bee-implemented-zero-operator-access-for-personal-ai-on-aws/",
@@ -1638,6 +1142,44 @@
         "Software Engineering"
       ],
       "relevance": 100
+    },
+    {
+      "id": "martinfowler-aHR0cHM6Ly9tYX",
+      "title": "Fragments: November 10",
+      "url": "https://martinfowler.com/fragments/2026-11-10.html",
+      "author": "Martin Fowler martin@martinfowler.com https://martinfowler.c",
+      "source": "Martin Fowler",
+      "lang": "en",
+      "published_at": "2026-11-10T14:30:00.000Z",
+      "reading_time": null,
+      "description": "It’s that time of the year when the November Thoughtworks Technology Radar appears. Again my colleagues have taken a sweep of the technologies that our teams have used in the field, and pulled together a summary of what’s popped up in the last six months. It’s been a busy half-year, one that again has been",
+      "topics": [
+        "arquitetura"
+      ],
+      "tags": [
+        "Architecture",
+        "Software Engineering"
+      ],
+      "relevance": 88
+    },
+    {
+      "id": "tabnews-817d0c7a-9251-4a38-9dc6-63d7ba983602",
+      "title": "Pitch: Como reduzi o consumo de tokens de IA no meu workflow de Django — e transformei isso em uma ferramenta open-source",
+      "url": "https://www.tabnews.com.br/smkbarbosa/como-reduzi-o-consumo-de-tokens-de-ia-no-meu-workflow-de-django-e-transformei-isso-em-uma-ferramenta-open-source",
+      "author": "smkbarbosa",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-03-07T00:28:31.304Z",
+      "reading_time": null,
+      "description": "Artigo em destaque na comunidade TabNews (3 tabcoins).",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 72
     }
   ]
 }
