@@ -1,32 +1,314 @@
 {
-  "updated_at": "2026-12-28T20:23:14.125Z",
-  "formatted_date": "28/12/2026, 17:23:14",
+  "updated_at": "2026-12-29T17:35:22.257Z",
+  "formatted_date": "29/12/2026, 14:35:22",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
-  "total_articles": 54,
+  "total_articles": 70,
   "counts": {
-    "pt": 7,
-    "en": 47
+    "pt": 8,
+    "en": 62
   },
   "articles": [
     {
-      "id": "hn-51086720",
-      "title": "FastAPI now supports MCP (powered by FastMCP)",
-      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
-      "author": "tiangolo",
+      "id": "hn-51104907",
+      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+      "author": "isoprophlex",
       "source": "Hacker News",
       "lang": "en",
-      "published_at": "2026-12-28T12:43:26Z",
+      "published_at": "2026-12-29T15:18:47Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (154 pontos · 40 comentários técnicos).",
+      "description": "Em destaque no Hacker News (86 pontos · 10 comentários técnicos).",
       "topics": [
-        "ia",
-        "fullstack"
+        "ia"
       ],
       "tags": [
         "Engenharia",
         "Trending"
       ],
-      "relevance": 86
+      "relevance": 80
+    },
+    {
+      "id": "hn-51104148",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "author": "mudil",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-29T14:26:54Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (422 pontos · 185 comentários técnicos).",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 82
+    },
+    {
+      "id": "hn-51104011",
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "author": "acossta",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-29T14:16:35Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (781 pontos · 442 comentários técnicos).",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 82
+    },
+    {
+      "id": "devto-5305822",
+      "title": "Revisiting MicroPython: What Survives When the Power Goes Out?",
+      "url": "https://dev.to/kenwalger/revisiting-micropython-what-survives-when-the-power-goes-out-43d8",
+      "author": "Ken W Alger",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-29T14:07:00Z",
+      "reading_time": 19,
+      "description": "Recovering persistent data, restoring trustworthy observations, and managing continuity when an...",
+      "topics": [
+        "arquitetura",
+        "fullstack"
+      ],
+      "tags": [
+        "micropython",
+        "python",
+        "iot",
+        "architecture"
+      ],
+      "relevance": 79
+    },
+    {
+      "id": "hn-51101985",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "author": "frabjoused",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-29T11:12:53Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (425 pontos · 165 comentários técnicos).",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 82
+    },
+    {
+      "id": "devto-5401321",
+      "title": "Four lines in OpenSSH's changelog I decided to test",
+      "url": "https://dev.to/alexgeorgiev17/four-lines-in-opensshs-changelog-i-decided-to-test-27i8",
+      "author": "Alex Georgiev",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-29T11:00:00Z",
+      "reading_time": 7,
+      "description": "OpenSSH 10.7 landed with more fixes than all of 2025 combined. I built both versions from source and found an exact 2048-key cap in ssh-agent, a closed shell-injection path in sftp, and one change that can silently break automated deployments.",
+      "topics": [
+        "cloud",
+        "qualidade"
+      ],
+      "tags": [
+        "openssh",
+        "security",
+        "linux",
+        "devops"
+      ],
+      "relevance": 81
+    },
+    {
+      "id": "tabnews-b2a0c6ab-fc4b-4da3-925e-32b16dfc7faa",
+      "title": "Pitch: Visualizador DXF 100% client-side no navegador: parsing ASCII R12–R2018, medição IEEE-754 e conformidade LGPD sem upload",
+      "url": "https://www.tabnews.com.br/leon202404/visualizador-dxf-100-por-cento-client-side-no-navegador-parsing-ascii-r12r2018-medicao-ieee-754-e-conformidade-lgpd-sem-upload",
+      "author": "leon202404",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-12-29T10:34:58.685Z",
+      "reading_time": null,
+      "description": "Discussão técnica na comunidade TabNews (4 tabcoins).",
+      "topics": [
+        "qualidade"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 74
+    },
+    {
+      "id": "tabnews-649d632a-5861-466c-acb8-3d5f52feead1",
+      "title": "Do Alerta à Remediação Autônoma: Como Conectar um Agente SRE ao Sensu Go Sem Loops Infinitos",
+      "url": "https://www.tabnews.com.br/andradee/do-alerta-a-remediacao-autonoma-como-conectar-um-agente-sre-ao-sensu-go-sem-loops-infinitos",
+      "author": "andradee",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-12-29T07:31:01.254Z",
+      "reading_time": null,
+      "description": "Artigo em destaque na comunidade TabNews (2 tabcoins).",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 77
+    },
+    {
+      "id": "devto-5400018",
+      "title": "I Evolved Prompts on Google Cloud, and a Single Reflection Did Just as Well",
+      "url": "https://dev.to/gde/i-evolved-prompts-on-google-cloud-and-a-single-reflection-did-just-as-well-3mb5",
+      "author": "Ícaro Marcelino",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-29T02:07:31Z",
+      "reading_time": 11,
+      "description": "I spent about $60 testing evolutionary algorithms on Gemini prompts (in both English and Portuguese)....",
+      "topics": [
+        "ia",
+        "cloud",
+        "qualidade"
+      ],
+      "tags": [
+        "ai",
+        "googlecloud",
+        "gemini",
+        "tutorial"
+      ],
+      "relevance": 93
+    },
+    {
+      "id": "hn-51097445",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "author": "matthieu_bl",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-29T01:18:53Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (1017 pontos · 714 comentários técnicos).",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 82
+    },
+    {
+      "id": "tabnews-9166841d-e2e1-44fd-b1b3-745fa203c141",
+      "title": "Agentes de IA pessoais estão complicando a vida de atendentes humanos",
+      "url": "https://www.tabnews.com.br/NewsletterOficial/agentes-de-ia-pessoais-estao-complicando-a-vida-de-atendentes-humanos",
+      "author": "NewsletterOficial",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-12-28T19:52:50.778Z",
+      "reading_time": null,
+      "description": "Discussão técnica na comunidade TabNews (2 tabcoins).",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 77
+    },
+    {
+      "id": "devto-5396620",
+      "title": "Transactions in Axion: When to add them?",
+      "url": "https://dev.to/startupcafe/transactions-in-axion-when-to-add-them-h6k",
+      "author": "Seif Eid",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-28T16:16:29Z",
+      "reading_time": 2,
+      "description": "What's up everybody! 👋🏼 I'm back again, and today we have a really good debate: when and when not to...",
+      "topics": [
+        "arquitetura",
+        "fullstack"
+      ],
+      "tags": [
+        "architecture",
+        "backend",
+        "database"
+      ],
+      "relevance": 82
+    },
+    {
+      "id": "devto-4991477",
+      "title": "The Script That Overwrote the Report It Was Guarding",
+      "url": "https://dev.to/debashish_ghosal/the-script-that-overwrote-the-report-it-was-guarding-4md",
+      "author": "Debashish Ghosal",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-28T16:00:00Z",
+      "reading_time": 4,
+      "description": "The Script That Overwrote the Report It Was Guarding The instruction could not have been...",
+      "topics": [
+        "cloud",
+        "qualidade"
+      ],
+      "tags": [
+        "discuss",
+        "ai",
+        "testing",
+        "devops"
+      ],
+      "relevance": 83
+    },
+    {
+      "id": "tabnews-e3f7b816-fe21-4176-9b32-eb1eed926597",
+      "title": "Pitch: Criei duas Agent Skills em Node (zero dependências) para cortar o desperdício de tokens no Claude Code, Cursor e Antigravity",
+      "url": "https://www.tabnews.com.br/saulopatrick/criei-duas-agent-skills-em-node-zero-dependencias-para-cortar-o-desperdicio-de-tokens-no-claude-code-cursor-e-antigravity",
+      "author": "saulopatrick",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-12-28T14:07:44.429Z",
+      "reading_time": null,
+      "description": "Discussão técnica na comunidade TabNews (2 tabcoins).",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 77
+    },
+    {
+      "id": "devto-5386115",
+      "title": "Trying to Get Hired While AI Writes the Code?",
+      "url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7",
+      "author": "Lauren Lee👩🏼‍💻",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-28T10:07:35Z",
+      "reading_time": 4,
+      "description": "Hi friends! 👋 If you're trying to land your first developer job right now, or you're wondering if...",
+      "topics": [
+        "carreira"
+      ],
+      "tags": [
+        "codenewbie",
+        "career",
+        "ai",
+        "beginners"
+      ],
+      "relevance": 68
     },
     {
       "id": "devto-5390977",
@@ -70,42 +352,47 @@
       "relevance": 83
     },
     {
-      "id": "tabnews-4de7adad-80a2-4a4e-bcad-3e3ec90310ad",
-      "title": "Pitch: fiz um app que sabe o que você fez no Mac e vira memória para os seus agentes de IA",
-      "url": "https://www.tabnews.com.br/danielsun/pitch-fiz-um-app-que-sabe-o-que-voce-fez-no-mac-e-vira-memoria-para-os-seus-agentes-de-ia",
-      "author": "danielsun",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-12-28T02:41:08.821Z",
-      "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (2 tabcoins).",
+      "id": "devto-5388156",
+      "title": "Over 400 comments fixed my AI audit record",
+      "url": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
+      "author": "Nnamdi Felix Ibe",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-27T22:23:34Z",
+      "reading_time": 6,
+      "description": "Six months after an AI system makes a decision, someone will ask you to explain it. It might be a...",
       "topics": [
-        "ia"
+        "qualidade"
       ],
       "tags": [
-        "Brasil",
-        "Comunidade"
+        "ai",
+        "discuss",
+        "security",
+        "startup"
       ],
-      "relevance": 77
+      "relevance": 76
     },
     {
-      "id": "hn-51080837",
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "author": "stefan_",
-      "source": "Hacker News",
+      "id": "devto-5385609",
+      "title": "Keeping your MCP server's Agent Skill current",
+      "url": "https://dev.to/gunnargrosch/keeping-your-mcp-servers-agent-skill-current-2ec5",
+      "author": "Gunnar Grosch",
+      "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-12-28T02:32:15Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (2525 pontos · 692 comentários técnicos).",
+      "published_at": "2026-12-27T14:45:57Z",
+      "reading_time": 16,
+      "description": "If your MCP server publishes an Agent Skill, some agents will save a copy, and that copy goes out of...",
       "topics": [
-        "ia"
+        "ia",
+        "cloud"
       ],
       "tags": [
-        "Engenharia",
-        "Trending"
+        "mcp",
+        "ai",
+        "serverless",
+        "aws"
       ],
-      "relevance": 82
+      "relevance": 85
     },
     {
       "id": "tabnews-0ab9316e-6964-4a4f-8018-edc4cdc24dab",
@@ -125,6 +412,28 @@
         "Comunidade"
       ],
       "relevance": 74
+    },
+    {
+      "id": "devto-5374674",
+      "title": "ETHGlobal's Winning Rate Dropped from 54.8% in 2022 to 15.2% in 2026 — Winning Got So Hard, I Analyzed 20,000 Projects",
+      "url": "https://dev.to/aws-builders/ethglobals-winning-rate-dropped-from-548-in-2022-to-152-in-2026-winning-got-so-hard-i-2ngj",
+      "author": "Haruki Kondo",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-26T07:56:40Z",
+      "reading_time": 10,
+      "description": "Introduction Hey everyone! Let me start with a question: hasn't winning hackathons become...",
+      "topics": [
+        "cloud",
+        "fullstack"
+      ],
+      "tags": [
+        "ai",
+        "typescript",
+        "contextdev",
+        "aws"
+      ],
+      "relevance": 80
     },
     {
       "id": "devto-5371590",
@@ -149,6 +458,27 @@
       "relevance": 86
     },
     {
+      "id": "devto-5371014",
+      "title": "Building Cross-Platform Agents From YAML: A Four-Agent Strands Loop on Bedrock AgentCore",
+      "url": "https://dev.to/aws-builders/building-cross-platform-agents-from-yaml-a-four-agent-strands-loop-on-bedrock-agentcore-3b06",
+      "author": "xbill",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-25T19:47:06Z",
+      "reading_time": 8,
+      "description": "The YAML specs behind a four-agent ADK loop generate a Strands Agents build for Amazon Bedrock AgentCore Runtime. A 19-line file maps the model and the search tool to Amazon Nova 2 Lite and web grounding, and the specs stay unchanged.",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "aws",
+        "strands",
+        "agents",
+        "a2a"
+      ],
+      "relevance": 75
+    },
+    {
       "id": "devto-5364583",
       "title": "Checking which Debian and Ubuntu releases got the anacron backdoor",
       "url": "https://dev.to/alexgeorgiev17/checking-which-debian-and-ubuntu-releases-got-the-anacron-backdoor-3hk",
@@ -171,23 +501,23 @@
       "relevance": 81
     },
     {
-      "id": "tabnews-90669ca8-f358-4322-ba79-7bdb0fd177a2",
-      "title": "Pitch: mysimql, um simulador de MySQL para estudar SQL no navegador",
-      "url": "https://www.tabnews.com.br/gsrbr/pitch-mysimql-um-simulador-de-mysql-para-estudar-sql-no-navegador",
-      "author": "gsrbr",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-12-24T14:38:30.117Z",
+      "id": "hn-51046697",
+      "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
+      "url": "https://github.com/ReBIOS-Project/ReBIOS",
+      "author": "userbinator",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-25T06:22:06Z",
       "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (2 tabcoins).",
+      "description": "Em destaque no Hacker News (88 pontos · 35 comentários técnicos).",
       "topics": [
         "arquitetura"
       ],
       "tags": [
-        "Brasil",
-        "Comunidade"
+        "Engenharia",
+        "Trending"
       ],
-      "relevance": 77
+      "relevance": 80
     },
     {
       "id": "devto-5355785",
@@ -254,6 +584,49 @@
         "architecture",
         "payments",
         "backend"
+      ],
+      "relevance": 80
+    },
+    {
+      "id": "devto-5343513",
+      "title": "The Agent Loop, Explained by Building One: Reason Act Observe on Amazon Bedrock",
+      "url": "https://dev.to/aws-builders/the-agent-loop-explained-by-building-one-reason-act-observe-on-amazon-bedrock-11hl",
+      "author": "A. S. Md. Ferdousul Haque",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-24T01:37:01Z",
+      "reading_time": 11,
+      "description": "One question to my agent: \"What do 3 t3.medium instances and 500 GB of gp3 cost per month?\" Behind...",
+      "topics": [
+        "cloud",
+        "fullstack"
+      ],
+      "tags": [
+        "aws",
+        "bedrock",
+        "ai",
+        "python"
+      ],
+      "relevance": 81
+    },
+    {
+      "id": "devto-5353164",
+      "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
+      "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
+      "author": "Earl Grey",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-24T00:32:37Z",
+      "reading_time": 10,
+      "description": "Built with GitHub Copilot Fusion. The third ghost reads your TODOs. TL;DR: I built A Gitmas Carol...",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "ai",
+        "showdev",
+        "githubcopilot",
+        "buildinpublic"
       ],
       "relevance": 80
     },
@@ -348,6 +721,28 @@
       "relevance": 75
     },
     {
+      "id": "devto-5303126",
+      "title": "AWS Data Services I'd Stop Paying For in 2027",
+      "url": "https://dev.to/aws-builders/aws-data-services-id-stop-paying-for-in-2027-2h2",
+      "author": "Polliog",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-23T14:00:00Z",
+      "reading_time": 10,
+      "description": "An AWS data bill rarely has one big mistake in it. It usually has a handful of small defaults that...",
+      "topics": [
+        "arquitetura",
+        "cloud"
+      ],
+      "tags": [
+        "aws",
+        "dataengineering",
+        "database",
+        "cloud"
+      ],
+      "relevance": 86
+    },
+    {
       "id": "devto-5345231",
       "title": "The 30 seconds Compose made me wait for an already-fine container",
       "url": "https://dev.to/alexgeorgiev17/the-30-seconds-compose-made-me-wait-for-an-already-fine-container-42e3",
@@ -440,6 +835,29 @@
       "relevance": 100
     },
     {
+      "id": "devto-5341971",
+      "title": "Grounding AI-Generated Resume Content in Engineering Evidence with Amazon Bedrock",
+      "url": "https://dev.to/aws-builders/grounding-ai-generated-resume-content-in-engineering-evidence-with-amazon-bedrock-4gkn",
+      "author": "Cristopher Coronado",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-22T19:38:50Z",
+      "reading_time": 18,
+      "description": "Summary A resume generator that only writes what a pull request, a commit or a confirmed...",
+      "topics": [
+        "cloud",
+        "fullstack",
+        "carreira"
+      ],
+      "tags": [
+        "aws",
+        "ai",
+        "python",
+        "agents"
+      ],
+      "relevance": 80
+    },
+    {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
       "title": "How we built UDP flood protection for Cloudflare Realtime",
       "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
@@ -486,110 +904,6 @@
         "Cloudforce One"
       ],
       "relevance": 98
-    },
-    {
-      "id": "devto-5264616",
-      "title": "Revisiting MicroPython: Building a Journal Worth Trusting",
-      "url": "https://dev.to/kenwalger/revisiting-micropython-building-a-journal-worth-trusting-4kae",
-      "author": "Ken W Alger",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-22T14:07:00Z",
-      "reading_time": 20,
-      "description": "Exploring engineering trade-offs, binary record formats, defensive persistence, and experimental...",
-      "topics": [
-        "arquitetura",
-        "fullstack"
-      ],
-      "tags": [
-        "micropython",
-        "python",
-        "iot",
-        "architecture"
-      ],
-      "relevance": 81
-    },
-    {
-      "id": "devto-5323314",
-      "title": "Your agent is at-least-once by default — exactly-once is a receipt you have to write",
-      "url": "https://dev.to/tokenlat/your-agent-is-at-least-once-by-default-exactly-once-is-a-receipt-you-have-to-write-3dn3",
-      "author": "TokenLat",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-22T13:00:00Z",
-      "reading_time": 4,
-      "description": "Your agent retries a step, and the customer gets the same message twice. The receipt is the part you...",
-      "topics": [
-        "ia",
-        "arquitetura",
-        "cloud"
-      ],
-      "tags": [
-        "ai",
-        "agents",
-        "devops",
-        "architecture"
-      ],
-      "relevance": 96
-    },
-    {
-      "id": "devto-5335081",
-      "title": "Timing Git's new way to fold commits against the old one",
-      "url": "https://dev.to/alexgeorgiev17/timing-gits-new-way-to-fold-commits-against-the-old-one-2848",
-      "author": "Alex Georgiev",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-22T11:00:00Z",
-      "reading_time": 6,
-      "description": "I squashed commit ranges with Git 2.98's new git history squash and timed it against a scripted interactive rebase: 7 to 13 times faster at folding and replaying, but it refuses outright on a diverging branch or an orphaned squash! marker.",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "git",
-        "programming",
-        "devops",
-        "opensource"
-      ],
-      "relevance": 76
-    },
-    {
-      "id": "tabnews-d623ba3b-e42b-4430-8ecd-0e32061212ab",
-      "title": "[Pitch] Criei o KiwiPix: um estúdio de imagem offline de ~19 MB em Rust + Tauri + ONNX com 20 ferramentas e servidor MCP loca",
-      "url": "https://www.tabnews.com.br/DanielHou/pitch-criei-o-kiwipix-um-estudio-de-imagem-offline-de-19-mb-em-rust-tauri-onnx-com-20-ferramentas-e-servidor-mcp-loca",
-      "author": "DanielHou",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-12-22T09:32:08.103Z",
-      "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (2 tabcoins).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 77
-    },
-    {
-      "id": "tabnews-fbf05416-586c-4fee-9c8e-fc16560bc20d",
-      "title": "Como conferir uma skill de agente (SKILL.md) antes de instalar no Claude Code ou Cursor",
-      "url": "https://www.tabnews.com.br/plugandship/como-conferir-uma-skill-de-agente-skill-md-antes-de-instalar-no-claude-code-ou-cursor",
-      "author": "plugandship",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-12-21T22:14:03.106Z",
-      "reading_time": null,
-      "description": "Artigo em destaque na comunidade TabNews (2 tabcoins).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 77
     },
     {
       "id": "martinfowler-aHR0cHM6Ly9tYX",
@@ -928,6 +1242,44 @@
       "relevance": 88
     },
     {
+      "id": "tabnews-0e0ef1cf-b8d4-4c9f-8d29-c287b2ead6d3",
+      "title": "Pitch: Fiz um app com 61 jogos de tabuleiro em JavaScript puro e busco testadores",
+      "url": "https://www.tabnews.com.br/xstrate/fiz-um-app-com-61-jogos-de-tabuleiro-em-javascript-puro-e-busco-testadores",
+      "author": "xstrate",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-11-27T00:35:48.319Z",
+      "reading_time": null,
+      "description": "Artigo em destaque na comunidade TabNews (3 tabcoins).",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 72
+    },
+    {
+      "id": "tabnews-18f3d631-45ef-402d-8cc2-d7e1135af756",
+      "title": "Tutorial reverso de Google Ads! Como gastei R$ 675 no pra conseguir 1 cliente no meu SaaS. 😅",
+      "url": "https://www.tabnews.com.br/NathanFirmo/gastei-r-675-no-google-ads-pra-conseguir-1-cliente-no-meu-saas-onde-eu-errei",
+      "author": "NathanFirmo",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-11-23T14:45:37.265Z",
+      "reading_time": null,
+      "description": "Discussão técnica na comunidade TabNews (2 tabcoins).",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 72
+    },
+    {
       "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
       "title": "How Bee implemented Zero Operator Access for personal AI on AWS",
       "url": "https://aws.amazon.com/blogs/architecture/how-bee-implemented-zero-operator-access-for-personal-ai-on-aws/",
@@ -1161,25 +1513,6 @@
         "Software Engineering"
       ],
       "relevance": 88
-    },
-    {
-      "id": "tabnews-817d0c7a-9251-4a38-9dc6-63d7ba983602",
-      "title": "Pitch: Como reduzi o consumo de tokens de IA no meu workflow de Django — e transformei isso em uma ferramenta open-source",
-      "url": "https://www.tabnews.com.br/smkbarbosa/como-reduzi-o-consumo-de-tokens-de-ia-no-meu-workflow-de-django-e-transformei-isso-em-uma-ferramenta-open-source",
-      "author": "smkbarbosa",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-03-07T00:28:31.304Z",
-      "reading_time": null,
-      "description": "Artigo em destaque na comunidade TabNews (3 tabcoins).",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 72
     }
   ]
 }
