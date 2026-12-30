@@ -1,97 +1,38 @@
 {
-  "updated_at": "2026-12-29T17:35:21.387Z",
-  "formatted_date": "29/12/2026, 14:35:21",
+  "updated_at": "2026-12-30T18:51:27.222Z",
+  "formatted_date": "30/12/2026, 15:51:27",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
-  "total_events": 64,
+  "total_events": 68,
   "counts": {
     "bh": 1,
-    "online_br": 0,
-    "online_global": 63,
+    "online_br": 1,
+    "online_global": 66,
     "hackathons": 24
   },
   "events": [
     {
-      "id": "devpost-32134",
-      "event_type": "hackathon",
-      "title": "Dev Winter of Creativity",
-      "organizer": "Hackspire AI",
-      "url": "https://devwoc.devpost.com/",
-      "registration_start": "2026-12-02T12:00:00Z",
-      "registration_deadline": "2026-12-29T23:59:00Z",
-      "start_date": "2026-12-02T12:00:00Z",
-      "end_date": "2026-12-29T23:59:00Z",
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "How to Cut Product Development Costs by up to 50%!",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/how-to-cut-product-development-costs-by-up-to-50-317957429",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2026-12-31T12:00:00Z",
+      "end_date": null,
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Temas: Enterprise, Low/No Code, Productivity",
+      "description": "How to Cut Product Development Costs by up to 50%! is happening on December 31, 2026, Online. More information: https://dev.events/conferences/how-to-cut-product-development-costs-by-up-to-50-317957429",
       "topics": [
-        "hackathon"
+        "comunidade"
       ],
       "tags": [
-        "Hackathon",
-        "Enterprise",
-        "Low/No Code",
-        "Productivity"
+        "Product management",
+        "meetup"
       ],
-      "price": "Gratuito",
-      "prize": "$ 0",
-      "source": "Devpost"
-    },
-    {
-      "id": "devpost-32335",
-      "event_type": "hackathon",
-      "title": "NeuroQuest - Exploring the Science of the Mind",
-      "organizer": "GlobalInnovationLeague",
-      "url": "https://neuro-quest.devpost.com/",
-      "registration_start": "2026-12-05T12:00:00Z",
-      "registration_deadline": "2026-12-30T23:59:00Z",
-      "start_date": "2026-12-05T12:00:00Z",
-      "end_date": "2026-12-30T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Temas: Beginner Friendly, Health, Machine Learning/AI",
-      "topics": [
-        "ia",
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Beginner Friendly",
-        "Health",
-        "Machine Learning/AI"
-      ],
-      "price": "Gratuito",
-      "prize": "$ 0",
-      "source": "Devpost"
-    },
-    {
-      "id": "devpost-30359",
-      "event_type": "hackathon",
-      "title": "CrackleHacks",
-      "organizer": "Hyperlattice",
-      "url": "https://cracklehacks.devpost.com/",
-      "registration_start": "2026-12-20T12:00:00Z",
-      "registration_deadline": "2026-12-30T23:59:00Z",
-      "start_date": "2026-12-20T12:00:00Z",
-      "end_date": "2026-12-30T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Temas: Education, Gaming, Web",
-      "topics": [
-        "fullstack",
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Education",
-        "Gaming",
-        "Web"
-      ],
-      "price": "Gratuito",
-      "prize": "$ 335",
-      "source": "Devpost"
+      "price": "",
+      "source": "Dev.events"
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
@@ -143,7 +84,34 @@
         "Web"
       ],
       "price": "Gratuito",
-      "prize": "$ 15,000",
+      "prize": "$ 14,375",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-32134",
+      "event_type": "hackathon",
+      "title": "Dev Winter of Creativity",
+      "organizer": "Hackspire AI",
+      "url": "https://devwoc.devpost.com/",
+      "registration_start": "2026-12-02T12:00:00Z",
+      "registration_deadline": "2026-12-31T23:59:00Z",
+      "start_date": "2026-12-02T12:00:00Z",
+      "end_date": "2026-12-31T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Temas: Enterprise, Low/No Code, Productivity",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Enterprise",
+        "Low/No Code",
+        "Productivity"
+      ],
+      "price": "Gratuito",
+      "prize": "$ 0",
       "source": "Devpost"
     },
     {
@@ -229,30 +197,6 @@
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
-      "title": "Seabug Study Hall on Discord",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/seabug-study-hall-on-discord-317797723",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-01-01T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Seabug Study Hall on Discord is happening on January 1, 2027, Online. More information: https://dev.events/conferences/seabug-study-hall-on-discord-317797723",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "Tech",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
       "title": "FREE 3-Hour GenAI Training",
       "organizer": "Dev.events",
       "url": "https://dev.events/conferences/free-3-hour-gen-ai-training-317998562",
@@ -326,30 +270,6 @@
       "source": "Dev.events"
     },
     {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "MC11: Introduction to Agents: From LLMs to Tool-Using Systems",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/mc-11-introduction-to-agents-from-ll-ms-to-tool-using-systems-317956252",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-01-02T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "MC11: Introduction to Agents: From LLMs to Tool-Using Systems is happening on January 2, 2027, Online. More information: https://dev.events/conferences/mc-11-introduction-to-agents-from-ll-ms-to-tool-using-systems-317956252",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "Tech",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
       "id": "devpost-31108",
       "event_type": "hackathon",
       "title": "InnovArt 2027: Art and Technology Hack Day",
@@ -375,6 +295,31 @@
       "price": "Gratuito",
       "prize": "$ 0",
       "source": "Devpost"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "[Online] Database Weekend 2027 - 1a edição: SQL Server, PostgreSQL, MySQL...",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/online-database-weekend-2027-1a-edicao-sql-server-postgre-sql-my-sql-317948575",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2027-01-03T12:00:00Z",
+      "end_date": null,
+      "mode": "online_br",
+      "location": "🌐 Online • Português (BR)",
+      "venue": "",
+      "description": "[Online] Database Weekend 2027 - 1a edição: SQL Server, PostgreSQL, MySQL... is happening on January 3, 2027, Online. More information: https://dev.events/conferences/online-database-weekend-2027-1a-edicao-sql-server-postgre-sql-my-sql-317948575",
+      "topics": [
+        "arquitetura",
+        "comunidade"
+      ],
+      "tags": [
+        "Data / Database",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
@@ -453,6 +398,34 @@
       ],
       "price": "Gratuito",
       "prize": "₹ 0",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-30359",
+      "event_type": "hackathon",
+      "title": "CrackleHacks",
+      "organizer": "Hyperlattice",
+      "url": "https://cracklehacks.devpost.com/",
+      "registration_start": "2026-12-20T12:00:00Z",
+      "registration_deadline": "2027-01-03T23:59:00Z",
+      "start_date": "2026-12-20T12:00:00Z",
+      "end_date": "2027-01-03T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Temas: Education, Gaming, Web",
+      "topics": [
+        "fullstack",
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Education",
+        "Gaming",
+        "Web"
+      ],
+      "price": "Gratuito",
+      "prize": "$ 335",
       "source": "Devpost"
     },
     {
@@ -566,22 +539,22 @@
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
-      "title": "Game Dev Happy Hour: Quaranstream",
+      "title": "Online: Turning on the lights in dark factories - by Doron Tsur",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/game-dev-happy-hour-quaranstream-317881370",
+      "url": "https://dev.events/conferences/online-turning-on-the-lights-in-dark-factories-by-doron-tsur-317894245",
       "registration_start": null,
       "registration_deadline": null,
-      "start_date": "2027-01-08T12:00:00Z",
+      "start_date": "2027-01-07T12:00:00Z",
       "end_date": null,
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "Game Dev Happy Hour: Quaranstream is happening on January 8, 2027, Online. More information: https://dev.events/conferences/game-dev-happy-hour-quaranstream-317881370",
+      "description": "Online: Turning on the lights in dark factories - by Doron Tsur is happening on January 7, 2027, Online. More information: https://dev.events/conferences/online-turning-on-the-lights-in-dark-factories-by-doron-tsur-317894245",
       "topics": [
         "comunidade"
       ],
       "tags": [
-        "Game dev",
+        "Tech",
         "meetup"
       ],
       "price": "",
@@ -640,30 +613,6 @@
       "source": "Dev.events"
     },
     {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "January Event",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/january-event-317717941",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-01-11T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "January Event is happening on January 11, 2027, Online. More information: https://dev.events/conferences/january-event-317717941",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "Tech",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
       "id": "devpost-32026",
       "event_type": "hackathon",
       "title": "Open Agentic Web Challenge",
@@ -691,6 +640,55 @@
       "price": "Gratuito",
       "prize": "$ 10,000",
       "source": "Devpost"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "C++ & C# Agentic AI Coding Chatbot Q&A & Code-Review Zoom Interactive CppMSG",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/c-and-c-agentic-ai-coding-chatbot-q-and-a-and-code-review-zoom-interactive-cpp-msg-317932111",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2027-01-12T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "C++ & C# Agentic AI Coding Chatbot Q&A & Code-Review Zoom Interactive CppMSG is happening on January 12, 2027, Online. More information: https://dev.events/conferences/c-and-c-agentic-ai-coding-chatbot-q-and-a-and-code-review-zoom-interactive-cpp-msg-317932111",
+      "topics": [
+        "ia",
+        "comunidade"
+      ],
+      "tags": [
+        "C/C++",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "GitLab Community Office Hours",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/git-lab-community-office-hours-317930384",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2027-01-12T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "GitLab Community Office Hours is happening on January 12, 2027, Online. More information: https://dev.events/conferences/git-lab-community-office-hours-317930384",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "Tech",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
@@ -769,6 +767,56 @@
       "price": "Gratuito",
       "prize": "$ 25,000",
       "source": "Devpost"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "AWS re:Invent re:Cap 2026 – Key Announcements & Insights",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/aws-re-invent-re-cap-2026-key-announcements-and-insights-318013325",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2027-01-14T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "AWS re:Invent re:Cap 2026 – Key Announcements & Insights is happening on January 14, 2027, Online. More information: https://dev.events/conferences/aws-re-invent-re-cap-2026-key-announcements-and-insights-318013325",
+      "topics": [
+        "cloud",
+        "comunidade"
+      ],
+      "tags": [
+        "AWS",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "2 Hours to Freedom: Build a Job Hunt AI Agent with Claude",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/2-hours-to-freedom-build-a-job-hunt-ai-agent-with-claude-317871070",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2027-01-14T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "2 Hours to Freedom: Build a Job Hunt AI Agent with Claude is happening on January 14, 2027, Online. More information: https://dev.events/conferences/2-hours-to-freedom-build-a-job-hunt-ai-agent-with-claude-317871070",
+      "topics": [
+        "ia",
+        "comunidade"
+      ],
+      "tags": [
+        "Artificial Intelligence (AI)",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
     },
     {
       "id": "devpost-32296",
@@ -938,6 +986,30 @@
       "source": "Devpost"
     },
     {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "Regular Monthly Meetup",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/regular-monthly-meetup-gqqsgtykccbcc",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2027-01-21T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Regular Monthly Meetup is happening on January 21, 2027, Online. More information: https://dev.events/conferences/regular-monthly-meetup-gqqsgtykccbcc",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "Tech",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
       "id": "devpost-32230",
       "event_type": "hackathon",
       "title": "HackTheFashion Global'26",
@@ -993,54 +1065,6 @@
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
-      "title": "Friday's open meetup",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/friday-s-open-meetup-ktgxbtykccbdc",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-01-22T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Friday's open meetup is happening on January 22, 2027, Online. More information: https://dev.events/conferences/friday-s-open-meetup-ktgxbtykccbdc",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "Tech",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "PNW CoffeeOps",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/pnw-coffee-ops-pzprgtykccbdc",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-01-22T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "PNW CoffeeOps is happening on January 22, 2027, Online. More information: https://dev.events/conferences/pnw-coffee-ops-pzprgtykccbdc",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "Tech",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
       "title": "Khoá Học Professional Scrum Master (PSM) - Lớp Online",
       "organizer": "Dev.events",
       "url": "https://dev.events/conferences/khoa-hoc-professional-scrum-master-psm-lop-online-317575948",
@@ -1088,25 +1112,51 @@
       "source": "Dev.events"
     },
     {
+      "id": "devpost-32141",
+      "event_type": "hackathon",
+      "title": "unihacks",
+      "organizer": "VidOpt LLC",
+      "url": "https://unihacks-youth.devpost.com/",
+      "registration_start": "2026-11-15T12:00:00Z",
+      "registration_deadline": "2027-01-25T23:59:00Z",
+      "start_date": "2026-11-15T12:00:00Z",
+      "end_date": "2027-01-25T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Temas: Beginner Friendly, Education, Social Good",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Education",
+        "Social Good"
+      ],
+      "price": "Gratuito",
+      "prize": "$ 0",
+      "source": "Devpost"
+    },
+    {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
-      "title": "Agentic AI Hands-On: Memory, RAG, MCP, and APIs",
+      "title": "The Weekly Function",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/agentic-ai-hands-on-memory-rag-mcp-and-ap-is-317652946",
+      "url": "https://dev.events/conferences/the-weekly-function-nnbqbvykccbhc",
       "registration_start": null,
       "registration_deadline": null,
-      "start_date": "2027-02-03T12:00:00Z",
+      "start_date": "2027-01-26T12:00:00Z",
       "end_date": null,
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "Agentic AI Hands-On: Memory, RAG, MCP, and APIs is happening on February 3, 2027, Online. More information: https://dev.events/conferences/agentic-ai-hands-on-memory-rag-mcp-and-ap-is-317652946",
+      "description": "The Weekly Function is happening on January 26, 2027, Online. More information: https://dev.events/conferences/the-weekly-function-nnbqbvykccbhc",
       "topics": [
-        "ia",
         "comunidade"
       ],
       "tags": [
-        "Artificial Intelligence (AI)",
+        "Tech",
         "meetup"
       ],
       "price": "",
@@ -1115,17 +1165,17 @@
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
-      "title": "Saturday Workgroup (Virtual)",
+      "title": "Virtual Project Team Hack Night",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/saturday-workgroup-virtual-dkgntsykcdbbc",
+      "url": "https://dev.events/conferences/virtual-project-team-hack-night-317832374",
       "registration_start": null,
       "registration_deadline": null,
-      "start_date": "2027-02-20T12:00:00Z",
+      "start_date": "2027-01-27T12:00:00Z",
       "end_date": null,
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "Saturday Workgroup (Virtual) is happening on February 20, 2027, Online. More information: https://dev.events/conferences/saturday-workgroup-virtual-dkgntsykcdbbc",
+      "description": "Virtual Project Team Hack Night is happening on January 27, 2027, Online. More information: https://dev.events/conferences/virtual-project-team-hack-night-317832374",
       "topics": [
         "comunidade"
       ],
@@ -1279,6 +1329,54 @@
       ],
       "tags": [
         "Game dev",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "[Virtual] South Bay Game Dev Monthly Meetup",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/virtual-south-bay-game-dev-monthly-meetup-rmwzwsykcgbjc",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2027-04-27T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "[Virtual] South Bay Game Dev Monthly Meetup is happening on April 27, 2027, Online. More information: https://dev.events/conferences/virtual-south-bay-game-dev-monthly-meetup-rmwzwsykcgbjc",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "Game dev",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "Business Agility and Innovation IC Agile Certified",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/business-agility-and-innovation-ic-agile-certified-rxtphtykcgbkc",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2027-04-27T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Business Agility and Innovation IC Agile Certified is happening on April 27, 2027, Online. More information: https://dev.events/conferences/business-agility-and-innovation-ic-agile-certified-rxtphtykcgbkc",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "Agile",
         "meetup"
       ],
       "price": "",

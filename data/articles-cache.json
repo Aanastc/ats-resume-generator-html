@@ -1,42 +1,93 @@
 {
-  "updated_at": "2026-12-29T17:35:22.257Z",
-  "formatted_date": "29/12/2026, 14:35:22",
+  "updated_at": "2026-12-30T18:51:27.823Z",
+  "formatted_date": "30/12/2026, 15:51:27",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
-  "total_articles": 70,
+  "total_articles": 61,
   "counts": {
     "pt": 8,
-    "en": 62
+    "en": 53
   },
   "articles": [
     {
-      "id": "hn-51104907",
-      "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude",
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
-      "author": "isoprophlex",
-      "source": "Hacker News",
+      "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
+      "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 3",
+      "url": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-3/",
+      "author": "Ishan Gaur",
+      "source": "AWS Architecture Blog",
       "lang": "en",
-      "published_at": "2026-12-29T15:18:47Z",
+      "published_at": "2026-12-30T18:16:58.000Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (86 pontos · 10 comentários técnicos).",
+      "description": "In the final post of the series, put your Well-Architected optimization recommendations to work with AWS Ops Agent: ask the agent about them, apply fixes through change control, share optimization profiles with workload teams, report across your organization, and shift left by reviewing infrastructure as code before it",
       "topics": [
-        "ia"
+        "arquitetura",
+        "cloud"
       ],
       "tags": [
-        "Engenharia",
-        "Trending"
+        "AWS",
+        "Architecture",
+        "Advanced (300)",
+        "AWS Well-Architected",
+        "Best Practices"
       ],
-      "relevance": 80
+      "relevance": 98
     },
     {
-      "id": "hn-51104148",
-      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
-      "author": "mudil",
+      "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
+      "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 2",
+      "url": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-2/",
+      "author": "Ishan Gaur",
+      "source": "AWS Architecture Blog",
+      "lang": "en",
+      "published_at": "2026-12-30T18:16:43.000Z",
+      "reading_time": null,
+      "description": "Part 2 of the series goes deeper into tuning Well-Architected optimization in AWS Ops Agent: define application context and boundaries, choose Well-Architected pillars, write goals it can rank against, and turn on the data sources that sharpen recommendations for your own environment.",
+      "topics": [
+        "arquitetura",
+        "cloud"
+      ],
+      "tags": [
+        "AWS",
+        "Architecture",
+        "Advanced (300)",
+        "AWS Well-Architected",
+        "Best Practices"
+      ],
+      "relevance": 98
+    },
+    {
+      "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
+      "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 1",
+      "url": "https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-1/",
+      "author": "Ishan Gaur",
+      "source": "AWS Architecture Blog",
+      "lang": "en",
+      "published_at": "2026-12-30T18:16:26.000Z",
+      "reading_time": null,
+      "description": "Well-Architected optimization, from AWS Support and integrated with AWS Ops Agent, continuously analyzes your accounts and delivers prioritized recommendations across cost, security, resilience, and performance. In this first post of a three-part series, learn how to design and onboard optimization profiles so your rec",
+      "topics": [
+        "arquitetura",
+        "cloud",
+        "qualidade"
+      ],
+      "tags": [
+        "AWS",
+        "Architecture",
+        "Advanced (300)",
+        "AWS Well-Architected",
+        "Best Practices"
+      ],
+      "relevance": 100
+    },
+    {
+      "id": "hn-51120884",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "author": "jonathanhuang",
       "source": "Hacker News",
       "lang": "en",
-      "published_at": "2026-12-29T14:26:54Z",
+      "published_at": "2026-12-30T16:38:29Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (422 pontos · 185 comentários técnicos).",
+      "description": "Em destaque no Hacker News (249 pontos · 38 comentários técnicos).",
       "topics": [
         "ia"
       ],
@@ -47,15 +98,34 @@
       "relevance": 82
     },
     {
-      "id": "hn-51104011",
-      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "author": "acossta",
+      "id": "hn-51117176",
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "author": "hubraumhugo",
       "source": "Hacker News",
       "lang": "en",
-      "published_at": "2026-12-29T14:16:35Z",
+      "published_at": "2026-12-30T10:37:45Z",
       "reading_time": null,
-      "description": "Em destaque no Hacker News (781 pontos · 442 comentários técnicos).",
+      "description": "Em destaque no Hacker News (310 pontos · 185 comentários técnicos).",
+      "topics": [
+        "qualidade"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 78
+    },
+    {
+      "id": "hn-51114459",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "author": "fireflysentinel",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-30T04:39:27Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (1232 pontos · 528 comentários técnicos).",
       "topics": [
         "ia"
       ],
@@ -64,6 +134,92 @@
         "Trending"
       ],
       "relevance": 82
+    },
+    {
+      "id": "devto-5407935",
+      "title": "Why I'm planning to use separate endpoints with shared logic for likes in Axion",
+      "url": "https://dev.to/startupcafe/why-im-planning-to-use-separate-endpoints-with-shared-logic-for-likes-in-axion-k0j",
+      "author": "Seif Eid",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-29T19:17:00Z",
+      "reading_time": 3,
+      "description": "Hey guys! 🤗 I'm back, and today let's have a really good debate: should I make one single route for...",
+      "topics": [
+        "arquitetura",
+        "fullstack"
+      ],
+      "tags": [
+        "api",
+        "architecture",
+        "backend",
+        "systemdesign"
+      ],
+      "relevance": 82
+    },
+    {
+      "id": "devto-5407718",
+      "title": "OpenAI's researchers couldn't say what their own AI agents decided",
+      "url": "https://dev.to/ndcodes/openais-researchers-couldnt-say-what-their-own-ai-agents-decided-116g",
+      "author": "Nnamdi Felix Ibe",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-29T18:33:13Z",
+      "reading_time": 2,
+      "description": "On the decisions they rated most important, OpenAI researchers correctly picked what their own coding...",
+      "topics": [
+        "ia",
+        "cloud"
+      ],
+      "tags": [
+        "discuss",
+        "ai",
+        "devops",
+        "productivity"
+      ],
+      "relevance": 89
+    },
+    {
+      "id": "devto-5223230",
+      "title": "My AI agent said it cleared two queues. It never made the call.",
+      "url": "https://dev.to/aws-builders/my-ai-agent-said-it-cleared-two-queues-it-never-made-the-call-5bg",
+      "author": "Sarvar Nadaf",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-29T18:22:09Z",
+      "reading_time": 9,
+      "description": "CloudTrail and a live re-read caught 44 of 52 bad agent reports. One LLM judge for conclusions caught the other 8. 0 of 40 clean reports flagged.",
+      "topics": [
+        "ia",
+        "cloud"
+      ],
+      "tags": [
+        "ai",
+        "aws",
+        "devops",
+        "discuss"
+      ],
+      "relevance": 88
+    },
+    {
+      "id": "tabnews-ff47015c-b03e-45e2-afbf-8a9dd55a2fcb",
+      "title": "PHP 8.2 perde o suporte de segurança em 31 de dezembro, e quem usa o PPA antigo do Ubuntu já ficou sem as correções de dezembro",
+      "url": "https://www.tabnews.com.br/hebertcisco/php-8-2-perde-o-suporte-de-seguranca-em-31-de-dezembro-e-quem-usa-o-ppa-antigo-do-ubuntu-ja-ficou-sem-as-correcoes-de-dezembro",
+      "author": "hebertcisco",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-12-29T15:36:46.331Z",
+      "reading_time": null,
+      "description": "Discussão técnica na comunidade TabNews (2 tabcoins).",
+      "topics": [
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 78
     },
     {
       "id": "devto-5305822",
@@ -85,26 +241,51 @@
         "iot",
         "architecture"
       ],
-      "relevance": 79
+      "relevance": 82
     },
     {
-      "id": "hn-51101985",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "author": "frabjoused",
-      "source": "Hacker News",
+      "id": "devto-5389431",
+      "title": "Your agent's retry loop is a billing multiplier — not a safety net",
+      "url": "https://dev.to/tokenlat/your-agents-retry-loop-is-a-billing-multiplier-not-a-safety-net-423f",
+      "author": "TokenLat",
+      "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-12-29T11:12:53Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (425 pontos · 165 comentários técnicos).",
+      "published_at": "2026-12-29T13:00:00Z",
+      "reading_time": 4,
+      "description": "A timeout can charge you twice: once for the call that failed, and again for the retry that repeats...",
       "topics": [
-        "ia"
+        "ia",
+        "arquitetura",
+        "cloud"
       ],
       "tags": [
-        "Engenharia",
-        "Trending"
+        "ai",
+        "agents",
+        "devops",
+        "architecture"
       ],
-      "relevance": 82
+      "relevance": 95
+    },
+    {
+      "id": "devto-5404602",
+      "title": "CI/CD is underrated",
+      "url": "https://dev.to/thomasbnt/cicd-is-underrated-40j9",
+      "author": "Thomas Bonnet",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-29T12:15:15Z",
+      "reading_time": 4,
+      "description": "Every CI/CD pipeline runs. Few are really optimized. 15-minute workflows that could take 3, runners...",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "devops",
+        "github",
+        "cicd",
+        "productivity"
+      ],
+      "relevance": 78
     },
     {
       "id": "devto-5401321",
@@ -137,7 +318,7 @@
       "lang": "pt",
       "published_at": "2026-12-29T10:34:58.685Z",
       "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (4 tabcoins).",
+      "description": "Discussão técnica na comunidade TabNews (5 tabcoins).",
       "topics": [
         "qualidade"
       ],
@@ -145,7 +326,7 @@
         "Brasil",
         "Comunidade"
       ],
-      "relevance": 74
+      "relevance": 75
     },
     {
       "id": "tabnews-649d632a-5861-466c-acb8-3d5f52feead1",
@@ -187,26 +368,7 @@
         "gemini",
         "tutorial"
       ],
-      "relevance": 93
-    },
-    {
-      "id": "hn-51097445",
-      "title": "Removing a fraud prevention test from Claude",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "author": "matthieu_bl",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-29T01:18:53Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (1017 pontos · 714 comentários técnicos).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 82
+      "relevance": 94
     },
     {
       "id": "tabnews-9166841d-e2e1-44fd-b1b3-745fa203c141",
@@ -226,49 +388,6 @@
         "Comunidade"
       ],
       "relevance": 77
-    },
-    {
-      "id": "devto-5396620",
-      "title": "Transactions in Axion: When to add them?",
-      "url": "https://dev.to/startupcafe/transactions-in-axion-when-to-add-them-h6k",
-      "author": "Seif Eid",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-28T16:16:29Z",
-      "reading_time": 2,
-      "description": "What's up everybody! 👋🏼 I'm back again, and today we have a really good debate: when and when not to...",
-      "topics": [
-        "arquitetura",
-        "fullstack"
-      ],
-      "tags": [
-        "architecture",
-        "backend",
-        "database"
-      ],
-      "relevance": 82
-    },
-    {
-      "id": "devto-4991477",
-      "title": "The Script That Overwrote the Report It Was Guarding",
-      "url": "https://dev.to/debashish_ghosal/the-script-that-overwrote-the-report-it-was-guarding-4md",
-      "author": "Debashish Ghosal",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-28T16:00:00Z",
-      "reading_time": 4,
-      "description": "The Script That Overwrote the Report It Was Guarding The instruction could not have been...",
-      "topics": [
-        "cloud",
-        "qualidade"
-      ],
-      "tags": [
-        "discuss",
-        "ai",
-        "testing",
-        "devops"
-      ],
-      "relevance": 83
     },
     {
       "id": "tabnews-e3f7b816-fe21-4176-9b32-eb1eed926597",
@@ -352,6 +471,25 @@
       "relevance": 83
     },
     {
+      "id": "tabnews-4de7adad-80a2-4a4e-bcad-3e3ec90310ad",
+      "title": "Pitch: fiz um app que sabe o que você fez no Mac e vira memória para os seus agentes de IA",
+      "url": "https://www.tabnews.com.br/danielsun/pitch-fiz-um-app-que-sabe-o-que-voce-fez-no-mac-e-vira-memoria-para-os-seus-agentes-de-ia",
+      "author": "danielsun",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-12-28T02:41:08.821Z",
+      "reading_time": null,
+      "description": "Discussão técnica na comunidade TabNews (2 tabcoins).",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 77
+    },
+    {
       "id": "devto-5388156",
       "title": "Over 400 comments fixed my AI audit record",
       "url": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
@@ -373,28 +511,6 @@
       "relevance": 76
     },
     {
-      "id": "devto-5385609",
-      "title": "Keeping your MCP server's Agent Skill current",
-      "url": "https://dev.to/gunnargrosch/keeping-your-mcp-servers-agent-skill-current-2ec5",
-      "author": "Gunnar Grosch",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-27T14:45:57Z",
-      "reading_time": 16,
-      "description": "If your MCP server publishes an Agent Skill, some agents will save a copy, and that copy goes out of...",
-      "topics": [
-        "ia",
-        "cloud"
-      ],
-      "tags": [
-        "mcp",
-        "ai",
-        "serverless",
-        "aws"
-      ],
-      "relevance": 85
-    },
-    {
       "id": "tabnews-0ab9316e-6964-4a4f-8018-edc4cdc24dab",
       "title": "Blackboard tirou o LMS do ar no mundo todo por um incidente de segurança e só promete voltar, no mínimo, hoje às 18h24",
       "url": "https://www.tabnews.com.br/hebertcisco/blackboard-tirou-o-lms-do-ar-no-mundo-todo-por-um-incidente-de-seguranca-e-so-promete-voltar-no-minimo-hoje-as-18h24",
@@ -412,28 +528,6 @@
         "Comunidade"
       ],
       "relevance": 74
-    },
-    {
-      "id": "devto-5374674",
-      "title": "ETHGlobal's Winning Rate Dropped from 54.8% in 2022 to 15.2% in 2026 — Winning Got So Hard, I Analyzed 20,000 Projects",
-      "url": "https://dev.to/aws-builders/ethglobals-winning-rate-dropped-from-548-in-2022-to-152-in-2026-winning-got-so-hard-i-2ngj",
-      "author": "Haruki Kondo",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-26T07:56:40Z",
-      "reading_time": 10,
-      "description": "Introduction Hey everyone! Let me start with a question: hasn't winning hackathons become...",
-      "topics": [
-        "cloud",
-        "fullstack"
-      ],
-      "tags": [
-        "ai",
-        "typescript",
-        "contextdev",
-        "aws"
-      ],
-      "relevance": 80
     },
     {
       "id": "devto-5371590",
@@ -458,27 +552,6 @@
       "relevance": 86
     },
     {
-      "id": "devto-5371014",
-      "title": "Building Cross-Platform Agents From YAML: A Four-Agent Strands Loop on Bedrock AgentCore",
-      "url": "https://dev.to/aws-builders/building-cross-platform-agents-from-yaml-a-four-agent-strands-loop-on-bedrock-agentcore-3b06",
-      "author": "xbill",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-25T19:47:06Z",
-      "reading_time": 8,
-      "description": "The YAML specs behind a four-agent ADK loop generate a Strands Agents build for Amazon Bedrock AgentCore Runtime. A 19-line file maps the model and the search tool to Amazon Nova 2 Lite and web grounding, and the specs stay unchanged.",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "aws",
-        "strands",
-        "agents",
-        "a2a"
-      ],
-      "relevance": 75
-    },
-    {
       "id": "devto-5364583",
       "title": "Checking which Debian and Ubuntu releases got the anacron backdoor",
       "url": "https://dev.to/alexgeorgiev17/checking-which-debian-and-ubuntu-releases-got-the-anacron-backdoor-3hk",
@@ -499,25 +572,6 @@
         "devops"
       ],
       "relevance": 81
-    },
-    {
-      "id": "hn-51046697",
-      "title": "ReBIOS: Get legacy BIOS back on UEFI-only systems",
-      "url": "https://github.com/ReBIOS-Project/ReBIOS",
-      "author": "userbinator",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-25T06:22:06Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (88 pontos · 35 comentários técnicos).",
-      "topics": [
-        "arquitetura"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 80
     },
     {
       "id": "devto-5355785",
@@ -543,29 +597,6 @@
       "relevance": 92
     },
     {
-      "id": "devto-5355546",
-      "title": "Your types are the graph: auditable Python agents without a mutable state dict",
-      "url": "https://dev.to/bzdvdn/your-types-are-the-graph-auditable-python-agents-without-a-mutable-state-dict-2490",
-      "author": "Bogdan",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-24T06:48:02Z",
-      "reading_time": 10,
-      "description": "Agent frameworks ask you to draw a graph. Reactifact derives the path from typed artifacts and leaves a provenance and replay receipt for every run.",
-      "topics": [
-        "ia",
-        "arquitetura",
-        "fullstack"
-      ],
-      "tags": [
-        "python",
-        "ai",
-        "llm",
-        "architecture"
-      ],
-      "relevance": 91
-    },
-    {
       "id": "devto-5345150",
       "title": "Payments That Can't Double-Charge: Idempotency Lessons From a Lesson Marketplace",
       "url": "https://dev.to/naizi_online/payments-that-cant-double-charge-idempotency-lessons-from-a-lesson-marketplace-49hb",
@@ -586,28 +617,6 @@
         "backend"
       ],
       "relevance": 80
-    },
-    {
-      "id": "devto-5343513",
-      "title": "The Agent Loop, Explained by Building One: Reason Act Observe on Amazon Bedrock",
-      "url": "https://dev.to/aws-builders/the-agent-loop-explained-by-building-one-reason-act-observe-on-amazon-bedrock-11hl",
-      "author": "A. S. Md. Ferdousul Haque",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-24T01:37:01Z",
-      "reading_time": 11,
-      "description": "One question to my agent: \"What do 3 t3.medium instances and 500 GB of gp3 cost per month?\" Behind...",
-      "topics": [
-        "cloud",
-        "fullstack"
-      ],
-      "tags": [
-        "aws",
-        "bedrock",
-        "ai",
-        "python"
-      ],
-      "relevance": 81
     },
     {
       "id": "devto-5353164",
@@ -721,71 +730,6 @@
       "relevance": 75
     },
     {
-      "id": "devto-5303126",
-      "title": "AWS Data Services I'd Stop Paying For in 2027",
-      "url": "https://dev.to/aws-builders/aws-data-services-id-stop-paying-for-in-2027-2h2",
-      "author": "Polliog",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-23T14:00:00Z",
-      "reading_time": 10,
-      "description": "An AWS data bill rarely has one big mistake in it. It usually has a handful of small defaults that...",
-      "topics": [
-        "arquitetura",
-        "cloud"
-      ],
-      "tags": [
-        "aws",
-        "dataengineering",
-        "database",
-        "cloud"
-      ],
-      "relevance": 86
-    },
-    {
-      "id": "devto-5345231",
-      "title": "The 30 seconds Compose made me wait for an already-fine container",
-      "url": "https://dev.to/alexgeorgiev17/the-30-seconds-compose-made-me-wait-for-an-already-fine-container-42e3",
-      "author": "Alex Georgiev",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-23T11:00:00Z",
-      "reading_time": 6,
-      "description": "Adding a healthcheck to gate a Compose depends_on added a flat 30 seconds to my app's startup, even though the dependency passed on its first try. Setting the interval to 1 second cut that to about 2.4 seconds.",
-      "topics": [
-        "cloud",
-        "qualidade"
-      ],
-      "tags": [
-        "docker",
-        "devops",
-        "performance",
-        "programming"
-      ],
-      "relevance": 83
-    },
-    {
-      "id": "devto-5343518",
-      "title": "Measuring the network between DigitalOcean regions",
-      "url": "https://dev.to/remdore/measuring-the-network-between-digitalocean-regions-2l5",
-      "author": "Remdore",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-23T00:57:51Z",
-      "reading_time": 7,
-      "description": "Most of my projects live in one region, and I pick it by looking at a map. That works until something...",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "digitalocean",
-        "networking",
-        "devops",
-        "linux"
-      ],
-      "relevance": 75
-    },
-    {
       "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
       "title": "How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore",
       "url": "https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/",
@@ -833,29 +777,6 @@
         "WAF"
       ],
       "relevance": 100
-    },
-    {
-      "id": "devto-5341971",
-      "title": "Grounding AI-Generated Resume Content in Engineering Evidence with Amazon Bedrock",
-      "url": "https://dev.to/aws-builders/grounding-ai-generated-resume-content-in-engineering-evidence-with-amazon-bedrock-4gkn",
-      "author": "Cristopher Coronado",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-22T19:38:50Z",
-      "reading_time": 18,
-      "description": "Summary A resume generator that only writes what a pull request, a commit or a confirmed...",
-      "topics": [
-        "cloud",
-        "fullstack",
-        "carreira"
-      ],
-      "tags": [
-        "aws",
-        "ai",
-        "python",
-        "agents"
-      ],
-      "relevance": 80
     },
     {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
@@ -1242,44 +1163,6 @@
       "relevance": 88
     },
     {
-      "id": "tabnews-0e0ef1cf-b8d4-4c9f-8d29-c287b2ead6d3",
-      "title": "Pitch: Fiz um app com 61 jogos de tabuleiro em JavaScript puro e busco testadores",
-      "url": "https://www.tabnews.com.br/xstrate/fiz-um-app-com-61-jogos-de-tabuleiro-em-javascript-puro-e-busco-testadores",
-      "author": "xstrate",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-11-27T00:35:48.319Z",
-      "reading_time": null,
-      "description": "Artigo em destaque na comunidade TabNews (3 tabcoins).",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 72
-    },
-    {
-      "id": "tabnews-18f3d631-45ef-402d-8cc2-d7e1135af756",
-      "title": "Tutorial reverso de Google Ads! Como gastei R$ 675 no pra conseguir 1 cliente no meu SaaS. 😅",
-      "url": "https://www.tabnews.com.br/NathanFirmo/gastei-r-675-no-google-ads-pra-conseguir-1-cliente-no-meu-saas-onde-eu-errei",
-      "author": "NathanFirmo",
-      "source": "TabNews",
-      "lang": "pt",
-      "published_at": "2026-11-23T14:45:37.265Z",
-      "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (2 tabcoins).",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "Brasil",
-        "Comunidade"
-      ],
-      "relevance": 72
-    },
-    {
       "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
       "title": "How Bee implemented Zero Operator Access for personal AI on AWS",
       "url": "https://aws.amazon.com/blogs/architecture/how-bee-implemented-zero-operator-access-for-personal-ai-on-aws/",
@@ -1343,75 +1226,6 @@
         "Amazon EC2 Mac Instances",
         "Compute",
         "Customer Solutions"
-      ],
-      "relevance": 100
-    },
-    {
-      "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
-      "title": "How Country Road Group built a pattern-driven integration solution on AWS",
-      "url": "https://aws.amazon.com/blogs/architecture/how-country-road-group-built-a-pattern-driven-integration-solution-on-aws/",
-      "author": "Aman Sharma",
-      "source": "AWS Architecture Blog",
-      "lang": "en",
-      "published_at": "2026-11-19T23:07:30.000Z",
-      "reading_time": null,
-      "description": "Country Road Group replaced Microsoft BizTalk with a pattern-driven, serverless integration platform on AWS. Learn how its Strategic Integration Platform works across four processing lanes, and get the open-source Enterprise Integration Patterns CDK library to apply the same approach to your own middleware.",
-      "topics": [
-        "arquitetura",
-        "cloud"
-      ],
-      "tags": [
-        "AWS",
-        "Architecture",
-        "Customer Solutions"
-      ],
-      "relevance": 98
-    },
-    {
-      "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
-      "title": "How United Airlines streams database changes to Apache Iceberg with Amazon Data Firehose",
-      "url": "https://aws.amazon.com/blogs/architecture/how-united-airlines-streams-database-changes-to-apache-iceberg-with-amazon-data-firehose/",
-      "author": "Guillaume Dupont",
-      "source": "AWS Architecture Blog",
-      "lang": "en",
-      "published_at": "2026-11-18T20:37:39.000Z",
-      "reading_time": null,
-      "description": "United Airlines built a near-real-time change data capture pipeline that replicates reference data from Amazon Aurora MySQL to open Apache Iceberg tables using AWS DMS, Amazon Kinesis Data Streams, and Amazon Data Firehose. This post shows how to reproduce the serverless, multi-engine analytics pattern with AWS CloudFo",
-      "topics": [
-        "arquitetura",
-        "cloud"
-      ],
-      "tags": [
-        "AWS",
-        "Architecture",
-        "Amazon Data Firehose",
-        "Customer Solutions"
-      ],
-      "relevance": 98
-    },
-    {
-      "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
-      "title": "Resilience testing your agents on Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/architecture/resilience-testing-your-agents-on-amazon-bedrock-agentcore/",
-      "author": "Richard Whitworth",
-      "source": "AWS Architecture Blog",
-      "lang": "en",
-      "published_at": "2026-11-18T20:06:14.000Z",
-      "reading_time": null,
-      "description": "When an AI agent's tools fail or return corrupted data, does it fail safe or confidently fabricate an answer? Learn how to inject tool-level faults (cancelled calls, corrupted responses, stripped fields) into a Strands agent on Amazon Bedrock AgentCore using AWS Fault Injection Service, and build the observability to t",
-      "topics": [
-        "ia",
-        "arquitetura",
-        "cloud",
-        "qualidade"
-      ],
-      "tags": [
-        "AWS",
-        "Architecture",
-        "Advanced (300)",
-        "Amazon Bedrock AgentCore",
-        "AWS Fault Injection Service (FIS)",
-        "Best Practices"
       ],
       "relevance": 100
     },
