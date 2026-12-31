@@ -1,13 +1,189 @@
 {
-  "updated_at": "2026-12-30T18:51:27.823Z",
-  "formatted_date": "30/12/2026, 15:51:27",
+  "updated_at": "2026-12-31T17:32:54.771Z",
+  "formatted_date": "31/12/2026, 14:32:54",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
-  "total_articles": 61,
+  "total_articles": 65,
   "counts": {
-    "pt": 8,
-    "en": 53
+    "pt": 9,
+    "en": 56
   },
   "articles": [
+    {
+      "id": "hn-51133791",
+      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "author": "saltysalt",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-31T15:09:24Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (115 pontos · 108 comentários técnicos).",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 80
+    },
+    {
+      "id": "hn-51133672",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "author": "ff00rr",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-31T15:01:25Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (643 pontos · 262 comentários técnicos).",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 82
+    },
+    {
+      "id": "tabnews-6067c00a-1403-443d-8657-1b708ae3d767",
+      "title": "Pitch: Criei uma engine open-source de animação Pixel Art 2.5D (HD-2D) em 60fps para agentes de IA — 100% local, grátis (MIT) e com suporte nativo a PT-BR",
+      "url": "https://www.tabnews.com.br/WangHao711/criei-uma-engine-open-source-de-animacao-pixel-art-2-5d-hd-2d-em-60fps-para-agentes-de-ia-100-por-cento-local-gratis-mit-e-com-suporte-nativo-a-pt-br",
+      "author": "WangHao711",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-12-31T14:21:00.551Z",
+      "reading_time": null,
+      "description": "Discussão técnica na comunidade TabNews (4 tabcoins).",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 78
+    },
+    {
+      "id": "hn-51132673",
+      "title": "Unrequested \"safety\" changes by Claude",
+      "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+      "author": "Alifatisk",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-31T13:49:01Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (48 pontos · 11 comentários técnicos).",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 78
+    },
+    {
+      "id": "hn-51131787",
+      "title": "Performance Prompts",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "author": "mfrw",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-31T12:15:39Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (176 pontos · 31 comentários técnicos).",
+      "topics": [
+        "qualidade"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 77
+    },
+    {
+      "id": "hn-51130170",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "author": "jacquesm",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-31T08:50:46Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (1131 pontos · 401 comentários técnicos).",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 82
+    },
+    {
+      "id": "hn-51129807",
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "author": "_ZeD_",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-31T07:49:12Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (194 pontos · 59 comentários técnicos).",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 76
+    },
+    {
+      "id": "devto-5418911",
+      "title": "Bring Your Own Design System: Custom Catalogs and Bidirectional State in A2UI",
+      "url": "https://dev.to/playfulprogramming/bring-your-own-design-system-custom-catalogs-and-bidirectional-state-in-a2ui-33be",
+      "author": "Luca Del Puppo",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-31T07:07:20Z",
+      "reading_time": 8,
+      "description": "In the first article we built a dashboard using the components available in the Basic Catalog. Now...",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "a2ui",
+        "react",
+        "typescript",
+        "designsystem"
+      ],
+      "relevance": 70
+    },
+    {
+      "id": "devto-4875090",
+      "title": "Legacy Architecture vs. Modern Models: Modernizing the Core Before Ingesting the Cloud",
+      "url": "https://dev.to/debashish_ghosal/legacy-architecture-vs-modern-models-modernizing-the-core-before-ingesting-the-cloud-189m",
+      "author": "Debashish Ghosal",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-31T06:00:00Z",
+      "reading_time": 5,
+      "description": "Legacy Architecture vs. Modern Models: Modernizing the Core Before Ingesting the...",
+      "topics": [
+        "arquitetura",
+        "cloud"
+      ],
+      "tags": [
+        "discuss",
+        "ai",
+        "devops",
+        "architecture"
+      ],
+      "relevance": 87
+    },
     {
       "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
       "title": "Best practices for Well-Architected optimization with AWS Ops Agent – Part 3",
@@ -79,63 +255,6 @@
       "relevance": 100
     },
     {
-      "id": "hn-51120884",
-      "title": "How LLMs work, an intuitive and visual guide",
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "author": "jonathanhuang",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-30T16:38:29Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (249 pontos · 38 comentários técnicos).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 82
-    },
-    {
-      "id": "hn-51117176",
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
-      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
-      "author": "hubraumhugo",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-30T10:37:45Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (310 pontos · 185 comentários técnicos).",
-      "topics": [
-        "qualidade"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 78
-    },
-    {
-      "id": "hn-51114459",
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-      "author": "fireflysentinel",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-30T04:39:27Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (1232 pontos · 528 comentários técnicos).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 82
-    },
-    {
       "id": "devto-5407935",
       "title": "Why I'm planning to use separate endpoints with shared logic for likes in Axion",
       "url": "https://dev.to/startupcafe/why-im-planning-to-use-separate-endpoints-with-shared-logic-for-likes-in-axion-k0j",
@@ -155,7 +274,7 @@
         "backend",
         "systemdesign"
       ],
-      "relevance": 82
+      "relevance": 83
     },
     {
       "id": "devto-5407718",
@@ -285,7 +404,7 @@
         "cicd",
         "productivity"
       ],
-      "relevance": 78
+      "relevance": 80
     },
     {
       "id": "devto-5401321",
@@ -346,6 +465,28 @@
         "Comunidade"
       ],
       "relevance": 77
+    },
+    {
+      "id": "devto-5399223",
+      "title": "Stop Letting LLMs Generate HTML: Declarative GenUI with A2UI, ADK, and React",
+      "url": "https://dev.to/playfulprogramming/stop-letting-llms-generate-html-declarative-genui-with-a2ui-adk-and-react-5f1l",
+      "author": "Luca Del Puppo",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-29T06:13:54Z",
+      "reading_time": 9,
+      "description": "Hey folks, How would you show the health of four services in a React application? Probably with a...",
+      "topics": [
+        "ia",
+        "fullstack"
+      ],
+      "tags": [
+        "a2ui",
+        "ai",
+        "react",
+        "typescript"
+      ],
+      "relevance": 81
     },
     {
       "id": "devto-5400018",
@@ -427,7 +568,7 @@
         "ai",
         "beginners"
       ],
-      "relevance": 68
+      "relevance": 69
     },
     {
       "id": "devto-5390977",
@@ -469,6 +610,27 @@
         "Comunidade"
       ],
       "relevance": 83
+    },
+    {
+      "id": "devto-5315336",
+      "title": "Beyond Simple Tutorials: Applying React to Real Engineering Problems - EV Charging Dashboard (Intro)",
+      "url": "https://dev.to/cathylai/beyond-simple-tutorials-applying-react-to-real-engineering-problems-ev-charging-dashboard-intro-48j3",
+      "author": "Cathy Lai",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-28T02:56:27Z",
+      "reading_time": 4,
+      "description": "You already know the core React primitives: local state, memo(), and TanStack Query for server state....",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "buildinpublic",
+        "react",
+        "webdev",
+        "frontend"
+      ],
+      "relevance": 72
     },
     {
       "id": "tabnews-4de7adad-80a2-4a4e-bcad-3e3ec90310ad",
@@ -574,70 +736,25 @@
       "relevance": 81
     },
     {
-      "id": "devto-5355785",
-      "title": "Plan, Act, Judge, Repair: A Loop for Reliable Multi-Agent Workflows",
-      "url": "https://dev.to/startupcafe/plan-act-judge-repair-a-loop-for-reliable-multi-agent-workflows-3aed",
-      "author": "Sam Amderson",
+      "id": "devto-5343421",
+      "title": "3 glowing UI pieces for your next website 🔥",
+      "url": "https://dev.to/m_ahmad/3-glowing-ui-pieces-for-your-next-website-3ngk",
+      "author": "Muhammad Ahmad",
       "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-12-24T07:14:24Z",
-      "reading_time": 7,
-      "description": "Your online store has a new desk lamp to sell. One AI agent reads the supplier's spec sheet and...",
+      "published_at": "2026-12-24T19:00:00Z",
+      "reading_time": 2,
+      "description": "Hey everyone 👋 Loading screens and colour pickers are usually the boring parts of a website. I...",
       "topics": [
-        "ia",
-        "arquitetura",
         "fullstack"
       ],
       "tags": [
-        "ai",
-        "python",
-        "agents",
-        "architecture"
-      ],
-      "relevance": 92
-    },
-    {
-      "id": "devto-5345150",
-      "title": "Payments That Can't Double-Charge: Idempotency Lessons From a Lesson Marketplace",
-      "url": "https://dev.to/naizi_online/payments-that-cant-double-charge-idempotency-lessons-from-a-lesson-marketplace-49hb",
-      "author": "Naizi AI",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-24T04:28:04Z",
-      "reading_time": 5,
-      "description": "Payments That Can't Double-Charge: Idempotency Lessons From a Lesson Marketplace Every...",
-      "topics": [
-        "arquitetura",
-        "fullstack"
-      ],
-      "tags": [
+        "react",
+        "css",
         "webdev",
-        "architecture",
-        "payments",
-        "backend"
+        "showdev"
       ],
-      "relevance": 80
-    },
-    {
-      "id": "devto-5353164",
-      "title": "A Gitmas Carol: A Holiday Gift for Devs, with Three Ghosts",
-      "url": "https://dev.to/necoz/a-gitmas-carol-a-holiday-gift-for-devs-with-three-ghosts-4am2",
-      "author": "Earl Grey",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-24T00:32:37Z",
-      "reading_time": 10,
-      "description": "Built with GitHub Copilot Fusion. The third ghost reads your TODOs. TL;DR: I built A Gitmas Carol...",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "ai",
-        "showdev",
-        "githubcopilot",
-        "buildinpublic"
-      ],
-      "relevance": 80
+      "relevance": 70
     },
     {
       "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
@@ -664,27 +781,6 @@
       "relevance": 98
     },
     {
-      "id": "devto-5352348",
-      "title": "CloudWatch now speaks OpenTelemetry. You might not need that Collector",
-      "url": "https://dev.to/ndcodes/cloudwatch-now-speaks-opentelemetry-you-might-not-need-that-collector-d6i",
-      "author": "Nnamdi Felix Ibe",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-23T21:27:59Z",
-      "reading_time": 2,
-      "description": "If the only job your OpenTelemetry Collector does is move CloudWatch logs to another tool, you may be...",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "aws",
-        "devops",
-        "discuss",
-        "monitoring"
-      ],
-      "relevance": 79
-    },
-    {
       "id": "cloudflareblog-aHR0cHM6Ly9ibG",
       "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
       "url": "https://blog.cloudflare.com/tepd-disaggregation/",
@@ -707,27 +803,6 @@
         "Infrastructure"
       ],
       "relevance": 98
-    },
-    {
-      "id": "devto-5351614",
-      "title": "Guilty Until Proven Innocent: The Customer Over Your Shoulder",
-      "url": "https://dev.to/tony_smith/guilty-until-proven-innocent-the-customer-over-your-shoulder-2jap",
-      "author": "Tony Smith",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-23T19:08:56Z",
-      "reading_time": 5,
-      "description": "In UK principles-based financial regulation, the goalposts move after the fact and personal...",
-      "topics": [
-        "arquitetura"
-      ],
-      "tags": [
-        "ai",
-        "architecture",
-        "discuss",
-        "regulation"
-      ],
-      "relevance": 75
     },
     {
       "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
