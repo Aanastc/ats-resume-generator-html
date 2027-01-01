@@ -1,223 +1,15 @@
 {
-  "updated_at": "2026-12-31T17:32:54.045Z",
-  "formatted_date": "31/12/2026, 14:32:54",
+  "updated_at": "2027-01-01T17:46:29.777Z",
+  "formatted_date": "01/01/2027, 14:46:29",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
-  "total_events": 76,
+  "total_events": 75,
   "counts": {
     "bh": 1,
-    "online_br": 1,
+    "online_br": 0,
     "online_global": 74,
     "hackathons": 24
   },
   "events": [
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "AI Support Triage Assistant on AWS: Lambda, DynamoDB and Bedrock (In Arabic)",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/ai-support-triage-assistant-on-aws-lambda-dynamo-db-and-bedrock-in-arabic-318022825",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2026-12-31T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "AI Support Triage Assistant on AWS: Lambda, DynamoDB and Bedrock (In Arabic) is happening on December 31, 2026, Online. More information: https://dev.events/conferences/ai-support-triage-assistant-on-aws-lambda-dynamo-db-and-bedrock-in-arabic-318022825",
-      "topics": [
-        "ia",
-        "cloud",
-        "comunidade"
-      ],
-      "tags": [
-        "Artificial Intelligence (AI)",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "Pause Café Linux : Dernière de l'année 2026",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/pause-cafe-linux-derniere-de-l-annee-2026-318025823",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2026-12-31T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Pause Café Linux : Dernière de l'année 2026 is happening on December 31, 2026, Online. More information: https://dev.events/conferences/pause-cafe-linux-derniere-de-l-annee-2026-318025823",
-      "topics": [
-        "cloud",
-        "comunidade"
-      ],
-      "tags": [
-        "Linux / OS",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "How to Cut Product Development Costs by up to 50%!",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/how-to-cut-product-development-costs-by-up-to-50-317957429",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2026-12-31T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "How to Cut Product Development Costs by up to 50%! is happening on December 31, 2026, Online. More information: https://dev.events/conferences/how-to-cut-product-development-costs-by-up-to-50-317957429",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "Product management",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devpost-32267",
-      "event_type": "hackathon",
-      "title": "Global Open source competition (Elite Coders Winter of Code)",
-      "organizer": "elite coders",
-      "url": "https://ecwoc.devpost.com/",
-      "registration_start": "2026-11-29T12:00:00Z",
-      "registration_deadline": "2026-12-31T23:59:00Z",
-      "start_date": "2026-11-29T12:00:00Z",
-      "end_date": "2026-12-31T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Temas: Beginner Friendly, Low/No Code, Open Ended",
-      "topics": [
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Beginner Friendly",
-        "Low/No Code",
-        "Open Ended"
-      ],
-      "price": "Gratuito",
-      "prize": "$ 0",
-      "source": "Devpost"
-    },
-    {
-      "id": "devpost-32134",
-      "event_type": "hackathon",
-      "title": "Dev Winter of Creativity",
-      "organizer": "Hackspire AI",
-      "url": "https://devwoc.devpost.com/",
-      "registration_start": "2026-12-02T12:00:00Z",
-      "registration_deadline": "2026-12-31T23:59:00Z",
-      "start_date": "2026-12-02T12:00:00Z",
-      "end_date": "2026-12-31T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Temas: Enterprise, Low/No Code, Productivity",
-      "topics": [
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Enterprise",
-        "Low/No Code",
-        "Productivity"
-      ],
-      "price": "Gratuito",
-      "prize": "$ 0",
-      "source": "Devpost"
-    },
-    {
-      "id": "devpost-32350",
-      "event_type": "hackathon",
-      "title": "CSAI RESEARCH | WINTER 26",
-      "organizer": "Cal Poly San Luis Obispo",
-      "url": "https://csai-research-winter-26.devpost.com/",
-      "registration_start": "2026-12-08T12:00:00Z",
-      "registration_deadline": "2026-12-31T23:59:00Z",
-      "start_date": "2026-12-08T12:00:00Z",
-      "end_date": "2026-12-31T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Temas: Machine Learning/AI",
-      "topics": [
-        "ia",
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Machine Learning/AI"
-      ],
-      "price": "Gratuito",
-      "prize": "$ 1,000",
-      "source": "Devpost"
-    },
-    {
-      "id": "devpost-31734",
-      "event_type": "hackathon",
-      "title": "305 CodeFest Edition December 2026 — 305Hackathons.vercel.app",
-      "organizer": "COLORSTACKatFIU",
-      "url": "https://305codefestdec2026.devpost.com/",
-      "registration_start": "2026-12-01T12:00:00Z",
-      "registration_deadline": "2026-12-31T23:59:00Z",
-      "start_date": "2026-12-01T12:00:00Z",
-      "end_date": "2026-12-31T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Temas: Beginner Friendly, Cybersecurity, Education",
-      "topics": [
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Beginner Friendly",
-        "Cybersecurity",
-        "Education"
-      ],
-      "price": "Gratuito",
-      "prize": "$ 0",
-      "source": "Devpost"
-    },
-    {
-      "id": "devpost-27097",
-      "event_type": "hackathon",
-      "title": "evensonarisnord",
-      "organizer": "HoustonHacks2026",
-      "url": "https://evensonarisnord.devpost.com/",
-      "registration_start": "2026-12-31T23:59:00Z",
-      "registration_deadline": "2026-12-31T23:59:00Z",
-      "start_date": "2026-12-31T23:59:00Z",
-      "end_date": "2026-12-31T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Temas: Communication, Databases",
-      "topics": [
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Communication",
-        "Databases"
-      ],
-      "price": "Gratuito",
-      "prize": "$ 150",
-      "source": "Devpost"
-    },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
@@ -271,6 +63,33 @@
       "source": "Devpost"
     },
     {
+      "id": "devpost-32134",
+      "event_type": "hackathon",
+      "title": "Dev Winter of Creativity",
+      "organizer": "Hackspire AI",
+      "url": "https://devwoc.devpost.com/",
+      "registration_start": "2026-12-02T12:00:00Z",
+      "registration_deadline": "2027-01-02T23:59:00Z",
+      "start_date": "2026-12-02T12:00:00Z",
+      "end_date": "2027-01-02T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Temas: Enterprise, Low/No Code, Productivity",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Enterprise",
+        "Low/No Code",
+        "Productivity"
+      ],
+      "price": "Gratuito",
+      "prize": "$ 0",
+      "source": "Devpost"
+    },
+    {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
       "title": "IVGDA NW Suburbs Meetup - DISCORD",
@@ -289,31 +108,6 @@
       ],
       "tags": [
         "Tech",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "[Online] Database Weekend 2027 - 1a edição: SQL Server, PostgreSQL, MySQL...",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/online-database-weekend-2027-1a-edicao-sql-server-postgre-sql-my-sql-317948575",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-01-03T12:00:00Z",
-      "end_date": null,
-      "mode": "online_br",
-      "location": "🌐 Online • Português (BR)",
-      "venue": "",
-      "description": "[Online] Database Weekend 2027 - 1a edição: SQL Server, PostgreSQL, MySQL... is happening on January 3, 2027, Online. More information: https://dev.events/conferences/online-database-weekend-2027-1a-edicao-sql-server-postgre-sql-my-sql-317948575",
-      "topics": [
-        "arquitetura",
-        "comunidade"
-      ],
-      "tags": [
-        "Data / Database",
         "meetup"
       ],
       "price": "",
@@ -344,34 +138,6 @@
       ],
       "price": "Gratuito",
       "prize": "$CAD 1,900",
-      "source": "Devpost"
-    },
-    {
-      "id": "devpost-32483",
-      "event_type": "hackathon",
-      "title": "UEC BuildFest",
-      "organizer": "not yet",
-      "url": "https://uec-buildfest.devpost.com/",
-      "registration_start": "2026-12-27T12:00:00Z",
-      "registration_deadline": "2027-01-03T23:59:00Z",
-      "start_date": "2026-12-27T12:00:00Z",
-      "end_date": "2027-01-03T23:59:00Z",
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Hackathon (Inscrições abertas) · Temas: Blockchain, Cybersecurity, Machine Learning/AI",
-      "topics": [
-        "ia",
-        "hackathon"
-      ],
-      "tags": [
-        "Hackathon",
-        "Blockchain",
-        "Cybersecurity",
-        "Machine Learning/AI"
-      ],
-      "price": "Gratuito",
-      "prize": "₹ 0",
       "source": "Devpost"
     },
     {
@@ -485,6 +251,30 @@
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
+      "title": "How Non-Techies Can Launch Successful Tech Startups",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/how-non-techies-can-launch-successful-tech-startups-317866164",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2027-01-06T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "How Non-Techies Can Launch Successful Tech Startups is happening on January 6, 2027, Online. More information: https://dev.events/conferences/how-non-techies-can-launch-successful-tech-startups-317866164",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "Tech",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
       "title": "Silicon Valley Business Networking (Online)",
       "organizer": "Dev.events",
       "url": "https://dev.events/conferences/silicon-valley-business-networking-online-srmjhtykccbjb",
@@ -560,6 +350,30 @@
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
+      "title": "How to Cut Product Development Costs by up to 50%!",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/how-to-cut-product-development-costs-by-up-to-50-snsswsykccbkb",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2027-01-07T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "How to Cut Product Development Costs by up to 50%! is happening on January 7, 2027, Online. More information: https://dev.events/conferences/how-to-cut-product-development-costs-by-up-to-50-snsswsykccbkb",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "Product management",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
       "title": "Online: Turning on the lights in dark factories - by Doron Tsur",
       "organizer": "Dev.events",
       "url": "https://dev.events/conferences/online-turning-on-the-lights-in-dark-factories-by-doron-tsur-317894245",
@@ -580,6 +394,33 @@
       ],
       "price": "",
       "source": "Dev.events"
+    },
+    {
+      "id": "devpost-32237",
+      "event_type": "hackathon",
+      "title": "New years goal hackothon",
+      "organizer": "shrimat koti",
+      "url": "https://thanksgiving-code.devpost.com/",
+      "registration_start": "2027-01-01T12:00:00Z",
+      "registration_deadline": "2027-01-07T23:59:00Z",
+      "start_date": "2027-01-01T12:00:00Z",
+      "end_date": "2027-01-07T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Temas: Education, Productivity, Social Good",
+      "topics": [
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Education",
+        "Productivity",
+        "Social Good"
+      ],
+      "price": "Gratuito",
+      "prize": "$ 0",
+      "source": "Devpost"
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
@@ -685,6 +526,30 @@
       "price": "Gratuito",
       "prize": "$ 10,000",
       "source": "Devpost"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "Weekly Dev Chat",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/weekly-dev-chat-317935420",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2027-01-12T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Weekly Dev Chat is happening on January 12, 2027, Online. More information: https://dev.events/conferences/weekly-dev-chat-317935420",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "Tech",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
@@ -802,6 +667,55 @@
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "regular NixOS Meetup @internet is happening on January 13, 2027, Online. More information: https://dev.events/conferences/regular-nix-os-meetup-internet-317947477",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "Tech",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "AI Unleashed Summit!",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/ai-unleashed-summit-317957840",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2027-01-14T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "AI Unleashed Summit! is happening on January 14, 2027, Online. More information: https://dev.events/conferences/ai-unleashed-summit-317957840",
+      "topics": [
+        "ia",
+        "comunidade"
+      ],
+      "tags": [
+        "Artificial Intelligence (AI)",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "GitLab Community Office Hours",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/git-lab-community-office-hours-317959590",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2027-01-14T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "GitLab Community Office Hours is happening on January 14, 2027, Online. More information: https://dev.events/conferences/git-lab-community-office-hours-317959590",
       "topics": [
         "comunidade"
       ],
@@ -998,6 +912,34 @@
       "source": "Devpost"
     },
     {
+      "id": "devpost-32031",
+      "event_type": "hackathon",
+      "title": "Steel City Codes Healthcare Hackathon",
+      "organizer": "Steel City Codes",
+      "url": "https://scc-healthcare-hackathon.devpost.com/",
+      "registration_start": "2027-01-01T12:00:00Z",
+      "registration_deadline": "2027-01-15T23:59:00Z",
+      "start_date": "2027-01-01T12:00:00Z",
+      "end_date": "2027-01-15T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Temas: Beginner Friendly, Health, Machine Learning/AI",
+      "topics": [
+        "ia",
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Beginner Friendly",
+        "Health",
+        "Machine Learning/AI"
+      ],
+      "price": "Gratuito",
+      "prize": "$ 680",
+      "source": "Devpost"
+    },
+    {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
       "title": "IVGDA NW Suburbs Meetup - DISCORD",
@@ -1127,28 +1069,32 @@
       "source": "Devpost"
     },
     {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "Regular Monthly Meetup",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/regular-monthly-meetup-gqqsgtykccbcc",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-01-21T12:00:00Z",
-      "end_date": null,
+      "id": "devpost-32483",
+      "event_type": "hackathon",
+      "title": "UEC BuildFest",
+      "organizer": "not yet",
+      "url": "https://uec-buildfest.devpost.com/",
+      "registration_start": "2026-12-27T12:00:00Z",
+      "registration_deadline": "2027-01-20T23:59:00Z",
+      "start_date": "2026-12-27T12:00:00Z",
+      "end_date": "2027-01-20T23:59:00Z",
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "Regular Monthly Meetup is happening on January 21, 2027, Online. More information: https://dev.events/conferences/regular-monthly-meetup-gqqsgtykccbcc",
+      "description": "Hackathon (Inscrições abertas) · Temas: Blockchain, Cybersecurity, Machine Learning/AI",
       "topics": [
-        "comunidade"
+        "ia",
+        "hackathon"
       ],
       "tags": [
-        "Tech",
-        "meetup"
+        "Hackathon",
+        "Blockchain",
+        "Cybersecurity",
+        "Machine Learning/AI"
       ],
-      "price": "",
-      "source": "Dev.events"
+      "price": "Gratuito",
+      "prize": "₹ 0",
+      "source": "Devpost"
     },
     {
       "id": "devpost-32230",
@@ -1206,28 +1152,60 @@
       "source": "Devpost"
     },
     {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "The Weekly Function",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/the-weekly-function-nnbqbvykccbhc",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-01-26T12:00:00Z",
-      "end_date": null,
+      "id": "devpost-32423",
+      "event_type": "hackathon",
+      "title": "Learn AR with SPECS",
+      "organizer": "Devpost",
+      "url": "https://learn-specs.devpost.com/",
+      "registration_start": "2026-12-22T12:00:00Z",
+      "registration_deadline": "2027-01-25T23:59:00Z",
+      "start_date": "2026-12-22T12:00:00Z",
+      "end_date": "2027-01-25T23:59:00Z",
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "The Weekly Function is happening on January 26, 2027, Online. More information: https://dev.events/conferences/the-weekly-function-nnbqbvykccbhc",
+      "description": "Hackathon (Inscrições abertas) · Temas: AR/VR, Machine Learning/AI, Design",
       "topics": [
-        "comunidade"
+        "ia",
+        "hackathon"
       ],
       "tags": [
-        "Tech",
-        "meetup"
+        "Hackathon",
+        "AR/VR",
+        "Machine Learning/AI",
+        "Design"
       ],
-      "price": "",
-      "source": "Dev.events"
+      "price": "Gratuito",
+      "prize": "$ 2,500",
+      "source": "Devpost"
+    },
+    {
+      "id": "devpost-31893",
+      "event_type": "hackathon",
+      "title": "Twilio Voice AI Hackathon",
+      "organizer": "Twilio",
+      "url": "https://twilio.devpost.com/",
+      "registration_start": "2026-12-01T12:00:00Z",
+      "registration_deadline": "2027-01-25T23:59:00Z",
+      "start_date": "2026-12-01T12:00:00Z",
+      "end_date": "2027-01-25T23:59:00Z",
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Hackathon (Inscrições abertas) · Temas: Machine Learning/AI, Communication, Voice skills",
+      "topics": [
+        "ia",
+        "hackathon"
+      ],
+      "tags": [
+        "Hackathon",
+        "Machine Learning/AI",
+        "Communication",
+        "Voice skills"
+      ],
+      "price": "Gratuito",
+      "prize": "$ 30,000",
+      "source": "Devpost"
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
@@ -1256,17 +1234,41 @@
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
-      "title": "Virtual Project Team Hack Night",
+      "title": "Chat about Dev+Ops over Morning (Coffee|Tea)",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/virtual-project-team-hack-night-317832374",
+      "url": "https://dev.events/conferences/chat-about-dev-ops-over-morning-coffee-tea-316562016",
       "registration_start": null,
       "registration_deadline": null,
-      "start_date": "2027-01-27T12:00:00Z",
+      "start_date": "2027-01-28T12:00:00Z",
       "end_date": null,
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "Virtual Project Team Hack Night is happening on January 27, 2027, Online. More information: https://dev.events/conferences/virtual-project-team-hack-night-317832374",
+      "description": "Chat about Dev+Ops over Morning (Coffee|Tea) is happening on January 28, 2027, Online. More information: https://dev.events/conferences/chat-about-dev-ops-over-morning-coffee-tea-316562016",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "Tech",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "Virtual Fishers Code and Coffee",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/virtual-fishers-code-and-coffee-vkwkvrykccblc",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2027-01-28T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Virtual Fishers Code and Coffee is happening on January 28, 2027, Online. More information: https://dev.events/conferences/virtual-fishers-code-and-coffee-vkwkvrykccblc",
       "topics": [
         "comunidade"
       ],
@@ -1328,23 +1330,23 @@
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
-      "title": "MLIP2026",
+      "title": "Rust Hack and Learn",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/mlip-2026-sogzvieq",
+      "url": "https://dev.events/conferences/rust-hack-and-learn-317971692",
       "registration_start": null,
       "registration_deadline": null,
-      "start_date": "2027-02-27T12:00:00Z",
+      "start_date": "2027-02-25T12:00:00Z",
       "end_date": null,
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "MLIP2026 is happening on February 27, 2027 in Hyderabad, India, Asia and Online. More information: https://dev.events/conferences/mlip-2026-sogzvieq",
+      "description": "Rust Hack and Learn is happening on February 25, 2027, Online. More information: https://dev.events/conferences/rust-hack-and-learn-317971692",
       "topics": [
-        "ia"
+        "comunidade"
       ],
       "tags": [
-        "Machine Learning (ML)",
-        "conference"
+        "Rust",
+        "meetup"
       ],
       "price": "",
       "source": "Dev.events"
@@ -1516,30 +1518,6 @@
       ],
       "tags": [
         "Game dev",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "Business Agility and Innovation IC Agile Certified",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/business-agility-and-innovation-ic-agile-certified-rxtphtykcgbkc",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-04-27T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Business Agility and Innovation IC Agile Certified is happening on April 27, 2027, Online. More information: https://dev.events/conferences/business-agility-and-innovation-ic-agile-certified-rxtphtykcgbkc",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "Agile",
         "meetup"
       ],
       "price": "",

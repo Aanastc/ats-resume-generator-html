@@ -1,50 +1,56 @@
 {
-  "updated_at": "2026-12-31T17:32:54.771Z",
-  "formatted_date": "31/12/2026, 14:32:54",
+  "updated_at": "2027-01-01T17:46:30.604Z",
+  "formatted_date": "01/01/2027, 14:46:30",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
-  "total_articles": 65,
+  "total_articles": 63,
   "counts": {
     "pt": 9,
-    "en": 56
+    "en": 54
   },
   "articles": [
     {
-      "id": "hn-51133791",
-      "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
-      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
-      "author": "saltysalt",
-      "source": "Hacker News",
+      "id": "devto-5412502",
+      "title": "Stale Feature Flags: Seven Tills Took 10% Off. One Took It Personally",
+      "url": "https://dev.to/thethirdcup/stale-feature-flags-seven-tills-took-10-off-one-took-it-personally-15gf",
+      "author": "Shubhra Pokhariya",
+      "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-12-31T15:09:24Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (115 pontos · 108 comentários técnicos).",
+      "published_at": "2027-01-01T15:13:02Z",
+      "reading_time": 4,
+      "description": "On New Year's Day, the owner switched on one thing: 10% off. Seven tills took 10% off. Till eight...",
       "topics": [
-        "ia"
+        "cloud",
+        "qualidade"
       ],
       "tags": [
-        "Engenharia",
-        "Trending"
+        "discuss",
+        "testing",
+        "devops",
+        "programming"
       ],
-      "relevance": 80
+      "relevance": 84
     },
     {
-      "id": "hn-51133672",
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "author": "ff00rr",
-      "source": "Hacker News",
+      "id": "devto-5430747",
+      "title": "DevSecOps Full Course on AWS: The Plan, the Tools and a Safe Budget",
+      "url": "https://dev.to/aws-builders/devsecops-full-course-on-aws-the-plan-the-tools-and-a-safe-budget-1c6p",
+      "author": "Sarvar Nadaf",
+      "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-12-31T15:01:25Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (643 pontos · 262 comentários técnicos).",
+      "published_at": "2027-01-01T09:08:18Z",
+      "reading_time": 7,
+      "description": "Start here. The whole DevSecOps pipeline we build on AWS with 38 open source tools, what it costs, and a safe AWS account with root MFA and a $10 budget alert.",
       "topics": [
-        "ia"
+        "cloud",
+        "qualidade"
       ],
       "tags": [
-        "Engenharia",
-        "Trending"
+        "devsecops",
+        "aws",
+        "devops",
+        "discuss"
       ],
-      "relevance": 82
+      "relevance": 83
     },
     {
       "id": "tabnews-6067c00a-1403-443d-8657-1b708ae3d767",
@@ -55,7 +61,7 @@
       "lang": "pt",
       "published_at": "2026-12-31T14:21:00.551Z",
       "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (4 tabcoins).",
+      "description": "Discussão técnica na comunidade TabNews (5 tabcoins).",
       "topics": [
         "ia"
       ],
@@ -63,83 +69,28 @@
         "Brasil",
         "Comunidade"
       ],
-      "relevance": 78
+      "relevance": 79
     },
     {
-      "id": "hn-51132673",
-      "title": "Unrequested \"safety\" changes by Claude",
-      "url": "https://claude-safety-audit.hambonethewise.workers.dev",
-      "author": "Alifatisk",
-      "source": "Hacker News",
+      "id": "devto-5421219",
+      "title": "What my systemd timer does that my cron job didn't",
+      "url": "https://dev.to/alexgeorgiev17/what-my-systemd-timer-does-that-my-cron-job-didnt-52k6",
+      "author": "Alex Georgiev",
+      "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-12-31T13:49:01Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (48 pontos · 11 comentários técnicos).",
+      "published_at": "2026-12-31T11:00:00Z",
+      "reading_time": 8,
+      "description": "I replaced a one-line cron job with a systemd timer and measured what actually changed: a 90-second job overlapped itself every 60 seconds under cron but never did under systemd, and four missed ticks vanished under cron while systemd caught up exactly once.",
       "topics": [
-        "ia"
+        "cloud"
       ],
       "tags": [
-        "Engenharia",
-        "Trending"
+        "systemd",
+        "cron",
+        "linux",
+        "devops"
       ],
-      "relevance": 78
-    },
-    {
-      "id": "hn-51131787",
-      "title": "Performance Prompts",
-      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-      "author": "mfrw",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-31T12:15:39Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (176 pontos · 31 comentários técnicos).",
-      "topics": [
-        "qualidade"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 77
-    },
-    {
-      "id": "hn-51130170",
-      "title": "Claude Sift Beacon Evidence",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "author": "jacquesm",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-31T08:50:46Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (1131 pontos · 401 comentários técnicos).",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 82
-    },
-    {
-      "id": "hn-51129807",
-      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-      "author": "_ZeD_",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-31T07:49:12Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (194 pontos · 59 comentários técnicos).",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 76
+      "relevance": 75
     },
     {
       "id": "devto-5418911",
@@ -255,6 +206,68 @@
       "relevance": 100
     },
     {
+      "id": "devto-5413824",
+      "title": "React in 2027: Start From Scratch the Right Way (+ Cheat Sheet)",
+      "url": "https://dev.to/parsajiravand/react-in-2027-start-from-scratch-the-right-way-cheat-sheet-30b7",
+      "author": "Parsa J",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-30T10:10:20Z",
+      "reading_time": 11,
+      "description": "React in 2027, set up properly: which starter to pick, what the compiler really does, the AGENTS.md rules your AI needs, five bets for the year, and a cheat sheet.",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "react",
+        "javascript",
+        "webdev",
+        "ai"
+      ],
+      "relevance": 70
+    },
+    {
+      "id": "devto-5413819",
+      "title": "Idempotency Keys: Making a Retry Safe to Repeat",
+      "url": "https://dev.to/parsajiravand/idempotency-keys-making-a-retry-safe-to-repeat-326l",
+      "author": "Parsa J",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-30T10:09:49Z",
+      "reading_time": 15,
+      "description": "A retried POST can double-charge a customer when the server can't tell a repeat from new. How idempotency keys fix that, plus a copy-paste cheat sheet.",
+      "topics": [
+        "arquitetura",
+        "fullstack"
+      ],
+      "tags": [
+        "architecture",
+        "node",
+        "typescript",
+        "tutorial"
+      ],
+      "relevance": 80
+    },
+    {
+      "id": "hn-51114742",
+      "title": "Lisp Interpreter in SQL (2025)",
+      "url": "https://explainextended.com/2025/12/31/happy-new-year-17/",
+      "author": "turtleyacht",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-30T05:17:55Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (55 pontos · 0 comentários técnicos).",
+      "topics": [
+        "arquitetura"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 79
+    },
+    {
       "id": "devto-5407935",
       "title": "Why I'm planning to use separate endpoints with shared logic for likes in Axion",
       "url": "https://dev.to/startupcafe/why-im-planning-to-use-separate-endpoints-with-shared-logic-for-likes-in-axion-k0j",
@@ -318,7 +331,7 @@
         "devops",
         "discuss"
       ],
-      "relevance": 88
+      "relevance": 89
     },
     {
       "id": "tabnews-ff47015c-b03e-45e2-afbf-8a9dd55a2fcb",
@@ -329,7 +342,7 @@
       "lang": "pt",
       "published_at": "2026-12-29T15:36:46.331Z",
       "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (2 tabcoins).",
+      "description": "Discussão técnica na comunidade TabNews (3 tabcoins).",
       "topics": [
         "fullstack",
         "qualidade"
@@ -692,69 +705,25 @@
       "relevance": 74
     },
     {
-      "id": "devto-5371590",
-      "title": "When Do Multi-Agent Systems Suffer From Communication Overhead and Coordination Failure?",
-      "url": "https://dev.to/kami_butt_69b922ade8de012/when-do-multi-agent-systems-suffer-from-communication-overhead-and-coordination-failure-dkd",
-      "author": "Agentic Affairs",
+      "id": "devto-5370925",
+      "title": "How Many Times Should an AI Agent Loop? Run Two Rounds and Stop",
+      "url": "https://dev.to/gde/how-many-times-should-an-ai-agent-loop-run-two-rounds-and-stop-5bb4",
+      "author": "xbill",
       "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-12-25T21:56:34Z",
-      "reading_time": 3,
-      "description": "Adding agents is the easiest way to look sophisticated while making your system slower, pricier, and...",
+      "published_at": "2026-12-25T19:40:55Z",
+      "reading_time": 7,
+      "description": "A research agent and a critic can go round all day. Counting facts over 60 courses with Gemma 4 E2B on a laptop CPU, the second round adds something and the third almost nothing. What to set, what it costs in time, and what to check in the result.",
       "topics": [
-        "ia",
-        "cloud"
+        "ia"
       ],
       "tags": [
+        "gemma",
+        "adk",
         "ai",
-        "agents",
-        "programming",
-        "devops"
+        "agents"
       ],
-      "relevance": 86
-    },
-    {
-      "id": "devto-5364583",
-      "title": "Checking which Debian and Ubuntu releases got the anacron backdoor",
-      "url": "https://dev.to/alexgeorgiev17/checking-which-debian-and-ubuntu-releases-got-the-anacron-backdoor-3hk",
-      "author": "Alex Georgiev",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-25T11:00:00Z",
-      "reading_time": 8,
-      "description": "I traced CVE-2026-159651 through every current Debian and Ubuntu release myself. Only one of them still ships it, unpatched, right now.",
-      "topics": [
-        "cloud",
-        "qualidade"
-      ],
-      "tags": [
-        "security",
-        "linux",
-        "debian",
-        "devops"
-      ],
-      "relevance": 81
-    },
-    {
-      "id": "devto-5343421",
-      "title": "3 glowing UI pieces for your next website 🔥",
-      "url": "https://dev.to/m_ahmad/3-glowing-ui-pieces-for-your-next-website-3ngk",
-      "author": "Muhammad Ahmad",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-24T19:00:00Z",
-      "reading_time": 2,
-      "description": "Hey everyone 👋 Loading screens and colour pickers are usually the boring parts of a website. I...",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "react",
-        "css",
-        "webdev",
-        "showdev"
-      ],
-      "relevance": 70
+      "relevance": 77
     },
     {
       "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
