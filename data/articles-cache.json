@@ -1,56 +1,97 @@
 {
-  "updated_at": "2027-01-01T17:46:30.604Z",
-  "formatted_date": "01/01/2027, 14:46:30",
+  "updated_at": "2027-01-02T16:40:02.636Z",
+  "formatted_date": "02/01/2027, 13:40:02",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
-  "total_articles": 63,
+  "total_articles": 64,
   "counts": {
-    "pt": 9,
-    "en": 54
+    "pt": 11,
+    "en": 53
   },
   "articles": [
     {
-      "id": "devto-5412502",
-      "title": "Stale Feature Flags: Seven Tills Took 10% Off. One Took It Personally",
-      "url": "https://dev.to/thethirdcup/stale-feature-flags-seven-tills-took-10-off-one-took-it-personally-15gf",
-      "author": "Shubhra Pokhariya",
+      "id": "devto-5440569",
+      "title": "90% of You Are Over-Engineering a CRUD App and Calling It \"Architecture\"",
+      "url": "https://dev.to/united-nations/90-of-you-are-over-engineering-a-crud-app-and-calling-it-architecture-1edd",
+      "author": "Rizwan Rahim Chowdhury",
       "source": "DEV.to",
       "lang": "en",
-      "published_at": "2027-01-01T15:13:02Z",
-      "reading_time": 4,
-      "description": "On New Year's Day, the owner switched on one thing: 10% off. Seven tills took 10% off. Till eight...",
+      "published_at": "2027-01-02T14:36:22Z",
+      "reading_time": 2,
+      "description": "Let’s just say the quiet part out loud because my eyes are physically hurting from reviewing...",
       "topics": [
-        "cloud",
-        "qualidade"
+        "arquitetura"
       ],
       "tags": [
         "discuss",
-        "testing",
-        "devops",
+        "architecture",
+        "webdev",
         "programming"
       ],
-      "relevance": 84
+      "relevance": 76
     },
     {
-      "id": "devto-5430747",
-      "title": "DevSecOps Full Course on AWS: The Plan, the Tools and a Safe Budget",
-      "url": "https://dev.to/aws-builders/devsecops-full-course-on-aws-the-plan-the-tools-and-a-safe-budget-1c6p",
-      "author": "Sarvar Nadaf",
+      "id": "hn-51154827",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "author": "simonw",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2027-01-02T01:14:47Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (392 pontos · 194 comentários técnicos).",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 82
+    },
+    {
+      "id": "devto-5278124",
+      "title": "How to Read Python MLflow Expectations in TypeScript Without Losing false",
+      "url": "https://dev.to/gde/how-to-read-python-mlflow-expectations-in-typescript-without-losing-false-hhn",
+      "author": "Raju Dandigam",
       "source": "DEV.to",
       "lang": "en",
-      "published_at": "2027-01-01T09:08:18Z",
-      "reading_time": 7,
-      "description": "Start here. The whole DevSecOps pipeline we build on AWS with 38 open source tools, what it costs, and a safe AWS account with root MFA and a $10 budget alert.",
+      "published_at": "2027-01-01T15:15:00Z",
+      "reading_time": 4,
+      "description": "A Python test writes false as the expected answer. A second line writes true as feedback. Both rows...",
       "topics": [
-        "cloud",
+        "fullstack",
         "qualidade"
       ],
       "tags": [
-        "devsecops",
-        "aws",
-        "devops",
-        "discuss"
+        "typescript",
+        "python",
+        "mlflow",
+        "testing"
       ],
-      "relevance": 83
+      "relevance": 77
+    },
+    {
+      "id": "devto-5278123",
+      "title": "When Should a Local Agent Test Write MLflow Feedback?",
+      "url": "https://dev.to/gde/when-should-a-local-agent-test-write-mlflow-feedback-18kc",
+      "author": "Raju Dandigam",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-31T15:14:00Z",
+      "reading_time": 5,
+      "description": "A “preview only” button should prepare a message without sending it. Suppose your test records each...",
+      "topics": [
+        "cloud",
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "typescript",
+        "testing",
+        "observability",
+        "mlflow"
+      ],
+      "relevance": 87
     },
     {
       "id": "tabnews-6067c00a-1403-443d-8657-1b708ae3d767",
@@ -61,7 +102,7 @@
       "lang": "pt",
       "published_at": "2026-12-31T14:21:00.551Z",
       "reading_time": null,
-      "description": "Discussão técnica na comunidade TabNews (5 tabcoins).",
+      "description": "Discussão técnica na comunidade TabNews (6 tabcoins).",
       "topics": [
         "ia"
       ],
@@ -70,27 +111,6 @@
         "Comunidade"
       ],
       "relevance": 79
-    },
-    {
-      "id": "devto-5421219",
-      "title": "What my systemd timer does that my cron job didn't",
-      "url": "https://dev.to/alexgeorgiev17/what-my-systemd-timer-does-that-my-cron-job-didnt-52k6",
-      "author": "Alex Georgiev",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-31T11:00:00Z",
-      "reading_time": 8,
-      "description": "I replaced a one-line cron job with a systemd timer and measured what actually changed: a 90-second job overlapped itself every 60 seconds under cron but never did under systemd, and four missed ticks vanished under cron while systemd caught up exactly once.",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "systemd",
-        "cron",
-        "linux",
-        "devops"
-      ],
-      "relevance": 75
     },
     {
       "id": "devto-5418911",
@@ -206,25 +226,27 @@
       "relevance": 100
     },
     {
-      "id": "devto-5413824",
-      "title": "React in 2027: Start From Scratch the Right Way (+ Cheat Sheet)",
-      "url": "https://dev.to/parsajiravand/react-in-2027-start-from-scratch-the-right-way-cheat-sheet-30b7",
-      "author": "Parsa J",
+      "id": "devto-5278122",
+      "title": "A Clean MLflow Preview Can Still Hide the Original Input",
+      "url": "https://dev.to/gde/a-clean-mlflow-preview-can-still-hide-the-original-input-921",
+      "author": "Raju Dandigam",
       "source": "DEV.to",
       "lang": "en",
-      "published_at": "2026-12-30T10:10:20Z",
-      "reading_time": 11,
-      "description": "React in 2027, set up properly: which starter to pick, what the compiler really does, the AGENTS.md rules your AI needs, five bets for the year, and a cheat sheet.",
+      "published_at": "2026-12-30T14:56:00Z",
+      "reading_time": 4,
+      "description": "Read the request preview on two MLflow traces. The first says “support request.” The second says...",
       "topics": [
-        "fullstack"
+        "cloud",
+        "fullstack",
+        "qualidade"
       ],
       "tags": [
-        "react",
-        "javascript",
-        "webdev",
-        "ai"
+        "typescript",
+        "mlflow",
+        "observability",
+        "testing"
       ],
-      "relevance": 70
+      "relevance": 87
     },
     {
       "id": "devto-5413819",
@@ -247,25 +269,6 @@
         "tutorial"
       ],
       "relevance": 80
-    },
-    {
-      "id": "hn-51114742",
-      "title": "Lisp Interpreter in SQL (2025)",
-      "url": "https://explainextended.com/2025/12/31/happy-new-year-17/",
-      "author": "turtleyacht",
-      "source": "Hacker News",
-      "lang": "en",
-      "published_at": "2026-12-30T05:17:55Z",
-      "reading_time": null,
-      "description": "Em destaque no Hacker News (55 pontos · 0 comentários técnicos).",
-      "topics": [
-        "arquitetura"
-      ],
-      "tags": [
-        "Engenharia",
-        "Trending"
-      ],
-      "relevance": 79
     },
     {
       "id": "devto-5407935",
@@ -354,6 +357,28 @@
       "relevance": 78
     },
     {
+      "id": "devto-5278121",
+      "title": "Why Does MLflow Return Empty Spans? A TypeScript Reproduction",
+      "url": "https://dev.to/gde/why-does-mlflow-return-empty-spans-a-typescript-reproduction-32mj",
+      "author": "Raju Dandigam",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-29T14:32:00Z",
+      "reading_time": 4,
+      "description": "Five traces came back from MLflow. Every one had a request ID. Every one also had an empty data.spans...",
+      "topics": [
+        "fullstack",
+        "qualidade"
+      ],
+      "tags": [
+        "typescript",
+        "mlflow",
+        "debugging",
+        "webdev"
+      ],
+      "relevance": 77
+    },
+    {
       "id": "devto-5305822",
       "title": "Revisiting MicroPython: What Survives When the Power Goes Out?",
       "url": "https://dev.to/kenwalger/revisiting-micropython-what-survives-when-the-power-goes-out-43d8",
@@ -397,49 +422,6 @@
         "architecture"
       ],
       "relevance": 95
-    },
-    {
-      "id": "devto-5404602",
-      "title": "CI/CD is underrated",
-      "url": "https://dev.to/thomasbnt/cicd-is-underrated-40j9",
-      "author": "Thomas Bonnet",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-29T12:15:15Z",
-      "reading_time": 4,
-      "description": "Every CI/CD pipeline runs. Few are really optimized. 15-minute workflows that could take 3, runners...",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "devops",
-        "github",
-        "cicd",
-        "productivity"
-      ],
-      "relevance": 80
-    },
-    {
-      "id": "devto-5401321",
-      "title": "Four lines in OpenSSH's changelog I decided to test",
-      "url": "https://dev.to/alexgeorgiev17/four-lines-in-opensshs-changelog-i-decided-to-test-27i8",
-      "author": "Alex Georgiev",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-29T11:00:00Z",
-      "reading_time": 7,
-      "description": "OpenSSH 10.7 landed with more fixes than all of 2025 combined. I built both versions from source and found an exact 2048-key cap in ssh-agent, a closed shell-injection path in sftp, and one change that can silently break automated deployments.",
-      "topics": [
-        "cloud",
-        "qualidade"
-      ],
-      "tags": [
-        "openssh",
-        "security",
-        "linux",
-        "devops"
-      ],
-      "relevance": 81
     },
     {
       "id": "tabnews-b2a0c6ab-fc4b-4da3-925e-32b16dfc7faa",
@@ -544,6 +526,25 @@
       "relevance": 77
     },
     {
+      "id": "hn-51092557",
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "author": "wondersky",
+      "source": "Hacker News",
+      "lang": "en",
+      "published_at": "2026-12-28T19:09:21Z",
+      "reading_time": null,
+      "description": "Em destaque no Hacker News (315 pontos · 90 comentários técnicos).",
+      "topics": [
+        "cloud"
+      ],
+      "tags": [
+        "Engenharia",
+        "Trending"
+      ],
+      "relevance": 82
+    },
+    {
       "id": "tabnews-e3f7b816-fe21-4176-9b32-eb1eed926597",
       "title": "Pitch: Criei duas Agent Skills em Node (zero dependências) para cortar o desperdício de tokens no Claude Code, Cursor e Antigravity",
       "url": "https://www.tabnews.com.br/saulopatrick/criei-duas-agent-skills-em-node-zero-dependencias-para-cortar-o-desperdicio-de-tokens-no-claude-code-cursor-e-antigravity",
@@ -584,27 +585,6 @@
       "relevance": 69
     },
     {
-      "id": "devto-5390977",
-      "title": "What happens when you resize a running DigitalOcean Droplet",
-      "url": "https://dev.to/alexgeorgiev17/what-happens-when-you-resize-a-running-digitalocean-droplet-1jon",
-      "author": "Alex Georgiev",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-28T09:51:22Z",
-      "reading_time": 6,
-      "description": "I resized a DigitalOcean Droplet while it was still switched on. DigitalOcean powered it off itself, resized it in under three minutes, and left it off, with no manual shutdown step needed.",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "digitalocean",
-        "api",
-        "devops",
-        "cloud"
-      ],
-      "relevance": 75
-    },
-    {
       "id": "tabnews-1e2387a4-50ae-4202-b67b-866886735933",
       "title": "Pitch: Lancei o Atalaia v0.1.0: watchdog open source (MIT) para agentes de IA em produção com alertas grátis e LGPD-by-design",
       "url": "https://www.tabnews.com.br/brunomachadonoronhacreator/lancei-o-atalaia-v0-1-0-watchdog-open-source-mit-para-agentes-de-ia-em-producao-com-alertas-gratis-e-lgpd-by-design",
@@ -625,27 +605,6 @@
       "relevance": 83
     },
     {
-      "id": "devto-5315336",
-      "title": "Beyond Simple Tutorials: Applying React to Real Engineering Problems - EV Charging Dashboard (Intro)",
-      "url": "https://dev.to/cathylai/beyond-simple-tutorials-applying-react-to-real-engineering-problems-ev-charging-dashboard-intro-48j3",
-      "author": "Cathy Lai",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-28T02:56:27Z",
-      "reading_time": 4,
-      "description": "You already know the core React primitives: local state, memo(), and TanStack Query for server state....",
-      "topics": [
-        "fullstack"
-      ],
-      "tags": [
-        "buildinpublic",
-        "react",
-        "webdev",
-        "frontend"
-      ],
-      "relevance": 72
-    },
-    {
       "id": "tabnews-4de7adad-80a2-4a4e-bcad-3e3ec90310ad",
       "title": "Pitch: fiz um app que sabe o que você fez no Mac e vira memória para os seus agentes de IA",
       "url": "https://www.tabnews.com.br/danielsun/pitch-fiz-um-app-que-sabe-o-que-voce-fez-no-mac-e-vira-memoria-para-os-seus-agentes-de-ia",
@@ -663,6 +622,27 @@
         "Comunidade"
       ],
       "relevance": 77
+    },
+    {
+      "id": "devto-5389222",
+      "title": "One $120 approval, two refunds. Tracing the retry in Sentry",
+      "url": "https://dev.to/gde/one-120-approval-two-refunds-tracing-the-retry-in-sentry-e4e",
+      "author": "Raju Dandigam",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-28T01:59:43Z",
+      "reading_time": 6,
+      "description": "This is a submission for the Sentry Agent Tracing Challenge What I Built The first...",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "devchallenge",
+        "sentrychallenge",
+        "typescript",
+        "ai"
+      ],
+      "relevance": 72
     },
     {
       "id": "devto-5388156",
@@ -686,6 +666,27 @@
       "relevance": 76
     },
     {
+      "id": "devto-5385349",
+      "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
+      "url": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
+      "author": "Sylwia Laskowska",
+      "source": "DEV.to",
+      "lang": "en",
+      "published_at": "2026-12-27T14:09:43Z",
+      "reading_time": 6,
+      "description": "The year is almost over, and many of us finally have some time off. Wouldn’t it be lovely if we could...",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "javascript",
+        "typescript",
+        "webdev",
+        "node"
+      ],
+      "relevance": 77
+    },
+    {
       "id": "tabnews-0ab9316e-6964-4a4f-8018-edc4cdc24dab",
       "title": "Blackboard tirou o LMS do ar no mundo todo por um incidente de segurança e só promete voltar, no mínimo, hoje às 18h24",
       "url": "https://www.tabnews.com.br/hebertcisco/blackboard-tirou-o-lms-do-ar-no-mundo-todo-por-um-incidente-de-seguranca-e-so-promete-voltar-no-minimo-hoje-as-18h24",
@@ -703,27 +704,6 @@
         "Comunidade"
       ],
       "relevance": 74
-    },
-    {
-      "id": "devto-5370925",
-      "title": "How Many Times Should an AI Agent Loop? Run Two Rounds and Stop",
-      "url": "https://dev.to/gde/how-many-times-should-an-ai-agent-loop-run-two-rounds-and-stop-5bb4",
-      "author": "xbill",
-      "source": "DEV.to",
-      "lang": "en",
-      "published_at": "2026-12-25T19:40:55Z",
-      "reading_time": 7,
-      "description": "A research agent and a critic can go round all day. Counting facts over 60 courses with Gemma 4 E2B on a laptop CPU, the second round adds something and the third almost nothing. What to set, what it costs in time, and what to check in the result.",
-      "topics": [
-        "ia"
-      ],
-      "tags": [
-        "gemma",
-        "adk",
-        "ai",
-        "agents"
-      ],
-      "relevance": 77
     },
     {
       "id": "awsarchitectureblog-aHR0cHM6Ly9hd3",
@@ -1371,6 +1351,44 @@
         "Software Engineering"
       ],
       "relevance": 88
+    },
+    {
+      "id": "tabnews-98d9a235-876a-4967-9fcf-af8422408854",
+      "title": "Dúvida pra galera do SaaS: como validar uma ideia?",
+      "url": "https://www.tabnews.com.br/araujogus/duvida-pra-galera-do-saas-como-validar-uma-ideia",
+      "author": "araujogus",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2026-09-09T14:58:59.519Z",
+      "reading_time": null,
+      "description": "Artigo em destaque na comunidade TabNews (4 tabcoins).",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 73
+    },
+    {
+      "id": "tabnews-da49fcc5-a0cb-4bf6-8206-92b91c724622",
+      "title": "[DÚVIDA] - Qual a forma mais simples e rápida de validar ideais para Saas e MicroSaas",
+      "url": "https://www.tabnews.com.br/wallysonjhonatan/duvida-qual-a-forma-mais-simples-e-rapida-de-validar-ideais-para-saas-e-microsaas",
+      "author": "wallysonjhonatan",
+      "source": "TabNews",
+      "lang": "pt",
+      "published_at": "2025-09-26T14:00:28.624Z",
+      "reading_time": null,
+      "description": "Artigo em destaque na comunidade TabNews (8 tabcoins).",
+      "topics": [
+        "fullstack"
+      ],
+      "tags": [
+        "Brasil",
+        "Comunidade"
+      ],
+      "relevance": 75
     }
   ]
 }

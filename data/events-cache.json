@@ -1,21 +1,46 @@
 {
-  "updated_at": "2027-01-01T17:46:29.777Z",
-  "formatted_date": "01/01/2027, 14:46:29",
+  "updated_at": "2027-01-02T16:40:01.387Z",
+  "formatted_date": "02/01/2027, 13:40:01",
   "next_update": "Diariamente às 08:00 (Horário de Brasília)",
-  "total_events": 75,
+  "total_events": 63,
   "counts": {
     "bh": 1,
     "online_br": 0,
-    "online_global": 74,
-    "hackathons": 24
+    "online_global": 62,
+    "hackathons": 27
   },
   "events": [
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "Beyond the Demo: What AI Builders Need in 2027",
+      "event_type": "hackathon",
+      "title": "FrostByte",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/beyond-the-demo-what-ai-builders-need-in-2027-318016976",
+      "url": "https://dev.events/conferences/frost-byte-pmycua4s",
+      "registration_start": null,
+      "registration_deadline": "2027-01-02T12:00:00Z",
+      "start_date": "2027-01-02T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "FrostByte is happening on January 2, 2027, Online. More information: https://dev.events/conferences/frost-byte-pmycua4s",
+      "topics": [
+        "ia",
+        "hackathon"
+      ],
+      "tags": [
+        "Artificial Intelligence (AI)",
+        "hackathon"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "FREE 3-Hour Claude 101 Workshop",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/free-3-hour-claude-101-workshop-318041926",
       "registration_start": null,
       "registration_deadline": null,
       "start_date": "2027-01-02T12:00:00Z",
@@ -23,16 +48,16 @@
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "Beyond the Demo: What AI Builders Need in 2027 is happening on January 2, 2027, Online. More information: https://dev.events/conferences/beyond-the-demo-what-ai-builders-need-in-2027-318016976",
+      "description": "FREE 3-Hour Claude 101 Workshop is happening on January 2, 2027, Online. More information: https://dev.events/conferences/free-3-hour-claude-101-workshop-318041926",
       "topics": [
         "ia",
         "comunidade"
       ],
       "tags": [
-        "Artificial Intelligence (AI)",
+        "Tech",
         "meetup"
       ],
-      "price": "",
+      "price": "Gratuito",
       "source": "Dev.events"
     },
     {
@@ -88,30 +113,6 @@
       "price": "Gratuito",
       "prize": "$ 0",
       "source": "Devpost"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "IVGDA NW Suburbs Meetup - DISCORD",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/ivgda-nw-suburbs-meetup-discord-318006586",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-01-03T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "IVGDA NW Suburbs Meetup - DISCORD is happening on January 3, 2027, Online. More information: https://dev.events/conferences/ivgda-nw-suburbs-meetup-discord-318006586",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "Tech",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
     },
     {
       "id": "devpost-32067",
@@ -197,30 +198,6 @@
       "source": "Devpost"
     },
     {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "Silicon Valley Business Networking (Online)",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/silicon-valley-business-networking-online-318009078",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-01-04T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Silicon Valley Business Networking (Online) is happening on January 4, 2027, Online. More information: https://dev.events/conferences/silicon-valley-business-networking-online-318009078",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "Tech",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
       "id": "devpost-32430",
       "event_type": "hackathon",
       "title": "AQX Sports Analytics Data Bowl 5.0",
@@ -249,78 +226,6 @@
       "source": "Devpost"
     },
     {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "How Non-Techies Can Launch Successful Tech Startups",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/how-non-techies-can-launch-successful-tech-startups-317866164",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-01-06T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "How Non-Techies Can Launch Successful Tech Startups is happening on January 6, 2027, Online. More information: https://dev.events/conferences/how-non-techies-can-launch-successful-tech-startups-317866164",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "Tech",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "Silicon Valley Business Networking (Online)",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/silicon-valley-business-networking-online-srmjhtykccbjb",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-01-06T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Silicon Valley Business Networking (Online) is happening on January 6, 2027, Online. More information: https://dev.events/conferences/silicon-valley-business-networking-online-srmjhtykccbjb",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "Tech",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "PyTexas Monthly Meetup: Your Agents Need Durability",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/py-texas-monthly-meetup-your-agents-need-durability-318019250",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-01-06T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "PyTexas Monthly Meetup: Your Agents Need Durability is happening on January 6, 2027, Online. More information: https://dev.events/conferences/py-texas-monthly-meetup-your-agents-need-durability-318019250",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "Tech",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
       "id": "devpost-32062",
       "event_type": "hackathon",
       "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
@@ -346,54 +251,6 @@
       "price": "Gratuito",
       "prize": "$ 0",
       "source": "Devpost"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "How to Cut Product Development Costs by up to 50%!",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/how-to-cut-product-development-costs-by-up-to-50-snsswsykccbkb",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-01-07T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "How to Cut Product Development Costs by up to 50%! is happening on January 7, 2027, Online. More information: https://dev.events/conferences/how-to-cut-product-development-costs-by-up-to-50-snsswsykccbkb",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "Product management",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "Online: Turning on the lights in dark factories - by Doron Tsur",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/online-turning-on-the-lights-in-dark-factories-by-doron-tsur-317894245",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-01-07T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Online: Turning on the lights in dark factories - by Doron Tsur is happening on January 7, 2027, Online. More information: https://dev.events/conferences/online-turning-on-the-lights-in-dark-factories-by-doron-tsur-317894245",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "Tech",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
     },
     {
       "id": "devpost-32237",
@@ -424,48 +281,24 @@
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "Seabug Study Hall on Discord",
+      "event_type": "hackathon",
+      "title": "checkpoint 1 — games for good",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/seabug-study-hall-on-discord-317882462",
+      "url": "https://dev.events/conferences/checkpoint-1-games-for-good-exkhxqrh",
       "registration_start": null,
-      "registration_deadline": null,
+      "registration_deadline": "2027-01-08T12:00:00Z",
       "start_date": "2027-01-08T12:00:00Z",
       "end_date": null,
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "Seabug Study Hall on Discord is happening on January 8, 2027, Online. More information: https://dev.events/conferences/seabug-study-hall-on-discord-317882462",
+      "description": "checkpoint 1 — games for good is happening on January 8, 2027, Online. More information: https://dev.events/conferences/checkpoint-1-games-for-good-exkhxqrh",
       "topics": [
-        "comunidade"
+        "hackathon"
       ],
       "tags": [
-        "Tech",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "Redefining the Way We Build",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/redefining-the-way-we-build-317946735",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-01-09T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Redefining the Way We Build is happening on January 9, 2027, Online. More information: https://dev.events/conferences/redefining-the-way-we-build-317946735",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "Tech",
-        "meetup"
+        "Game dev",
+        "hackathon"
       ],
       "price": "",
       "source": "Dev.events"
@@ -530,6 +363,30 @@
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
+      "title": "Agentic & Creator Live 2027",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/agentic-and-creator-live-2027-drvtcipq",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2027-01-12T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Agentic & Creator Live 2027 is happening on January 12, 2027 in Austin, United States, North America and Online. More information: https://dev.events/conferences/agentic-and-creator-live-2027-drvtcipq",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Artificial Intelligence (AI)",
+        "conference"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
       "title": "Weekly Dev Chat",
       "organizer": "Dev.events",
       "url": "https://dev.events/conferences/weekly-dev-chat-317935420",
@@ -541,55 +398,6 @@
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "Weekly Dev Chat is happening on January 12, 2027, Online. More information: https://dev.events/conferences/weekly-dev-chat-317935420",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "Tech",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "C++ & C# Agentic AI Coding Chatbot Q&A & Code-Review Zoom Interactive CppMSG",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/c-and-c-agentic-ai-coding-chatbot-q-and-a-and-code-review-zoom-interactive-cpp-msg-317932111",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-01-12T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "C++ & C# Agentic AI Coding Chatbot Q&A & Code-Review Zoom Interactive CppMSG is happening on January 12, 2027, Online. More information: https://dev.events/conferences/c-and-c-agentic-ai-coding-chatbot-q-and-a-and-code-review-zoom-interactive-cpp-msg-317932111",
-      "topics": [
-        "ia",
-        "comunidade"
-      ],
-      "tags": [
-        "C/C++",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "GitLab Community Office Hours",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/git-lab-community-office-hours-317930384",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-01-12T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "GitLab Community Office Hours is happening on January 12, 2027, Online. More information: https://dev.events/conferences/git-lab-community-office-hours-317930384",
       "topics": [
         "comunidade"
       ],
@@ -656,30 +464,6 @@
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
-      "title": "regular NixOS Meetup @internet",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/regular-nix-os-meetup-internet-317947477",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-01-13T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "regular NixOS Meetup @internet is happening on January 13, 2027, Online. More information: https://dev.events/conferences/regular-nix-os-meetup-internet-317947477",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "Tech",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
       "title": "AI Unleashed Summit!",
       "organizer": "Dev.events",
       "url": "https://dev.events/conferences/ai-unleashed-summit-317957840",
@@ -691,105 +475,6 @@
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
       "description": "AI Unleashed Summit! is happening on January 14, 2027, Online. More information: https://dev.events/conferences/ai-unleashed-summit-317957840",
-      "topics": [
-        "ia",
-        "comunidade"
-      ],
-      "tags": [
-        "Artificial Intelligence (AI)",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "GitLab Community Office Hours",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/git-lab-community-office-hours-317959590",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-01-14T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "GitLab Community Office Hours is happening on January 14, 2027, Online. More information: https://dev.events/conferences/git-lab-community-office-hours-317959590",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "Tech",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "AWS re:Invent re:Cap 2026 – Key Announcements & Insights with Darko Mesaros",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/aws-re-invent-re-cap-2026-key-announcements-and-insights-with-darko-mesaros-318007847",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-01-14T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "AWS re:Invent re:Cap 2026 – Key Announcements & Insights with Darko Mesaros is happening on January 14, 2027, Online. More information: https://dev.events/conferences/aws-re-invent-re-cap-2026-key-announcements-and-insights-with-darko-mesaros-318007847",
-      "topics": [
-        "cloud",
-        "comunidade"
-      ],
-      "tags": [
-        "AWS",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "AWS re:Invent re:Cap 2026 – Key Announcements & Insights",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/aws-re-invent-re-cap-2026-key-announcements-and-insights-318013325",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-01-14T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "AWS re:Invent re:Cap 2026 – Key Announcements & Insights is happening on January 14, 2027, Online. More information: https://dev.events/conferences/aws-re-invent-re-cap-2026-key-announcements-and-insights-318013325",
-      "topics": [
-        "cloud",
-        "comunidade"
-      ],
-      "tags": [
-        "AWS",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "2 Hours to Freedom: Build a Job Hunt AI Agent with Claude",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/2-hours-to-freedom-build-a-job-hunt-ai-agent-with-claude-317871070",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-01-14T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "2 Hours to Freedom: Build a Job Hunt AI Agent with Claude is happening on January 14, 2027, Online. More information: https://dev.events/conferences/2-hours-to-freedom-build-a-job-hunt-ai-agent-with-claude-317871070",
       "topics": [
         "ia",
         "comunidade"
@@ -861,9 +546,9 @@
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
-      "title": "New Year, New Job",
+      "title": "Game Dev Happy Hour: Quaranstream",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/new-year-new-job-318022826",
+      "url": "https://dev.events/conferences/game-dev-happy-hour-quaranstream-317962666",
       "registration_start": null,
       "registration_deadline": null,
       "start_date": "2027-01-15T12:00:00Z",
@@ -871,7 +556,31 @@
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "New Year, New Job is happening on January 15, 2027, Online. More information: https://dev.events/conferences/new-year-new-job-318022826",
+      "description": "Game Dev Happy Hour: Quaranstream is happening on January 15, 2027, Online. More information: https://dev.events/conferences/game-dev-happy-hour-quaranstream-317962666",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "Game dev",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "Power BI Dashboard in a Day | Hands on Workshop",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/power-bi-dashboard-in-a-day-hands-on-workshop-318042979",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2027-01-15T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Power BI Dashboard in a Day | Hands on Workshop is happening on January 15, 2027, Online. More information: https://dev.events/conferences/power-bi-dashboard-in-a-day-hands-on-workshop-318042979",
       "topics": [
         "comunidade"
       ],
@@ -940,30 +649,6 @@
       "source": "Devpost"
     },
     {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "IVGDA NW Suburbs Meetup - DISCORD",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/ivgda-nw-suburbs-meetup-discord-318006612",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-01-17T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "IVGDA NW Suburbs Meetup - DISCORD is happening on January 17, 2027, Online. More information: https://dev.events/conferences/ivgda-nw-suburbs-meetup-discord-318006612",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "Tech",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
       "id": "devpost-32103",
       "event_type": "hackathon",
       "title": "Syntax Hacks 2026",
@@ -1014,30 +699,6 @@
       "price": "Gratuito",
       "prize": "$ 1,700",
       "source": "Devpost"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "UX Life & Careers, weekly co-working: Birds of a Feather (BOF)",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/ux-life-and-careers-weekly-co-working-birds-of-a-feather-bof-pfsjbvykccbbc",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-01-20T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "UX Life & Careers, weekly co-working: Birds of a Feather (BOF) is happening on January 20, 2027, Online. More information: https://dev.events/conferences/ux-life-and-careers-weekly-co-working-birds-of-a-feather-bof-pfsjbvykccbbc",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "UI / UX",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
     },
     {
       "id": "devpost-32071",
@@ -1125,6 +786,79 @@
       "source": "Devpost"
     },
     {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "AgilePDX Westside: Remember the User",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/agile-pdx-westside-remember-the-user-317767651",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2027-01-22T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "AgilePDX Westside: Remember the User is happening on January 22, 2027, Online. More information: https://dev.events/conferences/agile-pdx-westside-remember-the-user-317767651",
+      "topics": [
+        "comunidade"
+      ],
+      "tags": [
+        "Tech",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "Build Your First AI Agent in 3 Hours",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/build-your-first-ai-agent-in-3-hours-lquzr0ti",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2027-01-24T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Build Your First AI Agent in 3 Hours is happening on January 24, 2027, Online. More information: https://dev.events/conferences/build-your-first-ai-agent-in-3-hours-lquzr0ti",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Artificial Intelligence (AI)",
+        "masterclass"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "hackathon",
+      "title": "SunnyHacks Jan 2027",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/sunny-hacks-jan-2027-xgrzj6-h",
+      "registration_start": null,
+      "registration_deadline": "2027-01-25T12:00:00Z",
+      "start_date": "2027-01-25T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "SunnyHacks Jan 2027 is happening on January 25, 2027, Online. More information: https://dev.events/conferences/sunny-hacks-jan-2027-xgrzj6-h",
+      "topics": [
+        "ia",
+        "hackathon"
+      ],
+      "tags": [
+        "Machine Learning (ML)",
+        "hackathon"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
       "id": "devpost-32141",
       "event_type": "hackathon",
       "title": "unihacks",
@@ -1210,17 +944,17 @@
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
-      "title": "Social Night",
+      "title": "Friday's open meetup",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/social-night-dqwpntykccbkc",
+      "url": "https://dev.events/conferences/friday-s-open-meetup-ktgxbtykccbmc",
       "registration_start": null,
       "registration_deadline": null,
-      "start_date": "2027-01-27T12:00:00Z",
+      "start_date": "2027-01-29T12:00:00Z",
       "end_date": null,
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "Social Night is happening on January 27, 2027, Online. More information: https://dev.events/conferences/social-night-dqwpntykccbkc",
+      "description": "Friday's open meetup is happening on January 29, 2027, Online. More information: https://dev.events/conferences/friday-s-open-meetup-ktgxbtykccbmc",
       "topics": [
         "comunidade"
       ],
@@ -1234,17 +968,17 @@
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
-      "title": "Chat about Dev+Ops over Morning (Coffee|Tea)",
+      "title": "PNW CoffeeOps",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/chat-about-dev-ops-over-morning-coffee-tea-316562016",
+      "url": "https://dev.events/conferences/pnw-coffee-ops-pzprgtykccbmc",
       "registration_start": null,
       "registration_deadline": null,
-      "start_date": "2027-01-28T12:00:00Z",
+      "start_date": "2027-01-29T12:00:00Z",
       "end_date": null,
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "Chat about Dev+Ops over Morning (Coffee|Tea) is happening on January 28, 2027, Online. More information: https://dev.events/conferences/chat-about-dev-ops-over-morning-coffee-tea-316562016",
+      "description": "PNW CoffeeOps is happening on January 29, 2027, Online. More information: https://dev.events/conferences/pnw-coffee-ops-pzprgtykccbmc",
       "topics": [
         "comunidade"
       ],
@@ -1258,22 +992,23 @@
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
-      "title": "Virtual Fishers Code and Coffee",
+      "title": "AIshala Webinar: Practical AI Workflows for Small Businesses",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/virtual-fishers-code-and-coffee-vkwkvrykccblc",
+      "url": "https://dev.events/conferences/a-ishala-webinar-practical-ai-workflows-for-small-businesses-7jrbl1h2",
       "registration_start": null,
       "registration_deadline": null,
-      "start_date": "2027-01-28T12:00:00Z",
+      "start_date": "2027-02-03T12:00:00Z",
       "end_date": null,
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "Virtual Fishers Code and Coffee is happening on January 28, 2027, Online. More information: https://dev.events/conferences/virtual-fishers-code-and-coffee-vkwkvrykccblc",
+      "description": "AIshala Webinar: Practical AI Workflows for Small Businesses is happening on February 3, 2027, Online. More information: https://dev.events/conferences/a-ishala-webinar-practical-ai-workflows-for-small-businesses-7jrbl1h2",
       "topics": [
+        "ia",
         "comunidade"
       ],
       "tags": [
-        "Tech",
+        "Artificial Intelligence (AI)",
         "meetup"
       ],
       "price": "",
@@ -1282,71 +1017,23 @@
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
       "event_type": "event",
-      "title": "IVGDA NW Suburbs Meetup - DISCORD",
+      "title": "C3S 2027",
       "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/ivgda-nw-suburbs-meetup-discord-bffncvykccbpc",
+      "url": "https://dev.events/conferences/c3-s-2027-h3v4zr1",
       "registration_start": null,
       "registration_deadline": null,
-      "start_date": "2027-01-31T12:00:00Z",
+      "start_date": "2027-02-17T12:00:00Z",
       "end_date": null,
       "mode": "online_global",
       "location": "🌎 Online • Inglês (Global)",
       "venue": "",
-      "description": "IVGDA NW Suburbs Meetup - DISCORD is happening on January 31, 2027, Online. More information: https://dev.events/conferences/ivgda-nw-suburbs-meetup-discord-bffncvykccbpc",
+      "description": "C3S 2027 is happening on February 17, 2027, Online. More information: https://dev.events/conferences/c3-s-2027-h3v4zr1",
       "topics": [
         "comunidade"
       ],
       "tags": [
-        "Tech",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "IVGDA NW Suburbs Meetup - DISCORD",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/ivgda-nw-suburbs-meetup-discord-bffncvykcdbsb",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-02-14T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "IVGDA NW Suburbs Meetup - DISCORD is happening on February 14, 2027, Online. More information: https://dev.events/conferences/ivgda-nw-suburbs-meetup-discord-bffncvykcdbsb",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "Tech",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "Rust Hack and Learn",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/rust-hack-and-learn-317971692",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-02-25T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Rust Hack and Learn is happening on February 25, 2027, Online. More information: https://dev.events/conferences/rust-hack-and-learn-317971692",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "Rust",
-        "meetup"
+        "Cybersecurity / InfoSec",
+        "conference"
       ],
       "price": "",
       "source": "Dev.events"
@@ -1402,6 +1089,80 @@
       "source": "Confs.tech"
     },
     {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "Agentic Dev Conf 2027",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/agentic-dev-conf-2027-kqr6lwyk",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2027-03-01T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "Agentic Dev Conf 2027 is happening on March 1, 2027 in Moscow, Russia, Europe and Online. More information: https://dev.events/conferences/agentic-dev-conf-2027-kqr6lwyk",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Artificial Intelligence (AI)",
+        "conference"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "AIshala Webinar: Starting a Career in AI",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/a-ishala-webinar-starting-a-career-in-ai-ayjjuij",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2027-03-07T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "AIshala Webinar: Starting a Career in AI is happening on March 7, 2027, Online. More information: https://dev.events/conferences/a-ishala-webinar-starting-a-career-in-ai-ayjjuij",
+      "topics": [
+        "ia",
+        "comunidade"
+      ],
+      "tags": [
+        "Artificial Intelligence (AI)",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "AIshala Webinar: Starting a Career in AI",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/a-ishala-webinar-starting-a-career-in-ai-ulemrg7b",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2027-03-10T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "AIshala Webinar: Starting a Career in AI is happening on March 10, 2027, Online. More information: https://dev.events/conferences/a-ishala-webinar-starting-a-career-in-ai-ulemrg7b",
+      "topics": [
+        "ia",
+        "comunidade"
+      ],
+      "tags": [
+        "Artificial Intelligence (AI)",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
       "id": "confstech-2027-03-12-JSWorldConference",
       "event_type": "event",
       "title": "JSWorld Conference",
@@ -1427,6 +1188,55 @@
       "source": "Confs.tech"
     },
     {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "AI Product fwdays’27 conference",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/ai-product-fwdays-27-conference-2cxw7n7t",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2027-03-13T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "AI Product fwdays’27 conference is happening on March 13, 2027, Online. More information: https://dev.events/conferences/ai-product-fwdays-27-conference-2cxw7n7t",
+      "topics": [
+        "ia"
+      ],
+      "tags": [
+        "Artificial Intelligence (AI)",
+        "conference"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
+      "id": "devevents-aHR0cHM6Ly9kZXYu",
+      "event_type": "event",
+      "title": "AIshala Webinar: Practical AI Workflows",
+      "organizer": "Dev.events",
+      "url": "https://dev.events/conferences/a-ishala-webinar-practical-ai-workflows-6zyonaoe",
+      "registration_start": null,
+      "registration_deadline": null,
+      "start_date": "2027-03-17T12:00:00Z",
+      "end_date": null,
+      "mode": "online_global",
+      "location": "🌎 Online • Inglês (Global)",
+      "venue": "",
+      "description": "AIshala Webinar: Practical AI Workflows is happening on March 17, 2027, Online. More information: https://dev.events/conferences/a-ishala-webinar-practical-ai-workflows-6zyonaoe",
+      "topics": [
+        "ia",
+        "comunidade"
+      ],
+      "tags": [
+        "Artificial Intelligence (AI)",
+        "meetup"
+      ],
+      "price": "",
+      "source": "Dev.events"
+    },
+    {
       "id": "confstech-2027-03-20-PyCascades",
       "event_type": "event",
       "title": "PyCascades",
@@ -1450,78 +1260,6 @@
       ],
       "price": "",
       "source": "Confs.tech"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "SQA Days / 40",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/sqa-days-40-f0t7mdog",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-04-23T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "SQA Days / 40 is happening on April 23, 2027 in Moscow, Russia, Europe and Online. More information: https://dev.events/conferences/sqa-days-40-f0t7mdog",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "Testing / QA",
-        "conference"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "DevOps Conf 2027",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/dev-ops-conf-2027-c2pdg325",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-04-26T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "DevOps Conf 2027 is happening on April 26, 2027 in Moscow, Russia, Europe and Online. More information: https://dev.events/conferences/dev-ops-conf-2027-c2pdg325",
-      "topics": [
-        "cloud"
-      ],
-      "tags": [
-        "DevOps",
-        "conference"
-      ],
-      "price": "",
-      "source": "Dev.events"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "[Virtual] South Bay Game Dev Monthly Meetup",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/virtual-south-bay-game-dev-monthly-meetup-rmwzwsykcgbjc",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-04-27T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "[Virtual] South Bay Game Dev Monthly Meetup is happening on April 27, 2027, Online. More information: https://dev.events/conferences/virtual-south-bay-game-dev-monthly-meetup-rmwzwsykcgbjc",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "Game dev",
-        "meetup"
-      ],
-      "price": "",
-      "source": "Dev.events"
     },
     {
       "id": "devevents-aHR0cHM6Ly9kZXYu",
@@ -1596,30 +1334,6 @@
       ],
       "price": "",
       "source": "Confs.tech"
-    },
-    {
-      "id": "devevents-aHR0cHM6Ly9kZXYu",
-      "event_type": "event",
-      "title": "Analyst Days 24",
-      "organizer": "Dev.events",
-      "url": "https://dev.events/conferences/analyst-days-24-hbm6dcwh",
-      "registration_start": null,
-      "registration_deadline": null,
-      "start_date": "2027-05-28T12:00:00Z",
-      "end_date": null,
-      "mode": "online_global",
-      "location": "🌎 Online • Inglês (Global)",
-      "venue": "",
-      "description": "Analyst Days 24 is happening on May 28, 2027 in Moscow, Russia, Europe and Online. More information: https://dev.events/conferences/analyst-days-24-hbm6dcwh",
-      "topics": [
-        "comunidade"
-      ],
-      "tags": [
-        "Business Analysis",
-        "conference"
-      ],
-      "price": "",
-      "source": "Dev.events"
     },
     {
       "id": "confstech-2027-06-06-AIConUSA",
